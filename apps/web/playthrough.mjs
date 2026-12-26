@@ -1,5 +1,5 @@
 // Joue la partie entière dans un vrai navigateur, avec les clics du joueur, en suivant la solution trouvée par le testeur.
-// Avant : npm run build. Options : --episode=ep02 à ep04 (ep01 sinon), --acte=acte2 (cet acte seulement), --mobile, --canvas (sans WebGL), --shots=dossier, --browser=firefox|webkit, --langue=en (français sinon)
+// Avant : npm run build. Options : --episode=ep02 à ep05 (ep01 sinon), --acte=acte2 (cet acte seulement), --mobile, --canvas (sans WebGL), --shots=dossier, --browser=firefox|webkit, --langue=en (français sinon)
 import { mkdirSync } from 'node:fs';
 import * as playwright from 'playwright';
 import { preview } from 'vite';

@@ -2,7 +2,7 @@
  * Musique et bruitages fabriqués par le navigateur : aucun fichier à télécharger.
  * Une seule valse continue ; chaque lieu fait entendre ses instruments, et l'on passe de l'un à l'autre en fondu.
  */
-type Layer = 'basse' | 'harpe' | 'clarinette' | 'basson' | 'tambour' | 'cuivres' | 'rails' | 'accordeon' | 'tenue';
+type Layer = 'basse' | 'harpe' | 'clarinette' | 'basson' | 'tambour' | 'cuivres' | 'rails' | 'accordeon' | 'tenue' | 'jouet' | 'orgue' | 'boite';
 
 const MIX: Record<string, Partial<Record<Layer, number>>> = {
   titre: { basse: 0.7, harpe: 0.7, clarinette: 0.5 },
@@ -35,11 +35,17 @@ const MIX: Record<string, Partial<Record<Layer, number>>> = {
   dehors: { rails: 0.5, tenue: 0.7 },
   machine: { rails: 1.1, basse: 0.6, basson: 0.6, tambour: 0.5 },
   aube: { basse: 0.5, harpe: 0.6, clarinette: 0.6, accordeon: 0.35 },
+  manege: { orgue: 0.8, basse: 0.5, tambour: 0.2 },
+  manege_doux: { orgue: 0.5, basse: 0.4, harpe: 0.3 },
+  jouet: { jouet: 0.8, basse: 0.18 },
+  jouet_nuit: { jouet: 0.45, harpe: 0.2 },
+  paille: { boite: 0.8, harpe: 0.12 },
+  deux: { orgue: 0.6, jouet: 0.7, basse: 0.5, tambour: 0.2 },
   bal: { basse: 0.7, harpe: 0.8, clarinette: 0.6, basson: 0.3 },
 };
 /** Des lieux si bruyants que la musique se baisse pendant les répliques. */
 const LOUD = ['fanfare'];
-const LAYERS: Layer[] = ['basse', 'harpe', 'clarinette', 'basson', 'tambour', 'cuivres', 'rails', 'accordeon', 'tenue'];
+const LAYERS: Layer[] = ['basse', 'harpe', 'clarinette', 'basson', 'tambour', 'cuivres', 'rails', 'accordeon', 'tenue', 'jouet', 'orgue', 'boite'];
 const BEAT = 60 / 132;
 // Accords (notes MIDI) : huit mesures à trois temps, en la.
 const CHORDS = [[45, 61, 64, 69], [40, 59, 64, 68], [42, 57, 61, 66], [38, 57, 62, 66], [45, 61, 64, 69], [47, 59, 62, 66], [40, 56, 62, 64], [45, 57, 61, 64]];
@@ -126,6 +132,13 @@ export class Sound {
       const loop = Math.floor(this.beat / 24);
       // La clarinette se tait une fois sur trois, pour laisser respirer.
       if (loop % 3 !== 2) for (const [at, len, n] of CLARINET) if (Math.floor(at) === b) this.reed(n, this.next + (at - b) * BEAT, len * BEAT, 0.11, this.layers.clarinette, 1400, 'square');
+      // En grand, un orgue de Barbarie ; en petit, le même air sur un piano d'enfant, avec deux fausses notes ; à l'observatoire, une boîte à musique qui n'a jamais sa dernière note.
+      for (const [at, len, n] of CLARINET) if (Math.floor(at) === b) {
+        const t = this.next + (at - b) * BEAT;
+        for (const [k, v] of [[0, 0.07], [12, 0.035], [-12, 0.04]] as const) this.reed(n + k, t, len * BEAT, v, this.layers.orgue, 2200, 'square');
+        this.pluck(n + (at === 5 || at === 15 ? 13 : 12), t, 0.3, 0.35, this.layers.jouet, 'square');
+        if (at !== 21) this.pluck(n + 12, t, 0.3, 1.3, this.layers.boite, 'sine');
+      }
       for (const [at, len, n] of BASSOON) if (Math.floor(at) === b) this.reed(n, this.next + (at - b) * BEAT, len * BEAT, 0.16, this.layers.basson, 700, 'sawtooth');
       this.beat++;
       this.next += BEAT;
@@ -212,6 +225,14 @@ export class Sound {
       goutte: () => { const o = this.osc('sine', 900, t, 0.12, fx, (g) => { g.setValueAtTime(0.28, t); g.linearRampToValueAtTime(0, t + 0.12); }); o.frequency.exponentialRampToValueAtTime(420, t + 0.11); },
       rail: () => { for (const [k, v, l] of [[1, 0.35, 0.9], [2.32, 0.2, 0.6], [4.25, 0.1, 0.4]] as const) this.osc('sine', 330 * k, t, l, fx, (g) => { g.setValueAtTime(v, t); g.exponentialRampToValueAtTime(0.0008, t + l); }); this.hit(t, 100, 0.6, fx); },
       frein: () => { for (const f of [1750, 2350]) { const o = this.osc('sawtooth', f, t, 1.5, fx, (g) => { g.setValueAtTime(0, t); g.linearRampToValueAtTime(0.05, t + 0.15); g.linearRampToValueAtTime(0, t + 1.5); }); o.frequency.linearRampToValueAtTime(f * 0.82, t + 1.5); } this.tap(t, 0.4, fx, 900, 1.4, 300); },
+      ficelle: () => { this.tap(t, 0.3, fx, 900, 0.5, 3800); this.hit(t + 0.5, 140, 0.4, fx); },
+      lorgnette: () => { for (const [k, at] of [[1, 0], [1.25, 0.1], [1.5, 0.2]] as const) { const o = this.osc('sine', 420 * k, t + at, 0.3, fx, (g) => { g.setValueAtTime(0.18, t + at); g.linearRampToValueAtTime(0, t + at + 0.3); }); o.frequency.exponentialRampToValueAtTime(900 * k, t + at + 0.28); } },
+      cligne: () => { this.hit(t, 60, 0.9, fx); this.tap(t, 0.4, fx, 300, 0.35, 1200); this.hit(t + 0.4, 52, 0.7, fx); },
+      miette: () => { this.hit(t, 45, 1, fx); this.tap(t + 0.04, 0.7, fx, 260, 0.8, 90); for (let i = 0; i < 5; i++) this.tap(t + 0.5 + i * 0.09, 0.15, fx, 1200, 0.05); },
+      sabot: () => { for (let i = 0; i < 3; i++) this.tap(t + i * 0.16, 0.2, fx, 700, 0.13, 1500); this.pluck(88, t + 0.55, 0.2, 0.3, fx, 'sine'); this.tap(t + 0.7, 0.4, fx, 3200, 1.2, 1800); },
+      interrupteur: () => { this.tap(t, 0.5, fx, 2600, 0.03); this.osc('sine', 120, t + 0.05, 1, fx, (g) => { g.setValueAtTime(0, t + 0.05); g.linearRampToValueAtTime(0.2, t + 0.3); g.linearRampToValueAtTime(0, t + 1); }); },
+      choeur: () => { for (let i = 0; i < 24; i++) this.reed(60 + [0, 4, 7, 12][i % 4]!, t + (i % 7) * 0.03, 1.1, 0.02, fx, 900 + i * 40, 'sawtooth'); this.tap(t, 0.12, fx, 2400, 1.2); },
+      plume: () => { for (let i = 0; i < 7; i++) this.tap(t + i * 0.14, 0.22, fx, 1500 + (i % 2) * 900, 0.13, 2600 - (i % 2) * 900); },
       toctoc: () => { for (let i = 0; i < 3; i++) this.hit(t + i * 0.3, 190, 0.6, fx); },
       item: () => [76, 81].forEach((n, i) => this.pluck(n, t + i * 0.08, 0.22, 0.4, fx)),
       note: () => this.tap(t, 0.16, fx, 5200, 0.16, 3000),

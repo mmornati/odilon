@@ -125,7 +125,7 @@ export class Stage {
       text.scale.set(1 / FINE);
       text.position.set(...l.at);
       text.angle = l.angle ?? 0;
-      over.addChild(text);
+      if (l.z !== undefined) { text.zIndex = l.z; this.people.addChild(text); } else over.addChild(text);
       return { text, when: l.when };
     });
     this.actors.clear();
@@ -144,8 +144,9 @@ export class Stage {
     this.people.addChild(this.hero);
     this.place(...(spot ?? this.spec.enter[state.from] ?? Object.values(this.spec.enter)[0]!));
     this.hero.facing = this.hero.x < W / 2 ? 1 : -1;
+    this.hero.visible = !this.spec.close;
     this.pal = null; this.slideTo = null; this.parked = false;
-    if (this.ep.companion) {
+    if (this.ep.companion && !this.spec.close) {
       const c = this.ep.companion;
       this.pal = this.rig(c.rig, c.shadow);
       this.actors.set(c.id, this.pal);
@@ -201,6 +202,7 @@ export class Stage {
 
   /** Marche jusqu'à un point du sol. « free » : un script peut l'emmener plus loin que le sol. */
   walk(x: number, y: number, free = false): Promise<void> {
+    if (this.spec.close) return Promise.resolve();
     const [x0, y0, x1, y1] = this.spec.walk;
     if (!free) { x = clamp(x, x0, x1); y = clamp(y, y0, y1); }
     this.path?.done();
@@ -255,6 +257,7 @@ export class Stage {
 
   /** Où placer la bulle d'un personnage (unités de scène). */
   mouth(actor: string): [number, number] {
+    if (this.spec.close && (actor === 'odilon' || actor === 'sacoche')) return this.spec.close;
     if (actor === 'odilon') return [this.hero.x, this.hero.y - 960 * this.hero.size];
     if (actor === 'sacoche') return [this.hero.x + this.hero.facing * 190 * this.hero.size, this.hero.y - 560 * this.hero.size];
     if (this.pal && actor === this.ep.companion!.id) return [this.pal.x, this.pal.y - this.ep.companion!.head * this.pal.size];

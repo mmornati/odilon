@@ -14,7 +14,8 @@ export type Step =
   | { lose: string }
   | { note: string }
   | { lie: string }
-  | { go: string }
+  /** « by » : on entre ou on sort par la lorgnette, l'image se ferme en rond puis se rouvre. */
+  | { go: string; by?: 'lorgnette' }
   | { walk: [number, number] }
   | { anim: string; actor: string }
   /** Le compagnon roule tout seul jusque-là ; il rejoindra Odilon à son prochain pas. */
@@ -82,6 +83,8 @@ export interface LabelSpec {
   hand?: boolean;
   /** Usure de la peinture, de 0 à 1. */
   wear?: number;
+  /** Écrit sur un accessoire placé parmi les personnages : la même profondeur que lui. */
+  z?: number;
   when?: Cond;
 }
 export interface SceneSpec {
@@ -104,6 +107,8 @@ export interface SceneSpec {
   labels: LabelSpec[];
   hotspots: Hotspot[];
   music: string;
+  /** Gros plan : Odilon est penché dessus, on ne le voit pas et il ne marche pas. C'est le point d'où sort sa bulle. */
+  close?: [number, number];
   /** Le fond défile (un train) : unités de scène par seconde. */
   travel?: number;
 }
@@ -198,7 +203,7 @@ export type Action =
 export type Event =
   | { e: 'say'; who: string; key: string }
   | { e: 'state'; state: State }
-  | { e: 'scene'; scene: string; from: string }
+  | { e: 'scene'; scene: string; from: string; by?: 'lorgnette' }
   | { e: 'walk'; to: [number, number] }
   | { e: 'anim'; actor: string; name: string }
   | { e: 'slide'; to: [number, number] }
@@ -310,7 +315,7 @@ function run(ep: Episode, state: State, script: Step[]): { state: State; events:
         if (add(state.lies, s.lie)) events.push({ e: 'toast', kind: isTrue(ep, state, s.lie) ? 'truth' : 'lie', id: s.lie });
         known = truths();
         changed();
-      } else if ('go' in s) { state.from = state.scene; state.scene = s.go; state.talk = null; events.push({ e: 'scene', scene: s.go, from: state.from }); changed(); }
+      } else if ('go' in s) { state.from = state.scene; state.scene = s.go; state.talk = null; events.push({ e: 'scene', scene: s.go, from: state.from, ...(s.by ? { by: s.by } : {}) }); changed(); }
       else if ('walk' in s) events.push({ e: 'walk', to: s.walk });
       else if ('slide' in s) events.push({ e: 'slide', to: s.slide });
       else if ('anim' in s) events.push({ e: 'anim', actor: s.actor, name: s.anim });
