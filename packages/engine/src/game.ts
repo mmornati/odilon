@@ -1,5 +1,6 @@
 import { type Action, type Choice, type Episode, type Event, type State, type Verb, LIDS, VERBS, choices, goals, hotspots, isTrue, newGame, perform, validState } from './core.ts';
 import type { I18n } from './i18n.ts';
+import { type Measure, actOf, progress } from './progress.ts';
 import { Sound } from './audio.ts';
 import { drawInk, inkify, lettering, seedOf, type Shape } from './ink.ts';
 import { type EpisodeAssets, H, Stage, W } from './stage.ts';
@@ -23,7 +24,7 @@ const btn = (cls: string, go: () => void, text: string, props: Record<string, un
 
 interface Prefs { lang?: string; music: boolean; fx: boolean; auto: boolean; plain: boolean; }
 /** `next` : la scène que le joueur était en train de regarder. On la rejoue à la reprise, depuis l'état d'avant. */
-interface Save { state: State; spot: [number, number]; /** Où se tiennent les héros que l'on ne dirige pas. */ spots?: Record<string, [number, number]>; next?: Action | { start: string | null }; }
+interface Save { state: State; spot: [number, number]; /** Où se tiennent les héros que l'on ne dirige pas. */ spots?: Record<string, [number, number]>; next?: Action | { start: string | null }; /** Temps de jeu, en secondes. */ played?: number; }
 
 const store = {
   get<T>(key: string): T | null { try { return JSON.parse(localStorage.getItem(key) ?? 'null') as T | null; } catch { return null; } },
@@ -48,6 +49,10 @@ export class Game {
   private unread = false;
   private warned = false;
   private spots: Record<string, [number, number]> = {};
+  /** Pour la mesure : début de la partie, actions tentées depuis la dernière avancée, étapes et pistes déjà vues. */
+  private since = Date.now();
+  private tries = 0;
+  private seen = new Set<string>();
 
   private frame = el('div', 'od-frame');
   private view = el('div', 'od-view');
@@ -60,10 +65,11 @@ export class Game {
   private pop: HTMLElement | null = null;
   private sheet: HTMLElement | null = null;
 
-  constructor(private root: HTMLElement, private ep: Episode, private assets: EpisodeAssets, private i18n: I18n, private library?: Library) {
+  constructor(private root: HTMLElement, private ep: Episode, private assets: EpisodeAssets, private i18n: I18n, private library?: Library, private measure?: Measure) {
     this.prefs = { music: true, fx: true, auto: true, plain: false, ...store.get<Prefs>('odilon.prefs') };
     if (this.prefs.lang && i18n.langs.includes(this.prefs.lang)) i18n.lang = this.prefs.lang;
     this.namePage();
+    this.measure?.about({ locale: i18n.lang });
     this.sound = new Sound(this.prefs.music, this.prefs.fx);
     this.stage = new Stage(ep, assets, this.t);
     this.stage.onStep = () => this.sound.play('pas');
@@ -96,11 +102,13 @@ export class Game {
       this.root.dataset.renderer = this.stage.renderer;
     } catch (e) {
       console.error(e);
+      this.measure?.track('game_failed', { webgl: !!el('canvas').getContext('webgl2') });
       this.root.append(el('p', 'od-error', { role: 'alert' }, this.t('ui.erreur')));
       return;
     }
     this.stage.preload();
     this.root.dataset.ready = '1';
+    this.measure?.track('game_ready', { renderer: this.stage.renderer, touch: matchMedia('(pointer: coarse)').matches, load_ms: Math.round(performance.now()) });
   }
 
   // ——— écrans ———
@@ -178,6 +186,10 @@ export class Game {
       if (next && 'start' in next) state = null;
     } catch { game = { state: state!, events: [] }; next = undefined; }
     this.state = game.state;
+    this.since = Date.now() - (save?.played ?? 0) * 1000;
+    this.tries = 0;
+    this.seen = new Set([`scene:${game.state.scene}`]);
+    this.measure?.track(save ? 'game_resume' : 'game_start', { act: actOf(this.ep, game.state), ...(save ? { elapsed_s: this.played } : {}) });
     // À l'écran, on part de l'état d'avant le prologue ; il se met à jour au fil des répliques.
     const first: State = state ?? { ...game.state, notes: [] };
     await this.stage.enter(first, save?.spot);
@@ -191,10 +203,11 @@ export class Game {
 
   private save(during?: Pick<Save, 'state' | 'next'>) {
     if (!this.state) return;
-    const ok = store.set(this.saveKey, { state: this.state, spot: this.stage.spot, ...(this.state.hero ? { spots: this.spots } : {}), ...during } satisfies Save);
+    const ok = store.set(this.saveKey, { state: this.state, spot: this.stage.spot, ...(this.state.hero ? { spots: this.spots } : {}), played: this.played, ...during } satisfies Save);
     store.set(this.actKey, Math.max(store.get<number>(this.actKey) ?? 0, this.reached({ state: this.state })));
     if (!ok && !this.warned) { this.warned = true; this.toast(this.t('ui.sans_sauvegarde'), 'lieu'); }
   }
+  private get played() { return Math.round((Date.now() - this.since) / 1000); }
   private get actKey() { return `odilon.act.${this.ep.id}`; }
   /** Rang de l'acte d'une sauvegarde, 0 pour le premier. */
   private reached(save: Pick<Save, 'state'> | null) { return Math.max(0, (this.ep.acts ?? []).indexOf(save?.state?.act ?? '')); }
@@ -207,9 +220,9 @@ export class Game {
   }
   private async importSave(file: File): Promise<boolean> {
     try {
-      const { odilon, state, spot, spots, next } = JSON.parse(await file.text()) as Save & { odilon: string };
+      const { odilon, state, spot, spots, next, played } = JSON.parse(await file.text()) as Save & { odilon: string };
       if (odilon !== this.ep.id || !validState(this.ep, state) || !Array.isArray(spot) || spot.length !== 2 || !spot.every(Number.isFinite)) return false;
-      return store.set(this.saveKey, { state, spot, spots, next } satisfies Save);
+      return store.set(this.saveKey, { state, spot, spots, next, played: Number.isFinite(played) ? played : 0 } satisfies Save);
     } catch { return false; }
   }
 
@@ -252,6 +265,7 @@ export class Game {
     const before = this.state;
     const r = perform(this.ep, before, a);
     this.state = r.state;
+    this.follow(before, r.events);
     this.save({ state: before, next: a });
     await this.play(r.events);
   }
@@ -260,6 +274,19 @@ export class Game {
   private tune = (s: State) => this.ep.heroes?.[s.hero ?? '']?.music ?? this.ep.scenes[s.scene]!.music;
   /** La lettre des répliques de celui que l'on dirige. */
   private me = (s: State) => this.ep.heroes?.[s.hero ?? '']?.speaker ?? 'o';
+
+  /** Où en est le joueur : la dernière étape d'une visite est l'endroit où il s'est arrêté, `tries` dit si c'était difficile. */
+  private follow(before: State, events: Event[]) {
+    this.tries++;
+    const act = actOf(this.ep, this.state);
+    for (const step of progress(this.ep, before, this.state, events)) {
+      if (this.seen.has(step)) continue;
+      this.seen.add(step);
+      this.measure?.track('step', { step, act, tries: this.tries, elapsed_s: this.played });
+      this.tries = 0;
+    }
+    if (this.state.done && !before.done) this.measure?.track('game_complete', { act, duration_s: this.played });
+  }
 
   private async play(events: Event[]) {
     const run = this.run;
@@ -554,7 +581,7 @@ export class Game {
     // Ce qui reste à trouver ; la piste ne se lit que si on la demande.
     const todo = goals(this.ep, this.state).flatMap((l) => [el('h2', '', {}, this.t(`but.${l.id}.titre`)), el('ul', 'od-goals', {}, ...l.goals.map(({ id, hint }) => {
       const key = `but.${l.id}.${id}`;
-      return hint ? el('li', '', {}, el('span', '', {}, this.t(`${key}.nom`)), el('details', '', {}, el('summary', '', {}, this.t('ui.piste')), el('small', '', {}, this.t(`${key}.${hint}`))))
+      return hint ? el('li', '', {}, el('span', '', {}, this.t(`${key}.nom`)), el('details', '', { ontoggle: () => this.hinted(`goal:${l.id}.${id}`, hint) }, el('summary', '', {}, this.t('ui.piste')), el('small', '', {}, this.t(`${key}.${hint}`))))
         : el('li', 'od-true', {}, el('span', '', {}, this.t(`${key}.fait`)));
     }))]);
     const empty = () => el('li', 'od-empty', {}, this.t('ui.vide'));
@@ -565,19 +592,30 @@ export class Game {
     this.sheet!.querySelector<HTMLElement>('[data-close]')!.focus();
   }
 
+  /** Une piste lue compte une fois, même si le joueur rouvre le carnet. */
+  private hinted(step: string, hint: string) {
+    if (this.seen.has(`${step}/${hint}`)) return;
+    this.seen.add(`${step}/${hint}`);
+    this.measure?.track('hint', { step, hint, act: actOf(this.ep, this.state) });
+  }
+
   private settings(fromTitle: boolean) {
     const back = () => { if (fromTitle) this.titleScreen(); else { this.show(null); this.refresh(); } };
     const keep = () => { store.set('odilon.prefs', this.prefs); this.sound.musicOn = this.prefs.music; this.sound.fxOn = this.prefs.fx; this.sound.apply(); this.root.classList.toggle('od-plain', this.prefs.plain); };
     const toggle = (k: 'music' | 'fx' | 'auto' | 'plain', label: string) => el('label', '', {}, el('input', '', { type: 'checkbox', checked: this.prefs[k], onchange: (e: globalThis.Event) => { this.prefs[k] = (e.target as HTMLInputElement).checked; keep(); } }), this.t(label));
     const langs = this.i18n.langs.length > 1 && el('label', '', {}, this.t('ui.langue'), el('select', '', {
       onchange: (e: globalThis.Event) => {
+        const from = this.i18n.lang;
         this.prefs.lang = this.i18n.lang = (e.target as HTMLSelectElement).value;
+        this.measure?.about({ locale: this.i18n.lang });
+        this.measure?.track('language_change', { from, to: this.i18n.lang });
         this.namePage();
         keep();
         if (!fromTitle) void this.stage.retitle();
         this.settings(fromTitle);
       },
     }, ...this.i18n.langs.map((l) => el('option', '', { value: l, selected: l === this.i18n.lang }, new Intl.DisplayNames([l], { type: 'language' }).of(l) ?? l))));
+    const visits = this.measure && el('label', '', { title: this.t('ui.mesure_note') }, el('input', '', { type: 'checkbox', checked: this.measure.on, disabled: this.measure.blocked, onchange: (e: globalThis.Event) => { this.measure!.on = (e.target as HTMLInputElement).checked; } }), el('span', '', {}, this.t('ui.mesure'), el('small', '', {}, this.t('ui.mesure_note'))));
     const told = el('p', '', { role: 'status', hidden: true });
     const file = el('input', '', { type: 'file', accept: '.json,application/json', hidden: true, onchange: async () => {
       const ok = !!file.files?.[0] && await this.importSave(file.files[0]);
@@ -586,7 +624,7 @@ export class Game {
       file.value = '';
     } });
     this.show(el('section', 'od-settings', { role: 'dialog', 'aria-label': this.t('ui.reglages') }, ink('papier', el('div', '', {}, el('h2', '', {}, this.t('ui.reglages')),
-      toggle('music', 'ui.musique'), toggle('fx', 'ui.sons'), toggle('auto', 'ui.auto'), toggle('plain', 'ui.simple'), langs,
+      toggle('music', 'ui.musique'), toggle('fx', 'ui.sons'), toggle('auto', 'ui.auto'), toggle('plain', 'ui.simple'), langs, visits,
       document.fullscreenEnabled && btn('', () => void (document.fullscreenElement ? document.exitFullscreen() : this.root.requestFullscreen()), this.t('ui.pleinecran')),
       el('div', 'od-copy', {},
         store.get(this.saveKey) !== null && btn('', () => this.exportSave(), this.t('ui.exporter')),

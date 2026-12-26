@@ -45,6 +45,8 @@
     "importe": "Game found. Close this, then continue.",
     "importe_non": "This file is not a copy of this game.",
     "sans_sauvegarde": "This browser refuses to save the game.",
+    "mesure": "Measure visits",
+    "mesure_note": "Episodes played, steps reached and hints read, sent to the author’s own server. No cookie, no name.",
     "oui": "Yes, start over",
     "non": "No, keep playing",
     "erreur": "The game’s picture could not be displayed in this browser.",
