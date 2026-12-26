@@ -234,6 +234,7 @@ export class Game {
   private async act(a: Action, target?: { stand: [number, number]; look: number }) {
     if (this.busy) return;
     this.busy = true;
+    this.spoken = {};
     const run = this.run;
     this.closePop();
     this.held = null;
@@ -278,7 +279,8 @@ export class Game {
       else if (e.e === 'anim') void this.stage.anim(e.actor, e.name);
       else if (e.e === 'slide') { this.stage.slide(...e.to); this.sound.play('roulettes'); await this.wait(700); }
       else if (e.e === 'mood') this.stage.mood(e.name);
-      else if (e.e === 'sfx') { if (e.name === 'frein') this.stage.jolt(); this.sound.play(e.name); await this.wait(e.name === 'pas' ? 0 : 420); }
+      else if (e.e === 'sfx') { if (e.name === 'frein') this.stage.jolt(); if (e.name.startsWith('bravo')) this.stage.clap(+e.name.slice(5)); this.sound.play(e.name); await this.wait(e.name === 'pas' ? 0 : 420); }
+      else if (e.e === 'music') this.sound.scene(e.name);
       else if (e.e === 'toast') {
         const nom = e.kind === 'item' ? this.item(e.id) : e.kind === 'note' ? '' : this.t(`mensonge.${e.id}.dit`);
         this.toast(this.t(`ui.toast_${e.kind}`, { nom }), e.kind, e.kind === 'item' ? e.id : undefined);
@@ -307,7 +309,7 @@ export class Game {
     const [x, y] = actor ? this.stage.mouth(actor) : [W / 2, 520];
     this.bubble.className = `od-bubble ${by.style ? `od-${by.style}` : ''}`;
     this.bubble.style.setProperty('--c', by.color);
-    this.bubble.replaceChildren(el('b', '', {}, this.t(`qui.${who}`)), el('span', '', {}, text));
+    this.bubble.replaceChildren(el('b', '', {}, this.t(`qui.${who}`), by.cocarde && this.cocarde(who, by.cocarde)), el('span', '', {}, text));
     this.bubble.hidden = false;
     // La bulle reste entière à l'écran.
     const box = this.view.getBoundingClientRect();
@@ -326,6 +328,15 @@ export class Game {
     this.stage.talk(null);
     this.sound.duck(false);
     this.bubble.hidden = true;
+  }
+
+  /** Combien de phrases chacun a dites depuis la dernière question du joueur. */
+  private spoken: Record<string, number> = {};
+  /** La cocarde à côté du nom ; bleue, trois points disent où l'on en est : fausse, vraie, fausse. */
+  private cocarde(who: string, color: 'rouge' | 'bleue') {
+    const n = (this.spoken[who] = (this.spoken[who] ?? 0) + 1);
+    const name = this.t(`ui.cocarde_${color}`, { n: String(n) });
+    return el('i', `od-cocarde od-${color}`, { role: 'img', 'aria-label': name, title: name }, ...(color === 'bleue' ? [1, 2, 3].map((i) => el('u', i === n ? 'od-on' : '')) : []));
   }
 
   // ——— mains du joueur ———
@@ -414,7 +425,7 @@ export class Game {
       ...all.filter((c) => !c.piece && (!grid || !c.pick)).map((c) => {
         const lie = !!c.lie && !isTrue(this.ep, this.state, c.lie);
         const text = this.t(`choix.${id}.${c.id}`);
-        return ink('papier', el('button', `${lie ? 'od-lie' : ''} ${c.quiet ? 'od-quiet' : ''} ${said(c.id) && !(c.lie && !lie) ? 'od-said' : ''}`, { 'data-choice': c.id, onclick: () => void this.act({ t: 'say', choice: c.id }) }, lie ? el('s', '', {}, text) : text));
+        return ink('papier', el('button', `${lie ? 'od-lie' : ''} ${c.quiet ? 'od-quiet' : ''} ${c.flip ? 'od-flip' : ''} ${said(c.id) && !(c.lie && !lie) ? 'od-said' : ''}`, { 'data-choice': c.id, onclick: () => void this.act({ t: 'say', choice: c.id }) }, c.flip && el('em', '', {}, this.t('ui.retourner')), lie ? el('s', '', {}, text) : text));
       }),
       ...(this.ep.dialogues[id]!.stay ? [] : [ink('papier', el('button', 'od-leave', { onclick: () => void this.act({ t: 'leave' }) }, this.t(this.i18n.has(bye) ? bye : grid === 'echo' ? 'ui.partir_echo' : id === 'montre' ? 'ui.partir_montre' : 'ui.partir')))]));
     this.talkBox.hidden = false;

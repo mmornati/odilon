@@ -1,4 +1,4 @@
-import { Application, Assets, Container, Sprite, Texture } from 'pixi.js';
+import { Application, Assets, Container, Graphics, Sprite, Texture } from 'pixi.js';
 import { type Episode, type LabelSpec, type SceneSpec, type State, check } from './core.ts';
 import { FINE, labelFont, paintLabel } from './paint.ts';
 import { Rig, type RigData } from './rig.ts';
@@ -43,6 +43,9 @@ export class Stage {
   private trail: Sprite | null = null;
   private miles = 0;
   private jerk = 0;
+  /** L'aiguille de l'applaudimètre : où elle est, et où les bravos la poussent (de 0 à 1). */
+  private needle: Graphics | null = null;
+  private claps = 0;
   private calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   onStep: () => void = () => {};
 
@@ -155,6 +158,14 @@ export class Stage {
       const [x0, , x1] = this.spec.walk;
       this.pal.position.set(back < x0 - 160 || back > x1 + 160 ? this.hero.x + this.hero.facing * c.gap : back, this.hero.y + 12);
     }
+    this.needle = null; this.claps = 0;
+    if (this.spec.meter) {
+      const { at, length } = this.spec.meter;
+      this.needle = new Graphics().moveTo(0, 14).lineTo(0, -length).stroke({ width: 15, color: 0x2a2236, cap: 'round' }).moveTo(0, 8).lineTo(0, -length + 4).stroke({ width: 6, color: 0xc0392b, cap: 'round' });
+      this.needle.position.set(...at);
+      this.needle.angle = -64;
+      over.addChild(this.needle);
+    }
     this.trail = null;
     if (this.spec.travel && this.planes.fond) {
       const s = (this.trail = new Sprite(this.planes.fond.texture));
@@ -225,6 +236,8 @@ export class Stage {
 
   /** Le compagnon roule tout seul jusqu’à un point. */
   slide(x: number, y: number) { if (this.pal) { this.slideTo = [x, y]; if (this.calm) this.follow(9); } }
+  /** Le public applaudit, de 1 à 5 : l'aiguille monte, puis retombe. */
+  clap(force: number) { this.claps = Math.max(this.claps, force / 5 + 0.35); }
   /** Un coup de frein : tout le décor fait un pas en avant. */
   jolt() { if (!this.calm) this.jerk = 1; }
   /** Où est le compagnon, ou bien où il va s’arrêter. */
@@ -308,6 +321,11 @@ export class Stage {
     this.follow(dt);
     for (const r of this.actors.values()) if (r.visible) r.update(dt);
     if (!this.calm) for (const p of this.props) if (p.shaking && p.sprite.visible) p.sprite.position.set(p.at[0] + (Math.random() - 0.5) * 7, p.at[1] + (Math.random() - 0.5) * 7);
+    if (this.needle) {
+      this.claps = Math.max(0, this.claps - dt * 0.3);
+      const to = Math.min(1, this.claps) * 128 - 64 + (this.calm || !this.claps ? 0 : Math.sin(this.claps * 90) * 3);
+      this.needle.angle += (to - this.needle.angle) * Math.min(1, dt * 7);
+    }
     const { fond, avant, nuit } = this.planes;
     if (nuit) { nuit.alpha += (this.dusk - nuit.alpha) * Math.min(1, dt * 2.5); nuit.visible = nuit.alpha > 0.01; }
     if (this.jerk > 0) { this.jerk = Math.max(0, this.jerk - dt * 1.1); this.world.x = (Math.sin(this.jerk * 40) * 9 - 26 * Math.sin(this.jerk * Math.PI)) * this.jerk * this.world.scale.x; }
