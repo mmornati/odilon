@@ -10,8 +10,9 @@
 
 - **[Episode 1, "The Endless Tuesday"](https://odilon.mornati.net/?episode=ep01)**: a village where it has been Tuesday for forty years.
 - **[Episode 2, "The Sea Is Closed"](https://odilon.mornati.net/?episode=ep02)**: a seaside resort whose sea has gone. It can be played without knowing the first one.
+- **[Episode 3, "Nobody's Echo"](https://odilon.mornati.net/?episode=ep03)**: two moons that are no longer on speaking terms, and an echo in a pickle jar.
 
-Odilon Passavant works for the Lost Property Office. He travels to return what people have lost: a bell clapper to a village where it is Tuesday, a bath plug to a beach with no sea. Nobody seems keen to get their things back, and Odilon has an awkward flaw for an investigator: he cannot lie. When a lie would help, he first has to make it true.
+Odilon Passavant works for the Lost Property Office. He travels to return what people have lost: a bell clapper to a village where it is Tuesday, a bath plug to a beach with no sea, an echo to nobody. Nobody seems keen to get their things back, and Odilon has an awkward flaw for an investigator: he cannot lie. When a lie would help, he first has to make it true.
 
 It is a point and click adventure in the spirit of the 90s classics: ink drawings, exaggerated characters, puzzles that are absurd but logical. You cannot die or get stuck, and every bad idea gets its own reply.
 
@@ -42,7 +43,7 @@ npm run build    # static site in apps/web/dist
 ## What is in the repository
 
 - `packages/engine`: the engine shared by all episodes (rules, PixiJS stage, sound, interface, automatic solver)
-- `episodes/ep01`, `episodes/ep02`: the episodes (story, texts, generated images)
+- `episodes/ep01`, `episodes/ep02`, `episodes/ep03`: the episodes (story, texts, generated images)
 - `apps/web`: the web page, which only loads the episode being played
 - `art`: vector drawings and the script that turns them into images
 

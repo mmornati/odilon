@@ -1,4 +1,4 @@
-import { type Action, type Episode, type Event, type State, type Verb, VERBS, choices, goals, hotspots, isTrue, newGame, perform, validState } from './core.ts';
+import { type Action, type Choice, type Episode, type Event, type State, type Verb, LIDS, VERBS, choices, goals, hotspots, isTrue, newGame, perform, validState } from './core.ts';
 import type { I18n } from './i18n.ts';
 import { Sound } from './audio.ts';
 import { drawInk, inkify, lettering, seedOf, type Shape } from './ink.ts';
@@ -148,7 +148,7 @@ export class Game {
       list.querySelector('button')!.focus();
     }, this.t('ui.episodes'), { 'data-episodes': '1' }));
     this.show(el('section', 'od-title', {}, this.picture('titre-image'), this.i18n.has('titre.panneau') && lettering(el('span', 'od-gate'), this.t('titre.panneau'), 0.6),
-      el('div', 'od-titletext', {}, el('p', 'od-over', {}, this.t('titre.serie')), lettering(el('h1'), this.t('titre.nom')), el('p', 'od-part', {}, `${this.t('titre.episode')} · ${this.t('titre.partie')}`), menu)));
+      el('div', `od-titletext ${this.ep.nightTitle ? 'od-night' : ''}`, {}, el('p', 'od-over', {}, this.t('titre.serie')), lettering(el('h1'), this.t('titre.nom')), el('p', 'od-part', {}, `${this.t('titre.episode')} · ${this.t('titre.partie')}`), menu)));
   }
 
   private episodeName(id: string) {
@@ -300,7 +300,7 @@ export class Game {
     const by = this.ep.speakers[who]!;
     const actor = who === 'o' ? 'odilon' : this.stage.visibleActor(by.actors, state);
     // Odilon regarde celui qui lui parle, et reste tourné vers lui pour répondre.
-    if (actor && actor !== 'odilon') this.stage.look(this.stage.mouth(actor)[0]);
+    if (actor && actor !== 'odilon' && actor !== 'sacoche') this.stage.look(this.stage.mouth(actor)[0]);
     const [x, y] = actor ? this.stage.mouth(actor) : [W / 2, 520];
     this.bubble.className = `od-bubble ${by.style ? `od-${by.style}` : ''}`;
     this.bubble.style.setProperty('--c', by.color);
@@ -310,15 +310,18 @@ export class Game {
     const box = this.view.getBoundingClientRect();
     const b = this.bubble.getBoundingClientRect();
     const px = Math.max(8, Math.min(box.width - b.width - 8, (x / W) * box.width - b.width / 2));
-    const py = Math.max(8, Math.min(box.height - b.height - 8, (y / H) * box.height - b.height - 18));
+    const up = !!actor && this.stage.upside(actor);
+    const py = Math.max(8, Math.min(box.height - b.height - 8, (y / H) * box.height + (up ? 18 : -b.height - 18)));
     this.bubble.style.transform = `translate(${Math.round(px)}px, ${Math.round(py)}px)`;
     // La queue de la bulle part vers la bouche de celui qui parle.
     const tx = Math.max(26, Math.min(b.width - 26, (x / W) * box.width - px));
-    drawInk(this.bubble, { shape: by.style ? 'papier' : 'bulle', seed: seedOf(text), tail: actor ? { x: tx + (b.width / 2 - tx) * 0.22, tip: [tx, b.height + 17] } : null });
+    drawInk(this.bubble, { shape: by.style ? 'papier' : 'bulle', seed: seedOf(text), tail: actor ? { x: tx + (b.width / 2 - tx) * 0.22, tip: [tx, b.height + 17] } : null, up });
     this.stage.talk(actor);
+    this.sound.duck(true);
     if (this.prefs.auto) await this.wait(1300 + text.length * 58);
     else await new Promise<void>((done) => { this.skip = () => { this.skip = null; done(); }; });
     this.stage.talk(null);
+    this.sound.duck(false);
     this.bubble.hidden = true;
   }
 
@@ -396,15 +399,61 @@ export class Game {
   private talkMenu() {
     const id = this.state.talk!;
     const said = (c: string) => this.state.said.includes(`${id}/${c}`);
+    const all = choices(this.ep, this.state);
+    const grid = all.some((c) => c.pick) ? this.ep.dialogues[id]!.grid : undefined;
+    const bye = `choix.${id}.partir`;
+    this.talkBox.classList.toggle('od-withgrid', !!grid);
     this.talkBox.replaceChildren(
-      ...choices(this.ep, this.state).map((c) => {
+      ...(grid ? [this.grid(id, grid, all.filter((c) => c.pick))] : []),
+      ...all.filter((c) => !grid || !c.pick).map((c) => {
         const lie = !!c.lie && !isTrue(this.ep, this.state, c.lie);
         const text = this.t(`choix.${id}.${c.id}`);
-        return ink('papier', el('button', `${lie ? 'od-lie' : ''} ${said(c.id) && !(c.lie && !lie) ? 'od-said' : ''}`, { onclick: () => void this.act({ t: 'say', choice: c.id }) }, lie ? el('s', '', {}, text) : text));
+        return ink('papier', el('button', `${lie ? 'od-lie' : ''} ${c.quiet ? 'od-quiet' : ''} ${said(c.id) && !(c.lie && !lie) ? 'od-said' : ''}`, { 'data-choice': c.id, onclick: () => void this.act({ t: 'say', choice: c.id }) }, lie ? el('s', '', {}, text) : text));
       }),
-      ink('papier', el('button', 'od-leave', { onclick: () => void this.act({ t: 'leave' }) }, this.t(id === 'montre' ? 'ui.partir_montre' : 'ui.partir'))));
+      ...(this.ep.dialogues[id]!.stay ? [] : [ink('papier', el('button', 'od-leave', { onclick: () => void this.act({ t: 'leave' }) }, this.t(this.i18n.has(bye) ? bye : grid === 'echo' ? 'ui.partir_echo' : id === 'montre' ? 'ui.partir_montre' : 'ui.partir')))]));
     this.talkBox.hidden = false;
     this.talkBox.querySelector('button')!.focus({ preventScroll: true });
+  }
+
+  /** La moitié gauche et la moitié droite choisies en dernier, pour chaque planchette. */
+  private picked: Record<string, [string, string]> = {};
+  /** Une réponse à composer : quoi dire et de combien ouvrir le couvercle, ou quel début avec quelle fin. */
+  private grid(id: string, kind: 'echo' | 'paires', all: Choice[]): HTMLElement {
+    const echo = kind === 'echo';
+    const lefts = [...new Set(all.map((c) => c.pick![0]))];
+    const rights = echo ? LIDS.filter((l) => all.some((c) => c.pick![1] === l)) : [...new Set(all.map((c) => c.pick![1]))];
+    const old = this.picked[id];
+    let left = old && lefts.includes(old[0]) ? old[0] : lefts[0]!;
+    let right = old && rights.includes(old[1]) ? old[1] : echo ? 'quart' : rights[0]!;
+    const box = el('div', `od-grid od-${kind}`, { role: 'group' });
+    const draw = (focus?: string) => {
+      this.picked[id] = [left, right];
+      const pick = (side: 0 | 1, v: string, on: boolean, ...kids: Child[]) => ink('papier', el('button', on ? 'od-on' : '', { [side ? 'data-fin' : 'data-debut']: v, 'aria-pressed': String(on), onclick: (e: MouseEvent) => {
+        e.stopPropagation(); this.sound.play('clic');
+        if (side) right = v; else left = v;
+        draw(`[data-${side ? 'fin' : 'debut'}="${v}"]`);
+      } }, ...kids));
+      const phrase = (v: string) => {
+        const text = this.t(`choix.${id}.${v}`);
+        if (!echo || v !== left) return [text];
+        const back = this.t(`choix.${id}.${v}@${right}`).replace('… ', '');
+        return back ? [text.slice(0, text.length - back.length), el('mark', '', {}, text.slice(text.length - back.length))] : [text];
+      };
+      const title = this.t(echo ? 'ui.echo_titre' : `choix.${id}.titre`);
+      box.setAttribute('aria-label', title);
+      const c = all.find((x) => x.pick![0] === left && x.pick![1] === right);
+      const go = ink('papier', el('button', 'od-go', { 'data-go': '1', disabled: !c, onclick: () => c && void this.act({ t: 'say', choice: c.id }) }, this.t(echo ? 'ui.crier' : `choix.${id}.coller`)));
+      const heard = echo && (this.t(`choix.${id}.${left}@${right}`) || this.t('ui.echo_rien'));
+      // Le fond encré reste en place : il n'est redessiné que si le panneau change de taille.
+      const paper = box.querySelector(':scope > .od-ink');
+      box.replaceChildren(...(paper ? [paper] : []), el('p', 'od-gridtitle', {}, title),
+        el('div', 'od-lefts', {}, !echo && el('em', '', {}, this.t(`choix.${id}.debuts`)), ...lefts.map((v) => pick(0, v, v === left, ...phrase(v)))),
+        el('div', 'od-rights', {}, !echo && el('em', '', {}, this.t(`choix.${id}.fins`)), ...rights.map((v) => pick(1, v, v === right, this.t(echo ? `ui.echo_${v}` : `choix.${id}.${v}`)))),
+        el('div', 'od-out', {}, el('p', '', { 'aria-live': 'polite' }, echo ? `${this.t('ui.echo_entendra')} ${heard}` : `${this.t(`choix.${id}.${left}`)} ${this.t(`choix.${id}.${right}`)}`.replace('… …', '…')), go));
+      if (focus) box.querySelector<HTMLElement>(focus)?.focus({ preventScroll: true });
+    };
+    draw();
+    return ink('papier', box);
   }
 
   private refresh() {

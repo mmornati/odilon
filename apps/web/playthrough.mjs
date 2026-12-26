@@ -1,5 +1,5 @@
 // Joue la partie entière dans un vrai navigateur, avec les clics du joueur, en suivant la solution trouvée par le testeur.
-// Avant : npm run build. Options : --episode=ep02 (ep01 sinon), --acte=acte2 (cet acte seulement), --mobile, --canvas (sans WebGL), --shots=dossier, --browser=firefox|webkit, --langue=en (français sinon)
+// Avant : npm run build. Options : --episode=ep02 ou ep03 (ep01 sinon), --acte=acte2 (cet acte seulement), --mobile, --canvas (sans WebGL), --shots=dossier, --browser=firefox|webkit, --langue=en (français sinon)
 import { mkdirSync } from 'node:fs';
 import * as playwright from 'playwright';
 import { preview } from 'vite';
@@ -72,7 +72,16 @@ for (const [i, a] of solution.entries()) {
     const verbs = VERBS.filter((v) => spot.verbs[v]);
     if (i < 3) await shot(`menu-${a.on}`);
     await page.locator('.od-pop button').nth(verbs.indexOf(a.verb)).click();
-  } else if (a.t === 'say') await page.locator('.od-talk button').nth(choices(episode, await saved()).findIndex((c) => c.id === a.choice)).click();
+  } else if (a.t === 'say') {
+    // Une phrase à composer (écho, dispute à recoller) se choisit en deux temps, puis se dit ; les autres, d'un clic.
+    const { pick } = choices(episode, await saved()).find((c) => c.id === a.choice);
+    if (pick) {
+      await page.locator(`[data-debut="${pick[0]}"]`).click();
+      await page.locator(`[data-fin="${pick[1]}"]`).click();
+      if (!known.has(pick[0])) { known.add(pick[0]); await shot(`grille-${pick[0]}`); }
+      await page.locator('[data-go]').click();
+    } else await page.locator(`[data-choice="${a.choice}"]`).click();
+  }
   else if (a.t === 'leave') await page.locator('.od-leave').click();
   else {
     await bag();

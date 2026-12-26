@@ -10,6 +10,7 @@ import { type Episode, type EpisodeAssets, Game, I18n, type Library, type Locale
 const catalogue: (Library['episodes'][number] & { load(): Promise<{ assets: EpisodeAssets; episode: Episode; locales: Locales }> })[] = [
   { id: 'ep01', name: { fr: '1. Le Mardi sans fin', en: '1. The Endless Tuesday' }, load: () => import('@odilon/ep01') },
   { id: 'ep02', name: { fr: '2. La mer est fermée', en: '2. The Sea Is Closed' }, load: () => import('@odilon/ep02') },
+  { id: 'ep03', name: { fr: '3. L’écho de personne', en: '3. Nobody’s Echo' }, load: () => import('@odilon/ep03') },
 ];
 
 const KEY = 'odilon.episode';

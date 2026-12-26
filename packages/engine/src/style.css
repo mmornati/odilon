@@ -39,6 +39,9 @@ html, body { margin: 0; height: 100%; background: var(--ink); overscroll-behavio
 .od-bubble span { white-space: pre-line; text-wrap: pretty; }
 .od-pneumatique { --fill: #dfeaf0; --dark: #b3c9d4; } .od-recit { --fill: #e9dcc0; --dark: #c9b68f; font-style: italic; }
 
+.od-ardoise { --fill: #34424a; --dark: #26323a; color: #f4f0e2; text-transform: uppercase; letter-spacing: .03em; } .od-ardoise b { color: #cfc3dd; }
+.od-up { transform: scaleY(-1); }
+
 .od-talk { position: absolute; left: 9%; right: 9%; bottom: .9em; display: grid; grid-template-columns: 1fr 1fr; gap: .45em .7em; }
 .od-talk button { text-align: left; padding: .5em 1.1em .65em 1em; font-size: 1.08em; }
 .od-talk button:nth-child(odd) { transform: rotate(-.35deg); } .od-talk button:nth-child(even) { transform: rotate(.3deg); }
@@ -46,6 +49,18 @@ html, body { margin: 0; height: 100%; background: var(--ink); overscroll-behavio
 .od-talk .od-said { --fill: #d8cbb2; --dark: #baa987; }
 .od-talk .od-leave { --fill: #7f94a0; --dark: #5b707d; }
 .od-talk .od-leave:hover, .od-talk .od-leave:focus-visible { --fill: #9db1bc; }
+
+.od-talk .od-quiet { font-style: italic; }
+/* Une réponse en deux moitiés : l’écho et son couvercle, ou deux bouts de phrase à recoller */
+.od-grid { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr auto; gap: .4em .8em; padding: .7em 1em .95em; --fill: #cfe6e4; --dark: #9fc4c6; }
+.od-paires { grid-template-columns: 1fr 1fr; --fill: #e9dcc0; --dark: #c9b68f; }
+.od-gridtitle, .od-out { grid-column: 1 / -1; } .od-gridtitle { margin: 0; font: 400 1.1em var(--painted); color: #2f5f74; } .od-paires .od-gridtitle { color: var(--red); }
+.od-lefts, .od-rights { display: grid; gap: .35em; align-content: start; } .od-grid em { font: 700 1.15em/1 var(--pen); }
+.od-grid button { padding: .32em .9em .5em; font-size: 1em; } .od-paires .od-rights button { --fill: #dff0ee; --dark: #a9cccd; }
+.od-grid .od-on, .od-grid .od-on:hover { --fill: #fff6dc; --dark: var(--gold); outline: 3px solid var(--gold-shade); outline-offset: 1px; border-radius: .8em; }
+.od-grid mark { background: var(--gold); color: inherit; border-radius: .3em; padding: 0 .12em; }
+.od-out { display: flex; align-items: center; justify-content: space-between; gap: 1em; } .od-out p { margin: 0; font-style: italic; text-wrap: balance; }
+.od-grid .od-go { flex: none; --fill: var(--gold); --dark: var(--gold-shade); font-family: var(--painted); font-size: 1.1em; }
 
 /* Rature à la plume, deux passages */
 .od-root s { text-decoration: none; -webkit-box-decoration-break: clone; box-decoration-break: clone; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 20' preserveAspectRatio='none'%3E%3Cpath d='M1 11Q50 5 104 10T199 8M5 14Q80 9 193 13' fill='none' stroke='%23a8322f' stroke-width='2' stroke-opacity='.85' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") 0 56% / 100% .55em no-repeat; }
@@ -95,6 +110,7 @@ html, body { margin: 0; height: 100%; background: var(--ink); overscroll-behavio
 .od-titletext h1 .od-word:nth-of-type(2) { color: #e8694a; font-size: 1.22em; }
 .od-titletext p { margin: 0; } .od-over { font: 400 max(15px, 1.75cqw) var(--painted); } .od-titletext .od-part { margin: .7em 0 1.1em; font-weight: 700; }
 .od-gate { position: absolute; left: 86.1%; top: 43.8%; transform: translate(-50%, -50%) rotate(-1.5deg); white-space: nowrap; font: 400 1.9cqw var(--painted); color: #2a2130; opacity: .92; }
+.od-night p { color: var(--paper); }
 .od-titlemenu { display: grid; justify-items: start; gap: .6em; position: relative; }
 .od-ask { position: absolute; z-index: 1; inset: 0 auto auto 0; display: grid; gap: .5em; padding: 1em 1.3em 1.2em; width: max-content; }
 .od-ask p { font-weight: 700; }
@@ -126,6 +142,7 @@ html, body { margin: 0; height: 100%; background: var(--ink); overscroll-behavio
 @container (max-height: 480px) {
   .od-talk { left: .5em; right: .5em; bottom: .5em; gap: .3em .4em; }
   .od-talk button { font-size: 1em; padding: .35em .8em .5em; }
+  .od-grid { padding: .35em .8em .6em; gap: .2em .6em; } .od-lefts, .od-rights { gap: .2em; } .od-grid button { font-size: .95em; padding: .18em .7em .32em; } .od-gridtitle { font-size: 1em; }
   .od-page { font-size: 1.25em; }
   .od-titletext .od-part { margin: .4em 0 .6em; }
   .od-titlemenu, .od-ask { grid-template-columns: auto auto; width: max-content; }
