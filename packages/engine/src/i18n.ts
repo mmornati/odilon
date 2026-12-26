@@ -25,11 +25,11 @@ export class I18n {
   has(key: string): boolean { return key in this.tables[this.fallback]!; }
   /** Le texte tel qu’il est écrit dans le fichier, coupes comprises. */
   raw(key: string): string { return this.tables[this.lang]![key] ?? this.tables[this.fallback]![key] ?? `[${key}]`; }
-  /** « clé@demi » : la phrase telle que l’écho la rend. */
+  /** « clé@demi » : la phrase telle que l’écho la rend. « clé@note », « clé@mot » : un texte à part, écrit tel quel dans le fichier. */
   t(key: string, vars: Record<string, string> = {}): string {
     const [name, lid] = key.split('@') as [string, Lid?];
-    const s = lid ? echoed(this.raw(name), lid) : this.raw(name).replaceAll('|', '');
-    // Un guillemet ou un « ? » ne part jamais seul à la ligne.
-    return s.replace(/\{(\w+)\}/g, (_, k: string) => vars[k] ?? '').replace(/« /g, '«\u00a0').replace(/ ([»?!:;])/g, '\u00a0$1');
+    const s = lid && !this.has(key) ? echoed(this.raw(name), lid) : this.raw(this.has(key) ? key : name).replaceAll('|', '');
+    // Un guillemet, un « ? » ou un numéro ne part jamais seul à la ligne.
+    return s.replace(/\{(\w+)\}/g, (_, k: string) => vars[k] ?? '').replace(/« /g, '«\u00a0').replace(/ ([»?!:;])/g, '\u00a0$1').replace(/\b(n°|No\.) (?=\d)/g, '$1\u00a0');
   }
 }

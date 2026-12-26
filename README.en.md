@@ -15,8 +15,9 @@
 - **[Episode 5, "The Forgotten Planet"](https://odilon.mornati.net/?episode=ep05)**: a hatbox files a complaint, and someone has to go inside to take its statement. Its inhabitants are looking for their creator.
 - **[Episode 6, "The Grand Prix of Fibs"](https://odilon.mornati.net/?episode=ep06)**: a town where everybody lies, a cup to give back to the best liar in the world, and a contest that signs up the only man who cannot lie.
 - **[Episode 7, "Odilon in Triplicate"](https://odilon.mornati.net/?episode=ep07)**: a group rate for a single traveller, three Odilons on three planets, and a scruple to put back in its owner's shoe.
+- **[Episode 8, "Box No. 0"](https://odilon.mornati.net/?episode=ep08)**: a counter that makes people happy without asking them to sign a receipt, a box with his name on it, and a sentence he said only once. The last one.
 
-Odilon Passavant works for the Lost Property Office. He travels to return what people have lost: a bell clapper to a village where it is Tuesday, a bath plug to a beach with no sea, an echo to nobody, a suitcase to someone who swears he doesn't own one, a planet to the man who left it on a bus, a cup to a champion who swears she never won it, a scruple to a man in too much of a hurry to have any. Nobody seems keen to get their things back, and Odilon has an awkward flaw for an investigator: he cannot lie. When a lie would help, he first has to make it true.
+Odilon Passavant works for the Lost Property Office. He travels to return what people have lost: a bell clapper to a village where it is Tuesday, a bath plug to a beach with no sea, an echo to nobody, a suitcase to someone who swears he doesn't own one, a planet to the man who left it on a bus, a cup to a champion who swears she never won it, a scruple to a man in too much of a hurry to have any, and a box to an owner who cannot be found. Nobody seems keen to get their things back, and Odilon has an awkward flaw for an investigator: he cannot lie. When a lie would help, he first has to make it true.
 
 It is a point and click adventure in the spirit of the 90s classics: ink drawings, exaggerated characters, puzzles that are absurd but logical. You cannot die or get stuck, and every bad idea gets its own reply.
 
@@ -47,7 +48,7 @@ npm run build    # static site in apps/web/dist
 ## What is in the repository
 
 - `packages/engine`: the engine shared by all episodes (rules, PixiJS stage, sound, interface, automatic solver)
-- `episodes/ep01`, `episodes/ep02`, `episodes/ep03`, `episodes/ep04`, `episodes/ep05`, `episodes/ep06`, `episodes/ep07`: the episodes (story, texts, generated images)
+- `episodes/ep01`, `episodes/ep02`, `episodes/ep03`, `episodes/ep04`, `episodes/ep05`, `episodes/ep06`, `episodes/ep07`, `episodes/ep08`: the episodes (story, texts, generated images)
 - `apps/web`: the web page, which only loads the episode being played
 - `art`: vector drawings and the script that turns them into images
 

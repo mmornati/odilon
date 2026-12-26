@@ -61,6 +61,20 @@ html, body { margin: 0; height: 100%; background: var(--ink); overscroll-behavio
 .od-talk .od-leave:hover, .od-talk .od-leave:focus-visible { --fill: #9db1bc; }
 
 .od-talk .od-quiet { font-style: italic; }
+/* Une note de bas de page : ce que la phrase ne disait pas. */
+.od-note { display: block; margin-top: .45em; padding-top: .3em; border-top: .09em solid rgb(0 0 0 / .28); font-size: .78em; font-style: italic; animation: od-note .5s .6s both; }
+@keyframes od-note { from { opacity: 0; } }
+/* Le trait qui s'efface quand une phrase devient vraie. */
+.od-talk .od-libre s { animation: od-libre 1.3s .5s ease-in both; }
+@keyframes od-libre { from { background-size: 100% .55em; } to { background-size: 0 .55em; } }
+.od-talk button:disabled { opacity: .72; cursor: not-allowed; }
+/* Le bouton ne bouge pas, pour rester facile à viser : c’est ce qu’il porte qui tremble. */
+.od-talk .od-dur > span { display: inline-block; animation: od-dur .16s infinite alternate; }
+@keyframes od-dur { from { translate: -1px 0; } to { translate: 1px .5px; } }
+/* Des reçus à poser sur la table. */
+.od-cartes { grid-template-columns: repeat(4, 1fr); }
+.od-cartes .od-carte { --fill: #fbf6e8; --dark: #d8cbb2; padding: .55em .8em .8em; font-size: .98em; text-align: center; }
+.od-carte q { display: block; margin-top: .2em; font: 700 1.12em/1.1 var(--pen); quotes: none; color: #3a4a7a; }
 .od-talk .od-flip { --fill: #d6e6dc; --dark: #a9c4b4; } .od-talk .od-flip em { display: block; font: 400 .68em var(--painted); color: #3f6b55; }
 .od-talk .od-flip em::before { content: '⟲ '; }
 /* Une réponse en deux moitiés : l’écho et son couvercle, ou deux bouts de phrase à recoller */
@@ -176,3 +190,4 @@ html, body { margin: 0; height: 100%; background: var(--ink); overscroll-behavio
   .od-ask { inset: auto auto 0 0; padding: .7em 1em .9em; } .od-ask p { grid-column: 1 / -1; }
 }
 @media (prefers-reduced-motion: reduce) { .od-root * { animation: none !important; transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { .od-note, .od-talk .od-libre s, .od-talk .od-dur > span { animation: none; } .od-talk .od-libre s { background-size: 0 .55em; } }

@@ -1,0 +1,1266 @@
+{
+  "titre": {
+    "serie": "The Lost Property Office",
+    "episode": "Episode 8",
+    "nom": "Box No. 0",
+    "partie": "In three acts, the last one"
+  },
+  "fin": {
+    "titre": "The end of Box No. 0",
+    "texte": "Returned. The Office opens again tomorrow at eight, two counters out of twelve. There are many boxes left. Thank you for losing your time with us.",
+    "bilan": "Lies made true: {n}",
+    "complet": "I am all here.",
+    "vrai": "He waits a moment, out of habit. Nothing contradicts him.",
+    "recu": "“One lie, second-hand. Returned. Owner: O. Passavant. Witness: C. Quittance.”",
+    "recu@note": "Sign there. And there, that’s me.",
+    "signe": "He signs. She signs. It is the same handwriting as on the deposit slip, only bigger."
+  },
+  "acte": {
+    "acte1": {
+      "menu": "Act 1"
+    },
+    "acte2": {
+      "menu": "Act 2",
+      "titre": "Act 2: The Reluctant Owner",
+      "texte": "Mrs Quittance has pulled up a chair. She has taken out a fresh form. She has sharpened a pencil that did not need it."
+    },
+    "acte3": {
+      "menu": "Act 3",
+      "titre": "Act 3: It Wasn’t Me, It Was Her",
+      "texte": "A quarter past eleven. Mr Sanzavis, inspector, has come about file No. 0. At midnight, whatever belongs to nobody is destroyed. Those are the rules. She applies them."
+    }
+  },
+  "intro": {
+    "manteau": "Odilon comes home with a coat that is too big on the left.",
+    "file": "At the Lost Property Office, there is a queue. It goes round the building. People come out laughing.",
+    "riant": "They’re coming out laughing. Something serious has happened.",
+    "trente": "In thirty years, nobody has ever left the Office laughing."
+  },
+  "note": {
+    "file": "People are leaving the Office laughing, their arms full. In thirty years, that has never happened.",
+    "refuse": "The Office says I am already in. I shall have to get in like everybody else: with a number.",
+    "violet": "Someone signed in for me, in violet, with one loop too many. I know that loop. It’s been missing since episode 7.",
+    "numero": "I have number 4,812. The board says 7. I need a closer number. From someone who isn’t in a hurry, for instance.",
+    "endroit": "Mr Roupillon has number 8, and he’s asleep. He’s looking for “a place where nobody will call my name”.",
+    "huit": "I have number 8, and the board says 8. To the counter!",
+    "tampon": "Stamp-7 is waiting with seven bunches of flowers and number 4,811. He hasn’t come to claim an item.",
+    "vide": "Barnabé, Rose, Théodule and Léonie have their real things back. “Nobody has lost anything”: this time, somebody should tell the board.",
+    "devise": "The Liar gives everyone what they’d like. His motto: “Nobody has lost anything.” It would be wonderful, if it were true.",
+    "rideau": "The Liar has bolted, leaving the receipt book. His register is lying open on the counter.",
+    "intact": "The receipt book at counter No. 1 is untouched. He gives everything away, and nobody signs for anything.",
+    "reve": "Barnabé, Rose, Théodule and Léonie were given a dream. What did they really lose, and how? I must ask them.",
+    "index": "Index files items by how they were lost: while running, for love, while thinking, on purpose, out of the window. Ask each person how they lost theirs.",
+    "trouve_sifflet": "I have Barnabé’s whistle. He lost it while running.",
+    "trouve_bonnet": "I have Loïc’s hat. Rose lost it for love.",
+    "trouve_crayon": "I have Théodule’s first pencil. He lost it while thinking.",
+    "trouve_serviette": "I have towel No. 12. Léonie lost it on purpose.",
+    "dit_barnabe": "Barnabé lost his whistle while running: “I was running late for being late.”",
+    "dit_rose": "Rose lost a woolly hat: “I left it with someone who was cold.”",
+    "dit_theodule": "Théodule lost his pencil: “I was thinking about something else.”",
+    "dit_leonie": "Léonie lost towel No. 12: “I knew perfectly well he wouldn’t bring it back.”",
+    "manche": "The Liar has taken the left sleeve. He remembers box No. 0. I don’t.",
+    "frappe": "The board is dark. Something is knocking, right at the back, behind the shelves: in the last aisle.",
+    "asseoir": "Mrs Quittance is waiting for me with a form. I’m the public now. I must sit down.",
+    "debout": "I’m not allowed to sit down like this. There must be a rule. There’s always one on the wall.",
+    "nature": "I have to state the nature of the item. It’s written on the label of box No. 0, but it’s been scratched.",
+    "plaque": "“Hats off, please.” And tonight, the public is me.",
+    "decouvert": "I took off my cap, like everyone else. She said thank you.",
+    "grattee": "The label on the box is too small and too scratched for my eyes.",
+    "mensonge": "Box No. 0 contains a lie, handed in by a child. The form can begin.",
+    "serrure": "The little door has a slot, the size of a ticket.",
+    "excuses": "Someone has already answered every one of my excuses, one evening or another. I have their receipts in my satchel.",
+    "elle": "I said: “She must have forgotten me.” I don’t know who I was talking about. The pencil stopped.",
+    "boite": "I’m out of excuses. I must open box No. 0. The little door has a slot, the size of a ticket.",
+    "dedans": "The inside of the box is a waiting room. Someone comes here every evening. At the back, there’s a paper stage set.",
+    "coussin": "A very worn cushion, next to the lamp. A pencil shaving in the seam.",
+    "minuit": "At midnight, box No. 0 will be destroyed. It needs an owner, an accurate label and a settled account. The file and the registers are on the table.",
+    "registres": "Thirty years of “Owner not found”. And for thirty years, I was at the Office. That must be provable. To Mr Sanzavis.",
+    "dessert": "The file is claiming one chocolate mousse, due since childhood. “Still owed.” I know a very good cook, and there are tubes in Mrs Quittance’s office.",
+    "trouve": "I am the owner. That leaves the label on the cup, “Culprit: a little girl”, for Index to correct, and the bottom line of the file.",
+    "dessert_fait": "Mrs Quittance has had her dessert. The account is settled.",
+    "jugement": "To change the label on the cup, Index wants a verdict. The Sincere was there that day. I can write to her by Mrs Quittance’s tube.",
+    "reclassee": "The label on the cup has been corrected: “Wrongly accused.”",
+    "jugee": "The Sincere has given her verdict, in writing. I must show the cup to Index.",
+    "mousse": "Colombe has sent a chocolate mousse, “for the little one”. The little one is in the archives, with a lamp.",
+    "photo": "In Mrs Quittance’s photo: two children, waves, a drawn-on moustache. She was the one holding the pencil.",
+    "case": "Mr Sanzavis is asking: “Who broke the cup?” The answer is three words long. They are heavy.",
+    "moi": "“It was me.” That was all. It fitted in the box."
+  },
+  "panneau": {
+    "numero": "NUMBER",
+    "sept": "7",
+    "huit": "8",
+    "4811": "4,811",
+    "personnel": "STAFF",
+    "guichets": "COUNTERS",
+    "enseigne": "LOST PROPERTY OFFICE",
+    "un": "1",
+    "deux": "2",
+    "douze": "12",
+    "ferme": "CLOSED",
+    "reviens": "Back in\nfive minutes.",
+    "zero": "No. 0",
+    "decouvre": "HATS OFF, PLEASE",
+    "dos": "Summer.\nDo not\nturn over.",
+    "etiquette1": "One lie.",
+    "etiquette2": "Handed in by a child.",
+    "etiquette3": "Heavily used, once.",
+    "attente": "WAITING ROOM",
+    "seule": "one person only",
+    "sortie": "WAY OUT",
+    "concours": "JUNIOR CONTEST",
+    "depots": "DEPOSITS",
+    "proprietaire": "Owner",
+    "introuvable": "not found.",
+    "ouvert": "OPEN"
+  },
+  "cible": {
+    "personnel": "The staff entrance",
+    "presences": "The attendance register",
+    "distributeur": "The number dispenser",
+    "tableau": "The call board",
+    "roupillon": "Mr Roupillon",
+    "tampon": "Stamp-7",
+    "barnabe": "Barnabé, admiral",
+    "rose": "Rose, and a sea",
+    "pas": "The lost footsteps",
+    "arche": "The counters",
+    "hall": "The hall of lost footsteps",
+    "guichetier": "The clerk at counter No. 1",
+    "rideau": "The curtain",
+    "souches": "The receipt book",
+    "registre": "The counter register",
+    "theodule": "Théodule Ébauche, graduate",
+    "leonie": "Léonie Balivert, queen",
+    "couloir": "The corridor to the shelves",
+    "retour": "The counters",
+    "index": "Index",
+    "boites": "The boxes",
+    "fond": "The end of the corridor",
+    "revenir": "The shelves",
+    "boite": "Box No. 0",
+    "menteur": "The Liar",
+    "sortir": "The last aisle",
+    "chaise": "The public’s chair",
+    "plaque": "The sign on the wall",
+    "bureau": "The desk, public side",
+    "quittance": "Mrs Quittance",
+    "photo": "A picture turned to the wall",
+    "plante": "The pot plant",
+    "horloge": "The clock",
+    "tubes": "The pneumatic tubes",
+    "formulaire": "The form",
+    "etiquette": "The label",
+    "petite_porte": "The little door",
+    "carton": "Box No. 0",
+    "coussin": "The cushion",
+    "lampe": "The lamp",
+    "marques": "The marks on the wall",
+    "attente": "The sign",
+    "decor": "The back of the box",
+    "retour3": "The shelves",
+    "registres": "The registers",
+    "dossier": "File No. 0",
+    "sanzavis": "Mr Sanzavis, inspector",
+    "archives": "The archives",
+    "chez_elle": "Mrs Quittance’s office",
+    "sortir3": "The shelves",
+    "tube": "The pneumatic tubes"
+  },
+  "personnel": {
+    "regard": "The staff entrance. I’ve been using it for thirty years. It knows me by the sound.",
+    "refus": "A slot opens and a card comes out: “Passavant, O.: already in.”",
+    "pas_moi": "Already in? But I’m here. So I’m not here.",
+    "encore": "The same card: “Already in.” Underneath, someone has added: “And in a good mood.”",
+    "numero": "The door reads the number, then Odilon. “Public. Join the queue.”"
+  },
+  "porte": {
+    "objet": "A door. It hasn’t lost anything. It has its hinges."
+  },
+  "presences": {
+    "regard": "The attendance register. “Passavant, O., in at seven.” That’s my name.",
+    "violet": "The signature is in violet ink. It has one little loop too many, like a bow.",
+    "signer": "I’ll sign anyway. On principle.",
+    "pleine": "The box is full. One agent, one box. The Office never planned for a surplus.",
+    "objet": "You sign it with a pen. That’s work enough."
+  },
+  "distributeur": {
+    "regard": "It gives out numbers. As a rule, that’s the only gift the Office makes.",
+    "agent": "Agents don’t take numbers. There’s a door for us, on the right.",
+    "ticket": "The dispenser coughs up a ticket: 4,812.",
+    "numero": "4,812. And the board is on 7. I have time to grow old, die, and come back to file a claim.",
+    "deja": "I already have one. Two numbers would be an identity.",
+    "rendre": "It doesn’t take returns. It’s very clear about that: the slot purses its lips.",
+    "objet": "It gives. It never learned to receive."
+  },
+  "tableau": {
+    "sept": "It says 7. It already said 7 when I was hired.",
+    "huit": "It says 8. The flaps are still trembling. It’s the excitement.",
+    "eteint": "Dark. I’d never seen it asleep.",
+    "annoncer": "The board does the calling. I have nothing to announce to it. Not yet.",
+    "objet": "Too high. And it struggles enough with digits.",
+    "appelle": "Up on the board, the flaps clatter. For the first time in years, the 7 becomes an 8."
+  },
+  "roupillon": {
+    "regard": "Mr Roupillon, from carriage 6. He’s asleep. He’s holding number 8. He’s next.",
+    "regard2": "He’s asleep with 4,812 on his chest. It looks like a medal.",
+    "endroit": "(asleep) I’m looking for… a place… where nobody will call my name.",
+    "bien": "(asleep) Four thousand eight hundred and twelve… What a charming room…",
+    "proposer": "Sir, I have here a number that won’t be called for several weeks.",
+    "combien": "(asleep) Several… weeks… Oh, sir. You’re too kind.",
+    "dort": "He swaps the tickets without opening an eye, and smiles for the first time in the queue.",
+    "objet": "(asleep) Put that… on somebody else’s… chair."
+  },
+  "tampon": {
+    "regard": "Stamp-7, with seven bunches of flowers. One per stamp, I suppose.",
+    "numero": "Number 4,811. I have time. I have already waited three hundred years, and that was not for a person.",
+    "reclamer": "Have you come to claim an item?",
+    "sans_objet": "I have come without an item. I wrote so at the top of the letter: “Item: none”.",
+    "dimanche": "There is a law against giving flowers to a civil servant. I have added another one, allowing it on Sundays.",
+    "six": "Six bunches will be refused. I have done the sum. It is the seventh that counts.",
+    "temps": "They are still fresh. I asked them politely.",
+    "apres": "You are right after me. It is an honour. It does not affect the waiting time.",
+    "objet": "That is not a bunch of flowers. Tonight I accept only flowers, and I already have them."
+  },
+  "barnabe": {
+    "regard": "He is saluting his own cap in a window. The window saluted back.",
+    "bonjour": "I’ve been made an admiral. It came out of nowhere.",
+    "encore": "The bus is at anchor. Well, it’s parked.",
+    "cadeau": "Your colleague at the counter asked me what I wanted. He’s very good. He has your face, only happier.",
+    "siffle_pas": "An admiral doesn’t whistle. An admiral… (his hand goes to his neck)",
+    "courant": "My whistle. I lost it running. I was running late for being late.",
+    "numero": "An admiral doesn’t queue. He inspects the queue.",
+    "objet": "That’s not mine. Mind you, neither is the cap.",
+    "siffle": "Odilon holds out the whistle. Barnabé blows it.",
+    "arretent": "Everyone stops. Even the lost footsteps.",
+    "serrait": "Ah. (he hands back the cap) It was too tight."
+  },
+  "rendre": {
+    "barnabe": "Barnabé signs, and goes back to the depot late, as scheduled.",
+    "rose": "Rose signs with an anchor, and goes off to finish her three rows.",
+    "vide": "The register has four fresh signatures. There is nobody left in the queue who is looking for anything. It’s suddenly very quiet.",
+    "theodule": "Théodule signs. The signature is almost round. It already has a little moon.",
+    "leonie": "Léonie signs “Balivert”, without hesitating, with a great big line underneath."
+  },
+  "rose": {
+    "regard": "Rose is holding a sea in a bottle. Always calm. It doesn’t suit the sea at all.",
+    "bonjour": "A sea that never answers back! I dreamed of one for forty years.",
+    "encore": "I tried shouting at it. Nothing. Not so much as a wave.",
+    "cadeau": "The gentleman at the counter gave it to me straight away. No form. I should have been suspicious.",
+    "bonnet": "Lost? Oh, a woolly hat I was knitting for Loïc. It was three rows short.",
+    "froid": "I left it with someone who was cold. I forget who. Someone with ears.",
+    "numero": "Keep your turn. I’ve got the whole sea. It isn’t going anywhere.",
+    "objet": "That’s not what I’m missing, dear.",
+    "tend": "Odilon holds out the hat. The needles are still in it.",
+    "maille": "Oh. The stitch I dropped. I’d know it anywhere.",
+    "calme": "Take the bottle back. A calm sea is just a sea in a sulk."
+  },
+  "pas": {
+    "regard": "The lost footsteps. They’ve been going round in circles since the hall was built. There’s nobody in them.",
+    "arretes": "They’ve lined up neatly at the side, like shoes outside a room where someone is sleeping.",
+    "parler": "Good evening. Are you going anywhere?",
+    "poliment": "They slow down, out of politeness, then set off again. That’s a no.",
+    "objet": "The footsteps step over it."
+  },
+  "arche": {
+    "regard": "The counters. Twelve of them, eleven closed due to a draught."
+  },
+  "lieu": {
+    "pasperdus": "The hall of lost footsteps",
+    "guichets": "The counters",
+    "rayonnages": "The shelves",
+    "dernier": "The last aisle",
+    "etiquette": "The label, through the small end",
+    "bureau": "Mrs Quittance’s office",
+    "dedans": "Inside box No. 0",
+    "scene": "Fibbing-on-Sea, a long time ago",
+    "depot": "A counter, seen from below",
+    "archives": "The archives",
+    "choix": "A handkerchief",
+    "matin": "The counters, eight o’clock"
+  },
+  "hall": {
+    "regard": "The waiting hall. I sent people there for thirty years. It’s longer from this side."
+  },
+  "guichetier": {
+    "regard": "A clerk with violet cuffs. He has my moustache. It looks better on him.",
+    "manchettes": "He stamps without looking, takes a bow, and presents a lady with a lighthouse."
+  },
+  "guichet": {
+    "numero": "(without turning round) Your number, sir? One queues here. It’s the most precious thing we have.",
+    "gros_numero": "4,812? What a lovely number. Come back in spring. I shan’t say which one.",
+    "objet": "For me? You shouldn’t have. Really: I’m the one who does the giving.",
+    "pingouin": "Ahead of Odilon, a penguin leaves with a tuba. It bows.",
+    "suivant": "Next! Ah. You. Have you lost something?",
+    "imposteur": "It’s him all right. The Liar. The third third of Odilon, with a counter of his own.",
+    "toujours": "Still here? So am I. That’s the whole trouble.",
+    "r_vous": "I can’t be claimed without a form. And I’m the one who hands out the forms. Would you like it in green?",
+    "depuis": "Since this morning. Look at them. Have you ever seen people smile at this counter?",
+    "non": "No.",
+    "piece": "I ask them what they’d like. You ask them for identification.",
+    "devise": "Round here, it’s simple: nobody has lost anything. A lighthouse? An aunt? Help yourself.",
+    "regarde": "The Liar looks at the receipt book. Then at the curtain. Then at the receipt book.",
+    "reviens": "Back in five minutes.",
+    "laisse": "The curtain drops. The receipt book is still on the counter. It’s brand new."
+  },
+  "choix": {
+    "guichet": {
+      "vous": "Yes. You.",
+      "imposteur": "You are an impostor.",
+      "travaillez": "Do you work here?",
+      "recu": "And the receipt?"
+    },
+    "index": {
+      "titre": "Which item, in which drawer?",
+      "debuts": "The item",
+      "fins": "How it was lost",
+      "coller": "Open the drawer",
+      "sifflet": "A whistle, lost…",
+      "bonnet": "A woolly hat, lost…",
+      "crayon": "A pencil, lost…",
+      "serviette": "A towel, lost…",
+      "courant": "… while running.",
+      "amour": "… for love.",
+      "reflechissant": "… while thinking.",
+      "expres": "… on purpose.",
+      "fenetre": "… out of the window.",
+      "comment": "Why file things by how they were lost?",
+      "jete": "What is the “Out of the window” drawer for?",
+      "vous": "Do you have a drawer in my name?"
+    },
+    "barnabe": {
+      "cadeau": "Who made you an admiral?",
+      "comment": "What about your whistle? How did you lose it?"
+    },
+    "rose": {
+      "cadeau": "Where did that sea come from?",
+      "comment": "And what had you actually lost? How?"
+    },
+    "theodule": {
+      "cadeau": "Did you ask for that diploma?",
+      "comment": "Had you lost something? How?"
+    },
+    "leonie": {
+      "cadeau": "Did you really want to be queen?",
+      "comment": "And what had you lost? How?"
+    },
+    "manque": {
+      "quelquun": "I’m missing someone.",
+      "complet": "I am all here.",
+      "bon": "We thought you were very good, at the counter."
+    },
+    "annonce": {
+      "personne": "Nobody has lost anything."
+    },
+    "poser": {
+      "coude": "Put an elbow down",
+      "sacoche": "Put the satchel down",
+      "casquette": "Put the cap down"
+    },
+    "quittance": {
+      "boite": "What’s in box No. 0?",
+      "lumiere": "There’s light under the little door.",
+      "crayon": "You’re missing a pencil.",
+      "mensonge": "Who hands in a lie to a lost property office?"
+    },
+    "lorgnette": {
+      "gros": "Look through the big end",
+      "petit": "Look through the small end"
+    },
+    "qui": {
+      "agent": "Agent Passavant, from the Office.",
+      "moi": "Me.",
+      "facteur": "Let the Liar answer"
+    },
+    "recus": {
+      "partir": "Catch your breath.",
+      "grimbert": "Mr Grimbert, one Tuesday",
+      "grimbert@mot": "Just the one night.",
+      "rose": "Rose Lantier, one plug",
+      "rose@mot": "I have never owned a bath.",
+      "philomene": "Philomène, one echo",
+      "philomene@mot": "Returned to two people.",
+      "hortense": "Hortense Terreau, one ficus",
+      "hortense@mot": "A very beautiful ornament. Certified.",
+      "paulette": "Paulette, for the whole of Draft",
+      "paulette@mot": "He forgot us. (crossed out)",
+      "craque": "Mr Craque, one word",
+      "craque@mot": "Signed: not Craque.",
+      "gaspard": "G. Illico, one scruple",
+      "gaspard@mot": "You can’t turn up nine years on, with a bunch of flowers."
+    },
+    "enfant": {
+      "moi": "It was me.",
+      "elle": "It wasn’t me, it was her."
+    },
+    "quittance3": {
+      "constance": "Constance…",
+      "lampe": "The lamp. It was you.",
+      "dessert": "“Still owed”: what is it?",
+      "ete": "You were there, that summer. The contest, the glue…"
+    },
+    "sanzavis": {
+      "minuit": "What happens at midnight?",
+      "proprietaire": "I am the owner.",
+      "registres": "The registers say “not found”. I was here.",
+      "reste": "What is still missing?"
+    },
+    "index3": {
+      "zero": "Where is box No. 0 filed?",
+      "tort": "Is there a drawer for the wrongly accused?",
+      "vous": "And what about my drawer?"
+    },
+    "tube": {
+      "sincere": "To the Sincere: “Who broke the cup?”",
+      "colombe": "To Colombe: one chocolate mousse, please",
+      "quittance": "To Mrs Quittance: “Thank you.”"
+    },
+    "case": {
+      "elle": "It wasn’t me, it was her.",
+      "moi1": "It was m…",
+      "moi2": "It was m… me…",
+      "moi3": "It was me.",
+      "on": "One.",
+      "deux": "There were two of us."
+    },
+    "lumiere": {
+      "elle": "It wasn’t me, it was her."
+    },
+    "petit": "The lie is very small. It fits in a child’s hand. It’s still warm.",
+    "a_vous": "It is yours. You may take it back, or leave it with us. Either way, you must sign.",
+    "a_vous@note": "There is no wrong answer. I checked.",
+    "menteur": "The Liar offers no opinion. That is rare.",
+    "choix": {
+      "reprendre": "Take it back.",
+      "laisser": "Leave it on the shelf."
+    },
+    "complet": {
+      "complet": "I am all here."
+    }
+  },
+  "rideau": {
+    "regard": "“Back in five minutes.” Everyone knows what that means. Nobody comes back.",
+    "frapper": "Is anyone there?",
+    "rien": "The curtain answers the way curtains do.",
+    "objet": "One doesn’t return things to a curtain. It’s already hiding what it has."
+  },
+  "souches": {
+    "regard": "A receipt book. Untouched. He has served three hundred people and not issued one receipt.",
+    "regard2": "It’s in my satchel. There’s only the mark in the dust.",
+    "pris": "I already have it.",
+    "touche": "Hands off. It’s decorative.",
+    "objet": "I don’t put things on that. It’s a document."
+  },
+  "registre": {
+    "main": "He has his hand on it. A violet-cuffed hand, very casual.",
+    "colonne": "The “Lost item” column… He’s crossed it out.",
+    "reve": "Above it, in violet: “Dream”.",
+    "voulaient": "He gave them what they wanted. Not what they’d lost. They aren’t bad gifts. They just belong to nobody.",
+    "souches": "One receipt per person, one signature per receipt. But first, the real items have to be returned.",
+    "objet": "You don’t write that down. You give it back."
+  },
+  "theodule": {
+    "regard": "Théodule, with a Creator of Worlds diploma. Framed. He doesn’t know where to hang it. He hasn’t created a wall yet.",
+    "bonjour": "With distinction. I am officially qualified. It’s terrifying.",
+    "encore": "Apparently I’m entitled to a mortarboard. I don’t know where it would end.",
+    "cadeau": "I wanted to be sure of myself. He said “There you go”, and stamped it. I haven’t dared draw a thing since.",
+    "crayon": "Lost? My pencil. The first one. It makes slightly blurry planets.",
+    "pense": "I had it behind my ear. I was thinking about something else.",
+    "numero": "A whole number! I’ve never finished one of those.",
+    "objet": "That’s very well drawn. It isn’t mine.",
+    "tend": "Odilon holds out the pencil. It’s been chewed on one side only.",
+    "oreille": "It’s still warm from my ear!",
+    "vague": "Take back the diploma. I’d rather have a pencil and doubts."
+  },
+  "leonie": {
+    "regard": "Léonie is wearing a crown. She’s steadying it with one hand, the way you would a stack of towels.",
+    "bonjour": "Queen. Overnight. It comes with subjects, but you have to feed them.",
+    "encore": "It’s heavy, a crown. And it doesn’t dry a thing.",
+    "cadeau": "I said it for a laugh: “And I’ll be queen!” He wasn’t laughing. He had my size.",
+    "serviette": "Lost? Towel number 12. The first one I ever rented out. To a gentleman, for a minute.",
+    "jamais": "Lost? Never. I knew perfectly well he wouldn’t bring it back. He looked as if he needed it.",
+    "numero": "A queen doesn’t take a number. She waits standing up, which is worse.",
+    "objet": "That won’t dry anything either.",
+    "tend": "Odilon holds out the towel. The “12” is embroidered crooked.",
+    "douze": "Number twelve. He even washed it.",
+    "lourde": "Here, have your crown back. You can’t even dry yourself with it."
+  },
+  "couloir": {
+    "regard": "The corridor to the shelves. That’s where we keep what is waiting.",
+    "public": "No public access, sir. And you are the public. Intoxicating, isn’t it?"
+  },
+  "retour": {
+    "regard": "The counters are that way."
+  },
+  "index": {
+    "regard": "Index, the archivist. He’s a filing cabinet. He filed himself first, to set an example.",
+    "tiroirs": "He has one drawer for each way of losing things. Five are open to the public.",
+    "bonjour": "Agent Passavant. Filed under “Present”. See also: “Absent”.",
+    "classe": "We do not file items by name here. We file them by how they were lost. See also: life.",
+    "voir": "I am listening. See also: on my feet since 1911.",
+    "encore": "One item, one way of losing it. See also: patience.",
+    "souches": "An untouched receipt book. I have no drawer for that. See also: shame.",
+    "deja_classe": "This item has left. I am not refiling it, it has a future. See also: its owner.",
+    "objet": "That is not lost, it is in your hand. See also: the obvious.",
+    "comment": "People forget what they lost. They never forget how. See also: three in the morning.",
+    "jete": "Nothing. But it is the most popular. See also: the second floor.",
+    "vide": "Yes. It is empty. I dust it. See also: the end of the corridor.",
+    "vide2": "He opens the drawer. There is nothing in it but a clean patch, the size of a folded handkerchief."
+  },
+  "trouve": {
+    "sifflet": "“While running.” One whistle, still out of breath. See also: buses.",
+    "bonnet": "“For love.” One hat, three rows short. This drawer never shuts properly. See also: everybody.",
+    "crayon": "“While thinking.” One pencil. There are twelve thousand. This one is blurry. See also: planets.",
+    "serviette": "“On purpose.” One towel, number 12. It is my tidiest drawer. See also: kindness."
+  },
+  "tiroir": {
+    "courant": "“While running.” A milk tooth, an umbrella, every other shoe. Not what you are after. See also: no.",
+    "amour": "“For love.” Gloves, trains, an island. Nothing for you. See also: no.",
+    "reflechissant": "“While thinking.” Glasses. Nothing but glasses, and a few burnt saucepans. See also: no.",
+    "expres": "“On purpose.” A child’s violin, an invitation, a brother-in-law. See also: no.",
+    "fenetre": "“Out of the window.” Some money, an opinion, a great deal of draught. See also: no."
+  },
+  "boites": {
+    "regard": "There are miles of them. Each one is waiting for somebody, who is out shopping and has no idea.",
+    "une": "“One accent. Lost in a house move.”",
+    "deux": "“The thread of a conversation. Very long. Do not pull.”",
+    "trois": "“One good reason. The owner says he doesn’t need it.”",
+    "toucher": "With your eyes. See also: with your eyes.",
+    "objet": "One does not file by hand, one files by card. See also: in triplicate."
+  },
+  "fond": {
+    "regard": "The last aisle. There’s a lamp lit, right at the end. It’s always been lit. I never asked.",
+    "catalogue": "The last aisle is not in the catalogue. As long as the board is calling, nobody goes there. See also: her."
+  },
+  "revenir": {
+    "regard": "The shelves are that way."
+  },
+  "boite": {
+    "regard": "Box No. 0. No dust on it. There’s dust everywhere else.",
+    "lumiere": "There is light under the little door. And something is knocking, from the inside, very gently.",
+    "qui": "Who?",
+    "qui_quoi": "Who… what?",
+    "attend": "The box waits. It’s used to it.",
+    "essaye": "I’ve tried them all. Even “Open up, police.”",
+    "objet": "Nothing happens. It isn’t asking for a thing."
+  },
+  "assis": {
+    "regard": "The Liar is sitting in front of a door that is too small. He isn’t lying. It gives him an odd sort of face.",
+    "facteur": "The postman. The king. Your aunt. A draught.",
+    "repond_pas": "The box does not answer. The Liar, without turning round:",
+    "nous": "You said I was yours. I was already in the tube. It was more elegant to leave anyway.",
+    "convenables": "So, respectable now? (he looks at the left sleeve) You’re hanging loose.",
+    "taire": "You didn’t say anything. I thought it was a very good likeness.",
+    "encore": "You’re still here. That’s new.",
+    "objet": "Thank you. I’ve already given everything away. I kept nothing, you’ll notice."
+  },
+  "manque": {
+    "quelquun": "(he stands up) Five foot nine, a moustache, a great deal of charm? He must have been handed in here.",
+    "bafouille": "I am all h… all h… all halves.",
+    "flotte": "The left sleeve says otherwise. It was always more honest than us.",
+    "bon": "(he stands up, very fast) Really? The lighthouse especially? I wasn’t sure about the lighthouse."
+  },
+  "manche": {
+    "prend": "He takes hold of the left sleeve, as one takes a banister.",
+    "chez_nous": "That’s our house, in there. I remember it. But it doesn’t believe me.",
+    "lampe": "Footsteps. Real ones, with someone in them. And a lamp.",
+    "chaise": "With one foot, she pushes a chair forward. The lowest one."
+  },
+  "quittance": {
+    "retard": "Agent Passavant. You are one episode late, and on the wrong side of the counter.",
+    "retard@note": "Good evening, Odilon.",
+    "regard": "Mrs Quittance. I’m seeing her from the side people see her from. She’s taller.",
+    "regard2": "From here, mostly I can see her pencil. It’s barely moving.",
+    "crayons": "Ten pencils in her bun. There are usually eleven.",
+    "vous": "The public speaks when spoken to.",
+    "vous@note": "Ask me anyway.",
+    "encore": "Yes?",
+    "encore@note": "Yes.",
+    "lorgnette": "It is yours for the evening. There is a big end and a small end. The public always gets it wrong.",
+    "lorgnette@note": "So will you, I think.",
+    "aller": "Valid. But not here: tickets are not punched in this office.",
+    "aller@note": "I had kept it somewhere dry.",
+    "ticket": "She looks at the child’s ticket. She looks at it for longer than it is long.",
+    "boite": "What someone put there. That is the principle of boxes.",
+    "boite@note": "Do not look at me. Look at the label.",
+    "lumiere": "A draught.",
+    "lumiere@note": "A sixty-watt draught.",
+    "crayon": "I have eleven.",
+    "crayon@note": "Count them.",
+    "onze": "Ten. The eleventh is not in her bun, nor on the desk, nor on the floor.",
+    "mensonge": "A very well brought-up child.",
+    "mensonge@note": "He said “good morning, miss”."
+  },
+  "annonce": {
+    "bafouille": "Nobody has lost any… any… any idea what time it is?",
+    "clignote": "The board flickers. Someone in the queue coughs. There are still people here with a dream under their arm.",
+    "dit": "Nobody has lost anything.",
+    "eteint": "The board checks. It looks for a long time. Then it goes dark, flap by flap, like a house being shut up for the night.",
+    "silence": "The lost footsteps stop. For the first time, you can hear the Office.",
+    "frappe": "And right at the back, behind the shelves, something is knocking."
+  },
+  "objet": {
+    "gros_numero": "Number 4,812",
+    "gros_numero_regard": "4,812. On the back: “Your waiting is important to us.”",
+    "numero": "Number 8",
+    "numero_regard": "Number 8. It’s still warm. It’s been sleeping in someone’s hand.",
+    "souches": "The receipt book",
+    "souches_regard": "The receipt book. Everyone signs once they have their real item. Not before.",
+    "sifflet": "Barnabé’s whistle",
+    "sifflet_regard": "A bus whistle. It’s in the same key as every late arrival.",
+    "bonnet": "Loïc’s woolly hat",
+    "bonnet_regard": "A hat, almost finished. It’s warm, except for three rows.",
+    "crayon": "Théodule’s pencil",
+    "crayon_regard": "A chewed pencil. It has already made one planet. You can see the tooth marks.",
+    "serviette": "Towel No. 12",
+    "serviette_regard": "Towel number 12. Clean, folded, twenty years overdue.",
+    "lorgnette": "The spyglass",
+    "lorgnette_regard": "Mrs Quittance’s spyglass. A big end, a small end, and an initial: “C”.",
+    "aller": "A one-way ticket",
+    "aller_regard": "The child’s ticket. “One way, the Office.” It’s in my name. I have never taken that train. So I used to say.",
+    "recus": "Seven signed receipts",
+    "recus_regard": "The receipts of everyone I’ve returned something to. They all began by telling me it wasn’t theirs.",
+    "coupe": "The little mended cup",
+    "coupe_regard": "The cup from Fibbing-on-Sea. “Culprit: a little girl.” Beautifully glued. It takes a lot of patience to mend something you didn’t break.",
+    "paie": "My payslip",
+    "paie_regard": "“O. Passavant, thirty years’ service. Office: eleven metres from that of Mrs Quittance. Moustache allowance: none.”",
+    "mousse": "A chocolate mousse",
+    "mousse_regard": "A blue ramekin, lukewarm. It has crossed three planets without a wrinkle.",
+    "jugement": "The Sincere’s verdict",
+    "jugement_regard": "“Red. I said so. They laughed. A little girl, wrongly blamed.” In green ink."
+  },
+  "combo": {
+    "souches": "No receipt without an owner. It’s for them to sign, not for the items.",
+    "objets": "Two different people. One doesn’t mix people up.",
+    "aller": "You don’t mix a one-way ticket with things. You slide it in.",
+    "recus": "No. One piece of paper at a time.",
+    "aller_lorgnette": "Up close, there’s a stain on the ticket. Chocolate. I was in good company.",
+    "recus_lorgnette": "In tiny letters, at the bottom of every receipt: “Seen. C. Q.” She has read them all.",
+    "coupe": "No. It’s been broken once already.",
+    "paie": "A document is meant to be shown to someone.",
+    "mousse": "I’m not touching it. Somebody has been waiting for it for a long time.",
+    "coupe_jugement": "The label says one thing, the verdict another. It’s for Index to decide.",
+    "coupe_mousse": "Serve a mousse in that particular cup? No. Let’s spare her that."
+  },
+  "chaise": {
+    "nom": "Name.",
+    "nom@note": "Yours. I have nice handwriting for it.",
+    "connaissez": "You know it.",
+    "tous": "Everyone tells me that. (she writes)",
+    "tous@note": "In your case, it was true.",
+    "asseyez": "Sit down.",
+    "asseyez@note": "Please.",
+    "basse": "This chair is too low.",
+    "modele": "It is the model you ordered. The slip says: “The public will complain less.”",
+    "modele@note": "I had suggested a cushion.",
+    "regard": "The public’s chair. I’ve sat widows, inventors and a horse in it. I had no idea.",
+    "debout": "Odilon steps up. Mrs Quittance coughs, without looking up. He stays standing.",
+    "assis_vite": "He sits down. So does the chair, a little further. All he can see is the edge of the desk.",
+    "nature": "Nature of the item?",
+    "nature@note": "You do not know. I know you do not know.",
+    "sais_pas": "I don’t know. It’s written on the box. The label has been scratched.",
+    "lire": "Then read it. One does not claim what one has not read.",
+    "lire@note": "Take the spyglass. Take your time.",
+    "assis": "Odilon sits down, bareheaded. The chair is so low that the form comes up to eye level.",
+    "objet": "It’s low enough already without my putting things on it."
+  },
+  "sortir": {
+    "regard": "The last aisle. The box is still knocking, without losing its temper."
+  },
+  "plaque": {
+    "regard": "“Hats off, please.”",
+    "main": "That’s my handwriting. I was very proud of that sign.",
+    "objet": "It’s screwed on. I’m the one who asked for six screws."
+  },
+  "bureau": {
+    "regard": "The edge of the desk. People usually put something down on it before they speak.",
+    "regard2": "My cap, among the files. It looks like an exhibit.",
+    "assez": "One item is enough. This desk is not a market stall.",
+    "assez@note": "The cap will do me very nicely.",
+    "recus": "Not yet. Sit first. Receipts later.",
+    "recus@note": "I have read them all. Twice.",
+    "objet": "That is not part of the file.",
+    "objet@note": "But it was kind of you to show me."
+  },
+  "photo": {
+    "regard": "A photograph, facing the wall. On the back: “Summer. Do not turn over.” In her handwriting.",
+    "non": "It says so on the back.",
+    "non@note": "We both look rather silly in it."
+  },
+  "plante": {
+    "regard": "Her pot plant. It has been dead for a long time. Nobody dares tell her.",
+    "jolie": "It has very… very nice… soil.",
+    "objet": "It’s too late to water it. Even with water.",
+    "trouvez": "What do you think of my pot plant?",
+    "trouvez@note": "Take your time."
+  },
+  "horloge": {
+    "regard": "A quarter to. It must be slow. It’s always a quarter to, here, when you’re afraid of being too late.",
+    "objet": "It already has all it needs: two hands and some authority."
+  },
+  "tubes": {
+    "regard": "All the letters she sent me left from here. It’s smaller than I imagined.",
+    "non": "The public does not send pneumatics. It receives them.",
+    "non@note": "I began a great many. I sent very few."
+  },
+  "formulaire": {
+    "regard": "“Claim for a deposited item. Nature: a lie. Reason why the owner has not claimed it sooner:” There are a great many lines.",
+    "objet": "An answer, Agent Passavant. Not an object.",
+    "objet@note": "You still have your receipts."
+  },
+  "poser": {
+    "coude": "He puts his elbow on the desk. She looks at it until he takes it back.",
+    "sacoche": "The satchel is too heavy. It’s full of other people’s lives. He keeps it.",
+    "casquette": "He takes off his cap and puts it on the desk. His hair is flat. Nobody had ever told him.",
+    "merci": "Thank you.",
+    "merci@note": "It is a little worn. So are you. It suits you."
+  },
+  "revenir2": {
+    "regard": "Mrs Quittance’s office. She is waiting. She is sharpening."
+  },
+  "petite": {
+    "pas_partir": "No. If I get up now, I’ll never get back down on my knees.",
+    "genoux": "The last aisle. Odilon kneels in front of the little door. The Liar is still holding the sleeve.",
+    "serrure": "A slot the size of a ticket. And below it, a light that never flickers.",
+    "fermee": "Shut. There’s no handle on this side. Only a slot.",
+    "avant": "It’s waiting for an owner. And the owner, for the time being, is an empty form.",
+    "pas_encore": "Not yet. The form first. Having a ticket isn’t enough. One needs a reason.",
+    "lorgnette": "I can see a lamp. A bench. And at the back, the sea, only made of cardboard.",
+    "recus": "Not that. Who?",
+    "glisse": "Odilon slides his ticket under the door. The one he was handed back on the train, and hadn’t dared look at.",
+    "enfant": "One child. One way."
+  },
+  "etiquette": {
+    "grattee": "The label. Someone scratched it off, then glued the bits back. It’s tiny. A child’s handwriting.",
+    "lue": "“One lie. Handed in by a child. Heavily used, once.”",
+    "objet": "A label is for reading. It isn’t open to negotiation."
+  },
+  "lorgnette": {
+    "gros": "Through the big end, the label is two miles away. It gives a little wave.",
+    "petit": "Through the small end, everything becomes very big. Little things especially.",
+    "lire": "“One lie. Handed in by a child. Heavily used, once.”",
+    "moi": "(very quietly) Ah. Good evening.",
+    "enfant": "That handwriting… It’s mine, from before I was taught to keep it straight."
+  },
+  "carton": {
+    "regard": "An old box. Someone has varnished the corners, so that it would last.",
+    "ouvrir": "It doesn’t open from the top. That would be too easy. I’d have liked it to be easy.",
+    "objet": "Nothing goes on top of it. It’s carrying enough."
+  },
+  "qui": {
+    "agent": "The box thinks about it. Agents put things away. They don’t claim them. It stays shut.",
+    "moi": "Everybody says “me”. Ticket?",
+    "facteur": "The little boy with the cup. (a pause) No. Not me. It isn’t mine to say.",
+    "rien": "The box doesn’t answer. But it has understood that someone is getting warm.",
+    "o": "Odilon",
+    "m": "The Liar",
+    "q": "Mrs Quittance",
+    "i": "Index",
+    "z": "Box No. 0",
+    "b": "Barnabé",
+    "r": "Rose",
+    "t": "Théodule Ébauche",
+    "l": "Léonie",
+    "u": "Mr Roupillon",
+    "w": "Stamp-7",
+    "j": "A little boy",
+    "f": "A little girl",
+    "y": "The judges",
+    "s": "Mr Sanzavis",
+    "v": "The Sincere, by pneumatic post",
+    "k": "Colombe, by pneumatic post",
+    "a": "The loudspeaker",
+    "c": "A customer",
+    "n": "Narrator"
+  },
+  "excuse": {
+    "digne": "He holds himself with as much dignity as one can with one’s knees under one’s chin. And the excuses come out by themselves.",
+    "longtemps": "It was a long time ago. It doesn’t count.",
+    "grimbert": "“Just the one night.” You had a shepherdess count the notches.",
+    "grimbert@note": "I was counting too, at my end.",
+    "different": "That was different.",
+    "en_quoi": "How?",
+    "en_quoi@note": "I would really like to know.",
+    "autre": "It was somebody else.",
+    "attend": "She waits. So does the form.",
+    "jamais": "I have never owned a box.",
+    "rose": "“I have never owned a bath.” Signed: Rose Lantier. And yet you returned her plug.",
+    "rose@note": "One can be attached to a thing without knowing one has it.",
+    "baignoire": "And no bath in her case. I was very fond of that lady.",
+    "oublie": "She must have forgotten me.",
+    "crayon": "The pencil stops.",
+    "qui": "Who?",
+    "qui@note": "",
+    "elle": "I… I don’t know. Did I say “she”?",
+    "paulette": "“He forgot us.” It has been crossed out. By Paulette Smudge, on behalf of an entire planet.",
+    "paulette@note": "One always thinks so. One is often wrong.",
+    "oublie_moi": "They had kept the light on…",
+    "tard": "It’s too late.",
+    "horloge": "The clock says a quarter to. It always says a quarter to. It has never once said what comes next.",
+    "gaspard": "“It’s too late. You can’t turn up nine years on, with a bunch of flowers.” He went in. The gratin was hot.",
+    "gaspard@note": "Nine years. I thought that quite reasonable.",
+    "quart": "Then it’s a quarter to.",
+    "boite": "There are no lines left. Go and open it, Agent Passavant.",
+    "boite@note": "I shall stay here. I am leaving the door open."
+  },
+  "faux": {
+    "grimbert": "Mr Grimbert speaks of one night. You are speaking of something else.",
+    "grimbert@note": "Keep it for when you say “a long time”.",
+    "rose": "Mrs Lantier has never owned a bath. That does not answer the question.",
+    "rose@note": "It will be useful if you say “never”.",
+    "philomene": "They signed as a pair. You are alone on this form.",
+    "philomene@note": "For the time being.",
+    "hortense": "Mr Ficus is a remarkable plant. He has no opinion on your excuses.",
+    "hortense@note": "Neither does mine.",
+    "paulette": "A planet tells you it thought it had been forgotten. You were not speaking of forgetting just now.",
+    "paulette@note": "You will, I think.",
+    "craque": "Mr Craque has nothing to do with this. He is not even the mayor.",
+    "craque@note": "He makes me laugh. Do not repeat that.",
+    "gaspard": "Mr Illico speaks of the time. You did not.",
+    "gaspard@note": "Save it for the end. He always arrives at the end."
+  },
+  "menteur": {
+    "regard": "He’s standing behind me, his hand on the sleeve. He isn’t prompting me. It’s most unusual.",
+    "crayons": "I’d have said the dog ate it. The box.",
+    "debout": "I’ll stand. There’s only one chair, and I’m ahead of you: I never had an excuse.",
+    "objet": "Don’t give me anything. Give her an answer."
+  },
+  "dedans": {
+    "tiede": "Inside, it is warm. A bench. A lamp. Beside the lamp, a very worn cushion. Somebody has sat there for thousands of evenings.",
+    "poussiere": "There’s no dust.",
+    "non": "No.",
+    "vraie": "He says nothing else. It is the shortest sentence of his life, and it is true."
+  },
+  "coussin": {
+    "regard": "It’s hollowed out in the middle. That wasn’t me: I never came.",
+    "soirs": "Caught in a seam, there’s a pencil shaving.",
+    "objet": "I’m not touching anything. Somebody has a place here."
+  },
+  "lampe": {
+    "regard": "A little lamp. The bulb is new. The rest is my age.",
+    "non": "(very fast) No. We don’t turn it off."
+  },
+  "marques": {
+    "regard": "Pencil marks, in bundles of five. Somebody has been counting something, for a long time, without losing heart.",
+    "objet": "I won’t add anything. It isn’t my tally."
+  },
+  "attente": {
+    "regard": "“Waiting room. One person only.” It doesn’t say which one is waiting, and which one is being waited for.",
+    "objet": "It’s hung perfectly straight. You can see where the spirit level was."
+  },
+  "decor": {
+    "regard": "A paper stage. Cardboard waves. I know those waves: I painted the middle one.",
+    "entre": "He has to stoop. The further he goes, the longer the sleeve gets. In the end, it covers his hand.",
+    "objet": "I don’t need anything to go in there. I had nothing, that day."
+  },
+  "scene": {
+    "papier": "The back of the box is a paper stage. The waves are made of cardboard.",
+    "coupe": "A little boy with a drawn-on moustache is standing in front of a cup in pieces.",
+    "fille": "Beside him, a little girl with a violet sleeve. She is looking at the cup. She is already thinking about glue.",
+    "moustache": "The judges lean over. They are very high up. They always are.",
+    "qui": "Who did this?",
+    "elle": "It wasn’t me, it was her.",
+    "rouge": "Red, says the Sincere. Very red.",
+    "salle": "The audience laughs, claps, rises to its feet. The big cup goes to the little boy. The little girl is taken by the hand.",
+    "effet": "A lie like that deserves to have consequences.",
+    "retourne": "She looks back once. She isn’t crying. She seems to be making a note of something."
+  },
+  "depot": {
+    "guichet": "A counter, seen from below.",
+    "mouchoir": "The little boy puts something on it, wrapped in a handkerchief. He came all by himself, on the train.",
+    "veux_plus": "I don’t want it any more.",
+    "nature": "Nature of the item?",
+    "signe": "He signs, crookedly. She signs underneath, very straight. Then she lights a lamp."
+  },
+  "sortie": {
+    "reculons": "Odilon, the big one, comes out of the box backwards. He gets to his feet. Mrs Quittance is holding the lamp.",
+    "manche": "He looks at her sleeve. It is violet. It always has been.",
+    "constance": "Constance.",
+    "cheveux": "Mrs Quittance. (a pause) You had a very bad haircut.",
+    "cheveux@note": "Good evening, Odilon. You took your time."
+  },
+  "inspection": {
+    "quart": "A quarter past eleven. In the archives, a very grey gentleman is turning pages. Mr Sanzavis, inspector. He does not judge: he observes.",
+    "dossier": "File No. 0. “Owner not found.” And the following year: “Not found.” And so on. Did you look very hard, madam?",
+    "regulierement": "Regularly.",
+    "pas_de_note": "There is no footnote.",
+    "minuit": "At midnight, whatever belongs to nobody is destroyed. Those are the rules. I need an owner, an accurate label and a settled account."
+  },
+  "retour3": {
+    "regard": "The shelves are that way."
+  },
+  "registres": {
+    "regard": "One register for each year. In each, one line for box No. 0.",
+    "ligne": "“Owner not found.” “Owner not found.” “Owner not found.” Always signed C. Quittance.",
+    "encre": "Not found. Thirty times. I was at the end of the corridor, sharpening her pencils.",
+    "paie": "My payslip, on top of the register. I’m not the one who needs to see it. I know where I was.",
+    "paie2": "That’s settled. I’ve been found.",
+    "objet": "A register is for reading. You can’t trade it in."
+  },
+  "dossier": {
+    "ferme": "The box’s file. It’s open, but Mr Sanzavis has his hand on it.",
+    "confidentiel": "Reserved for the owner. I am not blaming you. There isn’t one.",
+    "prejudice": "“Damage: one child sent to bed without dessert, one evening, in Fibbing-on-Sea. Chocolate mousse. Over a cup she had not broken.”",
+    "reste_du": "And at the bottom, in pencil, very small: “Still owed.”",
+    "coupe": "This cup is the exhibit. It’s the label that’s false."
+  },
+  "quittance3": {
+    "regard": "She is holding the lamp in front of her as if it were a file. She is still one pencil short.",
+    "oui": "Agent Passavant. Time is passing.",
+    "oui@note": "I have watched it pass a good deal.",
+    "encore": "I have nothing to declare.",
+    "encore@note": "I wrote it all down. One need only read.",
+    "fele": "She turns the cup over, and runs a finger along the third crack.",
+    "coupe": "It is nicely mended, is it not? The label needs correcting. See Index.",
+    "coupe@note": "I was ten. And I had a lot of glue.",
+    "paie": "It is Mr Sanzavis who needs proof. I require no paperwork.",
+    "paie@note": "I have been signing your payslips for thirty years.",
+    "jugement": "“A little girl, wrongly blamed.” Well put. It should be filed.",
+    "jugement@note": "I shall read it just once more.",
+    "objet": "That is not in the file.",
+    "objet@note": "You do have odd things in your pockets.",
+    "madame": "Mrs Quittance. It is a quarter past eleven.",
+    "madame@note": "Say it once more. Just to see.",
+    "lampe": "An occupied box must be lit. Article nine.",
+    "lampe@note": "There are only eight articles.",
+    "dessert": "An accounting detail. In chocolate.",
+    "dessert@note": "It used to come in a little blue ramekin.",
+    "ete": "The glue was me. So were the waves, except for the middle one.",
+    "ete@note": "Yours was crooked. It was the best one."
+  },
+  "sanzavis": {
+    "regard": "Mr Sanzavis. He’s grey all the way through to his voice. He is neither for nor against. He stamps.",
+    "bonjour": "I have no opinion, sir. I have a watch.",
+    "encore": "I observe that you are still here.",
+    "objet": "I observe an object. It says nothing to me.",
+    "coupe": "A cup, glued. “Culprit: a little girl.” I observe a label. If you want it changed, see the filing department.",
+    "mousse": "I observe a mousse. It is not made out to me.",
+    "jugement": "I observe a verdict. The filing department will take note.",
+    "paie_seule": "A payslip. I’ll take your word for it. What has it to do with the box? What do the registers say?",
+    "paie_vue": "I’ve seen it. Thirty years at eleven metres. I have no opinion. I nearly had one.",
+    "minuit": "A stamp. Then nothing. It’s very tidy.",
+    "preuve": "People often tell me so, five minutes before the end. I need a document. With a date on it.",
+    "bureau": "Here is a large place. Can you prove it? An address, a salary?",
+    "reste": "An accurate label. A settled account. And the box marked “Who”. In that order, or in another."
+  },
+  "paie": {
+    "lit": "(he reads) “O. Passavant. Agent for thirty years. Office: eleven metres from that of Mrs Quittance.”",
+    "onze": "Eleven metres. And “not found”, thirty times.",
+    "cote": "I was at the next counter.",
+    "regard": "I looked for you across the room. That is not in the rules.",
+    "regard@note": "Every working day.",
+    "pourquoi": "Why didn’t you tell me?",
+    "reclame": "An item is claimed. It is not imposed.",
+    "reclame@note": "I did leave a ticket lying about, on a train.",
+    "crayon": "She puts a pencil back in her bun. She misses. She tries again.",
+    "article": "You are the one who wrote that. Article one.",
+    "article@note": "I thought it very beautiful. And very annoying.",
+    "etiquette": "Owner: found. The file is now open to you. That leaves the label, and the bottom line."
+  },
+  "mousse": {
+    "ramequin": "Odilon puts the ramekin down in front of her. She puts down the lamp. It’s the first time.",
+    "tiede": "It’s lukewarm.",
+    "tiede@note": "It is exactly right.",
+    "oui": "Yes.",
+    "bobard": "The one in Fibbing was surely not as good.",
+    "bobard@note": "I thought about it for years.",
+    "finit": "She finishes the ramekin. She crosses out the line “Still owed”. The eleventh pencil was up her sleeve."
+  },
+  "archives": {
+    "regard": "The archives. Mr Sanzavis is in there, turning a page every eight seconds."
+  },
+  "index3": {
+    "regard": "Index has tidied his drawers. Mine is sticking out.",
+    "bonjour": "Agent Passavant. Filed under “Found”, in pencil. See also: eraser.",
+    "coupable": "“Culprit: a little girl.” It has always been filed that way. To unfile it, I need a verdict. See also: someone sincere.",
+    "quoi": "A verdict. Very green. Which exhibit is it about? Show me the exhibit. See also: the label.",
+    "mousse": "Not in my drawers. See also: 1974, the jam.",
+    "paie": "Thirty years of service. Filed under “Patience”. See also: her.",
+    "zero": "Before the beginning. See also: everything else.",
+    "tort": "There is one. It is large, and has never been used. See also: a pity."
+  },
+  "reclasse": {
+    "jugement": "One exhibit, one verdict. Good. (he scratches at the label for some time)",
+    "tort": "“Wrongly accused.” It is the first item in this drawer. See also: (he thinks) sorry.",
+    "renvoi": "The cup sets off for Fibbing-on-Sea by the big tube, with its new label."
+  },
+  "boites3": {
+    "regard": "They all look as if they’re holding their breath. Boxes."
+  },
+  "fond3": {
+    "regard": "The last aisle. The lamp isn’t there any more: she’s holding it.",
+    "pas_encore": "Not empty-handed. The label, the account, and then the box."
+  },
+  "chez_elle": {
+    "regard": "Her office. Eleven metres from mine. I’d never counted."
+  },
+  "sortir3": {
+    "regard": "The shelves are that way."
+  },
+  "tube3": {
+    "regard": "The tubes. They go everywhere I’ve ever returned something.",
+    "coupe": "Too fragile to send without a label. And the label is false.",
+    "mousse": "It just came through there. It wouldn’t survive the trip twice.",
+    "paie": "I’m not going to post my own pay. It’s small enough as it is.",
+    "objet": "A message will do. I was taught to write briefly.",
+    "sincere": "The question sets off for Fibbing-on-Sea. The answer is back before the tube has cooled.",
+    "rouge": "“Red. I said so. They laughed. A little girl, wrongly blamed. This time, I am writing it in green.”",
+    "colombe": "The request sets off for Double-Quick. No tube has ever come back so gently.",
+    "ramequin": "Out comes a ramekin, under a tea towel, the right way up.",
+    "petite": "“For the little one. There’s gratin too.”",
+    "quittance": "“Received. To be filed.”",
+    "quittance@note": "I am not filing it."
+  },
+  "photo3": {
+    "regard": "“Summer. Do not turn over.” I have always obeyed.",
+    "retourne": "He turns it over. Two children in front of cardboard waves. One has a drawn-on moustache. The other is holding the pencil.",
+    "objet": "It’s a photograph. It already has people in it."
+  },
+  "plante3": {
+    "regard": "Still dead. Still very well looked after."
+  },
+  "horloge3": {
+    "regard": "A quarter to. It must be later than that. But I’ll take it as encouragement."
+  },
+  "chaise3": {
+    "regard": "The chair. Tomorrow, I’m ordering another one.",
+    "use": "No thank you. I’ve only just got up."
+  },
+  "minuit": {
+    "annonce": "It is five to midnight. Would the last aisle please report to the last aisle.",
+    "monde": "Three minutes to midnight. The last aisle. Everyone is there, squeezed in between the boxes. The lost footsteps have stopped.",
+    "coupe": "One box is still empty. “Who broke the cup?”",
+    "lache": "The Liar lets go of the sleeve. He leans towards Odilon’s ear.",
+    "elle": "“Her.” It fits in the box. It’s worked before."
+  },
+  "case": {
+    "elle": "It wasn’t me, it was… it was… it was very nice of you all to come.",
+    "faiblit": "The lamp dims. The line stays through the sentence. It has never been so thick.",
+    "m": "It was m…",
+    "tremble": "The lamp flickers.",
+    "mo": "It was m… m…",
+    "personne": "Nobody helps him. Nobody laughs.",
+    "moi": "It was me.",
+    "rien": "Nothing happens. The ceiling holds.",
+    "pas": "One of the lost footsteps takes a little step forward.",
+    "on": "“One” has no signature. I’ve tried.",
+    "deux": "The box only takes one name. And nobody ever asked her, sir.",
+    "bien": "(he writes) Good.",
+    "lumiere": "Second question. The item has been stored with a lamp. Consumption: one bulb per year. That is not authorised. Who kept the light on?",
+    "trait": "The sentence is there. The same one. The line is fading by itself."
+  },
+  "lumiere": {
+    "pas_moi": "It wasn’t me.",
+    "regarde": "He looks at her.",
+    "elle": "It was her.",
+    "vert": "In the tube, very far away, the Sincere lights up green. You can hear it from here.",
+    "ouvre": "The box opens."
+  },
+  "reprendre": {
+    "manche": "The Liar slips into the left sleeve, handkerchief and all. It hangs perfectly.",
+    "mentir": "So you can lie, now.",
+    "mentir@note": "Let us try it on something small.",
+    "oui": "Yes.",
+    "magnifique": "Magnificent.",
+    "morte": "They look at the plant. It has been dead since episode 2."
+  },
+  "laisser": {
+    "etagere": "The handkerchief goes back in the box.",
+    "manche": "The Liar slips into the sleeve all the same. He never needed to be dangerous. Mostly, he needed somewhere to be.",
+    "morte": "Dead, madam.",
+    "merci": "Thank you. Nobody would tell me.",
+    "merci@note": "I shall buy another. Two people choose better."
+  },
+  "epilogue": {
+    "tampon": "Stamp-7 is called at four in the morning. Number 4,811. He stands up with his seven bunches. Mrs Quittance takes one.",
+    "un_bouquet": "The rules allow one.",
+    "un_bouquet@note": "Sunday?",
+    "roupillon": "Mr Roupillon was not called. It’s the best night of his life.",
+    "pas": "The lost footsteps found the way out. They came back. They had nowhere to go, and people know them here.",
+    "ampoule": "(he closes the file) I’ll leave the bulb. It’s new. It would be a pity.",
+    "boite": "Box No. 0 is empty, or nearly. The lamp is kept in it. It stays lit, out of habit.",
+    "index": "Index has reopened Odilon’s drawer. He puts a card in it. He begins his sentence, and loses the thread.",
+    "moi": "See also: me.",
+    "bobard": "Fibbing-on-Sea sends back the little cup. It has a new plaque: “Mended by Constance.”"
+  },
+  "matin": {
+    "guichets": "Twelve counters, two of them open, side by side. At last, there is a sign that says “Open”.",
+    "perdu": "Good morning. I’ve lost something, but I can’t remember what.",
+    "asseyez": "Do sit down.",
+    "chaise": "He looks at the chair, then goes to fetch another one. A higher one.",
+    "temps": "We have time.",
+    "sans_lever": "Mrs Quittance, without looking up:",
+    "minutes": "Twenty minutes, Agent Passavant.",
+    "minutes@note": "Take forty."
+  },
+  "mensonge": {
+    "personne": {
+      "dit": "Nobody has lost anything.",
+      "faux": "Four people went home with a dream instead of what was theirs.",
+      "vrai": "True. Four signatures. It lasted a quarter of an hour."
+    },
+    "elle": {
+      "dit": "It wasn’t me, it was her.",
+      "faux": "The very first one. Told only once.",
+      "vrai": "True, at one minute to midnight. About the light."
+    },
+    "complet": {
+      "dit": "I am all here.",
+      "faux": "The left sleeve is hanging loose.",
+      "vrai": "True. Not a crease."
+    }
+  },
+  "but": {
+    "entrer": {
+      "titre": "Getting into my own Office",
+      "dedans": {
+        "nom": "Join the queue, like everyone else",
+        "fait": "I have a number. A very big one.",
+        "numero": "The public takes a number. There’s a dispenser in the middle of the hall.",
+        "porte": "Agents go in by the staff entrance, on the right. In theory."
+      },
+      "tour": {
+        "nom": "Get to counter No. 1",
+        "fait": "He said: “Next!”",
+        "guichet": "The board says 8. Show number 8 to the clerk at the counter.",
+        "roupillon": "Mr Roupillon has number 8, and he’s looking for a place where nobody will call his name. Offer him a number that’s a very long way off.",
+        "avant": "A number is needed first."
+      },
+      "demasquer": {
+        "nom": "Catch the false clerk out",
+        "fait": "“Back in five minutes.”",
+        "recu": "His receipt book is untouched. At the Office, one always gives a receipt. Ask him about it.",
+        "souches": "Look at what’s on the counter, then ask him whether he works here.",
+        "avant": "You can’t speak to him without a number."
+      }
+    },
+    "rendre": {
+      "titre": "Giving everyone back what they had lost",
+      "registre": {
+        "nom": "Read the counter register",
+        "fait": "He crossed out “Lost item” and wrote “Dream”.",
+        "lire": "It’s still open on the counter."
+      },
+      "sifflet": {
+        "nom": "Barnabé, in the middle of the waiting hall",
+        "fait": "He took his whistle, and gave back the cap.",
+        "rendre": "I have the whistle. I just have to give it to him.",
+        "classer": "“I was running late for being late.” Open the right drawer in Index: while running.",
+        "demander": "Ask him what he lost, and how."
+      },
+      "bonnet": {
+        "nom": "Rose, in the waiting hall",
+        "fait": "She took her hat, and gave back the sea.",
+        "rendre": "I have the hat. I just have to give it to her.",
+        "classer": "“I left it with someone who was cold.” There’s a drawer for that in Index: for love.",
+        "demander": "Ask her what she lost, and how."
+      },
+      "crayon": {
+        "nom": "Théodule, to the left of the counters",
+        "fait": "He took his pencil, and gave back the diploma.",
+        "rendre": "I have the pencil. I just have to give it to him.",
+        "classer": "“I was thinking about something else.” The right drawer in Index is: while thinking.",
+        "demander": "Ask him what he lost, and how."
+      },
+      "serviette": {
+        "nom": "Léonie, to the right of the counters",
+        "fait": "She took her towel, and gave back the crown.",
+        "rendre": "I have the towel. I just have to give it to her.",
+        "classer": "“I knew perfectly well he wouldn’t bring it back.” In Index, that’s: on purpose.",
+        "demander": "Ask her what she lost, and how."
+      },
+      "fermer": {
+        "nom": "Close the Office",
+        "fait": "The board went dark.",
+        "dire": "Nobody is looking for anything any more. Tell the call board, in the waiting hall.",
+        "avant": "As long as someone is waiting for their item, the board will keep calling."
+      }
+    },
+    "retrouver": {
+      "titre": "Finding what is knocking",
+      "menteur": {
+        "nom": "Find the one who is missing",
+        "fait": "He took hold of the left sleeve.",
+        "dire": "He’s sitting in front of box No. 0. Tell him somebody misses him. Or that he was very good.",
+        "frappe": "The noise is coming from the last aisle, at the far end of the shelves."
+      }
+    },
+    "asseoir": {
+      "titre": "Claiming an item, from the wrong side",
+      "chaise": {
+        "nom": "Be allowed to sit down",
+        "fait": "She said thank you.",
+        "casquette": "“Hats off, please.” There’s room on the edge of the desk.",
+        "mur": "There’s a rule on the wall. I wrote it."
+      },
+      "nature": {
+        "nom": "State the nature of the item",
+        "fait": "One lie, handed in by a child.",
+        "lire": "It’s written on the box’s label, in tiny letters. The spyglass has two ends."
+      },
+      "commencer": {
+        "nom": "Begin the form",
+        "fait": "I am sitting down. Very low.",
+        "asseoir": "Bareheaded, and I know what I’m claiming. The chair is waiting for me.",
+        "avant": "The cap and the label first."
+      }
+    },
+    "excuses": {
+      "titre": "Claiming box No. 0",
+      "recus": {
+        "nom": "Answer my own excuses",
+        "fait": "There are no lines left.",
+        "tard": "“It’s too late.” A traveller told me the same thing outside a door, holding a bunch of flowers.",
+        "oublie": "“She has forgotten me.” A whole planet thought so too. Then it crossed it out.",
+        "jamais": "“I have never owned a box.” Rose had never owned a bath, either.",
+        "longtemps": "“It was a long time ago.” Mr Grimbert spoke of just the one night. It had gone on for ages."
+      },
+      "porte": {
+        "nom": "Open the little door",
+        "fait": "“One child. One way.”",
+        "aller": "There’s a slot under the door. And I have a ticket just that size.",
+        "avant": "The form first."
+      }
+    },
+    "phrase": {
+      "titre": "Inside the box",
+      "fond": {
+        "nom": "Go and look at the back",
+        "fait": "I said it. Only once.",
+        "aller": "At the back, there are cardboard waves. That’s where it happened."
+      }
+    },
+    "minuit": {
+      "titre": "Saving the box before midnight",
+      "proprietaire": {
+        "nom": "Prove there is an owner",
+        "fait": "Found. Eleven metres away.",
+        "paie": "My payslip says where I was, all that time. Show it to Mr Sanzavis.",
+        "registres": "Read the registers, on the table in the archives."
+      },
+      "etiquette": {
+        "nom": "Correct the label on the cup",
+        "fait": "“Wrongly accused.”",
+        "rapporter": "The Sincere has given her verdict. Show the cup to Index.",
+        "sincere": "The Sincere was there, the day of the contest. Write to her, using the tubes in Mrs Quittance’s office.",
+        "index": "Changing how things are filed is Index’s job. Show him the cup.",
+        "avant": "First, Mr Sanzavis wants an owner."
+      },
+      "reste_du": {
+        "nom": "Pay what is “Still owed”",
+        "fait": "She finished the ramekin.",
+        "donner": "The mousse is lukewarm. It’s expected in the archives.",
+        "colombe": "One chocolate mousse. Colombe makes them, and the tubes go all the way to her house.",
+        "dossier": "The file is open to me now. Read the bottom line.",
+        "avant": "The file is reserved for the owner."
+      },
+      "case": {
+        "nom": "Fill in the box marked “Who”",
+        "fait": "“It was me.”",
+        "essayer": "It nearly came out. Try again.",
+        "dire": "Only one of the answers blames nobody else. It’s hard to say.",
+        "avant": "In the end, someone will ask: “Who broke the cup?”"
+      }
+    }
+  }
+}

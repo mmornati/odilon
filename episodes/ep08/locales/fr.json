@@ -1,0 +1,1266 @@
+{
+  "titre": {
+    "serie": "Le Bureau des Objets Perdus",
+    "episode": "Épisode 8",
+    "nom": "La boîte n° 0",
+    "partie": "En trois actes, le dernier"
+  },
+  "fin": {
+    "titre": "Fin de La boîte n° 0",
+    "texte": "Rendu. Le Bureau rouvre demain à huit heures, deux guichets sur douze. Il reste beaucoup de boîtes. Merci d’avoir perdu votre temps avec nous.",
+    "bilan": "Mensonges rendus vrais : {n}",
+    "complet": "Je suis au complet.",
+    "vrai": "Il attend un peu, par habitude. Rien ne le contredit.",
+    "recu": "« Un mensonge, d’occasion. Rendu. Propriétaire : O. Passavant. Témoin : C. Quittance. »",
+    "recu@note": "Signez là. Et là, c’est moi.",
+    "signe": "Il signe. Elle signe. C’est la même écriture que sur le dépôt, en plus grand."
+  },
+  "acte": {
+    "acte1": {
+      "menu": "Acte 1"
+    },
+    "acte2": {
+      "menu": "Acte 2",
+      "titre": "Acte 2 : Le propriétaire récalcitrant",
+      "texte": "Mme Quittance a rapproché une chaise. Elle a sorti un formulaire neuf. Elle a taillé un crayon qui n’en avait pas besoin."
+    },
+    "acte3": {
+      "menu": "Acte 3",
+      "titre": "Acte 3 : Ce n’est pas moi, c’est elle",
+      "texte": "Onze heures et quart. M. Sanzavis, inspecteur, vient pour le dossier n° 0. À minuit, ce qui n’est à personne est détruit. C’est le règlement. Elle l’applique."
+    }
+  },
+  "intro": {
+    "manteau": "Odilon rentre à la maison avec un manteau trop large à gauche.",
+    "file": "Au Bureau des Objets Perdus, il y a la queue. Elle fait le tour du bâtiment. Les gens en sortent en riant.",
+    "riant": "Ils sortent en riant. Il s’est passé quelque chose de grave.",
+    "trente": "En trente ans de Bureau, personne n’est jamais sorti en riant."
+  },
+  "note": {
+    "file": "Les gens sortent du Bureau en riant, les bras chargés. En trente ans, cela n’est jamais arrivé.",
+    "refuse": "Le Bureau dit que je suis déjà arrivé. Il ne reste qu’à entrer comme tout le monde : avec un numéro.",
+    "violet": "Quelqu’un a signé pour moi, en violet, avec une boucle de trop. Je connais cette boucle. Elle me manque depuis l’épisode 7.",
+    "numero": "J’ai le numéro 4 812. Le tableau affiche 7. Il me faudrait un numéro plus proche. Quelqu’un qui n’est pas pressé, par exemple.",
+    "endroit": "M. Roupillon a le numéro 8 et il dort. Il cherche « un endroit où l’on ne m’appellera pas ».",
+    "huit": "J’ai le numéro 8, et le tableau affiche 8. Au guichet !",
+    "tampon": "Tampon-7 attend avec sept bouquets et le numéro 4 811. Il ne vient pas réclamer un objet.",
+    "vide": "Barnabé, Rose, Théodule et Léonie ont repris leur vrai objet. « Personne n’a rien perdu » : cette fois, il faudrait le dire au tableau.",
+    "devise": "Le Menteur donne à chacun ce qu’il voudrait. Sa devise : « Personne n’a rien perdu. » Ce serait magnifique, si c’était vrai.",
+    "rideau": "Le Menteur a filé en laissant le carnet à souches. Son registre est ouvert sur le comptoir.",
+    "intact": "Le carnet à souches du guichet n° 1 est intact. Il donne tout, et ne fait signer personne.",
+    "reve": "Barnabé, Rose, Théodule et Léonie ont reçu un rêve. Qu’ont-ils vraiment perdu, et comment ? Il faut le leur demander.",
+    "index": "Index classe les objets par façon de les perdre : en courant, par amour, en réfléchissant, exprès, par la fenêtre. Demander à chacun comment il a perdu le sien.",
+    "trouve_sifflet": "J’ai le sifflet de Barnabé. Il l’avait perdu en courant.",
+    "trouve_bonnet": "J’ai le bonnet de Loïc. Rose l’avait perdu par amour.",
+    "trouve_crayon": "J’ai le premier crayon de Théodule. Il l’avait perdu en réfléchissant.",
+    "trouve_serviette": "J’ai la serviette n° 12. Léonie l’avait perdue exprès.",
+    "dit_barnabe": "Barnabé a perdu son sifflet en courant : « J’étais en retard sur mon retard. »",
+    "dit_rose": "Rose a perdu un bonnet : « Je l’ai laissé à quelqu’un qui avait froid. »",
+    "dit_theodule": "Théodule a perdu son crayon : « J’ai pensé à autre chose. »",
+    "dit_leonie": "Léonie a perdu la serviette n° 12 : « Je savais très bien qu’il ne la rendrait pas. »",
+    "manche": "Le Menteur a pris la manche gauche. Il se souvient de la boîte n° 0. Pas moi.",
+    "frappe": "Le tableau est éteint. Quelque chose frappe, tout au fond, derrière les rayonnages : dans le dernier rayon.",
+    "asseoir": "Mme Quittance m’attend avec un formulaire. Je suis le public, maintenant. Il faut m’asseoir.",
+    "debout": "Je n’ai pas le droit de m’asseoir comme cela. Il y a sûrement un règlement. Il y en a toujours un au mur.",
+    "nature": "Il faut dire la nature de l’objet. C’est écrit sur l’étiquette de la boîte n° 0, mais elle est grattée.",
+    "plaque": "« Le public se découvre. » Et le public, ce soir, c’est moi.",
+    "decouvert": "J’ai ôté ma casquette, comme tout le monde. Elle a dit merci.",
+    "grattee": "L’étiquette de la boîte est trop petite et trop grattée pour mes yeux.",
+    "mensonge": "La boîte n° 0 contient un mensonge, déposé par un enfant. On peut commencer le formulaire.",
+    "serrure": "La petite porte a une fente, de la taille d’un ticket.",
+    "excuses": "À chacune de mes excuses, quelqu’un a déjà répondu, un soir ou l’autre. J’ai leurs reçus dans ma sacoche.",
+    "elle": "J’ai dit : « Elle m’a sûrement oublié. » Je ne sais pas de qui je parlais. Le crayon s’est arrêté.",
+    "boite": "Je n’ai plus d’excuse. Il faut ouvrir la boîte n° 0. La petite porte a une fente, de la taille d’un ticket.",
+    "dedans": "L’intérieur de la boîte est une salle d’attente. Quelqu’un y vient tous les soirs. Au fond, il y a un décor en papier.",
+    "coussin": "Un coussin très usé, près de la lampe. Une taille de crayon dans la couture.",
+    "minuit": "À minuit, la boîte n° 0 est détruite. Il faut un propriétaire, une étiquette exacte et un compte soldé. Le dossier et les registres sont sur la table.",
+    "registres": "Trente ans de « Propriétaire introuvable ». Et pendant trente ans, j’étais au Bureau. Cela doit pouvoir se prouver. À M. Sanzavis.",
+    "dessert": "Le dossier réclame une mousse au chocolat, due depuis l’enfance. « Reste dû. » Je connais une très bonne cuisinière, et il y a des tubes chez Mme Quittance.",
+    "trouve": "Je suis le propriétaire. Il reste l’étiquette de la coupe, « Coupable : une petite fille », à faire corriger par Index, et la ligne du bas du dossier.",
+    "dessert_fait": "Mme Quittance a eu son dessert. Le compte est soldé.",
+    "jugement": "Pour changer l’étiquette de la coupe, Index veut un jugement. La Sincère était là, ce jour-là. On peut lui écrire par le tube de Mme Quittance.",
+    "reclassee": "L’étiquette de la coupe est corrigée : « Accusée à tort. »",
+    "jugee": "La Sincère a rendu son jugement, par écrit. Il faut montrer la coupe à Index.",
+    "mousse": "Colombe a envoyé une mousse au chocolat, « pour la petite ». La petite est aux archives, avec une lampe.",
+    "photo": "Sur la photo de Mme Quittance : deux enfants, des vagues, une moustache dessinée. C’est elle qui tenait le crayon.",
+    "case": "M. Sanzavis demande : « Qui a cassé la coupe ? » La réponse tient en trois mots. Ils sont lourds.",
+    "moi": "« C’est moi. » C’était tout. Cela tenait dans la case."
+  },
+  "panneau": {
+    "numero": "NUMÉRO",
+    "sept": "7",
+    "huit": "8",
+    "4811": "4 811",
+    "personnel": "PERSONNEL",
+    "guichets": "GUICHETS",
+    "enseigne": "BUREAU DES OBJETS PERDUS",
+    "un": "1",
+    "deux": "2",
+    "douze": "12",
+    "ferme": "FERMÉ",
+    "reviens": "Je reviens\ndans cinq minutes.",
+    "zero": "n° 0",
+    "decouvre": "LE PUBLIC SE DÉCOUVRE",
+    "dos": "Été.\nNe pas\nretourner.",
+    "etiquette1": "Un mensonge.",
+    "etiquette2": "Déposé par un enfant.",
+    "etiquette3": "A beaucoup servi, une seule fois.",
+    "attente": "SALLE D’ATTENTE",
+    "seule": "une seule personne",
+    "sortie": "SORTIE",
+    "concours": "CONCOURS JUNIOR",
+    "depots": "DÉPÔTS",
+    "proprietaire": "Propriétaire",
+    "introuvable": "introuvable.",
+    "ouvert": "OUVERT"
+  },
+  "cible": {
+    "personnel": "L’entrée du personnel",
+    "presences": "Le registre des présences",
+    "distributeur": "Le distributeur de numéros",
+    "tableau": "Le tableau d’appel",
+    "roupillon": "M. Roupillon",
+    "tampon": "Tampon-7",
+    "barnabe": "Barnabé, amiral",
+    "rose": "Rose, et une mer",
+    "pas": "Les pas perdus",
+    "arche": "Les guichets",
+    "hall": "La salle des pas perdus",
+    "guichetier": "L’agent du guichet n° 1",
+    "rideau": "Le rideau",
+    "souches": "Le carnet à souches",
+    "registre": "Le registre du guichet",
+    "theodule": "Théodule Ébauche, diplômé",
+    "leonie": "Léonie Balivert, reine",
+    "couloir": "Le couloir des rayonnages",
+    "retour": "Les guichets",
+    "index": "Index",
+    "boites": "Les boîtes",
+    "fond": "Le fond du couloir",
+    "revenir": "Les rayonnages",
+    "boite": "La boîte n° 0",
+    "menteur": "Le Menteur",
+    "sortir": "Le dernier rayon",
+    "chaise": "La chaise du public",
+    "plaque": "La plaque au mur",
+    "bureau": "Le bureau, côté public",
+    "quittance": "Mme Quittance",
+    "photo": "Un cadre retourné",
+    "plante": "La plante verte",
+    "horloge": "L’horloge",
+    "tubes": "Les pneumatiques",
+    "formulaire": "Le formulaire",
+    "etiquette": "L’étiquette",
+    "petite_porte": "La petite porte",
+    "carton": "La boîte n° 0",
+    "coussin": "Le coussin",
+    "lampe": "La lampe",
+    "marques": "Les bâtons sur le mur",
+    "attente": "L’écriteau",
+    "decor": "Le fond de la boîte",
+    "retour3": "Les rayonnages",
+    "registres": "Les registres",
+    "dossier": "Le dossier n° 0",
+    "sanzavis": "M. Sanzavis, inspecteur",
+    "archives": "Les archives",
+    "chez_elle": "Le bureau de Mme Quittance",
+    "sortir3": "Les rayonnages",
+    "tube": "Les pneumatiques"
+  },
+  "personnel": {
+    "regard": "L’entrée du personnel. Trente ans que je passe par là. Elle me reconnaît au bruit.",
+    "refus": "Une fente s’ouvre, un carton en sort : « Passavant, O. : déjà arrivé. »",
+    "pas_moi": "Déjà arrivé ? Mais je suis là. Donc je ne suis pas là.",
+    "encore": "Le même carton : « Déjà arrivé. » On a ajouté, dessous : « Et de bonne humeur. »",
+    "numero": "La porte lit le numéro, puis Odilon. « Public. Prenez la file. »"
+  },
+  "porte": {
+    "objet": "Une porte. Elle n’a rien perdu, elle a ses gonds."
+  },
+  "presences": {
+    "regard": "Le registre des présences. « Passavant, O., arrivé à sept heures. » C’est mon nom.",
+    "violet": "La signature est à l’encre violette. Elle a une petite boucle de trop, comme une révérence.",
+    "signer": "Je signe quand même. Par principe.",
+    "pleine": "La case est pleine. Un agent, une case. Le Bureau n’a jamais prévu qu’il y en ait trop.",
+    "objet": "On y signe avec un stylo. C’est déjà assez de travail."
+  },
+  "distributeur": {
+    "regard": "Il donne des numéros. C’est le seul cadeau du Bureau, d’habitude.",
+    "agent": "Un agent ne prend pas de numéro. Il y a une porte pour nous, à droite.",
+    "ticket": "Le distributeur tousse et rend un ticket : 4 812.",
+    "numero": "4 812. Et le tableau en est à 7. J’ai le temps de vieillir, de mourir, et de revenir réclamer.",
+    "deja": "J’en ai déjà un. Deux numéros, c’est une identité.",
+    "rendre": "Il ne reprend pas. Il est très clair là-dessus : la fente se pince.",
+    "objet": "Il donne. Il n’a jamais appris à recevoir."
+  },
+  "tableau": {
+    "sept": "Il affiche 7. Il affichait déjà 7 quand j’ai été embauché.",
+    "huit": "Il affiche 8. Les volets tremblent encore. C’est l’émotion.",
+    "eteint": "Éteint. Je ne l’avais jamais vu dormir.",
+    "annoncer": "C’est le tableau qui appelle les gens. Moi, je n’ai rien à lui annoncer. Pas encore.",
+    "objet": "Trop haut. Et il a déjà du mal avec les chiffres.",
+    "appelle": "Au tableau, les volets claquent. Pour la première fois depuis des années, le 7 devient un 8."
+  },
+  "roupillon": {
+    "regard": "M. Roupillon, du wagon 6. Il dort. Il tient le numéro 8. C’est le prochain.",
+    "regard2": "Il dort avec le 4 812 sur la poitrine. On dirait une décoration.",
+    "endroit": "(en dormant) Je cherche… un endroit… où l’on ne m’appellera pas.",
+    "bien": "(en dormant) Quatre mille huit cent douze… Quelle chambre charmante…",
+    "proposer": "Monsieur, j’ai ici un numéro que l’on n’appellera pas avant plusieurs semaines.",
+    "combien": "(en dormant) Plusieurs… semaines… Oh, monsieur. C’est trop.",
+    "dort": "Il échange les tickets sans ouvrir un œil, et sourit pour la première fois de la file.",
+    "objet": "(en dormant) Posez cela… sur la chaise… de quelqu’un d’autre."
+  },
+  "tampon": {
+    "regard": "Tampon-7, avec sept bouquets. Un par tampon, je suppose.",
+    "numero": "Numéro 4 811. J’ai le temps. J’ai déjà attendu trois cents ans, et ce n’était pas pour quelqu’un.",
+    "reclamer": "Vous venez réclamer un objet ?",
+    "sans_objet": "Je viens sans objet. Je l’ai écrit en haut de la lettre.",
+    "dimanche": "Une loi interdit d’offrir des fleurs à un fonctionnaire. J’en ai ajouté une autre, qui l’autorise le dimanche.",
+    "six": "Six bouquets seront refusés. J’ai calculé. C’est le septième qui compte.",
+    "temps": "Ils sont encore frais. Je leur ai demandé poliment.",
+    "apres": "Vous êtes juste après moi. C’est un honneur. Cela ne change rien au délai.",
+    "objet": "Ce n’est pas un bouquet. Je n’accepte ce soir que des bouquets, et je les ai déjà."
+  },
+  "barnabe": {
+    "regard": "Il salue sa propre casquette dans une vitre. La vitre a rendu le salut.",
+    "bonjour": "On m’a nommé amiral. C’est venu d’un coup.",
+    "encore": "L’autobus est à l’ancre. Enfin, il est garé.",
+    "cadeau": "Votre collègue du guichet m’a demandé ce que je voulais. Il est très bien. Il a votre tête, en plus content.",
+    "siffle_pas": "Un amiral ne siffle pas. Un amiral… (il porte la main à son cou)",
+    "courant": "Mon sifflet. Je l’ai perdu en courant. J’étais en retard sur mon retard.",
+    "numero": "Un amiral ne fait pas la queue. Il la passe en revue.",
+    "objet": "Ce n’est pas à moi, cela. Remarquez, la casquette non plus.",
+    "siffle": "Odilon tend le sifflet. Barnabé siffle.",
+    "arretent": "Tout le monde s’arrête. Même les pas perdus.",
+    "serrait": "Ah. (il rend la casquette) Elle me serrait."
+  },
+  "rendre": {
+    "barnabe": "Barnabé signe, et rentre au dépôt en retard, comme prévu.",
+    "rose": "Rose signe d’une ancre, et s’en va finir ses trois rangs.",
+    "vide": "Le registre a quatre signatures neuves. Il n’y a plus personne dans la file qui cherche quelque chose. C’est très silencieux, tout à coup.",
+    "theodule": "Théodule signe. La signature est presque ronde. Elle a déjà une petite lune.",
+    "leonie": "Léonie signe « Balivert », sans hésiter, avec un grand trait dessous."
+  },
+  "rose": {
+    "regard": "Rose tient une mer en bouteille. Toujours calme. Cela ne lui va pas du tout, à la mer.",
+    "bonjour": "Une mer qui ne m’a jamais répondu ! J’en ai rêvé quarante ans.",
+    "encore": "J’ai essayé de l’engueuler. Rien. Même pas une vague.",
+    "cadeau": "Le monsieur du guichet me l’a donnée tout de suite. Sans formulaire. J’aurais dû me méfier.",
+    "bonnet": "Perdu ? Oh, un bonnet que je tricotais à Loïc. Il manquait trois rangs.",
+    "froid": "Je l’ai laissé à quelqu’un qui avait froid. Je ne sais plus qui. Quelqu’un avec des oreilles.",
+    "numero": "Gardez votre tour. Moi, j’ai toute la mer. Elle ne bouge pas.",
+    "objet": "Ce n’est pas ça qui me manque, mon petit.",
+    "tend": "Odilon tend le bonnet. Les aiguilles sont encore dedans.",
+    "maille": "Oh. La maille que j’avais sautée. Je la reconnaîtrais entre mille.",
+    "calme": "Reprenez la bouteille. Une mer calme, c’est une mer qui boude."
+  },
+  "pas": {
+    "regard": "Les pas perdus. Ils tournent en rond depuis la construction de la salle. Personne n’est dedans.",
+    "arretes": "Ils se sont mis sur le côté, bien rangés, comme des chaussures devant une chambre où l’on dort.",
+    "parler": "Bonsoir. Vous allez quelque part ?",
+    "poliment": "Ils ralentissent, par politesse, puis repartent. C’est non.",
+    "objet": "Les pas l’enjambent."
+  },
+  "arche": {
+    "regard": "Les guichets. Douze, dont onze fermés pour cause de courant d’air."
+  },
+  "lieu": {
+    "pasperdus": "La salle des pas perdus",
+    "guichets": "Les guichets",
+    "rayonnages": "Les rayonnages",
+    "dernier": "Le dernier rayon",
+    "etiquette": "L’étiquette, par le petit bout",
+    "bureau": "Le bureau de Mme Quittance",
+    "dedans": "Dans la boîte n° 0",
+    "scene": "Bobard, il y a longtemps",
+    "depot": "Un guichet, vu d’en bas",
+    "archives": "Les archives",
+    "choix": "Un mouchoir",
+    "matin": "Les guichets, huit heures"
+  },
+  "hall": {
+    "regard": "La salle d’attente. J’y ai envoyé des gens pendant trente ans. C’est plus long de ce côté."
+  },
+  "guichetier": {
+    "regard": "Un agent en manchettes violettes. Il a ma moustache. Il la porte mieux.",
+    "manchettes": "Il tamponne sans regarder, fait une révérence, et offre un phare à une dame."
+  },
+  "guichet": {
+    "numero": "(sans se retourner) Votre numéro, monsieur ? On fait la queue, ici. C’est ce que nous avons de plus précieux.",
+    "gros_numero": "4 812 ? Quel joli numéro. Revenez au printemps. Je ne vous dis pas lequel.",
+    "objet": "C’est pour moi ? Vous n’auriez pas dû. Vraiment : c’est moi qui offre.",
+    "pingouin": "Devant Odilon, un pingouin repart avec un tuba. Il salue.",
+    "suivant": "Suivant ! Ah. Vous. Vous avez perdu quelque chose ?",
+    "imposteur": "C’est bien lui. Le Menteur. La troisième partie d’Odilon, avec un guichet.",
+    "toujours": "Toujours là ? Moi aussi. C’est tout le problème.",
+    "r_vous": "On ne me réclame pas sans formulaire. Et le formulaire, c’est moi qui le donne. Je vous l’offre en vert ?",
+    "depuis": "Depuis ce matin. Regardez-les. Vous les avez déjà vus sourire, les gens, à ce guichet ?",
+    "non": "Non.",
+    "piece": "Moi, je leur demande ce qu’ils voudraient. Vous, vous leur demandez une pièce d’identité.",
+    "devise": "Chez moi, c’est simple : personne n’a rien perdu. Un phare ? Une tante ? Servez-vous.",
+    "regarde": "Le Menteur regarde le carnet à souches. Puis le rideau. Puis le carnet.",
+    "reviens": "Je reviens dans cinq minutes.",
+    "laisse": "Le rideau tombe. Le carnet à souches est resté sur le comptoir. Il est tout neuf."
+  },
+  "choix": {
+    "guichet": {
+      "vous": "Oui. Vous.",
+      "imposteur": "Vous êtes un imposteur.",
+      "travaillez": "Vous travaillez ici ?",
+      "recu": "Et le reçu ?"
+    },
+    "index": {
+      "titre": "Quel objet, dans quel tiroir ?",
+      "debuts": "L’objet",
+      "fins": "La façon de le perdre",
+      "coller": "Ouvrir le tiroir",
+      "sifflet": "Un sifflet, perdu…",
+      "bonnet": "Un bonnet, perdu…",
+      "crayon": "Un crayon, perdu…",
+      "serviette": "Une serviette, perdue…",
+      "courant": "… en courant.",
+      "amour": "… par amour.",
+      "reflechissant": "… en réfléchissant.",
+      "expres": "… exprès.",
+      "fenetre": "… par la fenêtre.",
+      "comment": "Pourquoi classer par façon de perdre ?",
+      "jete": "À quoi sert le tiroir « Par la fenêtre » ?",
+      "vous": "Vous avez un tiroir à mon nom ?"
+    },
+    "barnabe": {
+      "cadeau": "Qui vous a nommé amiral ?",
+      "comment": "Et votre sifflet ? Comment l’avez-vous perdu ?"
+    },
+    "rose": {
+      "cadeau": "D’où vient cette mer ?",
+      "comment": "Et vous, qu’aviez-vous perdu ? Comment ?"
+    },
+    "theodule": {
+      "cadeau": "Ce diplôme, vous l’aviez demandé ?",
+      "comment": "Vous aviez perdu quelque chose ? Comment ?"
+    },
+    "leonie": {
+      "cadeau": "Vous vouliez vraiment être reine ?",
+      "comment": "Et qu’aviez-vous perdu ? Comment ?"
+    },
+    "manque": {
+      "quelquun": "Il me manque quelqu’un.",
+      "complet": "Je suis au complet.",
+      "bon": "On vous a trouvé très bon, au guichet."
+    },
+    "annonce": {
+      "personne": "Personne n’a rien perdu."
+    },
+    "poser": {
+      "coude": "Poser un coude",
+      "sacoche": "Poser la sacoche",
+      "casquette": "Poser sa casquette"
+    },
+    "quittance": {
+      "boite": "Qu’y a-t-il dans la boîte n° 0 ?",
+      "lumiere": "Il y a de la lumière sous la petite porte.",
+      "crayon": "Il vous manque un crayon.",
+      "mensonge": "Qui dépose un mensonge aux objets perdus ?"
+    },
+    "lorgnette": {
+      "gros": "Regarder par le gros bout",
+      "petit": "Regarder par le petit bout"
+    },
+    "qui": {
+      "agent": "Agent Passavant, du Bureau.",
+      "moi": "Moi.",
+      "facteur": "Laisser répondre le Menteur"
+    },
+    "recus": {
+      "partir": "Reprendre son souffle.",
+      "grimbert": "M. Grimbert, un mardi",
+      "grimbert@mot": "Une seule nuit.",
+      "rose": "Rose Lantier, une bonde",
+      "rose@mot": "Je n’ai jamais eu de baignoire.",
+      "philomene": "Philomène, un écho",
+      "philomene@mot": "Rendu à deux personnes.",
+      "hortense": "Hortense Terreau, un ficus",
+      "hortense@mot": "Un très beau bibelot. Certifié.",
+      "paulette": "Paulette, pour tout Brouillon",
+      "paulette@mot": "Il nous a oubliés. (barré)",
+      "craque": "M. Craque, un mot",
+      "craque@mot": "Signé : pas Craque.",
+      "gaspard": "G. Illico, un scrupule",
+      "gaspard@mot": "On n’arrive pas neuf ans après, avec un bouquet."
+    },
+    "enfant": {
+      "moi": "C’est moi.",
+      "elle": "Ce n’est pas moi, c’est elle."
+    },
+    "quittance3": {
+      "constance": "Constance…",
+      "lampe": "C’est vous, la lampe.",
+      "dessert": "« Reste dû » : c’est quoi ?",
+      "ete": "Vous étiez là, cet été-là. Le concours, la colle…"
+    },
+    "sanzavis": {
+      "minuit": "Que se passe-t-il à minuit ?",
+      "proprietaire": "C’est moi, le propriétaire.",
+      "registres": "Les registres disent « introuvable ». J’étais ici.",
+      "reste": "Que manque-t-il encore ?"
+    },
+    "index3": {
+      "zero": "Où est classée la boîte n° 0 ?",
+      "tort": "Il y a un tiroir pour les gens accusés à tort ?",
+      "vous": "Et mon tiroir ?"
+    },
+    "tube": {
+      "sincere": "À La Sincère : « Qui a cassé la coupe ? »",
+      "colombe": "À Colombe : une mousse au chocolat, s’il vous plaît",
+      "quittance": "À Mme Quittance : « Merci. »"
+    },
+    "case": {
+      "elle": "Ce n’est pas moi, c’est elle.",
+      "moi1": "C’est m…",
+      "moi2": "C’est mo…",
+      "moi3": "C’est moi.",
+      "on": "On.",
+      "deux": "On était deux."
+    },
+    "lumiere": {
+      "elle": "Ce n’est pas moi, c’est elle."
+    },
+    "petit": "Le mensonge est tout petit. Il tient dans une main d’enfant. Il est encore tiède.",
+    "a_vous": "Il est à vous. Vous pouvez le reprendre, ou nous le laisser. Dans les deux cas, il faut signer.",
+    "a_vous@note": "Il n’y a pas de mauvaise réponse. J’ai vérifié.",
+    "menteur": "Le Menteur ne donne pas son avis. C’est rare.",
+    "choix": {
+      "reprendre": "Le reprendre.",
+      "laisser": "Le laisser sur l’étagère."
+    },
+    "complet": {
+      "complet": "Je suis au complet."
+    }
+  },
+  "rideau": {
+    "regard": "« Je reviens dans cinq minutes. » Tout le monde sait ce que cela veut dire. Personne ne revient.",
+    "frapper": "Il y a quelqu’un ?",
+    "rien": "Le rideau répond comme un rideau.",
+    "objet": "On ne rend rien à un rideau. Il cache déjà ce qu’il a."
+  },
+  "souches": {
+    "regard": "Un carnet à souches. Intact. Il a servi trois cents personnes, et pas un reçu.",
+    "regard2": "Il est dans ma sacoche. Il ne reste que la marque dans la poussière.",
+    "pris": "Je l’ai déjà.",
+    "touche": "Pas touche. C’est décoratif.",
+    "objet": "Je ne range rien là-dessus. C’est un document."
+  },
+  "registre": {
+    "main": "Il a la main dessus. Une main gantée de violet, très nonchalante.",
+    "colonne": "La colonne « Objet perdu »… Il l’a barrée.",
+    "reve": "Au-dessus, en violet : « Rêve ».",
+    "voulaient": "Il leur a donné ce qu’ils voulaient. Pas ce qu’ils avaient perdu. Ce ne sont pas de mauvais cadeaux. Ils sont juste à personne.",
+    "souches": "Un reçu par personne, une signature par reçu. Mais d’abord, il faut rendre les vrais objets.",
+    "objet": "Cela ne s’écrit pas, cela se rend."
+  },
+  "theodule": {
+    "regard": "Théodule, avec un diplôme de créateur de mondes. Encadré. Il ne sait pas où le poser, il n’a pas encore créé de mur.",
+    "bonjour": "Mention très bien. Je suis officiellement compétent. C’est terrifiant.",
+    "encore": "Il paraît que j’ai droit à une toque. Je ne sais pas où elle s’arrêterait.",
+    "cadeau": "Je voulais être sûr de moi. Il m’a dit : « Voilà », et il l’a tamponné. Depuis, je n’ose plus rien dessiner.",
+    "crayon": "Perdu ? Mon crayon. Le premier. Il fait des planètes un peu floues.",
+    "pense": "Je l’avais derrière l’oreille. J’ai pensé à autre chose.",
+    "numero": "Un nombre entier ! Je n’en ai jamais fini un.",
+    "objet": "C’est très bien dessiné. Ce n’est pas de moi.",
+    "tend": "Odilon tend le crayon. Il est mâché d’un seul côté.",
+    "oreille": "Il est encore tiède de mon oreille !",
+    "vague": "Reprenez le diplôme. J’aime mieux avoir un crayon et des doutes."
+  },
+  "leonie": {
+    "regard": "Léonie porte une couronne. Elle la tient d’une main, comme on tient une pile de serviettes.",
+    "bonjour": "Reine. Du jour au lendemain. Il y a des sujets, mais il faut les nourrir.",
+    "encore": "Ça pèse, une couronne. Et ça ne sèche rien du tout.",
+    "cadeau": "J’avais dit ça en riant : « Et moi, je serai reine ! » Il ne riait pas, lui. Il avait la bonne taille.",
+    "serviette": "Perdue ? La serviette numéro 12. La première que j’aie louée. À un monsieur, pour une minute.",
+    "jamais": "Perdue ? Jamais. Je savais très bien qu’il ne la rendrait pas. Il avait l’air d’en avoir besoin.",
+    "numero": "Une reine ne prend pas de numéro. Elle attend debout, c’est pire.",
+    "objet": "Ça ne sèche rien, ça non plus.",
+    "tend": "Odilon tend la serviette. Le « 12 » est brodé de travers.",
+    "douze": "La douze. Il l’a lavée, en plus.",
+    "lourde": "Tenez, reprenez votre couronne. On ne peut même pas s’essuyer avec."
+  },
+  "couloir": {
+    "regard": "Le couloir qui mène aux rayonnages. C’est là que l’on range ce qui attend.",
+    "public": "Interdit au public, monsieur. Et vous êtes le public. C’est grisant, non ?"
+  },
+  "retour": {
+    "regard": "Par là, les guichets."
+  },
+  "index": {
+    "regard": "Index, l’archiviste. C’est un classeur. Il s’est classé lui-même, au début, pour montrer l’exemple.",
+    "tiroirs": "Il a un tiroir par façon de perdre. Cinq sont ouverts au public.",
+    "bonjour": "Agent Passavant. Classé à « Présent ». Voir aussi : « Absent ».",
+    "classe": "Ici, on ne classe pas les objets par nom. On les classe par façon de les perdre. Voir aussi : la vie.",
+    "voir": "Je vous écoute. Voir aussi : je suis debout depuis 1911.",
+    "encore": "Un objet, une façon de le perdre. Voir aussi : patience.",
+    "souches": "Un carnet à souches intact. Je n’ai pas de tiroir pour cela. Voir aussi : la honte.",
+    "deja_classe": "Cet objet est sorti. Je ne le reclasse pas, il a de l’avenir. Voir aussi : son propriétaire.",
+    "objet": "Cela n’est pas perdu, vous l’avez à la main. Voir aussi : l’évidence.",
+    "comment": "Les gens oublient ce qu’ils ont perdu. Ils n’oublient jamais comment. Voir aussi : trois heures du matin.",
+    "jete": "À rien. Mais c’est le plus demandé. Voir aussi : le deuxième étage.",
+    "vide": "Oui. Il est vide. Je l’époussette. Voir aussi : le fond du couloir.",
+    "vide2": "Il ouvre le tiroir. Il n’y a dedans qu’un rond propre, de la taille d’un mouchoir plié."
+  },
+  "trouve": {
+    "sifflet": "« En courant. » Un sifflet, encore essoufflé. Voir aussi : autobus.",
+    "bonnet": "« Par amour. » Un bonnet, trois rangs manquants. Ce tiroir ferme mal. Voir aussi : tout le monde.",
+    "crayon": "« En réfléchissant. » Un crayon. Il y en a douze mille. Celui-ci est flou. Voir aussi : planètes.",
+    "serviette": "« Exprès. » Une serviette, la 12. C’est le tiroir le mieux rangé. Voir aussi : bonté."
+  },
+  "tiroir": {
+    "courant": "« En courant. » Une dent de lait, un parapluie, une chaussure sur deux. Pas ce que vous cherchez. Voir aussi : non.",
+    "amour": "« Par amour. » Des gants, des trains, une île. Rien pour vous. Voir aussi : non.",
+    "reflechissant": "« En réfléchissant. » Des lunettes. Uniquement des lunettes, et quelques casseroles brûlées. Voir aussi : non.",
+    "expres": "« Exprès. » Un violon d’enfant, une invitation, un beau-frère. Voir aussi : non.",
+    "fenetre": "« Par la fenêtre. » De l’argent, une opinion, beaucoup de courant d’air. Voir aussi : non."
+  },
+  "boites": {
+    "regard": "Il y en a des kilomètres. Chacune attend quelqu’un, qui fait ses courses et ne se doute de rien.",
+    "une": "« Un accent. Perdu en déménageant. »",
+    "deux": "« Le fil d’une conversation. Très long. Ne pas tirer. »",
+    "trois": "« Une bonne raison. Son propriétaire dit qu’il n’en a pas besoin. »",
+    "toucher": "Avec les yeux. Voir aussi : avec les yeux.",
+    "objet": "On ne range pas à la main, on range à la fiche. Voir aussi : trois exemplaires."
+  },
+  "fond": {
+    "regard": "Le dernier rayon. Il y a une lampe allumée, tout au bout. Je l’ai toujours vue allumée. Je n’ai jamais demandé.",
+    "catalogue": "Le dernier rayon n’est pas au catalogue. Tant que le tableau appelle, personne n’y va. Voir aussi : elle."
+  },
+  "revenir": {
+    "regard": "Par là, les rayonnages."
+  },
+  "boite": {
+    "regard": "La boîte n° 0. Pas de poussière dessus. Partout ailleurs, il y en a.",
+    "lumiere": "Il y a de la lumière sous la petite porte. Et cela frappe, de l’intérieur, tout doucement.",
+    "qui": "Qui ?",
+    "qui_quoi": "Qui… quoi ?",
+    "attend": "La boîte attend. Elle a l’habitude.",
+    "essaye": "Je les ai tous essayés. Même « Ouvrez, police ».",
+    "objet": "Rien ne se passe. Ce n’est pas un objet qu’elle demande."
+  },
+  "assis": {
+    "regard": "Le Menteur est assis devant une porte trop petite. Il ne ment pas. Cela lui fait un drôle de visage.",
+    "facteur": "Le facteur. Le roi. Votre tante. Un courant d’air.",
+    "repond_pas": "La boîte ne répond pas. Le Menteur, sans se retourner :",
+    "nous": "Vous avez dit que j’étais à vous. J’étais déjà dans le tube. C’était plus élégant de partir quand même.",
+    "convenables": "Alors, convenables ? (il regarde la manche gauche) Vous flottez.",
+    "taire": "Vous n’avez rien dit. J’ai trouvé cela très ressemblant.",
+    "encore": "Vous êtes encore là. C’est nouveau.",
+    "objet": "Merci. J’ai déjà tout donné. Je n’ai rien gardé, remarquez."
+  },
+  "manque": {
+    "quelquun": "(il se lève) Un mètre soixante-quinze, une moustache, beaucoup de charme ? On a dû le déposer ici.",
+    "bafouille": "Je suis au com… au comp… au comptoir.",
+    "flotte": "La manche gauche dit le contraire. Elle a toujours été plus franche que nous.",
+    "bon": "(il se lève, très vite) Vraiment ? Le phare, surtout, non ? J’ai hésité, pour le phare."
+  },
+  "manche": {
+    "prend": "Il prend la manche gauche, comme on prend une rampe.",
+    "chez_nous": "C’est chez nous, là-dedans. Je m’en souviens. Mais elle ne me croit pas.",
+    "lampe": "Des pas. De vrais pas, avec quelqu’un dedans. Et une lampe.",
+    "chaise": "Elle pousse du pied une chaise. La plus basse."
+  },
+  "quittance": {
+    "retard": "Agent Passavant. Vous êtes en retard d’un épisode, et du mauvais côté du guichet.",
+    "retard@note": "Bonsoir, Odilon.",
+    "regard": "Mme Quittance. Je la vois du côté où les gens la voient. Elle est plus grande.",
+    "regard2": "D’ici, je vois surtout son crayon. Il bouge à peine.",
+    "crayons": "Dix crayons dans son chignon. D’habitude, il y en a onze.",
+    "vous": "Le public parle quand on l’interroge.",
+    "vous@note": "Interrogez-moi quand même.",
+    "encore": "Oui ?",
+    "encore@note": "Oui.",
+    "lorgnette": "Elle est à vous pour la soirée. Il y a un gros bout et un petit. Le public se trompe toujours.",
+    "lorgnette@note": "Vous aussi, je crois.",
+    "aller": "Valable. Pas ici : on ne composte pas au bureau.",
+    "aller@note": "Je l’avais gardé au sec.",
+    "ticket": "Elle regarde le ticket d’enfant. Elle le regarde plus longtemps qu’il n’est long.",
+    "boite": "Ce que quelqu’un y a mis. C’est le principe des boîtes.",
+    "boite@note": "Ne me regardez pas. Regardez l’étiquette.",
+    "lumiere": "Un courant d’air.",
+    "lumiere@note": "Un courant d’air de soixante watts.",
+    "crayon": "J’en ai onze.",
+    "crayon@note": "Comptez.",
+    "onze": "Dix. Le onzième n’est ni dans le chignon, ni sur le bureau, ni par terre.",
+    "mensonge": "Un enfant très bien élevé.",
+    "mensonge@note": "Il avait dit « bonjour, mademoiselle »."
+  },
+  "annonce": {
+    "bafouille": "Personne n’a rien per… per… permettez ?",
+    "clignote": "Le tableau clignote. Dans la file, quelqu’un tousse. Il reste des gens avec un rêve sous le bras.",
+    "dit": "Personne n’a rien perdu.",
+    "eteint": "Le tableau vérifie. Il cherche longtemps. Puis il s’éteint, volet après volet, comme on ferme une maison.",
+    "silence": "Les pas perdus s’arrêtent. Pour la première fois, on entend le Bureau.",
+    "frappe": "Et tout au fond, derrière les rayonnages, quelque chose frappe."
+  },
+  "objet": {
+    "gros_numero": "Le numéro 4 812",
+    "gros_numero_regard": "4 812. Au dos : « Votre attente est importante pour nous. »",
+    "numero": "Le numéro 8",
+    "numero_regard": "Le 8. Il est encore chaud. Il a dormi dans une main.",
+    "souches": "Le carnet à souches",
+    "souches_regard": "Le carnet à souches. Chacun signera quand il aura son vrai objet. Pas avant.",
+    "sifflet": "Le sifflet de Barnabé",
+    "sifflet_regard": "Un sifflet d’autobus. Il est dans la même note que tous les retards.",
+    "bonnet": "Le bonnet de Loïc",
+    "bonnet_regard": "Un bonnet presque fini. Il est chaud, sauf sur trois rangs.",
+    "crayon": "Le crayon de Théodule",
+    "crayon_regard": "Un crayon mâché. Il a déjà fait une planète, on voit la marque des dents.",
+    "serviette": "La serviette n° 12",
+    "serviette_regard": "La serviette numéro 12. Propre, pliée, en retard de vingt ans.",
+    "lorgnette": "La lorgnette",
+    "lorgnette_regard": "La lorgnette de Mme Quittance. Un gros bout, un petit bout, et une initiale : « C ».",
+    "aller": "Un aller simple",
+    "aller_regard": "Le ticket d’enfant. « Aller simple, le Bureau. » Il est à mon nom. Je n’ai jamais pris ce train. Enfin, je le disais.",
+    "recus": "Sept reçus signés",
+    "recus_regard": "Les reçus de tous ceux à qui j’ai rendu quelque chose. Ils ont tous commencé par me dire que ce n’était pas à eux.",
+    "coupe": "La petite coupe recollée",
+    "coupe_regard": "La coupe de Bobard. « Coupable : une petite fille. » Très bien recollée. Il faut beaucoup de patience pour recoller une chose que l’on n’a pas cassée.",
+    "paie": "Ma fiche de paie",
+    "paie_regard": "« O. Passavant, trente ans de service. Bureau : à onze mètres de celui de Mme Quittance. Prime de moustache : non. »",
+    "mousse": "Une mousse au chocolat",
+    "mousse_regard": "Un ramequin bleu, tiède. Il a traversé trois planètes sans une ride.",
+    "jugement": "Le jugement de La Sincère",
+    "jugement_regard": "« Rouge. Je l’avais dit. On a ri. Une petite fille accusée. » À l’encre verte."
+  },
+  "combo": {
+    "souches": "Pas de reçu sans propriétaire. C’est à eux de signer, pas aux objets.",
+    "objets": "Deux personnes différentes. On ne mélange pas les gens.",
+    "aller": "Un aller simple ne se mélange pas. Il se glisse.",
+    "recus": "Non. Un papier à la fois.",
+    "aller_lorgnette": "De près, le ticket porte une tache. Du chocolat. J’étais bien accompagné.",
+    "recus_lorgnette": "En tout petit, au bas de chaque reçu : « Vu. C. Q. » Elle les a tous relus.",
+    "coupe": "Non. Elle a déjà été cassée une fois.",
+    "paie": "Un papier, cela se montre à quelqu’un.",
+    "mousse": "Je n’y touche pas. On l’attend depuis longtemps.",
+    "coupe_jugement": "L’étiquette dit une chose, le jugement en dit une autre. C’est à Index de trancher.",
+    "coupe_mousse": "Servir une mousse dans cette coupe-là ? Non. On va lui éviter ça."
+  },
+  "chaise": {
+    "nom": "Nom.",
+    "nom@note": "Le vôtre. Je l’écris bien.",
+    "connaissez": "Vous le connaissez.",
+    "tous": "Tout le monde me dit cela. (elle écrit)",
+    "tous@note": "Vous, c’était vrai.",
+    "asseyez": "Asseyez-vous.",
+    "asseyez@note": "Je vous en prie.",
+    "basse": "Cette chaise est trop basse.",
+    "modele": "C’est le modèle que vous avez commandé. Le bordereau dit : « Le public se plaindra moins. »",
+    "modele@note": "J’avais proposé un coussin.",
+    "regard": "La chaise du public. J’y ai assis des veuves, des inventeurs et un cheval. Je ne savais pas.",
+    "debout": "Odilon s’approche. Mme Quittance tousse, sans lever les yeux. Il reste debout.",
+    "assis_vite": "Il s’assied. La chaise s’assied un peu plus. Il ne voit plus que le bord du bureau.",
+    "nature": "Nature de l’objet ?",
+    "nature@note": "Vous ne savez pas. Je sais que vous ne savez pas.",
+    "sais_pas": "Je ne sais pas. C’est écrit sur la boîte. L’étiquette a été grattée.",
+    "lire": "Alors lisez-la. On ne réclame pas ce que l’on n’a pas lu.",
+    "lire@note": "Prenez la lorgnette. Prenez votre temps.",
+    "assis": "Odilon s’assied, tête nue. La chaise est si basse que le formulaire arrive à hauteur des yeux.",
+    "objet": "Elle est déjà assez basse sans que j’y pose quelque chose."
+  },
+  "sortir": {
+    "regard": "Le dernier rayon. La boîte y frappe toujours, sans s’énerver."
+  },
+  "plaque": {
+    "regard": "« Le public se découvre. »",
+    "main": "C’est mon écriture. J’étais très fier de cette plaque.",
+    "objet": "Elle est vissée. C’est moi qui avais demandé six vis."
+  },
+  "bureau": {
+    "regard": "Le bord du bureau. Les gens y posent quelque chose, d’habitude, avant de parler.",
+    "regard2": "Ma casquette, au milieu des dossiers. On dirait une pièce à conviction.",
+    "assez": "Un objet suffit. Le bureau n’est pas un étal.",
+    "assez@note": "La casquette, cela me suffit très bien.",
+    "recus": "Pas encore. Assis, d’abord. Les reçus ensuite.",
+    "recus@note": "Je les ai tous lus. Deux fois.",
+    "objet": "Ce n’est pas une pièce du dossier.",
+    "objet@note": "Mais c’est gentil de montrer."
+  },
+  "photo": {
+    "regard": "Une photo, face au mur. Au dos : « Été. Ne pas retourner. » L’écriture est la sienne.",
+    "non": "C’est écrit dessus.",
+    "non@note": "On y a tous les deux une drôle de tête."
+  },
+  "plante": {
+    "regard": "Sa plante verte. Elle est morte depuis longtemps. Personne n’ose le lui dire.",
+    "jolie": "Elle a une… une très bonne… terre.",
+    "objet": "Il est trop tard pour l’arroser. Même avec de l’eau.",
+    "trouvez": "Comment trouvez-vous ma plante verte ?",
+    "trouvez@note": "Prenez votre temps."
+  },
+  "horloge": {
+    "regard": "Moins le quart. Elle doit retarder. Il est toujours moins le quart, ici, quand on a peur d’arriver trop tard.",
+    "objet": "Elle a déjà tout ce qu’il lui faut : deux aiguilles et de l’autorité."
+  },
+  "tubes": {
+    "regard": "Toutes les lettres qu’elle m’a envoyées sont parties d’ici. C’est plus petit que je ne croyais.",
+    "non": "Le public n’envoie pas de pneumatiques. Il en reçoit.",
+    "non@note": "J’en ai commencé beaucoup. J’en ai envoyé peu."
+  },
+  "formulaire": {
+    "regard": "« Réclamation d’un objet déposé. Nature : un mensonge. Raison pour laquelle le propriétaire ne l’a pas réclamé plus tôt : » Il y a beaucoup de lignes.",
+    "objet": "Une réponse, agent Passavant. Pas un objet.",
+    "objet@note": "Il vous reste vos reçus."
+  },
+  "poser": {
+    "coude": "Il pose son coude sur le bureau. Elle le regarde jusqu’à ce qu’il le reprenne.",
+    "sacoche": "La sacoche est trop lourde. Elle est pleine de la vie des autres. Il la garde.",
+    "casquette": "Il ôte sa casquette et la pose sur le bureau. Il a les cheveux aplatis. On ne le lui avait jamais dit.",
+    "merci": "Merci.",
+    "merci@note": "Elle est un peu usée. Vous aussi. Cela vous va."
+  },
+  "revenir2": {
+    "regard": "Le bureau de Mme Quittance. Elle attend. Elle taille."
+  },
+  "petite": {
+    "pas_partir": "Non. Si je me relève maintenant, je ne me remettrai plus à genoux.",
+    "genoux": "Le dernier rayon. Odilon se met à genoux devant la petite porte. Le Menteur tient toujours la manche.",
+    "serrure": "Une fente de la taille d’un ticket. Et dessous, une lumière qui ne bouge pas.",
+    "fermee": "Fermée. Il n’y a pas de poignée de ce côté. Il n’y a qu’une fente.",
+    "avant": "Elle attend un propriétaire. Et le propriétaire, pour l’instant, est un formulaire vide.",
+    "pas_encore": "Pas encore. Le formulaire d’abord. Il ne suffit pas d’avoir un ticket, il faut avoir une raison.",
+    "lorgnette": "Je vois une lampe. Un banc. Et au fond, la mer, mais en carton.",
+    "recus": "Pas ça. Qui ?",
+    "glisse": "Odilon glisse son ticket sous la porte. Celui qu’on lui a rendu dans le train, et qu’il n’avait pas osé regarder.",
+    "enfant": "Un enfant. Aller simple."
+  },
+  "etiquette": {
+    "grattee": "L’étiquette. Quelqu’un l’a grattée, puis a recollé les morceaux. C’est minuscule. Une écriture d’enfant.",
+    "lue": "« Un mensonge. Déposé par un enfant. A beaucoup servi, une seule fois. »",
+    "objet": "Une étiquette se lit. Elle ne se négocie pas."
+  },
+  "lorgnette": {
+    "gros": "Par le gros bout, l’étiquette est à trois kilomètres. Elle fait un petit signe.",
+    "petit": "Par le petit bout, tout devient très grand. Surtout les petites choses.",
+    "lire": "« Un mensonge. Déposé par un enfant. A beaucoup servi, une seule fois. »",
+    "moi": "(tout bas) Ah. Bonsoir.",
+    "enfant": "L’écriture… C’est la mienne, avant qu’on m’apprenne à la tenir droite."
+  },
+  "carton": {
+    "regard": "Une vieille boîte. Quelqu’un en a verni les coins, pour qu’elle tienne.",
+    "ouvrir": "Elle ne s’ouvre pas par le haut. Ce serait trop simple. J’aurais aimé que ce soit simple.",
+    "objet": "On ne pose rien dessus. Elle porte déjà assez."
+  },
+  "qui": {
+    "agent": "La boîte réfléchit. Un agent, cela range. Cela ne réclame pas. Elle ne s’ouvre pas.",
+    "moi": "Tout le monde dit « moi ». Billet ?",
+    "facteur": "Le petit garçon de la coupe. (un temps) Non. Pas moi. Ce n’est pas à moi de le dire.",
+    "rien": "La boîte ne répond pas. Mais elle a compris qu’on approchait.",
+    "o": "Odilon",
+    "m": "Le Menteur",
+    "q": "Mme Quittance",
+    "i": "Index",
+    "z": "La boîte n° 0",
+    "b": "Barnabé",
+    "r": "Rose",
+    "t": "Théodule Ébauche",
+    "l": "Léonie",
+    "u": "M. Roupillon",
+    "w": "Tampon-7",
+    "j": "Un petit garçon",
+    "f": "Une petite fille",
+    "y": "Le jury",
+    "s": "M. Sanzavis",
+    "v": "La Sincère, par pneumatique",
+    "k": "Colombe, par pneumatique",
+    "a": "Le haut-parleur",
+    "c": "Une cliente",
+    "n": "Narration"
+  },
+  "excuse": {
+    "digne": "Il se tient aussi dignement que possible, avec les genoux au menton. Et les excuses sortent toutes seules.",
+    "longtemps": "C’était il y a longtemps. Cela ne compte pas.",
+    "grimbert": "« Une seule nuit. » Vous aviez fait compter les encoches par une bergère.",
+    "grimbert@note": "J’ai compté aussi, de mon côté.",
+    "different": "C’était différent.",
+    "en_quoi": "En quoi ?",
+    "en_quoi@note": "Je veux vraiment savoir.",
+    "autre": "C’était quelqu’un d’autre.",
+    "attend": "Elle attend. Le formulaire aussi.",
+    "jamais": "Je n’ai jamais eu de boîte.",
+    "rose": "« Je n’ai jamais eu de baignoire. » Signé : Rose Lantier. Vous lui aviez pourtant rendu la bonde.",
+    "rose@note": "On peut tenir à une chose sans savoir qu’on l’a.",
+    "baignoire": "Et elle, pas de baignoire. J’aimais beaucoup cette dame.",
+    "oublie": "Elle m’a sûrement oublié.",
+    "crayon": "Le crayon s’arrête.",
+    "qui": "Qui ?",
+    "qui@note": "",
+    "elle": "Je… Je ne sais pas. J’ai dit « elle » ?",
+    "paulette": "« Il nous a oubliés. » C’est barré. Par Paulette Rature, au nom d’une planète entière.",
+    "paulette@note": "On croit toujours cela. On se trompe souvent.",
+    "oublie_moi": "Ils avaient gardé la lumière allumée…",
+    "tard": "Il est trop tard.",
+    "horloge": "L’horloge dit moins le quart. Elle dit toujours moins le quart. Elle n’a jamais dit l’heure d’après.",
+    "gaspard": "« C’est trop tard. On n’arrive pas neuf ans après, avec un bouquet. » Il est entré. Le gratin était chaud.",
+    "gaspard@note": "Neuf ans. J’ai trouvé cela raisonnable.",
+    "quart": "Alors il est moins le quart.",
+    "boite": "Il n’y a plus de lignes. Allez ouvrir, agent Passavant.",
+    "boite@note": "Je reste ici. Je laisse la porte ouverte."
+  },
+  "faux": {
+    "grimbert": "M. Grimbert parle d’une nuit. Vous me parlez d’autre chose.",
+    "grimbert@note": "Gardez-le pour le moment où vous direz « longtemps ».",
+    "rose": "Mme Lantier n’a jamais eu de baignoire. Cela ne répond pas à la question.",
+    "rose@note": "Il vous servira si vous dites « jamais ».",
+    "philomene": "Ils ont signé à deux. Vous êtes seul sur ce formulaire.",
+    "philomene@note": "Pour l’instant.",
+    "hortense": "M. Ficus est une plante remarquable. Il n’a pas d’avis sur vos excuses.",
+    "hortense@note": "Ma plante non plus.",
+    "paulette": "Une planète vous dit qu’elle a cru être oubliée. Vous ne venez pas de parler d’oubli.",
+    "paulette@note": "Cela viendra, je crois.",
+    "craque": "M. Craque n’a rien à voir avec cela. Il n’est même pas le maire.",
+    "craque@note": "Il me fait rire. N’en dites rien.",
+    "gaspard": "M. Illico parle de l’heure. Vous, non.",
+    "gaspard@note": "Gardez-le pour la fin. Il arrive toujours à la fin."
+  },
+  "menteur": {
+    "regard": "Il est debout derrière moi, la main sur la manche. Il ne souffle rien. C’est très inhabituel.",
+    "crayons": "Moi, j’aurais dit que le chien l’avait mangée. La boîte.",
+    "debout": "Je reste debout. Il n’y a qu’une chaise, et j’ai de l’avance : moi, je n’ai jamais eu d’excuse.",
+    "objet": "Ne me donnez rien. Donnez-lui une réponse."
+  },
+  "dedans": {
+    "tiede": "Dedans, il fait tiède. Un banc. Une lampe. À côté de la lampe, un coussin très usé. Quelqu’un s’est assis là des milliers de soirs.",
+    "poussiere": "Il n’y a pas de poussière.",
+    "non": "Non.",
+    "vraie": "Il ne dit rien d’autre. C’est la phrase la plus courte de sa vie, et elle est vraie."
+  },
+  "coussin": {
+    "regard": "Il est creusé au milieu. Ce n’est pas moi : je ne suis jamais venu.",
+    "soirs": "Entre deux coutures, une taille de crayon.",
+    "objet": "Je ne touche à rien. Quelqu’un a sa place, ici."
+  },
+  "lampe": {
+    "regard": "Une petite lampe. L’ampoule est neuve. Le reste a mon âge.",
+    "non": "(très vite) Non. On n’éteint pas."
+  },
+  "marques": {
+    "regard": "Des bâtons, au crayon, par paquets de cinq. Quelqu’un a compté quelque chose, longtemps, sans se décourager.",
+    "objet": "Je n’ajoute rien. Ce n’est pas mon compte."
+  },
+  "attente": {
+    "regard": "« Salle d’attente. Une seule personne. » On ne dit pas laquelle attend, et laquelle est attendue.",
+    "objet": "C’est accroché bien droit. On voit la marque d’un niveau."
+  },
+  "decor": {
+    "regard": "Une scène de papier. Des vagues en carton. Je connais ces vagues : j’ai peint celle du milieu.",
+    "entre": "Il faut se baisser. Plus il avance, plus la manche est longue. À la fin, elle lui couvre la main.",
+    "objet": "Je n’ai besoin de rien, pour y aller. Je n’avais rien, ce jour-là."
+  },
+  "scene": {
+    "papier": "Le fond de la boîte est une scène de papier. Les vagues sont en carton.",
+    "coupe": "Un petit garçon à moustache dessinée se tient devant une coupe en morceaux.",
+    "fille": "À côté de lui, une petite fille à manche violette. Elle regarde la coupe. Elle pense déjà à la colle.",
+    "moustache": "Le jury se penche. Il est très haut. Il est toujours très haut.",
+    "qui": "Qui a fait cela ?",
+    "elle": "Ce n’est pas moi, c’est elle.",
+    "rouge": "Rouge, dit La Sincère. Très rouge.",
+    "salle": "La salle rit, applaudit, se lève. On donne la grande coupe au petit garçon. On prend la petite fille par la main.",
+    "effet": "Un mensonge pareil mérite d’être suivi d’effet.",
+    "retourne": "Elle se retourne une fois. Elle ne pleure pas. Elle a l’air de noter quelque chose."
+  },
+  "depot": {
+    "guichet": "Un guichet, vu d’en bas.",
+    "mouchoir": "Le petit garçon pose quelque chose dessus, enveloppé dans un mouchoir. Il est venu tout seul, par le train.",
+    "veux_plus": "Je n’en veux plus.",
+    "nature": "Nature de l’objet ?",
+    "signe": "Il signe, de travers. Elle signe en dessous, bien droit. Puis elle allume une lampe."
+  },
+  "sortie": {
+    "reculons": "Odilon, le grand, sort de la boîte à reculons. Il se relève. Mme Quittance tient la lampe.",
+    "manche": "Il regarde sa manche. Elle est violette. Elle l’a toujours été.",
+    "constance": "Constance.",
+    "cheveux": "Mme Quittance. (un temps) Vous aviez une très mauvaise coupe de cheveux.",
+    "cheveux@note": "Bonsoir, Odilon. Vous avez mis le temps."
+  },
+  "inspection": {
+    "quart": "Onze heures et quart. Aux archives, un monsieur tout gris tourne des pages. M. Sanzavis, inspecteur. Il ne juge pas : il constate.",
+    "dossier": "Dossier n° 0. « Propriétaire introuvable. » Et l’année suivante : « Introuvable. » Et ainsi de suite. Vous avez beaucoup cherché, madame ?",
+    "regulierement": "Régulièrement.",
+    "pas_de_note": "Il n’y a pas de note de bas de page.",
+    "minuit": "À minuit, ce qui n’est à personne est détruit. C’est le règlement. Il me faut un propriétaire, une étiquette exacte et un compte soldé."
+  },
+  "retour3": {
+    "regard": "Par là, les rayonnages."
+  },
+  "registres": {
+    "regard": "Un registre par an. Dans chacun, une ligne pour la boîte n° 0.",
+    "ligne": "« Propriétaire introuvable. » « Propriétaire introuvable. » « Propriétaire introuvable. » Toujours signé C. Quittance.",
+    "encre": "Introuvable. Trente fois. J’étais au bout du couloir, je taillais ses crayons.",
+    "paie": "Ma fiche de paie, posée sur le registre. Ce n’est pas à moi qu’il faut montrer cela. Moi, je sais où j’étais.",
+    "paie2": "C’est réglé. J’ai été trouvé.",
+    "objet": "Un registre, cela se lit. Cela ne s’échange pas."
+  },
+  "dossier": {
+    "ferme": "Le dossier de la boîte. Il est ouvert, mais M. Sanzavis a la main dessus.",
+    "confidentiel": "Réservé au propriétaire. Je ne vous reproche rien. Il n’y en a pas.",
+    "prejudice": "« Préjudice : une enfant privée de dessert, un soir, à Bobard-les-Bains. Mousse au chocolat. Pour une coupe qu’elle n’avait pas cassée. »",
+    "reste_du": "Et en bas, au crayon, tout petit : « Reste dû. »",
+    "coupe": "Cette coupe est la pièce du dossier. C’est l’étiquette qui est fausse."
+  },
+  "quittance3": {
+    "regard": "Elle tient la lampe devant elle comme si c’était un dossier. Il lui manque toujours un crayon.",
+    "oui": "Agent Passavant. L’heure tourne.",
+    "oui@note": "Je l’ai beaucoup regardée tourner.",
+    "encore": "Je n’ai rien à déclarer.",
+    "encore@note": "J’ai tout écrit. Il suffit de lire.",
+    "fele": "Elle retourne la coupe, et passe le doigt sur la troisième fêlure.",
+    "coupe": "Elle est bien recollée, n’est-ce pas ? Il faut corriger l’étiquette. Voyez Index.",
+    "coupe@note": "J’avais dix ans. Et beaucoup de colle.",
+    "paie": "C’est à M. Sanzavis qu’il faut prouver les choses. Moi, je n’ai pas besoin de papier.",
+    "paie@note": "Je signe votre paie depuis trente ans.",
+    "jugement": "« Une petite fille accusée. » C’est bien tourné. Il faut le classer.",
+    "jugement@note": "Je vais le relire encore une fois.",
+    "objet": "Cela ne figure pas au dossier.",
+    "objet@note": "Vous avez de drôles de choses dans vos poches.",
+    "madame": "Mme Quittance. Il est onze heures et quart.",
+    "madame@note": "Redites-le une fois, pour voir.",
+    "lampe": "Une boîte occupée doit être éclairée. Article neuf.",
+    "lampe@note": "Il n’y a que huit articles.",
+    "dessert": "Un détail de comptabilité. Au chocolat.",
+    "dessert@note": "Cela se servait dans un petit ramequin bleu.",
+    "ete": "La colle, c’était moi. Les vagues aussi, sauf celle du milieu.",
+    "ete@note": "La vôtre penchait. C’était la meilleure."
+  },
+  "sanzavis": {
+    "regard": "M. Sanzavis. Il est gris jusque dans la voix. Il n’est ni pour, ni contre. Il tamponne.",
+    "bonjour": "Je n’ai pas d’avis, monsieur. J’ai une montre.",
+    "encore": "Je constate que vous êtes toujours là.",
+    "objet": "Je constate un objet. Il ne me dit rien.",
+    "coupe": "Une coupe recollée. « Coupable : une petite fille. » Je constate une étiquette. Pour en changer, voyez le classement.",
+    "mousse": "Je constate une mousse. Elle n’est pas à mon nom.",
+    "jugement": "Je constate un vert. Le classement en tiendra compte.",
+    "paie_seule": "Une fiche de paie. Je vous crois sur parole. Quel rapport avec la boîte ? Que disent les registres ?",
+    "paie_vue": "Je l’ai vue. Trente ans à onze mètres. Je n’ai pas d’avis. J’en ai presque eu un.",
+    "minuit": "Un tampon. Puis plus rien. C’est très propre.",
+    "preuve": "On me le dit souvent, cinq minutes avant la fin. Il me faut un papier. Avec une date.",
+    "bureau": "Ici, c’est vaste. Vous avez de quoi le prouver ? Une adresse, un salaire ?",
+    "reste": "Une étiquette exacte. Un compte soldé. Et la case « Qui ». Dans cet ordre, ou dans un autre."
+  },
+  "paie": {
+    "lit": "(il lit) « O. Passavant. Agent depuis trente ans. Bureau : à onze mètres de celui de Mme Quittance. »",
+    "onze": "Onze mètres. Et « introuvable », trente fois.",
+    "cote": "J’étais au guichet d’à côté.",
+    "regard": "Je vous ai cherché du regard. Cela n’est pas dans le règlement.",
+    "regard@note": "Tous les jours ouvrables.",
+    "pourquoi": "Pourquoi ne pas me l’avoir dit ?",
+    "reclame": "Un objet se réclame. Il ne s’impose pas.",
+    "reclame@note": "J’ai laissé traîner un ticket, dans un train.",
+    "crayon": "Elle range un crayon dans son chignon. Elle rate. Elle recommence.",
+    "article": "C’est vous qui l’avez écrit. Article premier.",
+    "article@note": "Je l’ai trouvé très beau. Et très agaçant.",
+    "etiquette": "Propriétaire : trouvé. Le dossier vous est ouvert. Restent l’étiquette, et la ligne du bas."
+  },
+  "mousse": {
+    "ramequin": "Odilon pose le ramequin devant elle. Elle pose la lampe. C’est la première fois.",
+    "tiede": "C’est tiède.",
+    "tiede@note": "C’est exactement cela.",
+    "oui": "Oui.",
+    "bobard": "Celle de Bobard était sûrement moins bonne.",
+    "bobard@note": "J’y ai pensé pendant des années.",
+    "finit": "Elle finit le ramequin. Elle raye la ligne « Reste dû ». Le onzième crayon était dans sa manche."
+  },
+  "archives": {
+    "regard": "Les archives. M. Sanzavis y tourne une page toutes les huit secondes."
+  },
+  "index3": {
+    "regard": "Index a remis un peu d’ordre dans ses tiroirs. Le mien dépasse.",
+    "bonjour": "Agent Passavant. Classé à « Trouvé », au crayon. Voir aussi : gomme.",
+    "coupable": "« Coupable : une petite fille. » C’est classé ainsi depuis toujours. Pour déclasser, il me faut un jugement. Voir aussi : quelqu’un de sincère.",
+    "quoi": "Un jugement. Très vert. De quelle pièce parle-t-il ? Montrez-moi la pièce. Voir aussi : l’étiquette.",
+    "mousse": "Pas dans mes tiroirs. Voir aussi : 1974, la confiture.",
+    "paie": "Trente ans de service. Classé à « Patience ». Voir aussi : elle.",
+    "zero": "Avant le début. Voir aussi : tout le reste.",
+    "tort": "Il y en a un. Il est grand, et il n’a jamais servi. Voir aussi : dommage."
+  },
+  "reclasse": {
+    "jugement": "Une pièce, un jugement. Bien. (il gratte l’étiquette, longuement)",
+    "tort": "« Accusée à tort. » C’est le premier objet de ce tiroir. Voir aussi : (il réfléchit) pardon.",
+    "renvoi": "La coupe repart pour Bobard par le grand tube, avec sa nouvelle étiquette."
+  },
+  "boites3": {
+    "regard": "Elles ont toutes l’air de retenir leur souffle. Des boîtes."
+  },
+  "fond3": {
+    "regard": "Le dernier rayon. La lampe n’y est plus : elle la tient à la main.",
+    "pas_encore": "Pas les mains vides. L’étiquette, le compte, puis la boîte."
+  },
+  "chez_elle": {
+    "regard": "Son bureau. À onze mètres du mien. Je n’avais jamais compté."
+  },
+  "sortir3": {
+    "regard": "Par là, les rayonnages."
+  },
+  "tube3": {
+    "regard": "Les tubes. Ils vont partout où j’ai rendu quelque chose.",
+    "coupe": "Trop fragile pour partir sans étiquette. Et l’étiquette est fausse.",
+    "mousse": "Elle vient d’arriver par là. Elle ne ferait pas le voyage deux fois.",
+    "paie": "Je ne vais pas m’envoyer ma propre paie. Elle est déjà assez petite.",
+    "objet": "Un message suffira. On m’a appris à écrire court.",
+    "sincere": "La question part pour Bobard-les-Bains. La réponse revient avant que le tube ait refroidi.",
+    "rouge": "« Rouge. Je l’avais dit. On a ri. Une petite fille accusée. Cette fois, je l’écris en vert. »",
+    "colombe": "La demande part pour Dare-Dare. On n’a jamais vu un tube revenir aussi doucement.",
+    "ramequin": "Il en sort un ramequin, sous un torchon, à l’endroit.",
+    "petite": "« Pour la petite. Il y a aussi du gratin. »",
+    "quittance": "« Reçu. À classer. »",
+    "quittance@note": "Je ne le classe pas."
+  },
+  "photo3": {
+    "regard": "« Été. Ne pas retourner. » J’ai toujours obéi.",
+    "retourne": "Il la retourne. Deux enfants devant des vagues en carton. L’un a une moustache dessinée. L’autre tient le crayon.",
+    "objet": "C’est une photo. Elle a déjà quelqu’un dedans."
+  },
+  "plante3": {
+    "regard": "Toujours morte. Toujours très bien tenue."
+  },
+  "horloge3": {
+    "regard": "Moins le quart. Il doit être plus que cela. Mais je le prends comme un encouragement."
+  },
+  "chaise3": {
+    "regard": "La chaise. Demain, j’en commande une autre.",
+    "use": "Non merci. J’en sors."
+  },
+  "minuit": {
+    "annonce": "Il est minuit moins cinq. Le dernier rayon est prié de se présenter au dernier rayon.",
+    "monde": "Minuit moins trois. Le dernier rayon. Tout le monde est là, serré entre les boîtes. Les pas perdus se sont arrêtés.",
+    "coupe": "Une case reste vide. « Qui a cassé la coupe ? »",
+    "lache": "Le Menteur lâche la manche. Il se penche à l’oreille d’Odilon.",
+    "elle": "« Elle. » Cela tient dans la case. Cela a déjà marché."
+  },
+  "case": {
+    "elle": "Ce n’est pas moi, c’est… c’est… c’est un joli rayon, ici.",
+    "faiblit": "La lampe baisse. Le trait reste sur la phrase. Il n’a jamais été aussi épais.",
+    "m": "C’est m…",
+    "tremble": "La lampe tremble.",
+    "mo": "C’est mo…",
+    "personne": "Personne ne l’aide. Personne ne se moque.",
+    "moi": "C’est moi.",
+    "rien": "Il ne se passe rien. Le plafond tient.",
+    "pas": "Un des pas perdus fait un petit pas en avant.",
+    "on": "« On » n’a pas de signature. J’ai essayé.",
+    "deux": "La case ne prend qu’un nom. Et elle, monsieur, on ne lui a rien demandé.",
+    "bien": "(il écrit) Bien.",
+    "lumiere": "Deuxième question. L’objet a été conservé avec une lampe. Consommation : une ampoule par an. Ce n’est pas autorisé. Qui a gardé la lumière allumée ?",
+    "trait": "La phrase est là. La même. Le trait s’efface tout seul."
+  },
+  "lumiere": {
+    "pas_moi": "Ce n’est pas moi.",
+    "regarde": "Il la regarde.",
+    "elle": "C’est elle.",
+    "vert": "Dans le tube, très loin, La Sincère s’allume en vert. On l’entend jusqu’ici.",
+    "ouvre": "La boîte s’ouvre."
+  },
+  "reprendre": {
+    "manche": "Le Menteur se glisse dans la manche gauche, avec le mouchoir. Elle tombe parfaitement.",
+    "mentir": "Alors, vous pouvez mentir, maintenant.",
+    "mentir@note": "Essayons sur quelque chose de petit.",
+    "oui": "Oui.",
+    "magnifique": "Magnifique.",
+    "morte": "Ils regardent la plante. Elle est morte depuis l’épisode 2."
+  },
+  "laisser": {
+    "etagere": "Le mouchoir retourne dans la boîte.",
+    "manche": "Le Menteur se glisse quand même dans la manche. Il n’a jamais eu besoin d’être dangereux. Il avait surtout besoin d’une place.",
+    "morte": "Morte, madame.",
+    "merci": "Merci. Personne ne me le disait.",
+    "merci@note": "J’en achèterai une autre. À deux, on choisit mieux."
+  },
+  "epilogue": {
+    "tampon": "Tampon-7 est appelé à quatre heures du matin. Numéro 4 811. Il se lève avec ses sept bouquets. Mme Quittance en prend un.",
+    "un_bouquet": "Le règlement en autorise un.",
+    "un_bouquet@note": "Dimanche ?",
+    "roupillon": "M. Roupillon n’a pas été appelé. C’est la meilleure nuit de sa vie.",
+    "pas": "Les pas perdus ont trouvé la sortie. Ils sont revenus. Ils n’avaient nulle part où aller, et ici on les connaît.",
+    "ampoule": "(il ferme le dossier) L’ampoule, je la laisse. Elle est neuve. Ce serait dommage.",
+    "boite": "La boîte n° 0 est vide, ou presque. On y range la lampe. Elle reste allumée, par habitude.",
+    "index": "Index a rouvert le tiroir d’Odilon. Il y met une fiche. Il commence sa phrase, et en perd le fil.",
+    "moi": "Voir aussi : moi.",
+    "bobard": "Bobard-les-Bains renvoie la petite coupe. Il y a une plaque neuve : « Réparée par Constance. »"
+  },
+  "matin": {
+    "guichets": "Douze guichets, dont deux ouverts, côte à côte. Il y a enfin un panneau « Ouvert ».",
+    "perdu": "Bonjour. J’ai perdu quelque chose, mais je ne sais plus quoi.",
+    "asseyez": "Asseyez-vous.",
+    "chaise": "Il regarde la chaise, puis va en chercher une autre, plus haute.",
+    "temps": "Nous avons le temps.",
+    "sans_lever": "Mme Quittance, sans lever les yeux :",
+    "minutes": "Vingt minutes, agent Passavant.",
+    "minutes@note": "Prenez-en quarante."
+  },
+  "mensonge": {
+    "personne": {
+      "dit": "Personne n’a rien perdu.",
+      "faux": "Quatre personnes sont reparties avec un rêve, et pas avec leur objet.",
+      "vrai": "Vrai. Quatre signatures. Cela a duré un quart d’heure."
+    },
+    "elle": {
+      "dit": "Ce n’est pas moi, c’est elle.",
+      "faux": "Le premier de tous. Dit une seule fois.",
+      "vrai": "Vrai, à minuit moins une. Pour la lumière."
+    },
+    "complet": {
+      "dit": "Je suis au complet.",
+      "faux": "La manche gauche flotte.",
+      "vrai": "Vrai. Pas un pli."
+    }
+  },
+  "but": {
+    "entrer": {
+      "titre": "Entrer dans son propre Bureau",
+      "dedans": {
+        "nom": "Prendre la file, comme tout le monde",
+        "fait": "J’ai un numéro. Un très grand.",
+        "numero": "Le public prend un numéro. Il y a un distributeur, au milieu de la salle.",
+        "porte": "Les agents entrent par la porte du personnel, à droite. En principe."
+      },
+      "tour": {
+        "nom": "Passer au guichet n° 1",
+        "fait": "Il m’a dit : « Suivant ! »",
+        "guichet": "Le tableau affiche 8. Montrer le numéro 8 à l’agent du guichet.",
+        "roupillon": "M. Roupillon tient le numéro 8, et il cherche un endroit où on ne l’appellera pas. Lui proposer un numéro très lointain.",
+        "avant": "Il faut d’abord un numéro."
+      },
+      "demasquer": {
+        "nom": "Prendre le faux agent en défaut",
+        "fait": "« Je reviens dans cinq minutes. »",
+        "recu": "Son carnet à souches est intact. Au Bureau, on donne toujours un reçu. Lui en parler.",
+        "souches": "Regarder ce qu’il y a sur le comptoir, puis lui demander s’il travaille ici.",
+        "avant": "On ne lui parle pas sans numéro."
+      }
+    },
+    "rendre": {
+      "titre": "Rendre à chacun ce qu’il avait perdu",
+      "registre": {
+        "nom": "Lire le registre du guichet",
+        "fait": "Il a barré « Objet perdu » et écrit « Rêve ».",
+        "lire": "Il est resté ouvert sur le comptoir."
+      },
+      "sifflet": {
+        "nom": "Barnabé, au milieu de la salle d’attente",
+        "fait": "Il a repris son sifflet, et rendu la casquette.",
+        "rendre": "J’ai le sifflet. Il n’y a plus qu’à le lui donner.",
+        "classer": "« J’étais en retard sur mon retard. » Ouvrir le bon tiroir, chez Index : en courant.",
+        "demander": "Lui demander ce qu’il a perdu, et comment."
+      },
+      "bonnet": {
+        "nom": "Rose, dans la salle d’attente",
+        "fait": "Elle a repris son bonnet, et rendu la mer.",
+        "rendre": "J’ai le bonnet. Il n’y a plus qu’à le lui donner.",
+        "classer": "« Je l’ai laissé à quelqu’un qui avait froid. » Il y a un tiroir pour cela, chez Index : par amour.",
+        "demander": "Lui demander ce qu’elle a perdu, et comment."
+      },
+      "crayon": {
+        "nom": "Théodule, à gauche des guichets",
+        "fait": "Il a repris son crayon, et rendu le diplôme.",
+        "rendre": "J’ai le crayon. Il n’y a plus qu’à le lui donner.",
+        "classer": "« J’ai pensé à autre chose. » Le tiroir d’Index, c’est : en réfléchissant.",
+        "demander": "Lui demander ce qu’il a perdu, et comment."
+      },
+      "serviette": {
+        "nom": "Léonie, à droite des guichets",
+        "fait": "Elle a repris sa serviette, et rendu la couronne.",
+        "rendre": "J’ai la serviette. Il n’y a plus qu’à la lui donner.",
+        "classer": "« Je savais très bien qu’il ne la rendrait pas. » Chez Index, c’est : exprès.",
+        "demander": "Lui demander ce qu’elle a perdu, et comment."
+      },
+      "fermer": {
+        "nom": "Fermer le Bureau",
+        "fait": "Le tableau s’est éteint.",
+        "dire": "Plus personne ne cherche rien. Le dire au tableau d’appel, dans la salle d’attente.",
+        "avant": "Tant que quelqu’un attend son objet, le tableau appellera."
+      }
+    },
+    "retrouver": {
+      "titre": "Trouver ce qui frappe",
+      "menteur": {
+        "nom": "Retrouver celui qui manque",
+        "fait": "Il a pris la manche gauche.",
+        "dire": "Il est assis devant la boîte n° 0. Lui dire qu’il manque à quelqu’un. Ou qu’il était très bon.",
+        "frappe": "Le bruit vient du dernier rayon, au fond des rayonnages."
+      }
+    },
+    "asseoir": {
+      "titre": "Réclamer un objet, du mauvais côté",
+      "chaise": {
+        "nom": "Avoir le droit de s’asseoir",
+        "fait": "Elle a dit merci.",
+        "casquette": "« Le public se découvre. » Il y a de la place sur le bord du bureau.",
+        "mur": "Il y a un règlement, au mur. C’est moi qui l’ai écrit."
+      },
+      "nature": {
+        "nom": "Dire la nature de l’objet",
+        "fait": "Un mensonge, déposé par un enfant.",
+        "lire": "C’est écrit sur l’étiquette de la boîte, en tout petit. La lorgnette a deux bouts."
+      },
+      "commencer": {
+        "nom": "Commencer le formulaire",
+        "fait": "Je suis assis. Très bas.",
+        "asseoir": "Tête nue, et je sais ce que je réclame. La chaise m’attend.",
+        "avant": "D’abord la casquette et l’étiquette."
+      }
+    },
+    "excuses": {
+      "titre": "Réclamer la boîte n° 0",
+      "recus": {
+        "nom": "Répondre à mes propres excuses",
+        "fait": "Il n’y a plus de lignes.",
+        "tard": "« Il est trop tard. » Un voyageur m’a dit la même chose devant une porte, avec un bouquet.",
+        "oublie": "« Elle m’a oublié. » Une planète entière l’a cru aussi. Puis elle l’a barré.",
+        "jamais": "« Je n’ai jamais eu de boîte. » Rose non plus, n’avait jamais eu de baignoire.",
+        "longtemps": "« C’était il y a longtemps. » M. Grimbert parlait d’une seule nuit. Elle avait beaucoup duré."
+      },
+      "porte": {
+        "nom": "Ouvrir la petite porte",
+        "fait": "« Un enfant. Aller simple. »",
+        "aller": "Il y a une fente sous la porte. Et j’ai un ticket de cette taille-là.",
+        "avant": "Le formulaire d’abord."
+      }
+    },
+    "phrase": {
+      "titre": "Dans la boîte",
+      "fond": {
+        "nom": "Aller voir au fond",
+        "fait": "Je l’ai dite. Une seule fois.",
+        "aller": "Au fond, il y a des vagues en carton. C’est là que cela s’est passé."
+      }
+    },
+    "minuit": {
+      "titre": "Sauver la boîte avant minuit",
+      "proprietaire": {
+        "nom": "Prouver qu’il y a un propriétaire",
+        "fait": "Trouvé. À onze mètres.",
+        "paie": "Ma fiche de paie dit où j’étais, tout ce temps. La montrer à M. Sanzavis.",
+        "registres": "Lire les registres, sur la table des archives."
+      },
+      "etiquette": {
+        "nom": "Corriger l’étiquette de la coupe",
+        "fait": "« Accusée à tort. »",
+        "rapporter": "La Sincère a jugé. Montrer la coupe à Index.",
+        "sincere": "La Sincère était là, le jour du concours. Lui écrire, par les tubes du bureau de Mme Quittance.",
+        "index": "Changer un classement, c’est le travail d’Index. Lui montrer la coupe.",
+        "avant": "M. Sanzavis veut d’abord un propriétaire."
+      },
+      "reste_du": {
+        "nom": "Payer le « Reste dû »",
+        "fait": "Elle a fini le ramequin.",
+        "donner": "La mousse est tiède. Elle est attendue aux archives.",
+        "colombe": "Une mousse au chocolat. Colombe en fait, et les tubes vont jusque chez elle.",
+        "dossier": "Le dossier m’est ouvert. Lire la ligne du bas.",
+        "avant": "Le dossier est réservé au propriétaire."
+      },
+      "case": {
+        "nom": "Remplir la case « Qui »",
+        "fait": "« C’est moi. »",
+        "essayer": "C’est presque sorti. Essayer encore.",
+        "dire": "Une seule des réponses n’accuse personne d’autre. Elle est difficile à dire.",
+        "avant": "À la fin, on demandera : « Qui a cassé la coupe ? »"
+      }
+    }
+  }
+}
