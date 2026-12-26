@@ -30,7 +30,7 @@ export const depart: StartSpec = {
 export const scenes: Record<string, SceneSpec> = {
   plage: {
     music: 'plage', walk: [260, 1180, 2420, 1405], depth: [0.6, 0.8],
-    enter: { start: [860, 1330], friterie: [980, 1195], hall: [280, 1195], phare: [2380, 1200], trou: [1640, 1195], course: [1880, 1390] },
+    enter: { start: [860, 1330], friterie: [980, 1195], hall: [280, 1195], phare: [2380, 1200], trou: [1640, 1195], course: [1690, 1390] },
     actors: {
       barnabe: { rig: 'barnabe', at: [500, 1350], scale: 0.66, head: 590 },
       gaetan: { rig: 'gaetan', at: [2010, 1330], scale: 0.7, head: 770 },
@@ -208,7 +208,7 @@ export const scenes: Record<string, SceneSpec> = {
       { id: 'sortie_trou', rect: [190, 360, 520, 420], stand: [320, 1260], when: '!rose_la', verbs: { look: ['o:sortie.plage'], use: [{ go: 'plage' }] }, items: { _: ['o:sortie.objet'] } },
       { id: 'chaine', rect: [730, 1060, 280, 200], stand: [640, 1300], when: '!rose_la', verbs: { look: ['o:chaine.regard'], use: ['o:chaine.tirer'] }, items: { bonde: ['o:gouffre.lire'], bonde_lue: ['o:chaine.bonde'], _: ['o:chaine.objet'] } },
       {
-        id: 'gouffre', rect: [1000, 850, 1200, 330], stand: [1060, 1290], when: '!rose_la',
+        id: 'gouffre', rect: [1000, 850, 1200, 330], stand: [1220, 1330], when: '!rose_la',
         verbs: { look: ['o:gouffre.regard', { note: 'souffle' }], use: ['o:gouffre.crier', 'n:gouffre.echo'] },
         items: {
           bonde: ['o:gouffre.lire'],

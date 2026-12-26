@@ -52,9 +52,9 @@ export const scenes: Record<string, SceneSpec> = {
       },
       {
         id: 'passants3', rect: [330, 850, 170, 240], stand: [540, 1190],
-        verbs: { look: [si('retournes', ['o:passants3.retournes'], ['o:passants3.regard'])], talk: [vary('passants3', ['f:passants3.un'], ['f:passants3.deux'])] },
+        verbs: { look: [si('retournes', ['o:passants3.retournes'], ['o:passants3.regard'])], talk: [si('retournes', ['f:passants3.tenons'], [vary('passants3', ['f:passants3.un'], ['f:passants3.deux'])])] },
         items: {
-          etiquettes: [si('retournes', ['o:passants3.retournes'], [si('verite', ['o:passants3.haut', { sfx: 'papier' }, 'n:passants3.tournent', { set: 'retournes' }, 'f:passants3.deux', { note: 'retournes' }], ['o:passants3.pasencore'])])],
+          etiquettes: [si('retournes', ['o:passants3.retournes'], [si('verite', ['o:passants3.haut', { sfx: 'papier' }, 'n:passants3.tournent', { set: 'retournes' }, 'f:passants3.tenons', { note: 'retournes' }], ['o:passants3.pasencore'])])],
           _: ['o:passants.objet'],
         },
       },
@@ -184,7 +184,7 @@ export const scenes: Record<string, SceneSpec> = {
   },
 
   mer: {
-    music: 'bal', walk: [260, 1190, 2420, 1405], depth: [0.6, 0.8], enter: { pont: [830, 1390] },
+    music: 'bal', walk: [260, 1190, 2420, 1405], depth: [0.6, 0.8], enter: { pont: [1000, 1390] },
     actors: {
       barnabe: { rig: 'barnabe', at: [470, 1350], scale: 0.64, head: 580 },
       solange: { rig: 'solange', at: [760, 1205], scale: 0.5, head: 520 },
@@ -197,7 +197,7 @@ export const scenes: Record<string, SceneSpec> = {
     labels: acte1.plage!.labels,
     hotspots: [
       { id: 'mer6', rect: [990, 750, 720, 230], stand: [960, 1390], verbs: { look: ['o:mer6.regard'], use: ['o:mer6.nager'] }, items: { etiquettes: ['o:mer6.etiquette'], _: ['o:mer6.objet'] } },
-      { id: 'barnabe6', rect: [320, 800, 290, 550], stand: [780, 1390], verbs: { look: ['o:barnabe6.regard'], talk: [vary('barnabe6', ['b:barnabe6.un'], ['b:barnabe6.deux'], ['b:barnabe6.trois'])] }, items: { _: ['b:barnabe.objet'] } },
+      { id: 'barnabe6', rect: [320, 800, 290, 550], stand: [930, 1390], verbs: { look: ['o:barnabe6.regard'], talk: [vary('barnabe6', ['b:barnabe6.un'], ['b:barnabe6.deux'], ['b:barnabe6.trois'])] }, items: { _: ['b:barnabe.objet'] } },
       { id: 'solange6', rect: [690, 640, 160, 320], stand: [930, 1390], verbs: { look: ['o:solange6.regard'], talk: [vary('solange6', ['s:solange6.un'], ['s:solange6.deux'])] }, items: { _: ['s:solange.objet'] } },
       { id: 'loic6', rect: [1480, 780, 210, 590], stand: [1010, 1400], verbs: { look: ['o:loic6.regard'], talk: [vary('loic6', ['l:loic6.un'], ['l:loic6.deux'])] }, items: { _: ['l:loic.objet'] } },
       { id: 'gaetan6', rect: [1770, 640, 230, 560], stand: [1730, 1400], verbs: { look: ['o:gaetan6.regard'], talk: [vary('gaetan6', ['g:gaetan6.un'], ['g:gaetan6.deux'])] }, items: { brevet: ['g:gaetan6.brevet'], _: ['g:gaetan.objet'] } },
