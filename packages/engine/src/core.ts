@@ -82,7 +82,7 @@ export interface Dress { piece: string; when?: Cond; hide?: boolean; tint?: numb
 /** « top » : par-dessus tout, même la nuit (une lumière). */
 export interface PropSpec { image: string; when?: Cond; top?: boolean; /** L’accessoire tremble tant que c’est vrai (un bruit). */ shake?: Cond; /** Posé parmi les personnages, à cette profondeur : il cache ceux qui sont derrière. */ z?: number; }
 /** Celui qui suit Odilon de lieu en lieu, à quelques pas. « held » : il le porte à la main. */
-export interface CompanionSpec { id: string; rig: string; scale: number; head: number; gap: number; when?: Cond; held?: Cond; dress?: Dress[]; shadow?: number; }
+export interface CompanionSpec { id: string; rig: string; scale: number; head: number; gap: number; when?: Cond; held?: Cond; dress?: Dress[]; shadow?: number; /** Il a des jambes, et s’en sert. */ walks?: boolean; }
 export interface LabelSpec {
   key: string;
   at: [number, number];
@@ -148,13 +148,18 @@ export interface Choice {
   flip?: boolean;
   /** Un mensonge dit sans bégayer, par un héros à qui cela ne coûte rien. */
   fib?: boolean;
+  /** Barrée pour de bon : on la voit, on ne peut pas la dire. */
+  shut?: boolean;
+  /** Difficile à dire : le bouton tremble. */
+  hard?: boolean;
 }
 /**
  * `grid` range les choix à deux moitiés sur une planchette au lieu d’une liste.
  * « echo » : une phrase et un réglage du couvercle ; « paires » : un début et une fin à recoller.
+ * « cartes » : des papiers à poser sur la table, un titre (`choix.x.y`) et ce qu’il y a d’écrit (`choix.x.y@mot`).
  * « morceaux » : la réponse de l’autre reste affichée, et chaque morceau (`piece`) se relève d’un clic.
  */
-export interface Dialogue { with: string; choices: Choice[]; grid?: 'echo' | 'paires' | 'morceaux'; /** On ne peut pas s’en aller sans répondre. */ stay?: boolean; }
+export interface Dialogue { with: string; choices: Choice[]; grid?: 'echo' | 'paires' | 'morceaux' | 'cartes'; /** On ne peut pas s’en aller sans répondre. */ stay?: boolean; }
 /** Un mensonge connu devient vrai dès que sa condition est remplie. */
 export interface LieSpec { truth: Cond; }
 /** Un point de départ : le début de l'épisode, ou un chapitre qu'on veut essayer directement. */
@@ -170,6 +175,8 @@ export interface Episode {
   /** Plusieurs héros, que l'on dirige tour à tour : leur dessin, la lettre de leurs répliques et leur musique. Le carnet est commun. */
   heroes?: Record<string, { rig: string; speaker: string; music: string }>;
   companion?: CompanionSpec;
+  /** Ce qu’une partie d’un autre épisode a laissé : ces états, s’ils y sont dans sa sauvegarde, se retrouvent au début de chaque acte. */
+  recall?: { from: string; flags: string[] };
   start: StartSpec;
   /** Départs directs, pour essayer une partie sans rejouer le début : « ?chapitre=nom » dans l'adresse. */
   chapters?: Record<string, StartSpec>;
@@ -273,10 +280,10 @@ export function check(state: State, cond: Cond | undefined): boolean {
 export const isTrue = (ep: Episode, state: State, lie: string) => check(state, ep.lies[lie]!.truth);
 export const comboKey = (a: string, b: string) => [a, b].sort().join('+');
 
-export function newGame(ep: Episode, chapter?: string | null): { state: State; events: Event[] } {
+export function newGame(ep: Episode, chapter?: string | null, recalled: string[] = []): { state: State; events: Event[] } {
   const at = ep.chapters?.[chapter ?? ''] ?? ep.start;
   const state: State = {
-    v: 1, scene: at.scene, from: at.from ?? 'start', ...(ep.acts?.includes(chapter ?? '') && chapter !== ep.acts[0] ? { act: chapter! } : {}), flags: [...(at.flags ?? [])], items: [...at.items], lies: [...(at.lies ?? [])],
+    v: 1, scene: at.scene, from: at.from ?? 'start', ...(ep.acts?.includes(chapter ?? '') && chapter !== ep.acts[0] ? { act: chapter! } : {}), flags: [...(at.flags ?? []), ...recalled.filter((f) => ep.recall?.flags.includes(f))], items: [...at.items], lies: [...(at.lies ?? [])],
     notes: [...(at.notes ?? [])], talk: null, done: false, said: [...(at.said ?? [])], turns: {},
     ...(at.hero ? { hero: at.hero, others: settled(at.others ?? {}), news: [] } : {}),
   };
@@ -290,7 +297,7 @@ export const choices = (ep: Episode, state: State) =>
 /** Tout ce que le joueur peut tenter maintenant. */
 export function actions(ep: Episode, state: State): Action[] {
   if (state.done) return [];
-  if (state.talk) return [...choices(ep, state).map((c): Action => ({ t: 'say', choice: c.id })), ...(ep.dialogues[state.talk]!.stay ? [] : [{ t: 'leave' } as const])];
+  if (state.talk) return [...choices(ep, state).filter((c) => !c.shut).map((c): Action => ({ t: 'say', choice: c.id })), ...(ep.dialogues[state.talk]!.stay ? [] : [{ t: 'leave' } as const])];
   const out: Action[] = Object.keys(state.others ?? {}).map((hero) => ({ t: 'hero', hero }));
   for (const h of hotspots(ep, state)) {
     for (const verb of VERBS) if (h.verbs[verb]) out.push({ t: 'verb', on: h.id, verb });
@@ -312,7 +319,7 @@ export function scriptFor(ep: Episode, state: State, a: Action): Step[] {
   if (a.t === 'use') return ep.items[a.item]!.use ?? [];
   if (a.t === 'combine') return ep.combos[comboKey(a.a, a.b)] ?? ep.combos[`${a.a}+_`] ?? [];
   if (a.t === 'say') {
-    const c = choices(ep, state).find((x) => x.id === a.choice);
+    const c = choices(ep, state).find((x) => x.id === a.choice && !x.shut);
     if (!c) throw new Error(`Choix indisponible : ${a.choice}`);
     return c.steps;
   }
@@ -368,7 +375,7 @@ function run(ep: Episode, state: State, script: Step[]): { state: State; events:
       else if ('talk' in s) { state.talk = s.talk; changed(); }
       else if ('act' in s) {
         const at = ep.chapters![s.act]!;
-        Object.assign(state, { act: s.act, scene: at.scene, from: at.from ?? 'start', flags: [...(at.flags ?? [])], items: [...at.items], talk: null, said: [], turns: {},
+        Object.assign(state, { act: s.act, scene: at.scene, from: at.from ?? 'start', flags: [...(at.flags ?? []), ...state.flags.filter((f) => ep.recall?.flags.includes(f))], items: [...at.items], talk: null, said: [], turns: {},
           ...(at.hero ? { hero: at.hero, others: settled(at.others ?? {}), news: [] } : { hero: undefined, others: undefined, news: undefined }) });
         known = truths();
         events.push({ e: 'act', act: s.act }, { e: 'scene', scene: state.scene, from: state.from });

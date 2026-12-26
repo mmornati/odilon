@@ -256,11 +256,13 @@ export class Stage {
     }
     const far = this.hero.x - p.x;
     const to: [number, number] | null = this.slideTo ?? (!this.parked && Math.abs(far) > c.gap ? [this.hero.x - Math.sign(far) * c.gap, this.hero.y + 12] : null);
+    if (c.walks) p.walking = !!to;
     if (to) {
+      if (c.walks) p.facing = Math.abs(to[0] - p.x) > 4 ? (to[0] > p.x ? 1 : -1) : this.hero.facing;
       const left = Math.hypot(to[0] - p.x, to[1] - p.y), go = (this.slideTo ? 1100 : 900) * dt;
       if (left <= go) { p.position.set(...to); if (this.slideTo) { this.slideTo = null; this.parked = true; } }
       else p.position.set(p.x + ((to[0] - p.x) / left) * go, p.y + ((to[1] - p.y) / left) * go);
-      p.rotation = this.calm || left <= go ? 0 : Math.sin(p.x / 26) * 0.025;
+      p.rotation = this.calm || c.walks || left <= go ? 0 : Math.sin(p.x / 26) * 0.025;
     }
     p.zIndex = p.y;
   }

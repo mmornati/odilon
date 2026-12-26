@@ -22,9 +22,9 @@ export interface Report {
 }
 
 /** Essaie un acte entier ; l'arrivée à l'acte suivant compte comme une fin. */
-export function explore(ep: Episode, chapter?: string, limit = 120_000): Report {
+export function explore(ep: Episode, chapter?: string, limit = 120_000, recalled: string[] = []): Report {
   const id = idFor(ep);
-  const first = newGame(ep, chapter);
+  const first = newGame(ep, chapter, recalled);
   const seen = new Map<string, State>([[id(first.state), first.state]]);
   const parents = new Map<string, Set<string>>();
   const via = new Map<string, [string, Action]>();

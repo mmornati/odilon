@@ -182,7 +182,7 @@ export class Game {
     let { state, next } = save ?? { state: null, next: { start: chapter } };
     let game: { state: State; events: Event[] };
     try {
-      game = !next ? { state: state!, events: [] } : 'start' in next ? newGame(this.ep, next.start) : perform(this.ep, state!, next);
+      game = !next ? { state: state!, events: [] } : 'start' in next ? newGame(this.ep, next.start, this.recalled()) : perform(this.ep, state!, next);
       if (next && 'start' in next) state = null;
     } catch { game = { state: state!, events: [] }; next = undefined; }
     this.state = game.state;
@@ -211,6 +211,9 @@ export class Game {
   private get actKey() { return `odilon.act.${this.ep.id}`; }
   /** Rang de l'acte d'une sauvegarde, 0 pour le premier. */
   private reached(save: Pick<Save, 'state'> | null) { return Math.max(0, (this.ep.acts ?? []).indexOf(save?.state?.act ?? '')); }
+
+  /** Ce que l'on a répondu dans un autre épisode, s'il a été joué sur cet appareil. */
+  private recalled() { const r = this.ep.recall; const flags = r && store.get<Save>(`odilon.save.${r.from}`)?.state?.flags; return Array.isArray(flags) ? flags : []; }
 
   /** Une copie de la partie, à garder ou à ouvrir sur un autre appareil. */
   private exportSave() {
@@ -346,7 +349,9 @@ export class Game {
     const [x, y] = actor ? this.stage.mouth(actor) : [W / 2, 520];
     this.bubble.className = `od-bubble ${by.style ? `od-${by.style}` : ''}`;
     this.bubble.style.setProperty('--c', by.color);
-    this.bubble.replaceChildren(el('b', '', {}, this.t(`qui.${who}`), by.cocarde && this.cocarde(who, by.cocarde)), el('span', '', {}, text));
+    // Une note de bas de page, si la réplique en a une : elle arrive un peu après, en plus petit. Elle peut être vide.
+    const foot = this.i18n.has(`${key}@note`) ? this.t(`${key}@note`) : null;
+    this.bubble.replaceChildren(el('b', '', {}, this.t(`qui.${who}`), by.cocarde && this.cocarde(who, by.cocarde)), el('span', '', {}, text), foot === null ? '' : el('small', 'od-note', {}, `* ${foot}`));
     this.bubble.hidden = false;
     // La bulle reste entière à l'écran.
     const box = this.view.getBoundingClientRect();
@@ -360,7 +365,7 @@ export class Game {
     drawInk(this.bubble, { shape: by.style ? 'papier' : 'bulle', seed: seedOf(text), tail: actor ? { x: tx + (b.width / 2 - tx) * 0.22, tip: [tx, b.height + 17] } : null, up });
     this.stage.talk(actor);
     this.sound.duck(true);
-    if (this.prefs.auto) await this.wait(1300 + text.length * 58);
+    if (this.prefs.auto) await this.wait(1300 + text.length * 58 + (foot === null ? 0 : 1200 + foot.length * 58));
     else await new Promise<void>((done) => { this.skip = () => { this.skip = null; done(); }; });
     this.stage.talk(null);
     this.sound.duck(false);
@@ -462,22 +467,29 @@ export class Game {
     const said = (c: string) => this.state.said.includes(`${id}/${c}`);
     const all = choices(this.ep, this.state);
     const kind = this.ep.dialogues[id]!.grid;
-    const grid = kind !== 'morceaux' && all.some((c) => c.pick) ? kind : undefined;
+    const grid = kind !== 'morceaux' && kind !== 'cartes' && all.some((c) => c.pick) ? kind : undefined;
     const pieces = all.filter((c) => c.piece);
     const bye = `choix.${id}.partir`;
+    this.talkBox.classList.toggle('od-cartes', kind === 'cartes');
     this.talkBox.classList.toggle('od-withgrid', !!grid || pieces.length > 0);
     this.talkBox.replaceChildren(
       ...(grid ? [this.grid(id, grid, all.filter((c) => c.pick))] : []),
       ...(pieces.length ? [this.pieces(id, pieces, said)] : []),
       ...all.filter((c) => !c.piece && (!grid || !c.pick)).map((c) => {
-        const lie = !!c.lie && !isTrue(this.ep, this.state, c.lie);
+        const lie = !!c.shut || (!!c.lie && !isTrue(this.ep, this.state, c.lie));
+        // Une phrase barrée qui vient de devenir vraie : le trait s’efface sous les yeux.
+        const free = !!c.lie && !lie && !this.freed.has(`${id}/${c.id}`);
+        if (free) this.freed.add(`${id}/${c.id}`);
         const text = this.t(`choix.${id}.${c.id}`);
-        return ink('papier', el('button', `${lie ? 'od-lie' : ''} ${c.fib ? 'od-fib' : ''} ${c.quiet ? 'od-quiet' : ''} ${c.flip ? 'od-flip' : ''} ${said(c.id) && !(c.lie && !lie) ? 'od-said' : ''}`, { 'data-choice': c.id, onclick: () => void this.act({ t: 'say', choice: c.id }) }, c.flip && el('em', '', {}, this.t('ui.retourner')), lie ? el('s', '', {}, text) : text));
+        const card = kind === 'cartes' && this.i18n.has(`choix.${id}.${c.id}@mot`) && el('q', '', {}, this.t(`choix.${id}.${c.id}@mot`));
+        return ink('papier', el('button', `${lie ? 'od-lie' : ''} ${c.fib ? 'od-fib' : ''} ${c.quiet ? 'od-quiet' : ''} ${c.flip ? 'od-flip' : ''} ${c.hard ? 'od-dur' : ''} ${free ? 'od-libre' : ''} ${card ? 'od-carte' : ''} ${said(c.id) && !(c.lie && !lie) ? 'od-said' : ''}`, { 'data-choice': c.id, disabled: !!c.shut, onclick: () => void this.act({ t: 'say', choice: c.id }) }, c.flip && el('em', '', {}, this.t('ui.retourner')), lie || free ? el('s', '', {}, text) : c.hard ? el('span', '', {}, text) : text, card));
       }),
       ...(this.ep.dialogues[id]!.stay ? [] : [ink('papier', el('button', 'od-leave', { onclick: () => void this.act({ t: 'leave' }) }, this.t(this.i18n.has(bye) ? bye : grid === 'echo' ? 'ui.partir_echo' : id === 'montre' ? 'ui.partir_montre' : 'ui.partir')))]));
     this.talkBox.hidden = false;
-    this.talkBox.querySelector('button')!.focus({ preventScroll: true });
+    this.talkBox.querySelector<HTMLElement>('button:enabled')?.focus({ preventScroll: true });
   }
+  /** Les phrases dont on a déjà vu le trait s'effacer. */
+  private freed = new Set<string>();
 
   /** Ce que l’autre vient de dire, en morceaux : chacun se relève. Ceux déjà relevés pâlissent. */
   private pieces(id: string, all: Choice[], said: (c: string) => boolean): HTMLElement {

@@ -19,6 +19,7 @@ const catalogue: (Library['episodes'][number] & { load(): Promise<{ assets: Epis
   { id: 'ep05', name: { fr: '5. La planète oubliée', en: '5. The Forgotten Planet' }, load: () => import('@odilon/ep05') },
   { id: 'ep06', name: { fr: '6. Le Grand Prix du bobard', en: '6. The Grand Prix of Fibs' }, load: () => import('@odilon/ep06') },
   { id: 'ep07', name: { fr: '7. Odilon en trois exemplaires', en: '7. Odilon in Triplicate' }, load: () => import('@odilon/ep07') },
+  { id: 'ep08', name: { fr: '8. La boîte n° 0', en: '8. Box No. 0' }, load: () => import('@odilon/ep08') },
 ];
 
 const KEY = 'odilon.episode';

@@ -39,7 +39,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        episode: [ep01, ep02, ep03, ep04, ep05, ep06, ep07]
+        episode: [ep01, ep02, ep03, ep04, ep05, ep06, ep07, ep08]
         acte: [acte1, acte2, acte3]
         navigateur: [chromium, firefox, webkit]
     steps:
@@ -49,8 +49,8 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      # Le téléchargement reste parfois bloqué : on le relance au bout de quatre minutes.
-      - run: for i in 1 2 3; do timeout 240 npx playwright install --with-deps ${{ matrix.navigateur }} && exit 0; done; exit 1
+      # Le téléchargement reste parfois bloqué : on le relance au bout de quatre minutes, après avoir arrêté l'installation en cours, qui garde sinon le verrou.
+      - run: for i in 1 2 3; do timeout 240 npx playwright install --with-deps ${{ matrix.navigateur }} && exit 0; sudo pkill -x apt-get || true; sleep 5; sudo dpkg --configure -a || true; done; exit 1
       - run: npm run build
       - run: npm run play -- --episode=${{ matrix.episode }} --acte=${{ matrix.acte }} --browser=${{ matrix.navigateur }} --shots=captures
       - uses: actions/upload-artifact@v7
