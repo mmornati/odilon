@@ -58,6 +58,11 @@ html, body { margin: 0; height: 100%; background: var(--ink); overscroll-behavio
 .od-lefts, .od-rights { display: grid; gap: .35em; align-content: start; } .od-grid em { font: 700 1.15em/1 var(--pen); }
 .od-grid button { padding: .32em .9em .5em; font-size: 1em; } .od-paires .od-rights button { --fill: #dff0ee; --dark: #a9cccd; }
 .od-grid .od-on, .od-grid .od-on:hover { --fill: #fff6dc; --dark: var(--gold); outline: 3px solid var(--gold-shade); outline-offset: 1px; border-radius: .8em; }
+.od-morceaux { grid-template-columns: 1fr; --fill: #fbf6e8; --dark: #d8cbb2; } .od-morceaux .od-gridtitle { color: var(--red); }
+.od-saying { display: flex; flex-wrap: wrap; gap: .15em .1em; }
+.od-saying button { font: inherit; font-size: 1.08em; text-align: left; background: none; border: 0; border-bottom: 3px dotted var(--gold-shade); padding: .3em .35em; border-radius: .3em; color: inherit; cursor: pointer; }
+.od-saying button:hover, .od-saying button:focus-visible { background: var(--gold); }
+.od-saying .od-said { opacity: .55; border-bottom-color: transparent; }
 .od-grid mark { background: var(--gold); color: inherit; border-radius: .3em; padding: 0 .12em; }
 .od-out { display: flex; align-items: center; justify-content: space-between; gap: 1em; } .od-out p { margin: 0; font-style: italic; text-wrap: balance; }
 .od-grid .od-go { flex: none; --fill: var(--gold); --dark: var(--gold-shade); font-family: var(--painted); font-size: 1.1em; }

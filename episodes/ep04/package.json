@@ -1,0 +1,1 @@
+{ "name": "@odilon/ep04", "version": "0.1.0", "private": true, "type": "module", "exports": { ".": "./src/index.ts" }, "dependencies": { "@odilon/engine": "0.1.0" } }

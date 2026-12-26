@@ -1,0 +1,1726 @@
+{
+  "titre": {
+    "serie": "The Lost Property Office",
+    "episode": "Episode 4",
+    "nom": "The Suitcase from Carriage 6",
+    "partie": "In three acts"
+  },
+  "fin": {
+    "titre": "The end of The Suitcase from Carriage 6",
+    "texte": "The suitcase has been returned, and so has its traveller. That leaves a hat box, which would like to lodge a complaint.",
+    "bilan": "Lies made true: {n}",
+    "ficus": "Hortense entered Mr Ficus in the Plant Show. He won the prize for best-loved plant. The jury did not touch.",
+    "jury": "They said he was in very good shape. I said: “Do you think so?”",
+    "roupillon": "Mr Roupillon got off at the right stop, with his eyes open. His brother was asleep on a bench. He sat down beside him.",
+    "sanzavis": "Inspector Sanzavis took the connection to Motus, without his nose. They say Placide has prepared a speech.",
+    "six_bis": "Carriage 7 exists. It is called “6A”. The penguins are queuing for tickets. They are delighted.",
+    "tampon": "Stamp-7 stayed on board. The Office is still a long way off. His bouquet has held.",
+    "recu": "(he writes) “One suitcase. Returned. One traveller. Got off.”",
+    "place": "“Perfect. A hat box will be brought to your attention. Don’t look for it, it was in the suitcase. I made use of the space.”",
+    "pied": "(in a footnote) “Do not shake. They hate that.”",
+    "veste": "Mr Aiguillon folds his conductor’s jacket and hands it to Odilon. Something slips out of the lining. An old ticket, very small.",
+    "ancien": "That one isn’t mine. The conductor before me punched it.",
+    "ticket": "“Child. One way. The Office. In the name of Odilon Passavant.”"
+  },
+  "acte": {
+    "acte1": {
+      "menu": "Act 1"
+    },
+    "acte2": {
+      "menu": "Act 2",
+      "titre": "Act 2: The Carriage That Isn’t There",
+      "texte": "The train has six carriages. Odilon and the suitcase have just been sent to the seventh, with everybody else who has no ticket."
+    },
+    "acte3": {
+      "menu": "Act 3",
+      "titre": "Act 3: Next Stop, None",
+      "texte": "Mr Aiguillon has locked himself in the engine. The train is racing, there is no more ground under the rails, and soon there will be no more rails."
+    }
+  },
+  "qui": {
+    "o": "Odilon",
+    "a": "Mr Aiguillon",
+    "u": "Mr Aiguillon’s voice",
+    "h": "Hortense Terreau",
+    "r": "Mr Roupillon",
+    "t": "Stamp-7",
+    "s": "The man with the false nose",
+    "b": "Berthe Ballast",
+    "v": "The suitcase",
+    "j": "The hat box",
+    "q": "Mrs Quittance, by pneumatic post",
+    "n": "Narrator"
+  },
+  "lieu": {
+    "quai": "The platform of the Night Crosswise",
+    "wagon6": "Carriage 6",
+    "couloir": "The corridor of carriage 6",
+    "wagon7": "Carriage 7",
+    "toit": "The roof of the train",
+    "cabine": "The conductor’s cabin",
+    "locomotive": "The engine",
+    "gauche": "The terminus, left-hand platform",
+    "terminus": "The terminus, right-hand platform"
+  },
+  "intro": {
+    "tube": "A pneumatic tube pokes out of the platform and spits up a suitcase. It rolls, stops at Odilon’s feet and creaks. A ticket is tied to its handle. The train arrives, preceded by a woman laying the rails at a run.",
+    "mission": "“One suitcase, carriage 6. Twenty years in left luggage. It has begun rolling about on its own. Find out whose it is. The Office has paid for a ticket. One.”",
+    "billet": "Ticket.",
+    "voici": "Here.",
+    "lit": "(reading) Miss Suitcase, carriage 6, window seat.",
+    "bienvenue": "(to the suitcase) Welcome aboard, miss.",
+    "vous": "(to Odilon) And you?"
+  },
+  "panneau": {
+    "reglement": "REGULATIONS",
+    "reglement2": "One traveller, one piece of luggage.",
+    "reglement3": "Labelled, weighed, stowed.",
+    "six": "6",
+    "kilos": "104 kg",
+    "kilos2": "81 kg",
+    "reserve": "RESERVED",
+    "reserve2": "in triplicate",
+    "pencher": "Do not lean out",
+    "pencher2": "over other people.",
+    "objets": "Objects travel",
+    "objets2": "free of charge.",
+    "consigne": "No travellers allowed.",
+    "consigne2": "Luggage deposit.",
+    "article": "Article 1: any ticket",
+    "article2": "entitles you to an inspection.",
+    "service": "20 years",
+    "service2": "of service",
+    "objet": "A sign is for reading. Anything else spoils it.",
+    "sept": "CARRIAGE 7",
+    "sept2": "(does not exist)",
+    "janvier": "JANUARY",
+    "gare": "THE TERMINUS",
+    "gauche": "left-hand platform",
+    "droite": "right-hand platform",
+    "horaires": "TIMETABLES, 20 YRS",
+    "depot": "LUGGAGE",
+    "depot2": "DEPOSIT",
+    "violette": "violet",
+    "alarme": "ALARM",
+    "alarme2": "Only the one getting off",
+    "alarme3": "may pull.",
+    "article3": "Article 2: no one gets off",
+    "article4": "unless in good order.",
+    "terminus": "TERMINUS",
+    "quai_gauche": "left-hand platform",
+    "quai_droite": "right-hand platform"
+  },
+  "planete": {
+    "regard": "A planet with rings. The train stops there in leap years, for the postcards.",
+    "objet": "It is very far away. And they surely have an Office of their own."
+  },
+  "train": {
+    "regard": "“The Night Crosswise.” Six carriages. I counted twice, out of politeness.",
+    "non": "Nobody boards without being admitted. And nobody is admitted without being someone. Or something.",
+    "objet": "The train is complete. It seems keen to stay that way."
+  },
+  "voie": {
+    "regard": "The rails are still warm. A very broad woman lays them at a run, just ahead of the engine. She has already gone."
+  },
+  "tube": {
+    "regard": "The Office’s pneumatic tube. It goes everywhere. Even to a platform attached to nothing.",
+    "ecouter": "(he listens) Someone is typing, very far away. And someone is sighing in triplicate.",
+    "recu": "Not yet. One only sends a receipt once the thing has been returned.",
+    "objet": "The Office would send it back, with a remark."
+  },
+  "reglement": {
+    "regard": "“One traveller, one piece of luggage. Labelled, weighed, stowed.” The suitcase has the ticket, so the suitcase is the traveller. All it lacks is luggage.",
+    "objet": "The regulations want nothing. They want to be read."
+  },
+  "bascule": {
+    "regard": "A luggage scale. It is very accurate, and therefore very rude.",
+    "deja": "Eighty-one kilos. I shall leave it at that.",
+    "etiquette": "The scale is for labelled luggage only. You have no label.",
+    "objet": "One has to step onto it. With all that implies."
+  },
+  "aiguillon": {
+    "regard": "The conductor. He punches anything that frightens him. His jacket was cut for somebody else, all of him.",
+    "etiquette": "Labels go on luggage. I am a conductor. The cap makes that clear.",
+    "recu": "A receipt is not a ticket. A ticket is not a receipt. I often say so, at night.",
+    "objet": "(he punches it, to be safe) There. It can’t hurt you now.",
+    "rien": "Nothing at all?",
+    "rien2": "She creaks, I can hear that. But it’s not me she’s talking to.",
+    "jamais": "Never, in twenty years?",
+    "jamais2": "A conductor has no suitcase. He has everyone else’s. It’s far more work.",
+    "votre": "With YOUR belt around it?",
+    "avale": "Mr Aiguillon opens his mouth, closes it, and punches the air between them.",
+    "train": "You are on it.",
+    "train2": "I did not board it. I am on it. That is quite different.",
+    "q_service": "Twenty years of service?",
+    "r_service": "Twenty years. Not a single absence. One cannot be absent from a train.",
+    "q_ficelle": "String?",
+    "r_ficelle": "Regulation cordage. I mislaid my… I have always preferred string.",
+    "q_savon": "You smell of violets.",
+    "r_savon": "It’s the train’s soap. The train smells of violets. Everybody smells of violets. (he sniffs) All right. Hardly anybody."
+  },
+  "embarquer": {
+    "encore": "Miss Suitcase is getting impatient. So, you are?",
+    "encore2": "The train leaves when everything is stowed. You are not stowed.",
+    "badaud": "I am a piece of lug… of lug… a piece of luck.",
+    "badaud2": "That may be. Luck stays on the platform. In my experience.",
+    "accompagne": "I am accompanying her.",
+    "mouchoir": "She is the one with the seat. One doesn’t accompany from the platform. One waves a handkerchief.",
+    "bureau": "The Office only paid for one ticket.",
+    "bonne": "The Office picked the right one.",
+    "debout": "I can travel standing up. I take very little room.",
+    "debout2": "Standing, you’re still a traveller. Lying down, at a pinch, we could talk.",
+    "bagage": "I am a piece of luggage.",
+    "filet": "Mr Aiguillon checks the label, the weight, and the strength of the handle. Everything is in order. He stows Odilon in the luggage net, head towards the window.",
+    "coussin": "Carriage 6. Odilon climbs down from the net. The suitcase is sitting by the window. It has been given a cushion.",
+    "patronne": "Your employer doesn’t say much.",
+    "presente": "She is looking for someone. I help with the carrying."
+  },
+  "etiquettes": {
+    "regard": "Office labels. You write what it is, whose it is, and tie the string. That is almost my entire job.",
+    "ecrire": "“Odilon Passavant. Contents: Odilon Passavant.”",
+    "pose": "He ties it to his coat and tightens the knot. He feels tidier at once.",
+    "contenu": "The contents match. That is rarer than you’d think.",
+    "usage": "First one has to know what to write."
+  },
+  "recu": {
+    "regard": "The suitcase’s receipt. “One suitcase. To be returned to:” and a twenty-year blank.",
+    "signer": "It is waiting for a signature. Mine doesn’t count."
+  },
+  "pesee": {
+    "monte": "Odilon steps onto the scale, suitcase in hand. The needle leaps and points at something very personal.",
+    "kilos": "A hundred and four kilos. The maximum is ninety.",
+    "poches": "I have large pockets.",
+    "vide": "He empties them. A screwdriver, half an apple, eleven pencils, a pocket-emptying form. The needle barely moves.",
+    "toujours": "A hundred and three. It wasn’t the half apple.",
+    "main": "He switches the suitcase to his other hand. The needle jumps, watches it go by, and comes back.",
+    "main2": "A hundred and four, on this side as well.",
+    "souffle": "He empties his lungs and thinks of a feather.",
+    "souffle2": "A hundred and four. And you’ve gone red.",
+    "pose": "Odilon puts the suitcase down beside the scale. The needle drops to eighty-one.",
+    "grossier": "You were weighing a passenger. That is very rude."
+  },
+  "frein": {
+    "traverse": "The train brakes. The suitcase crosses the corridor and stops against Mr Aiguillon’s shoes.",
+    "vous": "She always goes to you.",
+    "pente": "It’s the slope.",
+    "montons": "We are going uphill.",
+    "caractere": "It is a slope with a mind of its own.",
+    "oeil": "Behind a curtain, a sleeper half rises. One of his eyes opens, looks at the suitcase, and makes no comment.",
+    "encore": "The train brakes. The suitcase heads for the same shoes."
+  },
+  "fenetre": {
+    "regard": "Outside, the planets go by one way. We go by the other. Nobody waves.",
+    "regard2": "There is a village asleep on an asteroid. A single lamp is lit. Somebody is waiting, or somebody is reading.",
+    "regard3": "The same night, seen by someone no longer entitled to be here.",
+    "non": "Don’t open it. Mr Ficus is afraid of draughts. And of the void.",
+    "objet": "It would drift off to the stars. And I would have to fetch it back."
+  },
+  "filet": {
+    "regard": "My seat. Between a round bag and a prickly cushion.",
+    "monter": "Later. I still have a crease from last time.",
+    "objet": "The net is full. I should know."
+  },
+  "ecriteau": {
+    "regard": "“Reserved, in triplicate.” It is written out twice more on the back, just in case."
+  },
+  "pencher": {
+    "regard": "“Do not lean out over other people.” That is rather my entire job."
+  },
+  "objets": {
+    "regard": "“Objects travel free of charge.” The regulations are very kind to objects. A little less so to people."
+  },
+  "porte": {
+    "regard": "The compartment door. Beyond it, the corridor. And the conductor, putting things away.",
+    "interdit": "No unaccompanied luggage in the corridors!",
+    "promene": "He is right. Mr Ficus never goes out without his leash. I hold it, but he decides.",
+    "seul": "Luggage doesn’t go out alone. The suitcase would have to walk me.",
+    "ceinture": "The door has no need of a belt. I could use one as a leash."
+  },
+  "sortie": {
+    "objet": "A door is for opening. It asks for little else.",
+    "wagon6": "The compartment of Hortense and Stamp-7. And of Mr Ficus, who insists on it.",
+    "wagon7": "The hatch of carriage 7. Accordion and soup drift up from it.",
+    "avant": "The hatch of carriage 6. The train that exists begins here.",
+    "toit": "The roof hatch. A little wind falls out of it.",
+    "couloir": "The corridor of carriage 6. People sleep there, and get punched there.",
+    "cabine": "His cabin. He left so fast that he didn’t lock it. He did make the bed, though."
+  },
+  "soucoupe": {
+    "regard": "A puddle under the pot. She waters it every morning, and nothing is ever drunk. A plant that hasn’t been thirsty for a very long time.",
+    "objet": "There is already enough water. That is the whole trouble."
+  },
+  "ficus": {
+    "regard": "A ficus on a leash, on a little cart. Its leaves are very shiny. A tag sticks out: “Wash…”. The rest is in the soil.",
+    "regard2": "He is very well. He will always be very well. Few travellers can say as much.",
+    "parler": "Good evening, Mr Ficus.",
+    "silence": "Mr Ficus thinks it over. One senses he doesn’t wish to offend anyone.",
+    "timide": "He is shy with luggage.",
+    "non": "Don’t tug the leash. He’ll follow you once he knows you.",
+    "etiquette": "He already has one. It tells the truth, and everybody pretends not to see it.",
+    "objet": "Thank you on his behalf. He has all he needs."
+  },
+  "hortense": {
+    "regard": "A lady, a hat in bloom, and a plant on a leash. The hat, at least, is alive.",
+    "salut": "Hortense Terreau. And Mr Ficus. Your suitcase is no chatterbox.",
+    "grince": "She creaks.",
+    "bavard": "Mr Ficus isn’t one either. You get used to it.",
+    "salut2": "Do sit down. I mean, do be put down.",
+    "ceinture": "A nice belt. You should show it to someone who knows about waists. I only know about pots.",
+    "ceinture2": "Third hole, always. A very thin man, and one who never changes.",
+    "etiquettes": "He already has a name, thank you. It’s the only thing he’s ever told me.",
+    "recu": "A receipt! The florist never gave me one. He was looking the other way.",
+    "objet": "How kind. Mr Ficus would rather look outside.",
+    "pas": "Are you sure?",
+    "pas2": "I always know what isn’t mine. It’s how I was brought up.",
+    "verte": "What sort of green?",
+    "verte2": "Like Mr Ficus. But I water it less.",
+    "choisie": "He has taste.",
+    "choisie2": "He said nothing against the others. He just looked at that one longer.",
+    "aucune": "Never a leaf. In nine years. Not one?",
+    "goutte": "A drop falls from the saucer. Then another. Hortense lowers her voice.",
+    "forme": "He is in very good shape. For plastic.",
+    "heureux": "He looks happy.",
+    "trouvez": "Do you think so? (a pause) That’s what I tell myself.",
+    "indice": "You can keep a secret, so I’ll help you. That belt: third hole, worn to the leather. It belongs to a very, very thin man.",
+    "secret": "Shh. He hears everything. Well, you never know.",
+    "q_laisse": "Why a leash?",
+    "r_laisse": "The regulations. Luggage can’t walk the corridor alone, nor can a ficus. Someone has to hold the other end.",
+    "q_salon": "Where are you going?",
+    "r_salon": "To the Plant Show. There’s a jury. Juries touch things. (she looks at the saucer) Well, we shall see.",
+    "q_ceinture": "A very thin man. Have you seen one?",
+    "r_ceinture": "On this train? No. Except the conductor. But with him, it’s the jacket that’s large."
+  },
+  "bouquet": {
+    "regard": "A bouquet of forms, beautifully arranged. The pink one in the middle, the acknowledgements all round.",
+    "tremble": "The bouquet is trembling. So is the arm holding it. The rest of the desk pretends not to notice.",
+    "non": "Don’t touch it. It took me four nights to fill in.",
+    "objet": "It is complete. I even attached an attachment."
+  },
+  "tampon": {
+    "regard": "Stamp-7, the robot from the Entry Bureau. He has put on a bow tie. He put it on straight, then crooked, then straight.",
+    "salut": "Mr Passavant. Stamp-7, Entry Bureau. You knew me when I was in refusals.",
+    "connait": "I remember. You refused me three times before saying hello.",
+    "promu": "Since then I have tried “Accepted”. Once. I no longer sleep.",
+    "salut2": "File open. I am listening.",
+    "etiquettes": "A label is not a form. It is a form that has given up.",
+    "recu": "The recipient’s signature is missing. So is the recipient.",
+    "ceinture": "I have no waist. I have drawers.",
+    "objet": "Attach it to your file. In triplicate.",
+    "pas": "You travel light.",
+    "pas2": "I weigh two hundred and ten kilos. I travel full.",
+    "dossier": "What file?",
+    "dossier2": "“Why I should not go.” Forty pages. I am on page thirty-nine, and I am on the train.",
+    "fleurs": "It’s very well done.",
+    "fleurs2": "Forms in season. The pink one is an acknowledgement of receipt.",
+    "aucune": "No worries. None?",
+    "aiguilles": "Stamp-7’s hands go all the way round. A drawer opens by itself, and closes again.",
+    "avoue": "… I have a request for an appointment. With Mrs Quittance. It is not presentable. Help me copy it out. What would you put after “Subject”?",
+    "calme": "I am perfectly calm. It is noted, stamped, and filed.",
+    "q_ou": "What are you doing on this train?",
+    "r_ou": "I am going to the Office, at the end of the line. Mrs Quittance is not expecting me. I informed her of this in writing.",
+    "q_quittance": "Do you know her?",
+    "r_quittance": "We have exchanged eleven refusals. Hers were better phrased.",
+    "q_etiquette": "Twenty years, are you sure?",
+    "r_etiquette": "The ink is categorical. Twenty years, give or take a night. Somebody left this suitcase on a platform and never came back."
+  },
+  "valise": {
+    "regard": "A leather suitcase, twenty years in left luggage. Two clasps, watching. Locked, from the inside.",
+    "regard2": "She watches people go by. She is waiting for one.",
+    "vers": "She stopped against his shoes. Twenty years in left luggage, and she goes straight to the point.",
+    "ceinture": "A man’s belt holds her round the middle. Somebody travelled holding up his trousers.",
+    "defaire": "Excuse me, miss. I am borrowing this.",
+    "soulagee": "Creeeak… phew.",
+    "prendre": "One doesn’t carry a passenger. She has excellent wheels.",
+    "grince": "Creak.",
+    "oui": "She says yes. I don’t know to what.",
+    "grince2": "Creak. Creak.",
+    "oui2": "She insists. I still don’t know on what.",
+    "ouvrir": "She will open when somebody says she is theirs. I understand her.",
+    "etiquette": "“One suitcase. To be returned to:” I leave the blank. It is there for somebody.",
+    "objet": "She looks at it politely, and goes back to looking for someone."
+  },
+  "ceinture": {
+    "regard": "A man’s belt, a very thin man’s. The third hole is worn out. The others are like new.",
+    "deja": "I am already attached. She has the other end.",
+    "poignet": "The buckle to her handle, the other end to my wrist.",
+    "laisse": "Click. The suitcase checks that it holds. She looks as if she had always wanted an Odilon.",
+    "promene": "Oh, she’s walking you! Mr Ficus likes to go out at this hour too."
+  },
+  "rideaux": {
+    "regard": "Berth curtains, full of little round holes. Somebody punches the curtains at night.",
+    "non": "One does not open people’s curtains. They are asleep, or else pretending.",
+    "objet": "They have enough holes already."
+  },
+  "pendule": {
+    "regard": "Almost midnight. On this train the day changes without anyone getting off."
+  },
+  "cabine": {
+    "regard": "“No travellers allowed. Luggage deposit.” One door, two very different opinions.",
+    "non": "No travellers allowed! That’s my cabin. There’s nothing in it. Certainly not a bowl.",
+    "etiquette": "Not now. The luggage deposit is full. Of me.",
+    "jesuis": "“No travellers allowed. Luggage deposit.” (he shows his label) I am not a traveller.",
+    "lit": "(he reads the label, then the sign, then the label) … Luggage goes in there. Stay stowed.",
+    "range": "Mr Aiguillon stows him personally, between an umbrella and a double bass. Then he closes the door, out of tact.",
+    "billet": "A traveller in good order is a traveller. And no travellers are allowed."
+  },
+  "service": {
+    "regard": "“20 years of service.” Framed, dated, signed. And in tiny letters: “Never got off.”"
+  },
+  "article": {
+    "regard": "“Article 1: any ticket entitles you to an inspection.” Framed right above his head. He can’t look up very often."
+  },
+  "miroir": {
+    "regard": "A mirror. The conductor once punched it, on the edge.",
+    "regard2": "A piece of luggage with a moustache. Very well labelled.",
+    "regard3": "It is empty. It’s a mirror that has lost someone.",
+    "objet": "It shows me a second one. That doesn’t help.",
+    "billet": "I am in order. So is he, I suppose. He looks less certain."
+  },
+  "roupillon": {
+    "regard": "He is asleep. With one eye. The other is following me, and following the suitcase.",
+    "dormez": "Are you asleep?",
+    "profondement": "Deeply.",
+    "encore": "(he snores, then) Go on.",
+    "ceinture": "I sleep without a belt. Every hotel recommends it.",
+    "etiquettes": "Write “Do not disturb”. And wake me at my stop.",
+    "objet": "Zzz. No thank you. Zzz.",
+    "dors": "You talk in your sleep.",
+    "dors2": "And you talk to sleepers. Which of us is more tired?",
+    "pas": "No luggage at all?",
+    "pas2": "I had some. It got off at my stop.",
+    "oreiller": "Is it yours?",
+    "oreiller2": "We are seeing each other.",
+    "vue": "You say you didn’t see it get on just now.",
+    "revais": "I was dreaming.",
+    "voyiez": "What did you see, in your dream?",
+    "reve": "A suitcase. A piece of luggage with a moustache. And a station where I didn’t get off. It was a very long dream. It comes back eleven times.",
+    "savon": "With your eyes closed, you smell better. Your suitcase smells of violet soap. Like someone here.",
+    "sent": "Odilon leans over the clasps. Violets, indeed. There are some in the corridor too, over towards the cap.",
+    "onze": "I told you in a dream. I won’t repeat it awake.",
+    "q_arret": "Which is your stop?",
+    "r_arret": "Mine. I’ve missed it eleven times. I’m getting to know it quite well, from in here.",
+    "q_frere": "Is someone meeting you?",
+    "r_frere": "My brother. He’s waiting on the platform. He is patient. He’s asleep too."
+  },
+  "aiguillon2": {
+    "regard": "His trousers are held up with string. The knot is very neat. It speaks of years of practice.",
+    "bagage": "Luggage walking luggage. No, the other way round. Move along. Gently.",
+    "encore": "What now? I have curtains to check.",
+    "ceinture": "A belt. So what? Plenty of people have had one. Prove to me it’s somebody’s.",
+    "etiquettes": "Keep them. Everyone here knows what they are. Almost."
+  },
+  "question": {
+    "valise": "Is this suitcase yours?"
+  },
+  "detail": {
+    "trop": "One detail too many. I don’t yet know enough to make sense of it."
+  },
+  "nie": {
+    "hortense": "It isn’t mine. Mine is green. Mr Ficus chose it. He has never dropped a leaf.",
+    "tampon": "I have no suitcase. I have a file. I have a bouquet. And no worries whatsoever about my welcome.",
+    "roupillon": "I’m asleep. I have no suitcase. I have a pillow. And I didn’t see it get on just now.",
+    "aiguillon": "It means nothing to me. I never owned a suitcase. Least of all with my belt around it. And I have never boarded this train.",
+    "sanzavis": "I am no one. I take no notes. I did not count six bowls for five. And this is not a false nose.",
+    "berthe": "Not waiting for anyone. Got work to do. Didn’t keep his gloves."
+  },
+  "choix": {
+    "hortense_nie": {
+      "pas": "It isn’t mine.",
+      "verte": "Mine is green.",
+      "choisie": "Mr Ficus chose it.",
+      "feuille": "He has never dropped a leaf."
+    },
+    "tampon_nie": {
+      "pas": "I have no suitcase.",
+      "dossier": "I have a file.",
+      "fleurs": "I have a bouquet.",
+      "inquietude": "And no worries whatsoever about my welcome."
+    },
+    "roupillon_nie": {
+      "dors": "I’m asleep.",
+      "pas": "I have no suitcase.",
+      "oreiller": "I have a pillow.",
+      "monter": "And I didn’t see it get on just now."
+    },
+    "aiguillon_nie": {
+      "rien": "It means nothing to me.",
+      "jamais": "I never owned a suitcase.",
+      "ceinture": "Least of all with my belt around it.",
+      "train": "And I have never boarded this train."
+    },
+    "sanzavis_nie": {
+      "personne": "I am no one.",
+      "notes": "I take no notes.",
+      "bols": "I did not count six bowls for five.",
+      "nez": "And this is not a false nose."
+    },
+    "embarquer": {
+      "bagage": "I am a piece of luggage.",
+      "accompagne": "I am accompanying her.",
+      "bureau": "The Office only paid for one ticket.",
+      "debout": "I can travel standing up.",
+      "partir": "I’ll be back."
+    },
+    "pesee": {
+      "poches": "Empty his pockets",
+      "main": "Switch the suitcase to the other hand",
+      "souffle": "Hold his breath",
+      "poser": "Put the suitcase down",
+      "partir": "Step off the scale"
+    },
+    "hortense": {
+      "valise": "Is this suitcase yours?",
+      "laisse": "Why a leash?",
+      "salon": "Where are you going?",
+      "ceinture": "A very thin man. Have you seen one?"
+    },
+    "tampon": {
+      "valise": "Is this suitcase yours?",
+      "ou": "What are you doing on this train?",
+      "quittance": "Do you know Mrs Quittance?",
+      "etiquette": "Twenty years, are you sure?"
+    },
+    "rdv": {
+      "objet": "“Subject: request for a meeting.”",
+      "mention": "“Delete as appropriate.”",
+      "vous": "“Subject: you.”"
+    },
+    "roupillon": {
+      "valise": "Is this suitcase yours?",
+      "arret": "Which is your stop?",
+      "frere": "Is someone meeting you?"
+    },
+    "aiguillon": {
+      "valise": "Is this suitcase yours?",
+      "service": "Twenty years of service?",
+      "ficelle": "String?",
+      "savon": "You smell of violets."
+    },
+    "coups": {
+      "personne": "Nobody.",
+      "present": "Present.",
+      "parfait": "Nobody’s perfect."
+    },
+    "nappe": {
+      "fenetre": "Wave it at the window",
+      "sol": "Spread it on the floor",
+      "table": "Put it on the table",
+      "partir": "Leave it to dry"
+    },
+    "sanzavis": {
+      "valise": "Is this suitcase yours?",
+      "depuis": "Have you been here long?",
+      "sortir": "How does one get out of here?",
+      "controleur": "Does the conductor know you’re here?"
+    },
+    "berthe": {
+      "aide": "That helper. Did you wait for him?",
+      "pose": "You lay the rails right in front of the train?",
+      "terminus": "Do you know the terminus well?"
+    },
+    "dormeur": {
+      "gares": "What usually wakes you?",
+      "reve": "That dream that keeps coming back, will you tell it to me?"
+    },
+    "controleur": {
+      "billet": "I have a ticket.",
+      "cabine": "May I see your cabin?",
+      "article": "What does Article 1 say?",
+      "controle": "I request an inspection. Of everyone."
+    },
+    "hortense2": {
+      "billet": "You have two tickets?",
+      "donner": "Could Mr Ficus do without his?",
+      "controleur": "What do you make of the conductor?"
+    },
+    "tampon2": {
+      "certifier": "Can Mr Ficus do without a ticket?",
+      "sept": "What do you know about carriage 7?",
+      "bouquet": "Is your bouquet holding up?"
+    },
+    "berthe_nie": {
+      "personne": "Not waiting for anyone.",
+      "travail": "Got work to do.",
+      "gants": "Didn’t keep his gloves."
+    },
+    "chaine": {
+      "titre": "The rail chain",
+      "debuts": "Who?",
+      "fins": "To do what?",
+      "coller": "Assign",
+      "pingouins": "The penguins",
+      "tampon": "Stamp-7",
+      "roupillon": "Mr Roupillon",
+      "sanzavis": "Inspector Sanzavis",
+      "moi": "Me",
+      "glisser": "slide the rails",
+      "rouler": "roll them to the ladder",
+      "monter": "carry them up to the roof",
+      "compter": "count",
+      "poser": "lay the last one, with Berthe",
+      "partir": "Look for more volunteers"
+    },
+    "plan": {
+      "titre": "Twenty years ago, at the terminus",
+      "debuts": "Who?",
+      "fins": "Where?",
+      "coller": "Draw",
+      "jeune": "The young man with the suitcase",
+      "dame": "The lady with the rail",
+      "f_gauche": "at the left-hand window",
+      "f_droite": "at the right-hand window",
+      "q_gauche": "on the left-hand platform",
+      "q_droite": "on the right-hand platform",
+      "partir": "Put the pencil away"
+    },
+    "berthe3": {
+      "aide": "How do we lay faster?",
+      "chaine": "Let’s form a chain.",
+      "attendre": "Are you still waiting for someone?",
+      "dire": "I’m going to tell him you’re waiting for him."
+    },
+    "machine": {
+      "attend": "Someone is waiting for you.",
+      "freiner": "You ought to brake.",
+      "veste": "Whose jacket was it?",
+      "signer": "Who has to sign this fine?",
+      "boite": "Where did this hat box come from?",
+      "tirer": "It’s for you to pull."
+    },
+    "gants": {
+      "pleure": "She cried.",
+      "depecher": "You should hurry.",
+      "taire": "(Say nothing)"
+    },
+    "amende": {
+      "payer": "Can he pay in instalments?",
+      "pitie": "You could look the other way.",
+      "service": "And his twenty years of service?"
+    },
+    "portes": {
+      "gauche": "Left.",
+      "droite": "Right."
+    },
+    "ticket": {
+      "train": "I have never taken this train."
+    }
+  },
+  "rdv": {
+    "objet": "“Subject: request for a meeting.”",
+    "objet2": "I have already written that eleven times. She filed it.",
+    "mention": "“Delete as appropriate.”",
+    "mention2": "I deleted everything. Only the date was left.",
+    "vous": "“Subject: you.”",
+    "silence": "Stamp-7 writes. He stops. The bouquet is no longer trembling.",
+    "case": "It is very short. It fits in a single box.",
+    "remercie": "By way of thanks he leans over the suitcase’s left-luggage tag. It is forbidden. He does it anyway.",
+    "date": "Violet ink, discontinued type, stamped “Terminus”. Deposited twenty years ago, one morning.",
+    "vingt": "Twenty years."
+  },
+  "fin1": {
+    "silence": "Odilon holds out the belt. A silence. The string on the trousers picks this moment to give way.",
+    "elle": "… It means nothing to me.",
+    "trou": "Third hole, violet soap, twenty years. Try it on. To please me.",
+    "troisieme": "The prong drops into the third hole, the most worn, with a small sound like a perfect chord.",
+    "minci": "(very softly) It’s grown thinner.",
+    "minuit": "The clock strikes midnight. He straightens up at once and takes out his punch.",
+    "demain": "Ticket valid on the day of issue. It is now tomorrow. Miss Suitcase is in breach, and so is her luggage. To carriage 7.",
+    "six": "The train has six carriages.",
+    "justement": "Precisely."
+  },
+  "combo": {
+    "ceinture_etiquette": "“One belt. Belongs to someone thin.” I’d rather wait for a name.",
+    "recu_etiquette": "Paper on paper. Stamp-7 would weep.",
+    "etiquettes": "It isn’t lost. I know where it is.",
+    "papier": "Papers don’t like mixing. That is how files happen.",
+    "ceinture": "It has no waist.",
+    "annonce": "A bell, the name of a station. That’s an announcement. All I need is someone to wake.",
+    "billet": "I’d rather keep it presentable. I only have the one.",
+    "cloche": "Ding. That didn’t help, but it was pretty.",
+    "gants": "They don’t need that. They need hands."
+  },
+  "sept": {
+    "porte": "A door that appears on no plan closes behind them. It is warm. There is an accordion, and a smell of soup.",
+    "bonsoir": "Good evening. I was told this carriage didn’t exist.",
+    "chut": "Shh. That is what makes it so pleasant.",
+    "pingouins": "Three penguins are queuing at a table. There is nothing at the front of the queue. They look satisfied.",
+    "coups": "Three knocks at the door. Everybody freezes, including the soup.",
+    "existe": "Is there anyone in this carriage that does not exist?",
+    "personne": "Nobody.",
+    "silence": "The penguins shake their heads, one by one. The silence turns to Odilon."
+  },
+  "poele": {
+    "regard": "A well-fed stove. The soup has been on it since people stopped counting.",
+    "chauffer": "(he warms his hands) For a carriage that doesn’t exist, it is very well heated.",
+    "objet": "I burn nothing that belongs to anyone. And everything belongs to someone."
+  },
+  "nappe": {
+    "regard": "A white tablecloth, drying on a line. Ironed. They know how to entertain here, even nobody.",
+    "prendre": "It is dry, and very white. Where should it go?",
+    "objet": "It is dry. It doesn’t need hanging out.",
+    "drapeau": "Odilon waves it at the window. A small planet, far away, surrenders.",
+    "drapeau2": "Bring that in. People will think we’re somewhere.",
+    "sol": "He spreads it on the floor. The penguins walk round it. One does not tread on a tablecloth. One was brought up properly.",
+    "etale": "Odilon spreads the cloth on the table, under the hatch. The penguins turn round.",
+    "banquise": "A flat white sheet in the middle of nowhere, and the calendar says January. The penguins exchange a look. It is the ice floe.",
+    "empile": "They climb on. There is no room for three. There is room for one, three times. They stack up, all the way to the ceiling.",
+    "ingenieurs": "It is a ladder. I shan’t tell them, they’d be hurt.",
+    "miettes": "The penguins look at the cloth, search it for crumbs, and go back to queuing.",
+    "manque": "To them, a tablecloth is a tablecloth. What’s missing is the season. (he hangs it back on the line)"
+  },
+  "calendrier": {
+    "regard": "January. A plain all in white, a star, a penguin seen from behind. The other three often look at it. Family, perhaps."
+  },
+  "porte7": {
+    "regard": "The door we were shown in by. “Carriage 7 (does not exist).” It is written on the inside, in case anyone was in doubt.",
+    "non": "Locked. A door that doesn’t exist has no handle. That is logical, and annoying.",
+    "etiquette": "“One door. Exists.” It prefers its own version."
+  },
+  "trappe": {
+    "regard": "A hatch, right above the table. It opens onto the roof. I’m short of about five feet of something.",
+    "regard2": "The hatch. The top penguin’s beak is almost touching it.",
+    "haut": "Too high. Even when thinking very hard about a ladder.",
+    "escalade": "Excuse me. Excuse me. Excuse me. Odilon climbs three penguins, very politely. The suitcase comes last, beak to beak.",
+    "objet": "I am the one who has to go through there. Not my things without me."
+  },
+  "pingouins": {
+    "regard": "Three penguins in line. I haven’t asked what they are waiting for. Nor have they.",
+    "regard2": "They look at the table, then the calendar, then the table. They are homesick for somewhere very flat.",
+    "bonsoir": "Good evening, gentlemen. What is the queue for?",
+    "ticket": "The first one hands him a number. It is four.",
+    "suivant": "The first penguin takes a step forward. Then he remembers that he was first, and steps back.",
+    "queue": "They shuffle up to make room for him. It is the kindest thing that has happened all evening.",
+    "etiquettes": "Odilon writes “One penguin”. Three flippers reach out. It would have to say “Three times one penguin”, and that would upset somebody.",
+    "recu": "The first reads it and passes it to the second, who passes it to the third, who gives it back. That is precisely their line of work.",
+    "objet": "They pass it along. It comes back, slightly colder."
+  },
+  "pile": {
+    "regard": "Three penguins, one on top of the other. The one at the bottom has the ice. The one at the top has the view.",
+    "serieux": "They don’t answer. They are at home."
+  },
+  "bols": {
+    "regard": "Six bowls. Three penguins, the man with the nose, and the soup itself, if one is feeling generous. That makes five. Who is the sixth for?",
+    "cinq": "Five bowls. The numbers are right, and that is what worries me.",
+    "non": "Not that one. It’s for… It’s for no one. Have another.",
+    "pourqui": "I’m happy to label it. But whose is it? Here, everybody answers “nobody”.",
+    "etiquette": "“One bowl. Soup from No. 7. Belongs to: nobody.” There, all in order. And I shall know it again.",
+    "pose": "He puts the sixth bowl by the door. They turn down the lamp. They all look elsewhere, very hard.",
+    "disparait": "The door without a handle opens a crack. A hand comes through, a very thin one, in a sleeve that is much too big. The bowl goes away.",
+    "rien": "I saw nothing. In fact I had an excellent view of nothing.",
+    "deja": "It already has its label. Now to see where that goes.",
+    "objet": "Not in the soup. It has done nothing wrong."
+  },
+  "table": {
+    "regard": "A big wooden table, right under the hatch. Quite bare. A tablecloth would suit it.",
+    "banquise": "An ice floe, with bowls on it. The climate is changing.",
+    "objet": "It is already laid. For one too many."
+  },
+  "sanzavis": {
+    "regard": "A man with a nose. The nose is held on by elastic. I am not looking at the elastic.",
+    "salut": "You haven’t seen me. I haven’t written you down.",
+    "note": "You’re holding a notebook.",
+    "non": "It is holding me.",
+    "salut2": "Nobody is listening to you. That’s me.",
+    "etiquettes": "No names. I took a nose so as not to take a name.",
+    "recu": "Put that away. In here, a piece of paper is a provocation.",
+    "billet": "A ticket! Hide it. You’ll make us exist.",
+    "papier": "(his hand goes to his stamp, and his other hand holds it back) No. I am on leave from myself.",
+    "cloche": "Don’t ring that. I’d stand up. It’s nerves.",
+    "objet": "I didn’t see that. You may show it again.",
+    "quelquun": "You do look like someone, though.",
+    "quelquun2": "So I’m told. I have lodged a complaint.",
+    "notes": "You’re writing, right now.",
+    "notes2": "I’m drawing. Letters. One next to the other.",
+    "six": "Six bowls for five. I counted them too.",
+    "nuit": "(he lowers his voice, and his nose) Every night, one gets left by the door. For someone else who doesn’t exist.",
+    "porte": "By morning the bowl has gone. In the evening it comes back. Washed.",
+    "qui": "Who comes for it?",
+    "pasnote": "I didn’t write it down. I should have. If there were a label on that bowl, we’d know where it sleeps.",
+    "toujours": "I still haven’t counted. But I confirm the figure.",
+    "nez": "It has elastic.",
+    "nez2": "It has a delicate constitution.",
+    "q_depuis": "Have you been here long?",
+    "r_depuis": "Officially, I haven’t arrived.",
+    "q_sortir": "How does one get out of here?",
+    "r_sortir": "Through the hatch. You would need to be tall. Or numerous.",
+    "q_controleur": "Does the conductor know you’re here?",
+    "r_controleur": "He knocks every night, we say “nobody”, he’s relieved. I’ve never seen a man so glad to find no one."
+  },
+  "ciel": {
+    "regard": "A planet with rings goes by, very close. It is offended that we aren’t stopping.",
+    "regard2": "So many stars, and not a single label. I mustn’t think about it."
+  },
+  "cheminee": {
+    "regard": "The chimney of the carriage that doesn’t exist. It smokes beautifully."
+  },
+  "loco": {
+    "regard": "The engine, right at the front. Between us and it there is the wind, and a lady with work to do."
+  },
+  "berthe": {
+    "poussez": "Mind out.",
+    "passage": "She comes through with a ten-foot rail. She has right of way. Or rather, the rail does.",
+    "regard": "The rail layer. Shoulders like a barn door, and hands that know where they are going.",
+    "valise": "Madam, is this suitcase yours?",
+    "non": "No.",
+    "suite": "Odilon waits for the rest. There isn’t any.",
+    "tout": "Is that all?",
+    "rail": "Got a rail.",
+    "occupee": "Busy.",
+    "lourd": "Heavy, a rail.",
+    "bout": "Allow me. I’ll take the other end.",
+    "arret": "He takes the other end. She stops dead, for the first time that night.",
+    "aide": "Had a helper lined up. Twenty years back.",
+    "affaire": "He didn’t suit?",
+    "pasdescendu": "Never got off.",
+    "passez": "Go on through. Thanks for the end.",
+    "etiquettes": "A rail’s a rail.",
+    "recu": "I don’t sign. I lay.",
+    "objet": "Not mine."
+  },
+  "outils": {
+    "regard": "A toolbox. The lid looks as if it had something to say. She won’t let anyone near it.",
+    "non": "Don’t touch.",
+    "objet": "That’s no tool."
+  },
+  "berthe2": {
+    "salut": "Yes.",
+    "horaire": "Twenty years old. So’s my track.",
+    "cloche": "Can’t hear. Wind.",
+    "q_aide": "That helper. Did you wait for him?",
+    "r_aide": "A bit. Till evening. Then there was track to lay.",
+    "q_pose": "You lay the rails right in front of the train?",
+    "r_pose": "No use behind it.",
+    "q_terminus": "Do you know the terminus well?",
+    "r_terminus": "I go through. Always the same side."
+  },
+  "roupillon2": {
+    "regard": "Mr Roupillon, upright in his curtain. He sleeps the way others stand guard.",
+    "moi": "I’ve told you everything. One can’t hold back in a dream.",
+    "gares": "I wake at every station. Well, I go back to sleep at every station.",
+    "ronfle": "(he snores on two notes, like a small station)",
+    "secouer": "One doesn’t shake people. One announces them.",
+    "billet": "Ticket. Yes. In my pillow. For eleven trips now."
+  },
+  "dormeur": {
+    "q_gares": "What usually wakes you?",
+    "r_gares": "Nothing. A bell, the name of a station, and one eye opens. The right name never comes at the right time.",
+    "q_reve": "That dream that keeps coming back, could you tell it to me?",
+    "r_reve": "Not just like that. It begins at the terminus. One has to be there."
+  },
+  "reve": {
+    "assez": "Terminus. Yes. I have already dreamt that, thank you.",
+    "incomplet": "Mmm. Which station is it?",
+    "cloche": "The bell rings. Odilon reads out the old timetable, in a station voice. Roupillon sits up straight, both eyes shut.",
+    "terminus": "Terminus. All change. Except for one young man.",
+    "homme": "He has a suitcase. He has no ticket, you can tell by his ears.",
+    "fenetre": "He looks out of the left-hand window.",
+    "voit": "What does he see?",
+    "vide": "An empty platform. He sits down again.",
+    "veste": "It’s cold. There’s a jacket on a hook. It comes with a cap.",
+    "droite": "And on the right?",
+    "personne": "Nobody looked on the right.",
+    "oeil": "His eye opens.",
+    "moi": "I did. I was asleep, so I said nothing."
+  },
+  "aiguillon3": {
+    "regard": "He is pacing. His eyes go straight through me and stop behind, at the wallpaper.",
+    "regard2": "He is punching more quietly. Something is bothering him. There is soup at the corner of his moustache.",
+    "salut": "The gentleman is in order. How very restful.",
+    "courant": "A draught. With a moustache.",
+    "courant2": "There’s nobody here. I should know, I’m talking to him.",
+    "cloche": "My bell. It’s wandering about by itself. Everything is wandering about by itself tonight.",
+    "horaire": "That’s no longer valid. It was, the day that… it isn’t any more."
+  },
+  "billet": {
+    "voici": "Here is a ticket.",
+    "pasfi": "(he reads) “Mr Ficus, Hortense Terreau’s compartment.” … You are not Mr Ficus.",
+    "demande": "No. You asked me if I had a ticket.",
+    "bienvenue": "… That is correct. Clunk. Good evening, sir. You are somebody now.",
+    "montrez": "Then show it. A ticket is for showing.",
+    "bigorneau": "I have a tick… a tick… a ticklish knee.",
+    "bigorneau2": "(to the wallpaper) The draught has a ticklish knee.",
+    "regard": "“Mr Ficus, window seat.” Punched once, dated yesterday. I need a proper punch from today.",
+    "poinconner": "I don’t punch my own ticket. That would be an abuse."
+  },
+  "controleur": {
+    "q_cabine": "May I see your cabin?",
+    "r_cabine": "No travellers allowed. Only luggage goes in there. Labelled. It’s all the company I have.",
+    "q_article": "Article 1 says that any ticket entitles you to an inspection.",
+    "r_article": "Yes. A traveller in good order may ask for the whole train to be inspected. Nobody does. Nobody is that unkind.",
+    "pasencore": "Not yet. If I ask for an inspection, I must already know what it will find."
+  },
+  "hortense2": {
+    "salut": "Oh. I was told you no longer existed. I watered your seat.",
+    "salut2": "Mr Ficus says good evening. I’m translating.",
+    "q_billet": "You have two tickets?",
+    "r_billet": "One for me, one for Mr Ficus. Window seats, both of them.",
+    "r_billet2": "The conductor punched them without a question. He just said: “The gentleman looks rested.”",
+    "q_donner": "Could Mr Ficus do without his?",
+    "r_donner": "And travel how? Without a ticket? At his age? There would have to be a document saying he doesn’t need one. A proper document.",
+    "q_controleur": "What do you make of the conductor?",
+    "r_controleur": "He watches people get off. For a long time. The way you look at cake when you’re on a diet.",
+    "cloche": "Mr Ficus says it’s a C. I know nothing about Cs."
+  },
+  "donner": {
+    "gratuit": "A document, stamped by the Entry Bureau. Mr Ficus travels free of charge.",
+    "billet": "Then he won’t be needing his ticket.",
+    "regarde": "She looks at him for a long time. A drop falls from the saucer.",
+    "jamais": "He never did need one.",
+    "quelquun": "I was the one who wanted to travel with someone.",
+    "merci": "Thank you, madam. And thank you, Mr Ficus."
+  },
+  "tampon2": {
+    "regard": "Stamp-7. He is rehearsing sentences under his breath, and stamping the ones he likes. He hasn’t stamped any yet.",
+    "salut": "You have been declared non-existent. I have asked for a second opinion.",
+    "salut2": "Counter open. So is the bouquet.",
+    "billet": "Transfer of ticket from ornament to luggage. No box forbids it. I looked.",
+    "horaire": "An expired document. It has kept all its dignity.",
+    "q_sept": "What do you know about carriage 7?",
+    "r_sept": "It does not exist. I have the form. It is remarkably thick, for something that doesn’t exist.",
+    "q_bouquet": "Is your bouquet holding up?",
+    "r_bouquet": "An acknowledgement opened during the night. I changed the water. There was no water. I filled in the request."
+  },
+  "certif": {
+    "vague": "Could you certify that Mr Ficus can do without a ticket?",
+    "fondement": "Under what regulation? I need a text. On display, if possible. I am very susceptible to texts on display.",
+    "deja": "It is already certified. I can recertify it, but he’ll think he is ill.",
+    "demande": "“Objects travel free of charge.” It is on display behind you. Would you examine Mr Ficus?",
+    "examen": "Examination of the party concerned.",
+    "eloigne": "Stamp-7 rolls closer, leans over and lifts a leaf with two fingers. He lowers his voice, which takes three clicks.",
+    "racines": "No roots. A tag reading “Washable”.",
+    "bibelot": "It is an ornament.",
+    "beau": "(more softly) A very beautiful ornament, madam."
+  },
+  "plan": {
+    "regard": "A plan of the terminus, in pencil. A train in the middle, a platform on each side. Somebody has rubbed out a lot, always in the same place.",
+    "regard2": "The plan of the terminus. One train, two platforms. Somebody has drawn a little figure, then rubbed it out, always on the same side.",
+    "crayon": "I have eleven pencils. Let us see who was where, that evening."
+  },
+  "lit": {
+    "regard": "A narrow bed, made with military corners. The pillow has been punched. He must have had a bad dream.",
+    "non": "I am in left luggage. One doesn’t lie down in left luggage. One is put.",
+    "objet": "He’d find it there, and ask it for its ticket."
+  },
+  "cloche": {
+    "regard": "The station bell. He used to ring it at every stop. It’s dusty on the terminus side.",
+    "sonner": "Ding. Somewhere in the corridor, someone snores louder.",
+    "prendre": "I’m borrowing it. I shall return it. That is what I do best.",
+    "objet": "It wouldn’t ring as nicely.",
+    "regard2": "The station bell. It needs a station.",
+    "lui": "He quivered. I should ring it close to him, and announce the station.",
+    "vide": "Ding. Nobody gets off. That is the whole trouble with this train."
+  },
+  "horaires": {
+    "regard": "Twenty years of timetables, stacked on the nail. The oldest is at the bottom. The terminus page is dog-eared.",
+    "prendre": "The oldest one. It’s no use to anyone, so it is of use to me.",
+    "assez": "One is enough. The others say the same thing, only newer."
+  },
+  "etagere": {
+    "regard": "Forgotten luggage, every piece in its place. He dusts them. There’s a little note on each handle: “Patience”.",
+    "non": "I won’t disturb colleagues.",
+    "etiquette": "They already have one. Nicely written, too. This is someone who is fond of lost things.",
+    "objet": "It isn’t lost. It would be taking someone else’s place."
+  },
+  "bol": {
+    "regard": "A bowl. “Soup from No. 7. Belongs to: nobody.” That is my handwriting.",
+    "lave": "He finished it, washed it, and turned it upside down to dry. He knows carriage 7. He eats there every night.",
+    "non": "I’ll leave it. He has to be the one to say it.",
+    "objet": "The bowl has been washed. It would be a shame."
+  },
+  "savon": {
+    "regard": "A bar of violet soap, half used. “Personal supply.” The train doesn’t supply any.",
+    "sentir": "(he sniffs) That is exactly what the inside of the suitcase smells like. From the outside.",
+    "objet": "It isn’t dirty. It is old."
+  },
+  "bibelot": {
+    "regard": "“Ornament, one. Very beautiful. Travels free of charge.” Stamped “Accepted”. So he does use it."
+  },
+  "horaire": {
+    "regard": "A twenty-year-old timetable. Last line: “Terminus, all change.” Somebody has underlined “all”.",
+    "voix": "(in a station voice) “Terminus. All change.”",
+    "ronfle": "Mmm… Without a bell, that’s just an opinion.",
+    "lire": "“Terminus, all change.” Said here, it wakes nobody."
+  },
+  "coups": {
+    "persil": "No… no… noodles, in the soup?",
+    "persil2": "(whispering) Say you’re nobody. We all do.",
+    "present": "Present.",
+    "main": "Everyone claps a hand over his mouth. And one flipper.",
+    "vent": "Was that the wind?",
+    "parfait": "Nobody’s perfect.",
+    "temps": "Behind the door, only the first word got through. A pause. The door opens.",
+    "marmite": "Someone left this behind. Nobody will want it, of course.",
+    "referme": "An oversized sleeve sets down a full pot, piping hot. Then the door closes, very gently.",
+    "formule": "“Nobody’s perfect.” I’ve been looking for the right wording for thirty years. (he writes it down, then hides the pencil)"
+  },
+  "controle": {
+    "demande": "I have a ticket. I request an inspection. Of everyone.",
+    "palit": "Mr Aiguillon turns pale, but Article 1 is Article 1.",
+    "clac": "Clunk, Hortense. Clunk, Roupillon. Clunk, Stamp-7.",
+    "bout": "He reaches the end of the corridor. There is only a mirror left.",
+    "miroir": "Ticket.",
+    "repond": "The mirror does not answer. The man with the false nose stands up, and takes off his nose.",
+    "sanzavis": "Hilaire Sanzavis, inspector.",
+    "note": "I note: one passenger without a ticket. For twenty years.",
+    "mal": "It’s my first offence. I don’t feel at all well.",
+    "suffit": "Mr Aiguillon, all you need to do is…",
+    "parti": "Mr Aiguillon is no longer there. At the far end of the train, a door slams.",
+    "siffle": "The engine whistles, and speeds up. From the loudspeaker comes a very upright voice, with a frog in its throat.",
+    "aucun": "Ladies and gentlemen, next stop: none."
+  },
+  "vide": {
+    "file": "The train is racing. On the roof, a lamp slows down, then stops. Ahead of it there is nothing left to lay anything on.",
+    "sol": "No more ground. Where do I lay it?",
+    "devant": "In front.",
+    "rien": "Nothing in front.",
+    "derriere": "There was nothing behind you either. You’ve always done it this way.",
+    "tient": "She thinks about it. She lays the rail on nothing at all. It holds, out of habit.",
+    "deux": "Needs two.",
+    "ciel": "The sky is underneath as well, now. I avoid checking."
+  },
+  "machine": {
+    "regard": "The engine. Mr Aiguillon is in there, with twenty years of nights and a loudspeaker.",
+    "vide": "Not that way. There’s a gap in my track. Got to lay it first.",
+    "q_freiner": "You ought to brake.",
+    "r_freiner": "And stop where? You need a place to stop. With someone in it, if possible.",
+    "q_veste": "Whose jacket was it?",
+    "r_veste": "The conductor before me. He did get off. He’d left it on the hook. It was cold. In the morning they said “good morning, conductor”. I didn’t dare.",
+    "attablon": "Someone is wait… is wait… is weightlifting.",
+    "pourfreiner": "You’re only saying that so I’ll brake.",
+    "q_signer": "Who has to sign this fine?",
+    "r_signer": "An officer of the Office, with a stamp. And an inspector. I’m short of both. I have always written alone.",
+    "q_boite": "Where did this hat box come from?",
+    "r_boite": "I have never seen it. I don’t own a hat. I have a cap, and that isn’t mine either.",
+    "q_tirer": "You are in good order, Mr Aiguillon. It’s for you to pull.",
+    "coincee": "(he pulls with all his weight, which isn’t much) It’s stuck. Twenty years. I polished it too much.",
+    "tire": "Mr Aiguillon takes hold of the suitcase with both hands and both gloves. He pulls. The handle comes all the way down.",
+    "freine": "The train brakes, for a long time, with all its rails. Then nothing. A bird."
+  },
+  "annonce": {
+    "regard": "Her toolbox. Inside the lid is a small ad, pasted there long ago.",
+    "lit": "“Help wanted laying rails. No experience. I will be waiting for you at the terminus, a rail under my arm. B. Ballast.”",
+    "dos": "One corner has come loose. On the back, in pencil: “Right-hand side. That’s where we lay from.”"
+  },
+  "berthe3": {
+    "regard": "She is holding a rail and looking at the void. It’s hard to say which of them will give way first.",
+    "regard2": "She is laying track on her own, faster than before. She has redone her hair with a bolt.",
+    "salut": "What.",
+    "salut2": "Quick.",
+    "amende": "Too many noughts.",
+    "gants": "Not me. Him.",
+    "q_aide": "How do we lay faster?",
+    "r_aide": "More hands. My spare rails are in No. 7. Got to get them up here.",
+    "q_chaine": "Let’s form a chain. I have some names for you.",
+    "q_attendre": "Are you still waiting for someone?",
+    "personne": "No one?",
+    "personne2": "A person can wait for no one. I’m good at it.",
+    "travail": "Do you ever stop?",
+    "travail2": "Once. One day. Till evening.",
+    "q_dire": "I’m going to tell him you’re waiting for him.",
+    "r_dire": "Tell him size eight."
+  },
+  "gants": {
+    "tombe": "A rail falls. It is the first time in twenty years.",
+    "rarement": "You rarely give details.",
+    "boite": "She opens her toolbox. A pair of new gloves, still tied together.",
+    "huit": "Size eight. He’d written his size. I thought that was serious.",
+    "descendu": "He didn’t get off because he looked to the left. The platform was empty. You were on the right.",
+    "trois": "… Twenty years. The idiot.",
+    "regard": "Work gloves, size eight, new, still tied together. They have been waiting twenty years and haven’t a crease.",
+    "essayer": "I take a nine. And I’m not the one being waited for.",
+    "quelquun": "Someone is waiting for you.",
+    "freine": "You’re only saying that so I’ll brake.",
+    "faux": "Yes. But I can’t say it if it isn’t true.",
+    "pose": "He lays the gloves on the suitcase. They are still tied together.",
+    "pleuvu": "She c… she c… She caught a cold.",
+    "pleuvu2": "Everyone catches cold at the terminus.",
+    "depecher": "You should hurry.",
+    "depecher2": "I hurried once. I went very quickly to the wrong window.",
+    "silence": "Odilon says nothing. Nor does the boiler. It is a silence for four, counting the suitcase and the gloves.",
+    "enfile": "Mr Aiguillon puts on a glove. Size eight.",
+    "mienne": "It’s my suitcase.",
+    "ouvre": "Both clasps open at once.",
+    "pyjama": "Folded pyjamas, a violet soap, a small ad. And a hat box, which isn’t his."
+  },
+  "reserve": {
+    "regard": "The spare rails, under a blanket. Nobody has ever needed so many at once.",
+    "prendre": "(he pulls. The rail doesn’t notice) This will take several of us.",
+    "objet": "They are very neatly stacked. I owe them respect, and a helping hand."
+  },
+  "pingouins2": {
+    "regard": "Three penguins in line, facing an ice floe. Their life is looking up.",
+    "demande": "Gentlemen, there is another queue. It is longer, and there is something at the end of it.",
+    "glissent": "They turn round as one. One lies on his belly and shoots under the table, to demonstrate. On a tablecloth, they can slide anything.",
+    "fiers": "They queued, and the queue was useful. They will be talking about it for years, in silence."
+  },
+  "tampon3": {
+    "demande": "Some rails need moving. Would you volunteer?",
+    "roulettes": "I have four castors and no right of appeal. Put me down. For rolling.",
+    "apres": "I rolled eleven rails. I asked for a receipt for each one. She gave me a bolt. I am keeping it.",
+    "gants": "Items to be delivered by hand. By both hands, in fact."
+  },
+  "sanzavis2": {
+    "regard": "Inspector Sanzavis, without his nose. He looks like someone. It suits him.",
+    "demande": "Inspector, could you make yourself useful without fining anyone?",
+    "compte": "I can count. It’s like fining, but without the unkindness.",
+    "apres": "Eleven rails. I counted eleven rails, and there were eleven. It is the finest night of my career.",
+    "gants": "One pair, two gloves, twenty years. It all adds up. Only he is missing."
+  },
+  "roupillon3": {
+    "demande": "Do you always sleep standing up?",
+    "toits": "Standing, walking, on roofs. One night I carried a piano. Put me wherever it goes uphill.",
+    "apres": "I dreamt I was carrying rails. My back hurts. It was very lifelike.",
+    "gants": "Ah, those. They were in my dream. On the right side."
+  },
+  "hortense3": {
+    "regard": "Hortense is holding the leash with both hands. Mr Ficus isn’t swaying. Seasoned travellers never sway.",
+    "vite": "We are going very fast. Mr Ficus says we aren’t, but I can see he’s holding himself very straight.",
+    "ficus": "Nothing can hurt him, you know. That’s the good thing. I do the trembling for both of us.",
+    "attendre": "Someone waiting for twenty years, that doesn’t surprise me. I’ve been watering for nine.",
+    "gants": "Brand new! Nobody keeps new gloves for twenty years for no reason."
+  },
+  "placer": {
+    "jeune": "The young man, at the left-hand window. Mr Roupillon saw him, with his eyes shut.",
+    "dame": "The lady, on the right-hand platform, a rail under her arm. It’s in her own handwriting.",
+    "jeune_seul": "He is looking at an empty platform. But where is the person waiting for him?",
+    "dame_seul": "She is waiting. What remains is what he was looking at.",
+    "jeune_f_droite": "Nobody looked on the right. Mr Roupillon was very clear, for a man asleep.",
+    "jeune_q_gauche": "On the platform? He never got off. That is the whole story.",
+    "jeune_q_droite": "If he had got off there, he’d have a rail layer’s hands. And I’d have no suitcase.",
+    "dame_f_gauche": "On the train? She never boards. She’s in front.",
+    "dame_f_droite": "She was waiting outside. “At the terminus, a rail under my arm.”",
+    "dame_q_gauche": "That platform was empty. He looked at it long enough.",
+    "dos": "Two little figures, with a train between them. Each is looking the wrong way.",
+    "compris": "She was there. He looked left. All that stood between them was the width of a corridor."
+  },
+  "fenetre2": {
+    "regard": "The left-hand window. It is worn at forehead height."
+  },
+  "chaine": {
+    "pingouins": "Penguins on rails, tablecloth and sliding. They each take a number.",
+    "tampon": "Stamp-7 on rolling. He writes himself a transport order, and approves it.",
+    "roupillon": "Mr Roupillon on the ladder. He carries a rail up on each shoulder, and sleeps in between.",
+    "sanzavis": "The inspector on counting. “One.” There are tears in his eyes.",
+    "moi": "Odilon on the last rail, with Berthe. He takes the other end.",
+    "pingouins_non": "Not their trade. Penguins slide.",
+    "pingouins_non2": "The penguins have a try. They slide.",
+    "tampon_non": "Too heavy. He’s got wheels, hasn’t he?",
+    "tampon_non2": "Stamp-7 takes three steps without rolling. It is very brave, and very short.",
+    "roupillon_non": "He’s asleep. Climb in his sleep, does he?",
+    "roupillon_non2": "Mr Roupillon agrees, lies down on the rail, and dreams of a ladder.",
+    "sanzavis_non": "That one writes things down. Give him numbers.",
+    "sanzavis_non2": "The inspector lifts a rail half an inch, puts it down, and writes: “Half an inch.”",
+    "moi_non": "You held the other end. Stay there.",
+    "moi_non2": "Odilon goes. That leaves the last rail with nobody at the other end. He comes back.",
+    "part": "The chain gets going. Penguins, tablecloth, castors, sleeper, tally. One rail, then two, then eleven, laid on nothing, end to end.",
+    "tient": "It’s holding.",
+    "devant": "The way to the engine is laid. All that’s left is to go there, and to work out what to say."
+  },
+  "chaudiere": {
+    "regard": "The boiler. It feeds on punched tickets. Finished journeys burn well.",
+    "non": "I know nothing about boilers. And it seems to be aware of that.",
+    "objet": "It has already eaten."
+  },
+  "article2": {
+    "regard": "“Article 2: no one gets off unless in good order.” So that is why he doesn’t get off. He read the regulations to the end."
+  },
+  "fenetre3": {
+    "regard": "Outside, a lamp is running ahead of us. It has gained some ground."
+  },
+  "alarme": {
+    "regard": "“Alarm. Only the one getting off may pull.” The handle is gleaming. He polishes it every day, and never pulls it.",
+    "pasmoi": "It isn’t mine to pull. I’m not getting off, I’m accompanying.",
+    "essaie": "I’m only checking that it moves. (he pulls)",
+    "resiste": "The handle comes down an inch, then goes back up. Twenty years of polish, and not one drop of oil.",
+    "poids": "Something heavy needs to hang from it. Twenty-three kilos, for instance.",
+    "objet": "Too light. It doesn’t even notice."
+  },
+  "valise2": {
+    "regard": "Pyjamas, a soap, an ad. And a hat box, in no one’s name, with little holes punched in it. Somebody inside is coughing.",
+    "fermer": "She has only just opened up. One doesn’t close someone who has only just opened up.",
+    "accrocher": "May I, miss? It’s so that we can get off.",
+    "pendue": "Odilon sets the hat box aside, closes the suitcase and hangs it from the handle. Twenty-three kilos of goodwill.",
+    "grince": "Creak!",
+    "etiquette": "“One suitcase. Belongs to: Anatole Aiguillon.” The blank is filled in.",
+    "recu": "He can sign down there, on the platform. One signs once one has arrived."
+  },
+  "aiguillon4": {
+    "regard": "He is standing against the boiler, cap in hand. It’s the first time I’ve seen his hair. It looks lost too.",
+    "regard2": "He stands as upright as ever, but there is somebody inside the jacket now.",
+    "salut2": "I am Mr Aiguillon. The one with the suitcase.",
+    "attendait": "Nobody was waiting for me. I looked.",
+    "gauche": "On the left.",
+    "cote": "It was my side.",
+    "encore": "Next stop: none. I announced it. One doesn’t go back on an announcement.",
+    "etiquettes": "Write “Lost”. No. Write “In progress”.",
+    "recu": "A receipt… I have never received anything."
+  },
+  "amende": {
+    "nom": "Name?",
+    "anatole": "Aiguillon, Anatole.",
+    "honte": "Aren’t you ashamed?",
+    "debut": "Yes. Since the beginning.",
+    "ecrit": "(he writes) 7,305 nights without a ticket.",
+    "signatures": "There. I need the Office’s stamp and an inspector’s signature. Without them I am not in good order. And no one gets off.",
+    "regard": "“Aiguillon, Anatole. 7,305 nights without a ticket.” He took care over it. He even wrote “aggravating circumstance: knew the regulations”.",
+    "payer": "All I have is large pockets. There is nothing in them that looks like 7,305 nights.",
+    "regard2": "Balance: zero. The stamp says “Accepted”. It still needs the inspector.",
+    "regard3": "Stamped, countersigned, settled. It is the tidiest fine I have ever seen.",
+    "nuits": "7,305 nights without a ticket. That is a very large file. Amount: everything he has.",
+    "deja": "It is stamped. Don’t show it to me again, I might be tempted.",
+    "q_payer": "Can he pay in instalments?",
+    "r_payer": "In 7,305 of them. He would finish in twenty years. On this train.",
+    "q_pitie": "You could look the other way.",
+    "r_pitie": "I tried that once. I had to fill in a declaration about it.",
+    "q_service": "He inspected this train every night for twenty years. Was he ever paid?",
+    "moins": "(his hands spin) Less 7,305 nights of service, never claimed. Balance: zero.",
+    "accepte": "He opens his bottom drawer, takes out the “Accepted” stamp, and blows on it.",
+    "habitue": "That is the second time tonight that I have used it. One never gets used to it.",
+    "avant": "I countersign. So somebody has to have signed first. It is my only weakness, and it’s in the regulations.",
+    "contresigne": "I countersign.",
+    "rien": "Nothing to report. (a pause)",
+    "regle": "Well, there was. But it’s settled.",
+    "fait": "It’s signed. I read it over three times. I was good.",
+    "pasencore": "It’s neither stamped nor countersigned. For now, it’s a letter.",
+    "pasencore2": "Balance: zero… (his voice takes a detour) It still needs the inspector.",
+    "rendre": "Your fine, sir. Stamped, countersigned, settled.",
+    "zero": "(he reads it, reads it again, and punches it very gently) Clunk. I am in good order.",
+    "descendre": "Then I can get off. It’s for me to pull. (he doesn’t move) Tell me when it’s time."
+  },
+  "portes": {
+    "deux": "The terminus. Two doors, one on each side. Mr Aiguillon looks at the first, out of habit.",
+    "encore": "The train is waiting, quite still, with its two doors. Mr Aiguillon climbs back in last."
+  },
+  "gauche": {
+    "vide": "An empty platform.",
+    "connais": "I know this one.",
+    "remontons": "Let’s get back on. A train has two sides."
+  },
+  "banc": {
+    "regard": "A bench. Nobody has ever sat on it, and it shows.",
+    "non": "No. That is how it starts. You sit down, and it’s twenty years later.",
+    "objet": "It would stay there. I’m certain of it."
+  },
+  "horloge": {
+    "regard": "It has stopped. At the exact moment he looked, I imagine."
+  },
+  "aiguillon5": {
+    "regard": "He is looking at the empty platform. He has done it 7,305 times, but never from this close.",
+    "connais": "You see. Nobody. I wasn’t lying.",
+    "autre": "No. You were just one door out."
+  },
+  "remonter": {
+    "regard": "The train. It has another door, directly opposite."
+  },
+  "droite": {
+    "jour": "Day is breaking. On the platform stands a very broad woman, out of breath, a rail under her arm. She got off before them: she’s the one who lays the rails.",
+    "retard": "You’re late.",
+    "vingt": "By twenty years. I owe you an explanation. At first I thought, that is, I looked, but not on the right…",
+    "trop": "Too many details.",
+    "bout": "She holds out the other end of the rail. He takes it."
+  },
+  "ticket": {
+    "barre": "It is the only choice. It is crossed out. Odilon looks at it for a long time.",
+    "jamais": "I have never taken this tr… this tr… (a pause)",
+    "ah": "Ah.",
+    "repart": "The train pulls away.",
+    "coups": "In the hat box, somebody knocks three little knocks.",
+    "plainte": "We wish to lodge a complaint."
+  },
+  "mensonge": {
+    "bagage": {
+      "dit": "“I am a piece of luggage.”",
+      "faux": "Luggage is labelled, weighed, stowed. So far I am merely in the way.",
+      "vrai": "It came true. I was put in the net, head towards the window."
+    },
+    "billet": {
+      "dit": "“I have a ticket.”",
+      "faux": "The Office only paid for one, and it belongs to the suitcase.",
+      "vrai": "It came true. It’s Mr Ficus’s, and he no longer needs it."
+    },
+    "attend": {
+      "dit": "“Someone is waiting for you.”",
+      "faux": "I wish. But I’d need to know who, and where.",
+      "vrai": "It came true. It had been true for twenty years, on the other side."
+    },
+    "personne": {
+      "dit": "“Nobody.”",
+      "faux": "Impossible. There is always somebody, even when it’s me.",
+      "vrai": "There was nobody."
+    },
+    "pleure": {
+      "dit": "“She cried.”",
+      "faux": "She didn’t tell me so. It isn’t for me to say.",
+      "vrai": "She cried."
+    },
+    "train": {
+      "dit": "“I have never taken this train.”",
+      "faux": "I can’t say it. I didn’t know it was a lie.",
+      "vrai": "I had never taken this train."
+    }
+  },
+  "cible": {
+    "planete": "The planet with rings",
+    "train": "The Night Crosswise",
+    "voie": "The rails",
+    "tube": "The pneumatic tube",
+    "reglement": "The regulations",
+    "bascule": "The scale",
+    "aiguillon": "Mr Aiguillon, conductor",
+    "valise": "The suitcase",
+    "fenetre": "The window",
+    "filet": "The luggage net",
+    "ecriteau": "The “Reserved” sign",
+    "pencher": "The upper sign",
+    "objets": "The lower sign",
+    "porte": "The compartment door",
+    "soucoupe": "The saucer",
+    "ficus": "Mr Ficus",
+    "hortense": "Hortense Terreau",
+    "bouquet": "The bouquet of forms",
+    "tampon": "Stamp-7",
+    "vers_wagon6": "The compartment",
+    "rideaux": "The berths",
+    "pendule": "The clock",
+    "cabine": "The cabin door",
+    "service": "The little frame",
+    "article": "Article 1",
+    "miroir": "The mirror",
+    "roupillon": "The sleeper",
+    "aiguillon2": "Mr Aiguillon",
+    "poele": "The stove",
+    "nappe": "The tablecloth",
+    "calendrier": "The calendar",
+    "porte7": "The door without a handle",
+    "trappe": "The hatch",
+    "pingouins": "The penguins",
+    "pile": "The penguins, stacked",
+    "bols": "The bowls of soup",
+    "table": "The table",
+    "sanzavis": "The man with the false nose",
+    "ciel": "The sky",
+    "trappe_sept": "The hatch of carriage 7",
+    "cheminee": "The chimney",
+    "loco": "The engine",
+    "trappe_avant": "The hatch of carriage 6",
+    "outils": "The toolbox",
+    "berthe": "The rail layer",
+    "berthe2": "Berthe Ballast",
+    "trappe_couloir": "The roof hatch",
+    "roupillon2": "Mr Roupillon",
+    "aiguillon3": "Mr Aiguillon",
+    "retour_couloir": "The corridor",
+    "hortense2": "Hortense Terreau",
+    "tampon2": "Stamp-7",
+    "plan": "The pencil plan",
+    "lit": "The bed",
+    "cloche": "The station bell",
+    "horaires": "The old timetables",
+    "etagere": "The forgotten luggage",
+    "bol": "The upturned bowl",
+    "savon": "The soap",
+    "retour_cabine": "The corridor",
+    "machine": "The engine",
+    "berthe3": "Berthe Ballast",
+    "reserve": "The spare rails",
+    "pingouins2": "The penguins",
+    "tampon3": "Stamp-7",
+    "sanzavis2": "Inspector Sanzavis",
+    "roupillon3": "Mr Roupillon",
+    "hortense3": "Hortense and Mr Ficus",
+    "fenetre2": "The left-hand window",
+    "chaudiere": "The boiler",
+    "article2": "Article 2",
+    "fenetre3": "The window",
+    "alarme": "The alarm handle",
+    "retour_toit": "The roof of the train",
+    "valise2": "The open suitcase",
+    "aiguillon4": "Mr Aiguillon",
+    "banc": "The bench",
+    "horloge": "The clock",
+    "aiguillon5": "Mr Aiguillon",
+    "remonter": "The train"
+  },
+  "verbe": {
+    "train": {
+      "use": "Board"
+    },
+    "tube": {
+      "use": "Listen"
+    },
+    "bascule": {
+      "use": "Step on"
+    },
+    "valise": {
+      "use": "Open",
+      "take": "Undo the belt"
+    },
+    "filet": {
+      "use": "Climb back in"
+    },
+    "porte": {
+      "use": "Go out"
+    },
+    "vers_wagon6": {
+      "use": "Go in"
+    },
+    "rideaux": {
+      "use": "Open"
+    },
+    "cabine": {
+      "use": "Go in"
+    },
+    "poele": {
+      "use": "Warm up"
+    },
+    "nappe": {
+      "take": "Take down"
+    },
+    "porte7": {
+      "use": "Open"
+    },
+    "trappe": {
+      "use": "Climb"
+    },
+    "bols": {
+      "use": "Take the sixth"
+    },
+    "trappe_sept": {
+      "use": "Go down"
+    },
+    "trappe_avant": {
+      "use": "Go down"
+    },
+    "outils": {
+      "use": "Open"
+    },
+    "berthe": {
+      "use": "Take the other end of the rail"
+    },
+    "trappe_couloir": {
+      "use": "Climb onto the roof"
+    },
+    "roupillon2": {
+      "use": "Shake him"
+    },
+    "retour_couloir": {
+      "use": "Go out"
+    },
+    "plan": {
+      "use": "Draw on it"
+    },
+    "lit": {
+      "use": "Lie down"
+    },
+    "cloche": {
+      "use": "Ring",
+      "take": "Borrow"
+    },
+    "horaires": {
+      "take": "Take the oldest"
+    },
+    "etagere": {
+      "use": "Rummage"
+    },
+    "savon": {
+      "use": "Sniff"
+    },
+    "retour_cabine": {
+      "use": "Go out"
+    },
+    "machine": {
+      "use": "Go there"
+    },
+    "reserve": {
+      "take": "Take one"
+    },
+    "chaudiere": {
+      "use": "Touch the levers"
+    },
+    "alarme": {
+      "use": "Pull"
+    },
+    "retour_toit": {
+      "use": "Back to the roof"
+    },
+    "valise2": {
+      "use": "Hang it on the alarm handle"
+    },
+    "banc": {
+      "use": "Sit down"
+    },
+    "remonter": {
+      "use": "Get back on"
+    }
+  },
+  "objet": {
+    "etiquettes": "Labels, with their string",
+    "recu": "The receipt to be signed",
+    "ceinture": "A very thin man’s belt",
+    "bibelot": "Mr Ficus’s certificate",
+    "billet": "Mr Ficus’s ticket",
+    "cloche": "The station bell",
+    "horaire": "A twenty-year-old timetable",
+    "gants": "New gloves, size eight",
+    "amende": "Mr Aiguillon’s fine",
+    "amende_tampon": "The fine, stamped",
+    "amende_reglee": "The fine, settled"
+  },
+  "usage": {
+    "etiquettes": "Label yourself",
+    "recu": "Sign",
+    "ceinture": "Tie me to the suitcase",
+    "billet": "Punch",
+    "cloche": "Ring",
+    "horaire": "Announce the station",
+    "gants": "Try on",
+    "amende": "Pay"
+  },
+  "note": {
+    "mission": "A suitcase, twenty years old, that has begun rolling about on its own. Find out whose it is. Only one ticket, and it’s hers.",
+    "poseuse": "A woman lays the rails at a run, just ahead of the train.",
+    "reglement": "“One traveller, one piece of luggage. Labelled, weighed, stowed.” The traveller is the suitcase.",
+    "veste": "The conductor’s jacket was cut for somebody else.",
+    "etiquete": "Labelled: “Odilon Passavant. Contents: Odilon Passavant.”",
+    "bagage": "Mr Aiguillon only admits tickets and luggage. I have no ticket.",
+    "vide": "There is no more ground under the rails. Berthe says it needs two.",
+    "pesee": "Weighed: 81 kg. The rest was the suitcase.",
+    "chercher": "On board. Find out who left this suitcase. Everybody is going to tell me it wasn’t them.",
+    "frein": "When the train brakes, the suitcase always goes to Mr Aiguillon. Even uphill.",
+    "promene": "“No unaccompanied luggage in the corridors.” Mr Ficus has a leash, though.",
+    "soucoupe": "Mr Ficus’s water stays in the saucer. A plant that doesn’t drink.",
+    "ficus": "Mr Ficus travels on a leash. He chooses the direction.",
+    "bouquet": "Stamp-7’s bouquet is trembling. He says everything is fine.",
+    "ceinture": "A man’s belt holds the suitcase shut. Third hole, quite worn. It would make a good leash.",
+    "laisse": "The suitcase is walking me. The regulations are satisfied.",
+    "poinconne": "Somebody punches the curtains at night. He is afraid of something.",
+    "service": "“20 years of service. Never got off.”",
+    "oeil": "The sleeper opens one eye when the train brakes. He has seen the suitcase.",
+    "ficelle": "Mr Aiguillon’s trousers are held up with string. He is short of a belt.",
+    "indices": "I need proof: who the belt fits, where the smell comes from, how old the suitcase is.",
+    "trou": "One detail too many: Mr Ficus has never dropped a leaf.",
+    "d_feuille": "“He has never dropped a leaf.” Why tell me that? Take a closer look at Mr Ficus. Or at what’s underneath him.",
+    "ind_ceinture": "Hortense: the belt belongs to a very, very thin man. Third hole.",
+    "d_inquietude": "“No worries.” Nobody had mentioned any. Look at what he’s holding.",
+    "ind_vingt": "Stamp-7: the suitcase was deposited twenty years ago, at the terminus, one morning.",
+    "d_monter": "“I didn’t see it get on just now.” That’s precise, for a sleeper. Are both his eyes asleep?",
+    "ind_violette": "Mr Roupillon: the suitcase smells of violet soap. Like someone here. Over by the cap.",
+    "sa_ceinture": "He said “my belt”. Nobody had said it was his.",
+    "d_ceinture": "“With my belt around it.” HIS belt. I need three pieces of proof before I point that out.",
+    "sept": "Carriage 7 does not exist. It is full.",
+    "neige": "The calendar says January: a plain all in white. The penguins often look at it.",
+    "trappe": "The way out is the hatch, above the table. One must be tall. Or numerous.",
+    "pile": "Three penguins, one tablecloth, one month of January. That makes a ladder.",
+    "compte": "Six bowls for five. Somebody else eats here.",
+    "nuit": "Every night a bowl goes out and comes back washed. With a label on it, I’d know where it goes.",
+    "bol": "The labelled bowl has gone, up a sleeve that is too big. I must find it.",
+    "d_bols": "“I did not count six bowls for five.” I hadn’t asked. Count the bowls.",
+    "passage": "The rail layer takes up the whole roof. She can’t put anything down.",
+    "rail": "She carries ten-foot rails all alone. And yet a rail has two ends.",
+    "aide": "Berthe Ballast had a helper lined up, twenty years ago. He never got off.",
+    "consigne": "The cabin: “No travellers allowed. Luggage deposit.” I am labelled.",
+    "article": "Article 1: any ticket entitles you to an inspection. Of everyone.",
+    "gares": "One of Mr Roupillon’s eyes opens at stations. It takes a bell, and the right name.",
+    "annonce_gare": "A bell and an old timetable: enough to announce the terminus to a sleeper.",
+    "reve": "Twenty years ago, a young man without a ticket looked to the left. An empty platform. He put on a jacket. Nobody looked on the right.",
+    "courant": "To Mr Aiguillon, I’m a draught. He only sees people in good order.",
+    "mensonge_billet": "“I have a ticket” would have to come true. Someone may have one to spare.",
+    "deux_billets": "Hortense has two tickets: one for her, one for Mr Ficus. There would have to be a document saying he doesn’t need his.",
+    "objets": "“Objects travel free of charge.”",
+    "fondement": "Stamp-7 wants a regulation on display. Read the signs in the compartment again.",
+    "certifie": "Mr Ficus is a very beautiful ornament. It’s stamped. Show it to Hortense, tactfully.",
+    "billet": "I have a ticket. It’s in Mr Ficus’s name.",
+    "en_regle": "Punched. I exist.",
+    "cloche": "The station bell. Dusty on the terminus side.",
+    "horaires": "Twenty years of timetables. The oldest is dog-eared at the terminus page.",
+    "bol_vu": "The labelled bowl is in Mr Aiguillon’s cabin. He eats in carriage 7, with those who have no ticket.",
+    "savon": "A violet soap, his own. The train doesn’t supply any.",
+    "preuves": "Before asking for an inspection: find out where the bowl goes, and what Mr Roupillon saw.",
+    "machine": "Mr Aiguillon is in the engine. Between him and us, there are rails missing.",
+    "reserve": "The spare rails are in carriage 7. It takes a chain: ask everyone what they can do.",
+    "annonce": "Berthe’s ad: “I will be waiting for you at the terminus.” On the back: “Right-hand side.”",
+    "v_pingouins": "The penguins can slide anything on a tablecloth.",
+    "v_tampon": "Stamp-7 has castors. He volunteers for rolling.",
+    "v_roupillon": "Mr Roupillon walks on roofs in his sleep. Put him where it goes uphill.",
+    "v_sanzavis": "Inspector Sanzavis can count. That’s all, and that’s a lot.",
+    "chaine": "The rails are laid all the way to the engine.",
+    "plan": "The plan of the terminus, in the cabin. A pencil would be enough to put everyone back in their place.",
+    "plan_ok": "He was looking left. She was waiting on the right.",
+    "d_gants": "“Didn’t keep his gloves.” What gloves? Before mentioning it, lay the rails, and work out what happened at the terminus.",
+    "attend": "Berthe is still waiting. Size eight. “The idiot.”",
+    "quelquun": "“Someone is waiting for you.” I can’t say it. Not yet.",
+    "ouverte": "The suitcase is Mr Aiguillon’s. It opened by itself.",
+    "amende": "Mr Aiguillon has fined himself: 7,305 nights. It needs the Office’s stamp, then an inspector’s signature. Both are in carriage 7.",
+    "tamponnee": "Twenty years without a ticket, twenty years of unpaid service. Balance: zero. That leaves the inspector.",
+    "contresigne": "Countersigned. To be returned to Mr Aiguillon.",
+    "article2": "Article 2: no one gets off unless in good order.",
+    "alarme": "The alarm: only the one getting off may pull. That isn’t me.",
+    "regle": "Mr Aiguillon is in good order. He can get off. It’s for him to pull.",
+    "coince": "The alarm handle is stuck. Something heavy needs to hang from it.",
+    "pendue": "The suitcase is hanging from the handle. Tell Mr Aiguillon.",
+    "chapeau": "In the suitcase, a hat box that belongs to no one. Something in it coughs.",
+    "ticket": "A child’s ticket, in my name. One way, the Office."
+  },
+  "but": {
+    "monter": {
+      "titre": "Get on the train",
+      "etiquete": {
+        "nom": "Be labelled",
+        "fait": "I am labelled. The contents match.",
+        "soi": "The regulations want labelled luggage. I have labels in my satchel, and I’m not that big."
+      },
+      "pese": {
+        "nom": "Be weighed",
+        "fait": "81 kg. Under ninety.",
+        "passagere": "The needle jumps when I switch the suitcase to my other hand. What if I weren’t the heavy one?",
+        "bascule": "Luggage must be weighed. The scale is on the platform.",
+        "avant": "First, get labelled."
+      },
+      "range": {
+        "nom": "Be stowed",
+        "fait": "Stowed in the net, then climbed down again.",
+        "dire": "Labelled, weighed. All that’s left is to tell Mr Aiguillon what I am.",
+        "avant": "First the label and the scale. It’s written in that order."
+      }
+    },
+    "valise": {
+      "titre": "Find out whose suitcase it is",
+      "sortir": {
+        "nom": "Move about the corridor",
+        "fait": "The suitcase is walking me.",
+        "poignet": "The belt has two ends. One for the suitcase. And the other? Simply use it.",
+        "ficus": "Mr Ficus can go for walks because he has a leash. Something is holding the suitcase round the middle: take it."
+      },
+      "ceinture": {
+        "nom": "Who would this belt fit?",
+        "fait": "A very, very thin man.",
+        "feuille": "Hortense says Mr Ficus has never dropped a leaf, and the water stays in the saucer. Ask her about the suitcase, and pick out that detail.",
+        "soucoupe": "Hortense knows about slender things. But she is keeping a secret. Look under Mr Ficus’s pot."
+      },
+      "savon": {
+        "nom": "What does this suitcase smell of?",
+        "fait": "Violet soap. Like someone here.",
+        "monter": "The sleeper opened one eye. Ask him about the suitcase, and pick out what he shouldn’t have seen.",
+        "oeil": "A sleeper in the corridor doesn’t sleep with both eyes. Take a close look at him.",
+        "couloir": "Someone in the corridor may have a keen nose. First I have to be able to get there."
+      },
+      "date": {
+        "nom": "How old is it?",
+        "fait": "Twenty years. One morning, at the terminus.",
+        "inquietude": "Stamp-7 says he has no worries, and his bouquet is trembling. Point it out, then help him write. The shorter the better.",
+        "bouquet": "Stamp-7 can date ink. But something is troubling him. Look at what he’s holding."
+      },
+      "rendre": {
+        "nom": "Give it back",
+        "fait": "The belt fits him. The suitcase, he won’t have yet.",
+        "donner": "Belt, soap, twenty years: it all points to the same jacket. Ask him about the suitcase and pick out his belt, or hold it out to him.",
+        "avant": "I need three pieces of proof. Everybody has one, behind a detail too many."
+      }
+    },
+    "sept": {
+      "titre": "Leave the carriage that isn’t there",
+      "coups": {
+        "nom": "Answer the door",
+        "fait": "Nobody’s perfect.",
+        "mot": "He wants to hear “nobody”. I can’t say it, it would be false. But a true sentence can begin with that word."
+      },
+      "toit": {
+        "nom": "Reach the hatch",
+        "fait": "The penguins are stacked up to the ceiling.",
+        "nappe": "January, a white plain, the ice floe. There is something large and white on the line. Put it right under the hatch.",
+        "calendrier": "Three penguins would be tall enough, if they were willing. Look at what they are looking at."
+      },
+      "passer": {
+        "nom": "Get past the rail layer",
+        "fait": "I took the other end.",
+        "bout": "She carries everything on her own. A rail has two ends.",
+        "avant": "First, get up on the roof."
+      }
+    },
+    "preuves": {
+      "titre": "Find the passenger without a ticket",
+      "bol": {
+        "nom": "Who eats from the sixth bowl?",
+        "fait": "Mr Aiguillon. He returns it washed.",
+        "cabine": "The labelled bowl went up a sleeve that is too big. His cabin is closed to travellers, not to luggage: try my labels on the door.",
+        "etiquette": "A bowl vanishes every night. With a label on it, I would know it anywhere.",
+        "six": "Six bowls for five. The man with the false nose swears he didn’t count them. Ask him about the suitcase, and pick out that detail.",
+        "compter": "In carriage 7, count the bowls."
+      },
+      "billet": {
+        "nom": "Have a ticket",
+        "fait": "Mr Ficus’s. Punched.",
+        "montrer": "I have a ticket. Show it to Mr Aiguillon: he asked for a ticket, not for my name.",
+        "donner": "Stamp-7 has certified Mr Ficus. Show Hortense the certificate.",
+        "objets": "Mr Ficus has a ticket he doesn’t need. A sign in the compartment says who travels free. Read it, then talk to Stamp-7.",
+        "hortense": "Hortense bought tickets for everybody. Ask her about them.",
+        "avant": "Nobody sells tickets in carriage 7. I must get out first."
+      },
+      "reve": {
+        "nom": "Learn what Mr Roupillon saw",
+        "fait": "An empty platform, on the left. And nobody looked on the right.",
+        "annoncer": "A bell and the name of the station. Let Mr Roupillon hear them.",
+        "cabine": "He dreams when a station is announced. In Mr Aiguillon’s cabin there’s a bell and some old timetables. It only admits luggage.",
+        "avant": "Mr Roupillon is in the corridor of carriage 6. I have to go back there, over the roof."
+      },
+      "controle": {
+        "nom": "Request an inspection",
+        "fait": "One ticket was missing. The conductor’s.",
+        "demander": "I have a ticket, so I am entitled to an inspection. Article 1 is on display in the corridor: read it, then tell Mr Aiguillon.",
+        "avant": "I need the bowl, the ticket and the dream. They all tell the same story."
+      }
+    },
+    "terminus": {
+      "titre": "Get the suitcase opened",
+      "chaine": {
+        "nom": "Lay the rails to the engine",
+        "fait": "Eleven rails, laid on nothing. They’re holding.",
+        "postes": "Everybody has volunteered. Suggest the chain to Berthe, and give each of them the job they said they could do.",
+        "volontaires": "It takes four volunteers: three in carriage 7, one in the corridor. Talk to them.",
+        "berthe": "Ask Berthe how to go faster."
+      },
+      "cote": {
+        "nom": "Work out what happened at the terminus",
+        "fait": "He was looking left. She was waiting on the right.",
+        "placer": "I know where she waited, and where he looked. Draw it on the old plan, in the cabin.",
+        "annonce": "Berthe keeps something inside the lid of her toolbox. Read it."
+      },
+      "berthe": {
+        "nom": "Find out if Berthe is still waiting",
+        "fait": "Yes. Size eight.",
+        "demander": "Ask her if she’s still waiting for someone, and pick out the detail too many.",
+        "avant": "With Berthe, talk comes after work. Lay the rails, and work out the terminus."
+      },
+      "taire": {
+        "nom": "Get Mr Aiguillon to say it’s his",
+        "fait": "“It’s my suitcase.”",
+        "gants": "Give him the gloves, in the engine. Then add nothing. Really nothing.",
+        "avant": "He’ll only brake if someone is waiting for him. It has to be true before I say it."
+      }
+    },
+    "regle": {
+      "titre": "Get off the train",
+      "amende": {
+        "nom": "Settle the fine",
+        "fait": "7,305 minus 7,305. He is in good order.",
+        "rendre": "The fine is settled. Give it back to Mr Aiguillon.",
+        "sanzavis": "It’s stamped. It needs the signature of Inspector Sanzavis, in carriage 7.",
+        "tampon": "Twenty years without a ticket, but twenty years of service. Show the fine to Stamp-7 and remind him.",
+        "service": "How many nights did he work? There’s a little frame in the corridor of carriage 6."
+      },
+      "alarme": {
+        "nom": "Free the alarm handle",
+        "fait": "The suitcase is hanging from the handle.",
+        "poids": "The handle resists. It needs a weight. Twenty-three kilos, wide open, right beside it.",
+        "essayer": "Mr Aiguillon is in good order. See whether the alarm handle moves.",
+        "avant": "First, the fine. No one gets off unless in good order."
+      },
+      "droite": {
+        "nom": "Get off on the right side",
+        "fait": "She held out the other end to him.",
+        "tirer": "Tell Mr Aiguillon it’s for him to pull. Then choose the door he never looked at.",
+        "avant": "Only the one getting off may pull. He isn’t ready yet."
+      }
+    }
+  }
+}

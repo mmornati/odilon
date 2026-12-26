@@ -7,5 +7,5 @@
   "tourner": "Turn your phone sideways: the village is wider than it is tall.", "chargement": "The bus is coming. One day.", "recommencer": "Erase the current game?",
   "episodes": "Choose an episode", "suivant": "Continue with {nom}", "actes": "Replay an act", "piste": "A hint?", "exporter": "Save a copy", "importer": "Load a copy", "importe": "Game found. Close this, then continue.", "importe_non": "This file is not a copy of this game.", "sans_sauvegarde": "This browser refuses to save the game.",
   "oui": "Yes, start over", "non": "No, keep playing", "erreur": "The game’s picture could not be displayed in this browser.",
-  "echo_titre": "Tell the echo", "echo_ferme": "Closed", "echo_quart": "A quarter turn", "echo_demi": "Half a turn", "echo_entendra": "What comes back:", "echo_rien": "nothing at all", "crier": "Shout it", "partir_echo": "Put the jar away"
+  "echo_titre": "Tell the echo", "echo_ferme": "Closed", "echo_quart": "A quarter turn", "echo_demi": "Half a turn", "echo_entendra": "What comes back:", "echo_rien": "nothing at all", "morceaux": "Pick up on part of the answer ({nom})", "crier": "Shout it", "partir_echo": "Put the jar away"
 } }

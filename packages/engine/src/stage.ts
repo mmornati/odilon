@@ -34,6 +34,15 @@ export class Stage {
   private hero!: Rig;
   private path: { x: number; y: number; from: [number, number]; size: number; done: () => void } | null = null;
   private quality = 'hd';
+  /** Le compagnon : où il roule tout seul, et s’il attend le prochain pas d’Odilon. */
+  private pal: Rig | null = null;
+  private slideTo: [number, number] | null = null;
+  private parked = false;
+  private held = false;
+  /** Le paysage qui défile, et la secousse d’un coup de frein. */
+  private trail: Sprite | null = null;
+  private miles = 0;
+  private jerk = 0;
   private calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   onStep: () => void = () => {};
 
@@ -64,7 +73,7 @@ export class Stage {
     return [
       ...PLANES.map((p) => `scenes/${this.quality}/${scene}-${p}`).filter((n) => this.assets.urls[`${n}.avif`]),
       ...s.props.map((p) => `props/${p.image}`),
-      ...new Set(['odilon', ...Object.values(s.actors).map((a) => a.rig)].map((r) => `rigs/${r}`)),
+      ...new Set(['odilon', ...Object.values(s.actors).map((a) => a.rig), ...(this.ep.companion ? [this.ep.companion.rig] : [])].map((r) => `rigs/${r}`)),
     ];
   }
   private known = new Set<string>();
@@ -107,7 +116,7 @@ export class Stage {
     this.props = this.spec.props.map((p) => {
       const sprite = new Sprite(Assets.get<Texture>(`props/${p.image}`));
       sprite.position.set(...this.assets.props[p.image]!);
-      (p.top ? top : over).addChild(sprite);
+      if (p.z !== undefined) { sprite.zIndex = p.z; this.people.addChild(sprite); } else (p.top ? top : over).addChild(sprite);
       return { sprite, when: p.when, shake: p.shake, shaking: false, at: this.assets.props[p.image]! };
     });
     this.labels = this.spec.labels.map((l) => {
@@ -135,8 +144,23 @@ export class Stage {
     this.people.addChild(this.hero);
     this.place(...(spot ?? this.spec.enter[state.from] ?? Object.values(this.spec.enter)[0]!));
     this.hero.facing = this.hero.x < W / 2 ? 1 : -1;
+    this.pal = null; this.slideTo = null; this.parked = false;
+    if (this.ep.companion) {
+      const c = this.ep.companion;
+      this.pal = this.rig(c.rig, c.shadow);
+      this.actors.set(c.id, this.pal);
+      this.people.addChild(this.pal);
+      const back = this.hero.x - this.hero.facing * c.gap;
+      const [x0, , x1] = this.spec.walk;
+      this.pal.position.set(back < x0 - 160 || back > x1 + 160 ? this.hero.x + this.hero.facing * c.gap : back, this.hero.y + 12);
+    }
+    this.trail = null;
+    if (this.spec.travel && this.planes.fond) {
+      const s = (this.trail = new Sprite(this.planes.fond.texture));
+      s.anchor.set(0.5); s.setSize(W + 2, H); s.position.set(W * 1.5, H / 2);
+    }
     const { fond, decor, avant, nuit } = this.planes;
-    this.world.addChild(...[fond, decor, over, this.people, avant, nuit, top].filter((c) => !!c));
+    this.world.addChild(...[fond, this.trail, decor, over, this.people, avant, nuit, top].filter((c) => !!c));
     this.sync(state);
     if (nuit) nuit.alpha = this.dusk;
   }
@@ -152,6 +176,13 @@ export class Stage {
     }
     for (const l of this.labels) l.text.visible = check(state, l.when);
     for (const d of this.ep.hero ?? []) this.hero.dress(d.piece, check(state, d.when), d);
+    if (this.pal) {
+      const c = this.ep.companion!;
+      this.pal.visible = check(state, c.when);
+      this.held = !!c.held && check(state, c.held);
+      for (const d of c.dress ?? []) this.pal.dress(d.piece, check(state, d.when), d);
+      this.follow(0);
+    }
     for (const [name, a] of Object.entries(this.spec.actors)) {
       const r = this.actors.get(name)!;
       r.visible = check(state, a.when);
@@ -176,6 +207,7 @@ export class Stage {
     if (Math.hypot(x - this.hero.x, y - this.hero.y) < 6) { this.path = null; this.hero.walking = false; return Promise.resolve(); }
     if (Math.abs(x - this.hero.x) > 4) this.hero.facing = x > this.hero.x ? 1 : -1;
     this.hero.walking = true;
+    this.parked = false;
     return new Promise((done) => { this.path = { x, y, from: [this.hero.x, this.hero.y], size: this.hero.size, done }; });
   }
 
@@ -189,6 +221,33 @@ export class Stage {
     p.done();
   }
 
+  /** Le compagnon roule tout seul jusqu’à un point. */
+  slide(x: number, y: number) { if (this.pal) { this.slideTo = [x, y]; if (this.calm) this.follow(9); } }
+  /** Un coup de frein : tout le décor fait un pas en avant. */
+  jolt() { if (!this.calm) this.jerk = 1; }
+  /** Où est le compagnon, ou bien où il va s’arrêter. */
+  get pet(): [number, number] { return this.slideTo ?? (this.pal ? [this.pal.x, this.pal.y] : [0, 0]); }
+  private follow(dt: number) {
+    const p = this.pal, c = this.ep.companion;
+    if (!p || !c) return;
+    p.size = this.hero.size * c.scale;
+    if (this.held) {
+      p.position.set(this.hero.x + this.hero.facing * 215 * this.hero.size, this.hero.y - 235 * this.hero.size);
+      p.zIndex = this.hero.y + 1;
+      this.slideTo = null;
+      return;
+    }
+    const far = this.hero.x - p.x;
+    const to: [number, number] | null = this.slideTo ?? (!this.parked && Math.abs(far) > c.gap ? [this.hero.x - Math.sign(far) * c.gap, this.hero.y + 12] : null);
+    if (to) {
+      const left = Math.hypot(to[0] - p.x, to[1] - p.y), go = (this.slideTo ? 1100 : 900) * dt;
+      if (left <= go) { p.position.set(...to); if (this.slideTo) { this.slideTo = null; this.parked = true; } }
+      else p.position.set(p.x + ((to[0] - p.x) / left) * go, p.y + ((to[1] - p.y) / left) * go);
+      p.rotation = this.calm || left <= go ? 0 : Math.sin(p.x / 26) * 0.025;
+    }
+    p.zIndex = p.y;
+  }
+
   look(x: number) { if (Math.abs(x - this.hero.x) > 20) this.hero.facing = x > this.hero.x ? 1 : -1; }
   mood(name: string) { this.hero.setMood(name); }
   anim(actor: string, name: string) { return this.actors.get(actor)?.play(name) ?? Promise.resolve(); }
@@ -198,12 +257,13 @@ export class Stage {
   mouth(actor: string): [number, number] {
     if (actor === 'odilon') return [this.hero.x, this.hero.y - 960 * this.hero.size];
     if (actor === 'sacoche') return [this.hero.x + this.hero.facing * 190 * this.hero.size, this.hero.y - 560 * this.hero.size];
+    if (this.pal && actor === this.ep.companion!.id) return [this.pal.x, this.pal.y - this.ep.companion!.head * this.pal.size];
     const a = this.spec.actors[actor];
     return a ? [a.at[0], a.at[1] + (a.upside ? a.head : -a.head)] : [W / 2, 300];
   }
   /** Celui-là parle la tête en bas : sa bulle se place dessous. */
   upside(actor: string) { return !!this.spec.actors[actor]?.upside; }
-  visibleActor(names: string[], state: State) { return names.find((n) => n === 'sacoche' || this.spec.actors[n] && check(state, this.spec.actors[n]!.when)) ?? null; }
+  visibleActor(names: string[], state: State) { const c = this.ep.companion; return names.find((n) => n === 'sacoche' || n === c?.id && check(state, c.when) || this.spec.actors[n] && check(state, this.spec.actors[n]!.when)) ?? null; }
 
   private paint(l: LabelSpec) { return Texture.from(paintLabel(this.t(l.key), l), true); }
   /** Une police n'est chargée que pour les alphabets utilisés : on attend celui des panneaux avant de peindre. */
@@ -242,14 +302,22 @@ export class Stage {
         if ((this.stepIn -= dt) <= 0) { this.stepIn = 0.33; this.onStep(); }
       }
     }
+    this.follow(dt);
     for (const r of this.actors.values()) if (r.visible) r.update(dt);
     if (!this.calm) for (const p of this.props) if (p.shaking && p.sprite.visible) p.sprite.position.set(p.at[0] + (Math.random() - 0.5) * 7, p.at[1] + (Math.random() - 0.5) * 7);
     const { fond, avant, nuit } = this.planes;
     if (nuit) { nuit.alpha += (this.dusk - nuit.alpha) * Math.min(1, dt * 2.5); nuit.visible = nuit.alpha > 0.01; }
+    if (this.jerk > 0) { this.jerk = Math.max(0, this.jerk - dt * 1.1); this.world.x = (Math.sin(this.jerk * 40) * 9 - 26 * Math.sin(this.jerk * Math.PI)) * this.jerk * this.world.scale.x; }
     if (!this.calm) {
       // Un peu de profondeur : le fond suit moins vite, le premier plan plus vite.
       const k = clamp(this.hero.x / W - 0.5, -0.5, 0.5);
-      if (fond) { fond.setSize(W * 1.02, H * 1.02); fond.x += (W / 2 + k * 34 - fond.x) * Math.min(1, dt * 3); }
+      if (fond && this.trail) {
+        // Le train avance : deux ciels bout à bout, qui se suivent.
+        this.miles = (this.miles + this.spec.travel! * dt * (1 - this.jerk * 0.8)) % W;
+        fond.setSize(W + 2, H);
+        fond.x = W / 2 - this.miles;
+        this.trail.x = fond.x + W;
+      } else if (fond) { fond.setSize(W * 1.02, H * 1.02); fond.x += (W / 2 + k * 34 - fond.x) * Math.min(1, dt * 3); }
       if (avant) { avant.setSize(W * 1.04, H * 1.04); avant.x += (W / 2 - k * 70 - avant.x) * Math.min(1, dt * 3); }
     }
   }

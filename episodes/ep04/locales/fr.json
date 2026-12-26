@@ -1,0 +1,1726 @@
+{
+  "titre": {
+    "serie": "Le Bureau des Objets Perdus",
+    "episode": "Épisode 4",
+    "nom": "La valise du wagon 6",
+    "partie": "En trois actes"
+  },
+  "fin": {
+    "titre": "Fin de La valise du wagon 6",
+    "texte": "La valise est rendue, et son voyageur aussi. Reste une boîte à chapeau, qui souhaite porter plainte.",
+    "bilan": "Mensonges rendus vrais : {n}",
+    "ficus": "Hortense a présenté M. Ficus au Salon des plantes. Il a eu le prix de la plante la mieux aimée. Le jury n’a pas touché.",
+    "jury": "Ils ont dit qu’il était très en forme. Je leur ai dit : « Vous trouvez ? »",
+    "roupillon": "M. Roupillon est descendu au bon arrêt, les yeux ouverts. Son frère dormait sur un banc. Il s’est assis à côté.",
+    "sanzavis": "L’inspecteur Sanzavis a pris la correspondance pour Motus, sans son nez. Il paraît que Placide a préparé un discours.",
+    "six_bis": "Le wagon 7 existe. Il s’appelle « 6 bis ». Les pingouins font la queue pour avoir un billet. Ils sont ravis.",
+    "tampon": "Tampon-7 est resté à bord. Le Bureau est encore loin. Son bouquet a tenu.",
+    "recu": "(il écrit) « Une valise. Rendue. Un voyageur. Descendu. »",
+    "place": "« Parfait. Une boîte à chapeau vous sera signalée. Ne la cherchez pas, elle était dans la valise. J’ai profité de la place. »",
+    "pied": "(en note de bas de page) « Ne secouez pas. Ils ont horreur de cela. »",
+    "veste": "M. Aiguillon plie sa veste de contrôleur et la rend à Odilon. Quelque chose glisse de la doublure. Un vieux ticket, tout petit.",
+    "ancien": "Celui-là n’est pas de moi. C’est l’ancien contrôleur qui l’a poinçonné.",
+    "ticket": "« Enfant. Aller simple. Le Bureau. Au nom d’Odilon Passavant. »"
+  },
+  "acte": {
+    "acte1": {
+      "menu": "Acte 1"
+    },
+    "acte2": {
+      "menu": "Acte 2",
+      "titre": "Acte 2 : Le wagon qui n’existe pas",
+      "texte": "Le train a six wagons. Odilon et la valise viennent d’être envoyés dans le septième, avec tous ceux qui n’ont pas de billet."
+    },
+    "acte3": {
+      "menu": "Acte 3",
+      "titre": "Acte 3 : Prochain arrêt, aucun",
+      "texte": "M. Aiguillon s’est enfermé dans la locomotive. Le train file, il n’y a plus de sol sous les rails, et bientôt plus de rails."
+    }
+  },
+  "qui": {
+    "o": "Odilon",
+    "a": "M. Aiguillon",
+    "u": "La voix de M. Aiguillon",
+    "h": "Hortense Terreau",
+    "r": "M. Roupillon",
+    "t": "Tampon-7",
+    "s": "L’homme au faux nez",
+    "b": "Berthe Ballast",
+    "v": "La valise",
+    "j": "La boîte à chapeau",
+    "q": "Mme Quittance, par pneumatique",
+    "n": "Narration"
+  },
+  "lieu": {
+    "quai": "Le quai du Transversal de nuit",
+    "wagon6": "Wagon 6",
+    "couloir": "Le couloir du wagon 6",
+    "wagon7": "Wagon 7",
+    "toit": "Le toit du train",
+    "cabine": "La cabine du contrôleur",
+    "locomotive": "La locomotive",
+    "gauche": "Le terminus, quai de gauche",
+    "terminus": "Le terminus, quai de droite"
+  },
+  "intro": {
+    "tube": "Un tube pneumatique sort du quai et recrache une valise. Elle roule, s’arrête aux pieds d’Odilon et grince. Un billet est attaché à sa poignée. Le train arrive, précédé d’une femme qui pose les rails en courant.",
+    "mission": "« Une valise, wagon 6. Vingt ans de consigne. Elle s’est mise à rouler toute seule. Trouvez à qui elle est. Le Bureau a payé un billet. Un. »",
+    "billet": "Billet.",
+    "voici": "Voici.",
+    "lit": "(il lit) Mademoiselle Valise, wagon 6, côté fenêtre.",
+    "bienvenue": "(à la valise) Bienvenue à bord, mademoiselle.",
+    "vous": "(à Odilon) Et vous ?"
+  },
+  "panneau": {
+    "reglement": "RÈGLEMENT",
+    "reglement2": "Un voyageur, un bagage.",
+    "reglement3": "Étiqueté, pesé, rangé.",
+    "six": "6",
+    "kilos": "104 kg",
+    "kilos2": "81 kg",
+    "reserve": "RÉSERVÉ",
+    "reserve2": "en trois exemplaires",
+    "pencher": "Défense de se pencher",
+    "pencher2": "sur les autres.",
+    "objets": "Les objets voyagent",
+    "objets2": "gratuitement.",
+    "consigne": "Interdit aux voyageurs.",
+    "consigne2": "Consigne des bagages.",
+    "article": "Article 1 : tout billet",
+    "article2": "donne droit à un contrôle.",
+    "service": "20 ans",
+    "service2": "de service",
+    "objet": "Un panneau, cela se lit. Le reste l’abîme.",
+    "sept": "WAGON 7",
+    "sept2": "(n’existe pas)",
+    "janvier": "JANVIER",
+    "gare": "LE TERMINUS",
+    "gauche": "voie de gauche",
+    "droite": "voie de droite",
+    "horaires": "HORAIRES, 20 ANS",
+    "depot": "CONSIGNE",
+    "depot2": "des bagages",
+    "violette": "violette",
+    "alarme": "ALARME",
+    "alarme2": "Seul celui qui descend",
+    "alarme3": "peut tirer.",
+    "article3": "Article 2 : nul ne descend",
+    "article4": "sans être en règle.",
+    "terminus": "TERMINUS",
+    "quai_gauche": "quai de gauche",
+    "quai_droite": "quai de droite"
+  },
+  "planete": {
+    "regard": "Une planète à anneaux. Le train s’y arrête les années bissextiles, pour les cartes postales.",
+    "objet": "C’est très loin. Et ils ont sûrement leur propre Bureau."
+  },
+  "train": {
+    "regard": "« Le Transversal de nuit. » Six wagons. J’ai compté deux fois, par politesse.",
+    "non": "On ne monte pas sans avoir été admis. Et on n’est pas admis sans être quelqu’un. Ou quelque chose.",
+    "objet": "Le train est complet. Il a l’air de tenir à le rester."
+  },
+  "voie": {
+    "regard": "Les rails sont encore tièdes. Une femme très large les pose en courant, juste devant la locomotive. Elle est déjà repartie."
+  },
+  "tube": {
+    "regard": "Le tube pneumatique du Bureau. Il va partout. Même sur un quai qui ne tient à rien.",
+    "ecouter": "(il écoute) On tape à la machine, très loin. Et quelqu’un soupire en trois exemplaires.",
+    "recu": "Pas encore. On n’envoie un reçu qu’une fois la chose rendue.",
+    "objet": "Le Bureau le renverrait, avec une remarque."
+  },
+  "reglement": {
+    "regard": "« Un voyageur, un bagage. Étiqueté, pesé, rangé. » La valise a le billet : c’est elle, le voyageur. Il lui manque un bagage.",
+    "objet": "Le règlement ne veut rien. Il veut qu’on le lise."
+  },
+  "bascule": {
+    "regard": "Une bascule à bagages. Elle est très juste, donc très impolie.",
+    "deja": "Quatre-vingt-un kilos. Je m’en tiens là.",
+    "etiquette": "La bascule est réservée aux bagages étiquetés. Vous n’avez pas d’étiquette.",
+    "objet": "Il faut monter dessus. Avec tout ce que cela suppose."
+  },
+  "aiguillon": {
+    "regard": "Le contrôleur. Il poinçonne tout ce qui lui fait peur. Sa veste a été coupée pour quelqu’un d’autre, en entier.",
+    "etiquette": "Une étiquette se met sur un bagage. Je suis contrôleur. Cela se voit à la casquette.",
+    "recu": "Un reçu n’est pas un billet. Un billet n’est pas un reçu. Je le dis souvent, la nuit.",
+    "objet": "(il le poinçonne, par prudence) Voilà. Il ne vous fera plus de mal.",
+    "rien": "Rien du tout ?",
+    "rien2": "Elle grince, je l’entends bien. Mais ce n’est pas à moi qu’elle parle.",
+    "jamais": "Jamais, en vingt ans ?",
+    "jamais2": "Un contrôleur n’a pas de valise. Il a celles des autres. C’est beaucoup plus de travail.",
+    "votre": "Avec VOTRE ceinture autour ?",
+    "avale": "M. Aiguillon ouvre la bouche, la referme, et poinçonne l’air entre eux deux.",
+    "train": "Vous y êtes.",
+    "train2": "Je n’y suis pas monté. J’y suis. C’est très différent.",
+    "q_service": "Vingt ans de service ?",
+    "r_service": "Vingt ans. Sans une seule absence. On ne peut pas être absent d’un train.",
+    "q_ficelle": "De la ficelle ?",
+    "r_ficelle": "Du cordage réglementaire. J’ai égaré ma… j’ai toujours préféré la ficelle.",
+    "q_savon": "Vous sentez la violette.",
+    "r_savon": "C’est le savon du train. Le train sent la violette. Tout le monde sent la violette. (il sent) Bon. Presque personne."
+  },
+  "embarquer": {
+    "encore": "Mademoiselle s’impatiente. Alors, vous êtes ?",
+    "encore2": "Le train part quand tout est rangé. Vous n’êtes pas rangé.",
+    "badaud": "Je suis un ba… un ba… un badaud.",
+    "badaud2": "C’est possible. Les badauds restent sur le quai. C’est à cela qu’on les reconnaît.",
+    "accompagne": "Je l’accompagne.",
+    "mouchoir": "C’est elle qui a la place. On n’accompagne pas depuis le quai. On agite un mouchoir.",
+    "bureau": "Le Bureau n’a payé qu’un billet.",
+    "bonne": "Le Bureau a choisi la bonne.",
+    "debout": "Je peux voyager debout. Je prends peu de place.",
+    "debout2": "Debout, c’est encore un voyageur. Couché, à la rigueur, on pourrait discuter.",
+    "bagage": "Je suis un bagage.",
+    "filet": "M. Aiguillon vérifie l’étiquette, le poids, et la solidité de la poignée. Il n’y a rien à redire. Il range Odilon dans le filet, la tête vers la fenêtre.",
+    "coussin": "Wagon 6. Odilon descend du filet. La valise est assise côté fenêtre. On lui a donné un coussin.",
+    "patronne": "Votre patronne ne dit pas grand-chose.",
+    "presente": "Elle cherche quelqu’un. Je l’aide à porter."
+  },
+  "etiquettes": {
+    "regard": "Des étiquettes du Bureau. On écrit ce que c’est, à qui c’est, et l’on ficelle. C’est presque tout mon métier.",
+    "ecrire": "« Odilon Passavant. Contenu : Odilon Passavant. »",
+    "pose": "Il se l’attache au manteau et serre le nœud. Il se sent tout de suite plus en ordre.",
+    "contenu": "Le contenu correspond. C’est plus rare qu’on ne croit.",
+    "usage": "Il faut d’abord savoir quoi écrire dessus."
+  },
+  "recu": {
+    "regard": "Le reçu de la valise. « Une valise. À rendre à : » et un blanc de vingt ans.",
+    "signer": "Il attend une signature. La mienne ne compte pas."
+  },
+  "pesee": {
+    "monte": "Odilon monte sur la bascule, la valise à la main. L’aiguille fait un bond et montre quelque chose de très personnel.",
+    "kilos": "Cent quatre kilos. Le maximum est de quatre-vingt-dix.",
+    "poches": "J’ai de grandes poches.",
+    "vide": "Il les vide. Un tournevis, une demi-pomme, onze crayons, un formulaire de vidage de poches. L’aiguille ne bouge presque pas.",
+    "toujours": "Cent trois. La demi-pomme n’y était pour rien.",
+    "main": "Il change la valise de main. L’aiguille saute, la regarde passer, et revient.",
+    "main2": "Cent quatre, de ce côté-ci aussi.",
+    "souffle": "Il vide ses poumons et pense à une plume.",
+    "souffle2": "Cent quatre. Et vous êtes tout rouge.",
+    "pose": "Odilon pose la valise à côté de la bascule. L’aiguille tombe à quatre-vingt-un.",
+    "grossier": "Vous pesiez une passagère. C’est très grossier."
+  },
+  "frein": {
+    "traverse": "Le train freine. La valise traverse le couloir et s’arrête contre les chaussures de M. Aiguillon.",
+    "vous": "Elle va toujours vers vous.",
+    "pente": "C’est la pente.",
+    "montons": "Nous montons.",
+    "caractere": "C’est une pente qui a du caractère.",
+    "oeil": "Derrière un rideau, un dormeur se lève à demi. Un de ses yeux s’ouvre, regarde la valise, et n’en dit rien.",
+    "encore": "Le train freine. La valise repart vers les mêmes chaussures."
+  },
+  "fenetre": {
+    "regard": "Dehors, les planètes passent dans un sens. Nous passons dans l’autre. Personne ne se salue.",
+    "regard2": "On voit un village endormi sur un astéroïde. Une seule lampe est allumée. Quelqu’un attend, ou quelqu’un lit.",
+    "regard3": "La même nuit, vue par quelqu’un qui n’a plus le droit d’être là.",
+    "non": "N’ouvrez pas, M. Ficus craint les courants d’air. Et le vide.",
+    "objet": "Il partirait vers les étoiles. Il faudrait que j’aille le rechercher."
+  },
+  "filet": {
+    "regard": "Ma place. Entre un carton à chapeaux et un coussin qui pique.",
+    "monter": "Plus tard. J’ai encore un pli de tout à l’heure.",
+    "objet": "Le filet est plein. J’en sais quelque chose."
+  },
+  "ecriteau": {
+    "regard": "« Réservé, en trois exemplaires. » L’écriteau est écrit trois fois, au dos, au cas où."
+  },
+  "pencher": {
+    "regard": "« Défense de se pencher sur les autres. » C’est pourtant tout mon métier."
+  },
+  "objets": {
+    "regard": "« Les objets voyagent gratuitement. » Le règlement est très bon pour les objets. Un peu moins pour les gens."
+  },
+  "porte": {
+    "regard": "La porte du compartiment. Derrière, le couloir. Et le contrôleur, qui range.",
+    "interdit": "Aucun bagage seul dans les couloirs !",
+    "promene": "Il a raison. M. Ficus ne sort jamais sans sa laisse. C’est moi qui la tiens, mais c’est lui qui choisit.",
+    "seul": "Un bagage ne sort pas seul. Il faudrait que la valise me promène.",
+    "ceinture": "La porte n’a pas besoin de ceinture. Moi, il m’en faudrait une laisse."
+  },
+  "sortie": {
+    "objet": "Une porte, cela s’ouvre. C’est à peu près tout ce qu’elle demande.",
+    "wagon6": "Le compartiment d’Hortense et de Tampon-7. Et de M. Ficus, qui y tient.",
+    "wagon7": "La trappe du wagon 7. Il en monte de l’accordéon et de la soupe.",
+    "avant": "La trappe du wagon 6. Le train qui existe commence là.",
+    "toit": "La trappe du toit. Il en tombe un peu de vent.",
+    "couloir": "Le couloir du wagon 6. On y dort, on y poinçonne.",
+    "cabine": "Sa cabine. Il est parti si vite qu’il n’a pas fermé. Il a quand même fait son lit."
+  },
+  "soucoupe": {
+    "regard": "Une flaque, sous le pot. Elle arrose tous les matins, et rien n’est bu. Une plante qui n’a pas soif depuis très longtemps.",
+    "objet": "Il y a déjà assez d’eau. C’est même tout le problème."
+  },
+  "ficus": {
+    "regard": "Un ficus en laisse, sur un petit chariot. Ses feuilles brillent beaucoup. Une étiquette dépasse : « Lav… ». Le reste est dans la terre.",
+    "regard2": "Il va très bien. Il ira toujours très bien. Peu de voyageurs peuvent en dire autant.",
+    "parler": "Bonsoir, monsieur Ficus.",
+    "silence": "M. Ficus réfléchit. On sent qu’il ne veut froisser personne.",
+    "timide": "Il est timide avec les bagages.",
+    "non": "On ne tire pas sur la laisse. Il vous suivra quand il vous connaîtra.",
+    "etiquette": "Il en a déjà une. Elle dit la vérité, et tout le monde fait semblant de ne pas la voir.",
+    "objet": "Merci pour lui. Il a tout ce qu’il lui faut."
+  },
+  "hortense": {
+    "regard": "Une dame, un chapeau qui fleurit, et une plante en laisse. Le chapeau, lui, est vivant.",
+    "salut": "Hortense Terreau. Et M. Ficus. Votre valise n’est pas bavarde.",
+    "grince": "Elle grince.",
+    "bavard": "M. Ficus non plus n’est pas bavard. On s’y fait très bien.",
+    "salut2": "Asseyez-vous. Enfin, posez-vous.",
+    "ceinture": "Une jolie ceinture. Il faudrait la montrer à quelqu’un qui s’y connaît en tailles. Moi, je ne connais que les pots.",
+    "ceinture2": "Troisième trou, toujours. Un homme très mince, et qui ne change pas.",
+    "etiquettes": "Il a déjà un nom, merci. C’est même tout ce qu’il a dit en neuf ans.",
+    "recu": "Un reçu ! Le fleuriste ne m’en a jamais donné. Il regardait ailleurs.",
+    "objet": "C’est gentil. M. Ficus préfère regarder dehors.",
+    "pas": "Vous en êtes sûre ?",
+    "pas2": "Je reconnais toujours ce qui n’est pas à moi. C’est une question d’éducation.",
+    "verte": "Verte comment ?",
+    "verte2": "Comme M. Ficus. Mais elle, je l’arrose moins.",
+    "choisie": "Il a du goût.",
+    "choisie2": "Il n’a rien dit contre les autres. Il a seulement regardé celle-là plus longtemps.",
+    "aucune": "Jamais une feuille. En neuf ans. Aucune ?",
+    "goutte": "Une goutte tombe de la soucoupe. Puis une autre. Hortense baisse la voix.",
+    "forme": "Il est très en forme. Pour du plastique.",
+    "heureux": "Il a l’air heureux.",
+    "trouvez": "Vous trouvez ? (un temps) C’est ce que je me dis.",
+    "indice": "Vous savez garder un secret, alors je vous aide. Votre ceinture : troisième trou, usé jusqu’au cuir. C’est celle d’un homme très, très mince.",
+    "secret": "Chut. Il entend tout. Enfin, on ne sait jamais.",
+    "q_laisse": "Pourquoi une laisse ?",
+    "r_laisse": "Le règlement. Un bagage ne se promène pas seul dans le couloir, un ficus non plus. Quelqu’un doit tenir l’autre bout.",
+    "q_salon": "Où allez-vous ?",
+    "r_salon": "Au Salon des plantes. Il y a un jury. Ils touchent, les jurys. (elle regarde la soucoupe) Enfin, on verra.",
+    "q_ceinture": "Un homme très mince. Vous en avez vu un ?",
+    "r_ceinture": "Dans ce train ? Non. À part le contrôleur. Mais lui, c’est sa veste qui est grosse."
+  },
+  "bouquet": {
+    "regard": "Un bouquet de formulaires, très bien arrangé. Le rose au milieu, les accusés autour.",
+    "tremble": "Le bouquet tremble. Le bras qui le tient, aussi. Le reste du bureau fait comme si de rien n’était.",
+    "non": "N’y touchez pas. J’ai mis quatre nuits à le remplir.",
+    "objet": "Il est complet. J’ai même joint une pièce jointe."
+  },
+  "tampon": {
+    "regard": "Tampon-7, le robot du Bureau des Entrées. Il a mis un nœud papillon. Il l’a mis droit, puis de travers, puis droit.",
+    "salut": "Monsieur Passavant. Tampon-7, Bureau des Entrées. Vous m’avez connu aux refus.",
+    "connait": "Je me souviens. Vous m’avez refusé trois fois avant de me dire bonjour.",
+    "promu": "Depuis, j’ai essayé « Accepté ». Une fois. Je ne dors plus.",
+    "salut2": "Dossier ouvert. Je vous écoute.",
+    "etiquettes": "Une étiquette n’est pas un formulaire. C’est un formulaire qui a renoncé.",
+    "recu": "Il manque la signature du destinataire. Il manque le destinataire.",
+    "ceinture": "Je n’ai pas de taille. J’ai des tiroirs.",
+    "objet": "Joignez-le à votre dossier. En trois exemplaires.",
+    "pas": "Vous voyagez léger.",
+    "pas2": "Je pèse deux cent dix kilos. Je voyage plein.",
+    "dossier": "Quel dossier ?",
+    "dossier2": "« Pourquoi je ne devrais pas y aller. » Quarante pages. J’en suis à la page trente-neuf, et je suis dans le train.",
+    "fleurs": "Il est très réussi.",
+    "fleurs2": "Des formulaires de saison. Le rose est un accusé de réception.",
+    "aucune": "Aucune inquiétude. Aucune ?",
+    "aiguilles": "Les aiguilles de Tampon-7 font un tour complet. Un tiroir s’ouvre, tout seul, et se referme.",
+    "avoue": "… J’ai une demande de rendez-vous. Pour Mme Quittance. Elle n’est pas présentable. Aidez-moi à la recopier. Que mettez-vous, après « Objet » ?",
+    "calme": "Je suis parfaitement calme. C’est noté, tamponné, et classé.",
+    "q_ou": "Que faites-vous dans ce train ?",
+    "r_ou": "Je vais au Bureau, au bout de la ligne. Mme Quittance ne m’attend pas. Je l’ai prévenue par écrit.",
+    "q_quittance": "Vous la connaissez ?",
+    "r_quittance": "Nous avons échangé onze refus. Les siens étaient mieux tournés.",
+    "q_etiquette": "Vingt ans, vous êtes sûr ?",
+    "r_etiquette": "L’encre est formelle. Vingt ans, à une nuit près. Quelqu’un a laissé cette valise sur un quai et n’est jamais revenu."
+  },
+  "valise": {
+    "regard": "Une valise de cuir, vingt ans de consigne. Deux fermoirs, qui regardent. Fermée à clé, de l’intérieur.",
+    "regard2": "Elle regarde passer les gens. Elle en attend un.",
+    "vers": "Elle s’est arrêtée contre ses chaussures. Vingt ans de consigne, et elle va droit au but.",
+    "ceinture": "Une ceinture d’homme la serre par le milieu. Quelqu’un a voyagé en tenant son pantalon.",
+    "defaire": "Pardon, mademoiselle. Je vous emprunte ceci.",
+    "soulagee": "Crrr… ouf.",
+    "prendre": "On ne porte pas une passagère. Elle a de très bonnes roulettes.",
+    "grince": "Crrr.",
+    "oui": "Elle dit oui. Je ne sais pas à quoi.",
+    "grince2": "Crrr. Crrr.",
+    "oui2": "Elle insiste. Je ne sais toujours pas à quoi.",
+    "ouvrir": "Elle s’ouvrira quand on lui dira qu’elle est à quelqu’un. Je la comprends.",
+    "etiquette": "« Une valise. À rendre à : » Je laisse le blanc. Il est là pour quelqu’un.",
+    "objet": "Elle le regarde poliment, et regarde de nouveau le couloir."
+  },
+  "ceinture": {
+    "regard": "Une ceinture d’homme, très mince. Le troisième trou est tout usé. Les autres sont neufs.",
+    "deja": "Je suis déjà attaché. Elle tient l’autre bout.",
+    "poignet": "Une boucle à sa poignée, l’autre bout à mon poignet.",
+    "laisse": "Clic. La valise vérifie que cela tient. Elle a l’air d’avoir toujours voulu un Odilon.",
+    "promene": "Oh, elle vous promène ! M. Ficus aussi aime bien sortir à cette heure-ci."
+  },
+  "rideaux": {
+    "regard": "Des rideaux de couchette, pleins de petits trous ronds. Quelqu’un, la nuit, poinçonne les rideaux.",
+    "non": "On n’ouvre pas les rideaux des gens. Ils dorment, ou bien ils font semblant.",
+    "objet": "Ils ont déjà assez de trous."
+  },
+  "pendule": {
+    "regard": "Minuit moins peu. Dans ce train, on change de jour sans descendre."
+  },
+  "cabine": {
+    "regard": "« Interdit aux voyageurs. Consigne des bagages. » Une seule porte, deux avis très différents.",
+    "non": "Interdit aux voyageurs ! C’est ma cabine. Il n’y a rien dedans. Surtout pas un bol.",
+    "etiquette": "Pas maintenant. La consigne est complète. De moi.",
+    "jesuis": "« Interdit aux voyageurs. Consigne des bagages. » (il montre son étiquette) Je ne suis pas un voyageur.",
+    "lit": "(il lit l’étiquette, puis l’écriteau, puis l’étiquette) … La consigne, c’est là. Restez rangé.",
+    "range": "M. Aiguillon le range lui-même, entre un parapluie et une contrebasse. Puis il referme la porte, par discrétion.",
+    "billet": "Un voyageur en règle est un voyageur. Et c’est interdit aux voyageurs."
+  },
+  "service": {
+    "regard": "« 20 ans de service. » Encadré, daté, signé. Et en tout petit : « Jamais descendu. »"
+  },
+  "article": {
+    "regard": "« Article 1 : tout billet donne droit à un contrôle. » Encadré juste au-dessus de sa tête. Il ne doit pas la lever souvent."
+  },
+  "miroir": {
+    "regard": "Un miroir. Le contrôleur l’a poinçonné, une fois, sur le bord.",
+    "regard2": "Un bagage à moustache. Très bien étiqueté.",
+    "regard3": "Il est vide. C’est un miroir qui a perdu quelqu’un.",
+    "objet": "Il en montre un deuxième. Cela ne m’avance pas.",
+    "billet": "Je suis en règle. Lui aussi, je suppose. Il a l’air moins sûr."
+  },
+  "roupillon": {
+    "regard": "Il dort. D’un œil. L’autre me suit, et suit la valise.",
+    "dormez": "Vous dormez ?",
+    "profondement": "Profondément.",
+    "encore": "(il ronfle, puis) Je vous écoute.",
+    "ceinture": "Je dors sans ceinture. C’est écrit dans tous les hôtels.",
+    "etiquettes": "Écrivez « Ne pas déranger ». Et réveillez-moi à mon arrêt.",
+    "objet": "Zzz. Non merci. Zzz.",
+    "dors": "Vous parlez en dormant.",
+    "dors2": "Et vous, vous parlez aux dormeurs. Lequel est le plus fatigué ?",
+    "pas": "Aucun bagage ?",
+    "pas2": "J’en avais un. Il est descendu à mon arrêt.",
+    "oreiller": "Il est à vous ?",
+    "oreiller2": "On se fréquente.",
+    "vue": "Vous dites que vous ne l’avez pas vue monter tout à l’heure.",
+    "revais": "Je rêvais.",
+    "voyiez": "Que voyiez-vous, en rêve ?",
+    "reve": "Une valise. Un bagage à moustache. Et une gare où je ne suis pas descendu. C’était un très long rêve. Il revient onze fois.",
+    "savon": "Les yeux fermés, on sent mieux. Votre valise sent le savon à la violette. Comme quelqu’un d’ici.",
+    "sent": "Odilon se penche sur les fermoirs. De la violette, en effet. Il y en a aussi dans le couloir, du côté de la casquette.",
+    "onze": "Je vous l’ai dit en rêve. Je ne le redirai pas éveillé.",
+    "q_arret": "À quel arrêt descendez-vous ?",
+    "r_arret": "Le mien. Je l’ai raté onze fois. Je commence à bien le connaître, vu d’ici.",
+    "q_frere": "Quelqu’un vient vous chercher ?",
+    "r_frere": "Mon frère. Il attend sur le quai. Il est patient. Il dort aussi."
+  },
+  "aiguillon2": {
+    "regard": "Son pantalon tient avec de la ficelle. Le nœud est très soigné. On sent des années de pratique.",
+    "bagage": "Un bagage qui promène un bagage. Non, l’inverse. Circulez. Doucement.",
+    "encore": "Quoi encore ? J’ai des rideaux à vérifier.",
+    "ceinture": "Une ceinture. Et alors ? Beaucoup de gens en ont eu une. Prouvez-moi que c’est celle de quelqu’un.",
+    "etiquettes": "Gardez-les. Ici, tout le monde sait ce qu’il est. Presque."
+  },
+  "question": {
+    "valise": "Cette valise est-elle à vous ?"
+  },
+  "detail": {
+    "trop": "Un détail de trop. Il me manque de quoi le comprendre."
+  },
+  "nie": {
+    "hortense": "Ce n’est pas la mienne. La mienne est verte. M. Ficus l’a choisie. Il n’a jamais perdu une feuille.",
+    "tampon": "Je n’ai pas de valise. J’ai un dossier. J’ai un bouquet. Et aucune inquiétude quant à l’accueil.",
+    "roupillon": "Je dors. Je n’ai pas de valise. J’ai un oreiller. Et je ne l’ai pas vue monter tout à l’heure.",
+    "aiguillon": "Elle ne me dit rien. Je n’ai jamais eu de valise. Encore moins avec ma ceinture autour. Et je ne suis jamais monté dans ce train.",
+    "sanzavis": "Je ne suis personne. Je ne prends pas de notes. Je n’ai pas compté six bols pour cinq. Et ce n’est pas un faux nez.",
+    "berthe": "J’attends personne. J’ai du travail. J’ai pas gardé ses gants."
+  },
+  "choix": {
+    "hortense_nie": {
+      "pas": "Ce n’est pas la mienne.",
+      "verte": "La mienne est verte.",
+      "choisie": "M. Ficus l’a choisie.",
+      "feuille": "Il n’a jamais perdu une feuille."
+    },
+    "tampon_nie": {
+      "pas": "Je n’ai pas de valise.",
+      "dossier": "J’ai un dossier.",
+      "fleurs": "J’ai un bouquet.",
+      "inquietude": "Et aucune inquiétude quant à l’accueil."
+    },
+    "roupillon_nie": {
+      "dors": "Je dors.",
+      "pas": "Je n’ai pas de valise.",
+      "oreiller": "J’ai un oreiller.",
+      "monter": "Et je ne l’ai pas vue monter tout à l’heure."
+    },
+    "aiguillon_nie": {
+      "rien": "Elle ne me dit rien.",
+      "jamais": "Je n’ai jamais eu de valise.",
+      "ceinture": "Encore moins avec ma ceinture autour.",
+      "train": "Et je ne suis jamais monté dans ce train."
+    },
+    "sanzavis_nie": {
+      "personne": "Je ne suis personne.",
+      "notes": "Je ne prends pas de notes.",
+      "bols": "Je n’ai pas compté six bols pour cinq.",
+      "nez": "Et ce n’est pas un faux nez."
+    },
+    "embarquer": {
+      "bagage": "Je suis un bagage.",
+      "accompagne": "Je l’accompagne.",
+      "bureau": "Le Bureau n’a payé qu’un billet.",
+      "debout": "Je peux voyager debout.",
+      "partir": "Je reviens."
+    },
+    "pesee": {
+      "poches": "Vider ses poches",
+      "main": "Changer la valise de main",
+      "souffle": "Retenir son souffle",
+      "poser": "Poser la valise",
+      "partir": "Descendre de la bascule"
+    },
+    "hortense": {
+      "valise": "Cette valise est-elle à vous ?",
+      "laisse": "Pourquoi une laisse ?",
+      "salon": "Où allez-vous ?",
+      "ceinture": "Un homme très mince. Vous en avez vu un ?"
+    },
+    "tampon": {
+      "valise": "Cette valise est-elle à vous ?",
+      "ou": "Que faites-vous dans ce train ?",
+      "quittance": "Vous connaissez Mme Quittance ?",
+      "etiquette": "Vingt ans, vous êtes sûr ?"
+    },
+    "rdv": {
+      "objet": "« Objet : demande d’entretien. »",
+      "mention": "« Rayer la mention inutile. »",
+      "vous": "« Objet : vous. »"
+    },
+    "roupillon": {
+      "valise": "Cette valise est-elle à vous ?",
+      "arret": "À quel arrêt descendez-vous ?",
+      "frere": "Quelqu’un vient vous chercher ?"
+    },
+    "aiguillon": {
+      "valise": "Cette valise est-elle à vous ?",
+      "service": "Vingt ans de service ?",
+      "ficelle": "De la ficelle ?",
+      "savon": "Vous sentez la violette."
+    },
+    "coups": {
+      "personne": "Personne.",
+      "present": "Présent.",
+      "parfait": "Personne n’est parfait."
+    },
+    "nappe": {
+      "fenetre": "L’agiter à la fenêtre",
+      "sol": "L’étendre par terre",
+      "table": "La mettre sur la table",
+      "partir": "La laisser sécher"
+    },
+    "sanzavis": {
+      "valise": "Cette valise est-elle à vous ?",
+      "depuis": "Vous êtes ici depuis longtemps ?",
+      "sortir": "Comment sort-on d’ici ?",
+      "controleur": "Le contrôleur sait-il que vous êtes là ?"
+    },
+    "berthe": {
+      "aide": "Cet aide, vous l’avez attendu ?",
+      "pose": "Vous posez les rails juste devant le train ?",
+      "terminus": "Vous connaissez bien le terminus ?"
+    },
+    "dormeur": {
+      "gares": "Qu’est-ce qui vous réveille, d’habitude ?",
+      "reve": "Ce rêve qui revient, vous me le racontez ?"
+    },
+    "controleur": {
+      "billet": "J’ai un billet.",
+      "cabine": "Je peux voir votre cabine ?",
+      "article": "Que dit l’article 1 ?",
+      "controle": "Je demande un contrôle. De tout le monde."
+    },
+    "hortense2": {
+      "billet": "Vous avez deux billets ?",
+      "donner": "M. Ficus pourrait-il se passer du sien ?",
+      "controleur": "Que pensez-vous du contrôleur ?"
+    },
+    "tampon2": {
+      "certifier": "M. Ficus peut-il se passer de billet ?",
+      "sept": "Que savez-vous du wagon 7 ?",
+      "bouquet": "Votre bouquet tient bon ?"
+    },
+    "berthe_nie": {
+      "personne": "J’attends personne.",
+      "travail": "J’ai du travail.",
+      "gants": "J’ai pas gardé ses gants."
+    },
+    "chaine": {
+      "titre": "La chaîne des rails",
+      "debuts": "Qui ?",
+      "fins": "Pour quoi faire ?",
+      "coller": "Donner ce poste",
+      "pingouins": "Les pingouins",
+      "tampon": "Tampon-7",
+      "roupillon": "M. Roupillon",
+      "sanzavis": "L’inspecteur Sanzavis",
+      "moi": "Moi",
+      "glisser": "faire glisser les rails",
+      "rouler": "rouler jusqu’à l’échelle",
+      "monter": "monter sur le toit",
+      "compter": "compter",
+      "poser": "poser le dernier, avec Berthe",
+      "partir": "Chercher d’autres volontaires"
+    },
+    "plan": {
+      "titre": "Il y a vingt ans, au terminus",
+      "debuts": "Qui ?",
+      "fins": "Où ?",
+      "coller": "Dessiner",
+      "jeune": "Le jeune homme à la valise",
+      "dame": "La dame au rail",
+      "f_gauche": "à la fenêtre de gauche",
+      "f_droite": "à la fenêtre de droite",
+      "q_gauche": "sur le quai de gauche",
+      "q_droite": "sur le quai de droite",
+      "partir": "Ranger le crayon"
+    },
+    "berthe3": {
+      "aide": "Comment pose-t-on plus vite ?",
+      "chaine": "Faisons une chaîne.",
+      "attendre": "Attendez-vous encore quelqu’un ?",
+      "dire": "Je vais lui dire que vous l’attendez."
+    },
+    "machine": {
+      "attend": "Quelqu’un vous attend.",
+      "freiner": "Il faudrait freiner.",
+      "veste": "À qui était cette veste ?",
+      "signer": "Qui doit la signer, cette amende ?",
+      "boite": "Cette boîte à chapeau, d’où vient-elle ?",
+      "tirer": "C’est à vous de tirer."
+    },
+    "gants": {
+      "pleure": "Elle a pleuré.",
+      "depecher": "Il faudrait vous dépêcher.",
+      "taire": "(Se taire)"
+    },
+    "amende": {
+      "payer": "Peut-il payer en plusieurs fois ?",
+      "pitie": "Vous pourriez ne rien voir.",
+      "service": "Et ses vingt ans de service ?"
+    },
+    "portes": {
+      "gauche": "À gauche.",
+      "droite": "À droite."
+    },
+    "ticket": {
+      "train": "Je n’ai jamais pris ce train."
+    }
+  },
+  "rdv": {
+    "objet": "« Objet : demande d’entretien. »",
+    "objet2": "J’ai déjà écrit cela onze fois. Elle a classé.",
+    "mention": "« Rayer la mention inutile. »",
+    "mention2": "J’ai tout rayé. Il ne restait que la date.",
+    "vous": "« Objet : vous. »",
+    "silence": "Tampon-7 écrit. Il s’arrête. Le bouquet ne tremble plus.",
+    "case": "C’est très court. Cela tient dans une seule case.",
+    "remercie": "Pour remercier, il se penche sur l’étiquette de consigne de la valise. C’est défendu, il le fait quand même.",
+    "date": "Encre violette, modèle abandonné, tampon « Terminus ». Déposée il y a vingt ans, un matin.",
+    "vingt": "Vingt ans."
+  },
+  "fin1": {
+    "silence": "Odilon tend la ceinture. Un silence. La ficelle du pantalon choisit ce moment pour lâcher.",
+    "elle": "… Elle ne me dit rien.",
+    "trou": "Troisième trou, savon à la violette, vingt ans. Essayez-la. Pour me faire plaisir.",
+    "troisieme": "L’ardillon tombe dans le troisième trou, le plus usé, avec un petit bruit d’accord parfait.",
+    "minci": "(tout bas) Elle a minci.",
+    "minuit": "La pendule sonne minuit. Il se redresse d’un coup et sort sa poinçonneuse.",
+    "demain": "Billet valable le jour de l’émission. Nous sommes demain. Mademoiselle est en infraction, et son bagage aussi. Au wagon 7.",
+    "six": "Le train a six wagons.",
+    "justement": "Justement."
+  },
+  "combo": {
+    "ceinture_etiquette": "« Une ceinture. À quelqu’un de mince. » Je préfère attendre d’avoir le nom.",
+    "recu_etiquette": "Un papier sur un papier. Tampon-7 en pleurerait.",
+    "etiquettes": "Il n’est pas perdu. Je sais où il est.",
+    "papier": "Les papiers n’aiment pas les mélanges. Cela fait des dossiers.",
+    "ceinture": "Cela n’a pas de taille.",
+    "annonce": "Une cloche, un nom de gare. C’est une annonce. Il ne me manque que quelqu’un à réveiller.",
+    "billet": "Je préfère qu’il reste présentable. Je n’en ai qu’un.",
+    "cloche": "Ding. Cela n’a rien arrangé, mais c’était joli.",
+    "gants": "Ils n’ont pas besoin de cela. Ils ont besoin de mains."
+  },
+  "sept": {
+    "porte": "Une porte qui ne figure sur aucun plan se referme derrière eux. Il fait bon. Il y a de l’accordéon, et une odeur de soupe.",
+    "bonsoir": "Bonsoir. On m’a dit que ce wagon n’existait pas.",
+    "chut": "Chut. C’est pour cela qu’on y est bien.",
+    "pingouins": "Trois pingouins font la queue devant une table. Il n’y a rien au bout de la queue. Ils ont l’air satisfaits.",
+    "coups": "Trois coups à la porte. Tout le monde se fige, y compris la soupe.",
+    "existe": "Y a-t-il quelqu’un dans ce wagon qui n’existe pas ?",
+    "personne": "Personne.",
+    "silence": "Les pingouins secouent la tête, un par un. Le silence se tourne vers Odilon."
+  },
+  "poele": {
+    "regard": "Un poêle bien nourri. La soupe est dessus depuis qu’on ne compte plus.",
+    "chauffer": "(il tend les mains) Pour un wagon qui n’existe pas, il chauffe très bien.",
+    "objet": "Je ne brûle rien qui appartienne à quelqu’un. Et tout appartient à quelqu’un."
+  },
+  "nappe": {
+    "regard": "Une nappe blanche, qui sèche sur un fil. Repassée. On sait recevoir, ici, même personne.",
+    "prendre": "Elle est sèche, et très blanche. Où la mettre ?",
+    "objet": "Il est sec. Il n’a pas besoin d’être étendu.",
+    "drapeau": "Odilon l’agite à la fenêtre. Une petite planète, très loin, se rend.",
+    "drapeau2": "Rentrez cela. On va nous croire quelque part.",
+    "sol": "Il l’étend par terre. Les pingouins la contournent. On ne marche pas sur une nappe. On a été élevé.",
+    "etale": "Odilon étend la nappe sur la table, sous la trappe. Les pingouins se retournent.",
+    "banquise": "Une plaque toute blanche, au milieu de rien, et le calendrier dit janvier. Les pingouins échangent un regard. C’est la banquise.",
+    "empile": "Ils y montent. Il n’y a pas de place pour trois. Il y a de la place pour un, trois fois. Ils s’empilent, jusqu’au plafond.",
+    "ingenieurs": "C’est une échelle. Je ne leur dirai pas, ils seraient vexés.",
+    "miettes": "Les pingouins regardent la nappe, cherchent les miettes, et retournent faire la queue.",
+    "manque": "Une nappe, pour eux, c’est une nappe. Il leur manque la saison. (il la remet sur le fil)"
+  },
+  "calendrier": {
+    "regard": "Janvier. Une plaine toute blanche, une étoile, un pingouin de dos. Les trois autres le regardent souvent. De la famille, peut-être."
+  },
+  "porte7": {
+    "regard": "La porte par où l’on nous a fait entrer. « Wagon 7 (n’existe pas). » C’est écrit de l’intérieur, pour ceux qui auraient un doute.",
+    "non": "Fermée. Une porte qui n’existe pas n’a pas de poignée. C’est logique, et c’est agaçant.",
+    "etiquette": "« Une porte. Existe. » Elle préfère sa version."
+  },
+  "trappe": {
+    "regard": "Une trappe, juste au-dessus de la table. Elle donne sur le toit. Il me manque un mètre soixante de quelque chose.",
+    "regard2": "La trappe. Le pingouin du dessus la touche presque du bec.",
+    "haut": "Trop haut. Même en pensant très fort à une échelle.",
+    "escalade": "Pardon. Pardon. Pardon. Odilon grimpe trois pingouins, très poliment. La valise passe en dernier, de bec en bec.",
+    "objet": "C’est moi qui dois passer par là. Pas mes affaires sans moi."
+  },
+  "pingouins": {
+    "regard": "Trois pingouins en file. Je ne leur ai pas demandé ce qu’ils attendent. Eux non plus.",
+    "regard2": "Ils regardent la table, puis le calendrier, puis la table. Ils ont le mal du pays, et il est très plat.",
+    "bonsoir": "Bonsoir, messieurs. C’est la queue pour quoi ?",
+    "ticket": "Le premier lui tend un numéro. C’est le quatre.",
+    "suivant": "Le premier pingouin avance d’un pas. Puis il se souvient qu’il était le premier, et recule.",
+    "queue": "Ils se tassent, pour lui faire une place. C’est la chose la plus aimable qui se soit passée ce soir.",
+    "etiquettes": "Odilon écrit « Un pingouin ». Trois ailes se tendent. Il faudrait écrire « Trois fois un pingouin », et cela vexerait quelqu’un.",
+    "recu": "Le premier le lit et le passe au deuxième, qui le passe au troisième, qui le rend. C’est exactement leur métier.",
+    "objet": "Ils font passer. L’objet revient, un peu plus froid."
+  },
+  "pile": {
+    "regard": "Trois pingouins, l’un sur l’autre. Celui du dessous a la banquise. Celui du dessus a la vue.",
+    "serieux": "Ils ne répondent pas. Ils sont chez eux."
+  },
+  "bols": {
+    "regard": "Six bols. Trois pingouins, l’homme au nez, et la soupe elle-même, si l’on est généreux. Cela fait cinq. Pour qui est le sixième ?",
+    "cinq": "Cinq bols. Le compte est bon, et c’est bien ce qui m’inquiète.",
+    "non": "Pas celui-là. Il est pour… Il n’est pour personne. Mangez dans un autre.",
+    "pourqui": "Je veux bien l’étiqueter. Mais à qui est-il ? Ici, tout le monde répond « personne ».",
+    "etiquette": "« Un bol. Soupe du 7. À : personne. » Comme cela, il est en règle. Et je le reconnaîtrai.",
+    "pose": "Il pose le sixième bol devant la porte. On baisse la lampe. On regarde ailleurs, très fort.",
+    "disparait": "La porte sans poignée s’entrouvre. Une main passe, très mince, dans une manche beaucoup trop grande. Le bol s’en va.",
+    "rien": "Je n’ai rien vu. J’ai même très bien vu que je ne voyais rien.",
+    "deja": "Il a déjà son étiquette. Il ne reste qu’à voir où elle ira.",
+    "objet": "Pas dans la soupe. Elle n’a rien fait."
+  },
+  "table": {
+    "regard": "Une grande table de bois, juste sous la trappe. Toute nue. Une nappe ne lui irait pas mal.",
+    "banquise": "Une banquise, avec des bols. Le climat change.",
+    "objet": "Elle est déjà mise. Pour un de trop."
+  },
+  "sanzavis": {
+    "regard": "Un homme avec un nez. Le nez tient par un élastique. Je ne regarde pas l’élastique.",
+    "salut": "Vous ne m’avez pas vu. Je ne vous ai pas noté.",
+    "note": "Vous tenez un carnet.",
+    "non": "C’est lui qui me tient.",
+    "salut2": "Personne vous écoute.",
+    "etiquettes": "Pas de nom. J’ai pris un nez pour ne pas prendre de nom.",
+    "recu": "Rangez cela. Un papier, ici, c’est une provocation.",
+    "billet": "Un billet ! Cachez-le. Vous allez nous faire exister.",
+    "papier": "(il tend la main vers son tampon, et la retient de l’autre) Non. Je suis en congé de moi-même.",
+    "cloche": "Ne sonnez pas. Je me lèverais. C’est nerveux.",
+    "objet": "Je n’ai rien vu. Vous pouvez le remontrer.",
+    "quelquun": "Vous avez pourtant l’air de quelqu’un.",
+    "quelquun2": "On me le dit. J’ai déposé une réclamation.",
+    "notes": "Vous écrivez, en ce moment.",
+    "notes2": "Je dessine. Des lettres. L’une à côté de l’autre.",
+    "six": "Six bols pour cinq. Je les ai comptés aussi.",
+    "nuit": "(il baisse la voix, et le nez) Toutes les nuits, on en pose un devant la porte. Pour quelqu’un qui n’existe pas non plus.",
+    "porte": "Au matin, le bol n’est plus là. Le soir, il revient. Lavé.",
+    "qui": "Qui vient ?",
+    "pasnote": "Je ne l’ai pas noté. J’aurais dû. S’il y avait une étiquette sur ce bol, on saurait où il dort.",
+    "toujours": "Je n’ai toujours pas compté. Mais je confirme.",
+    "nez": "Il a un élastique.",
+    "nez2": "Il est de constitution fragile.",
+    "q_depuis": "Vous êtes ici depuis longtemps ?",
+    "r_depuis": "Officiellement, je ne suis pas arrivé.",
+    "q_sortir": "Comment sort-on d’ici ?",
+    "r_sortir": "Par la trappe. Il faudrait être grand. Ou nombreux.",
+    "q_controleur": "Le contrôleur sait-il que vous êtes là ?",
+    "r_controleur": "Il frappe tous les soirs, on répond « personne », il est soulagé. Je n’ai jamais vu un homme aussi content de ne trouver personne."
+  },
+  "ciel": {
+    "regard": "Une planète à anneaux passe tout près. Elle est vexée qu’on ne s’arrête pas.",
+    "regard2": "Tellement d’étoiles, et pas une seule étiquette. Il ne faut pas que j’y pense."
+  },
+  "cheminee": {
+    "regard": "La cheminée du wagon qui n’existe pas. Elle fume très bien."
+  },
+  "loco": {
+    "regard": "La locomotive, tout devant. Entre elle et nous, le vent, et une dame qui a du travail."
+  },
+  "berthe": {
+    "poussez": "Poussez-vous.",
+    "passage": "Elle passe avec un rail de trois mètres. C’est elle qui a la priorité. C’est même le rail.",
+    "regard": "La poseuse de rails. Des épaules comme une porte de grange, et des mains qui savent où elles vont.",
+    "valise": "Madame, cette valise est-elle à vous ?",
+    "non": "Non.",
+    "suite": "Odilon attend la suite. Il n’y en a pas.",
+    "tout": "C’est tout ?",
+    "rail": "J’ai un rail.",
+    "occupee": "Occupée.",
+    "lourd": "C’est lourd, un rail.",
+    "bout": "Permettez. Je prends l’autre bout.",
+    "arret": "Il prend l’autre bout. Elle s’arrête net, pour la première fois de la nuit.",
+    "aide": "J’avais trouvé un aide. Y a vingt ans.",
+    "affaire": "Il n’a pas fait l’affaire ?",
+    "pasdescendu": "Il est pas descendu.",
+    "passez": "Passez. Merci pour le bout.",
+    "etiquettes": "Un rail, c’est un rail.",
+    "recu": "Je signe pas. Je pose.",
+    "objet": "C’est pas à moi."
+  },
+  "outils": {
+    "regard": "Une boîte à outils. Le couvercle a l’air d’avoir quelque chose à dire. Elle ne la laisse pas approcher.",
+    "non": "Pas toucher.",
+    "objet": "C’est pas un outil."
+  },
+  "berthe2": {
+    "salut": "Oui.",
+    "horaire": "Vingt ans d’âge. Mes rails aussi.",
+    "cloche": "J’entends rien. Le vent.",
+    "q_aide": "Cet aide, vous l’avez attendu ?",
+    "r_aide": "Un peu. Jusqu’au soir. Après, y avait des rails.",
+    "q_pose": "Vous posez les rails juste devant le train ?",
+    "r_pose": "Derrière, ça servirait à rien.",
+    "q_terminus": "Vous connaissez bien le terminus ?",
+    "r_terminus": "J’y passe. Toujours du même côté."
+  },
+  "roupillon2": {
+    "regard": "M. Roupillon, debout dans son rideau. Il dort comme d’autres montent la garde.",
+    "moi": "J’ai tout dit. En rêve, on ne se retient pas.",
+    "gares": "Je me réveille à chaque gare. Enfin, je me rendors.",
+    "ronfle": "(il ronfle sur deux notes, comme une petite gare)",
+    "secouer": "On ne secoue pas les gens. On les annonce.",
+    "billet": "Billet. Oui. Dans mon oreiller. Depuis onze voyages."
+  },
+  "dormeur": {
+    "q_gares": "Qu’est-ce qui vous réveille, d’habitude ?",
+    "r_gares": "Rien. Une cloche, le nom d’une gare, et un œil s’ouvre. Le bon nom, il ne vient jamais au bon moment.",
+    "q_reve": "Ce rêve qui revient, vous pourriez me le raconter ?",
+    "r_reve": "Pas comme cela. Il commence au terminus. Il faut y être."
+  },
+  "reve": {
+    "assez": "Terminus. Oui. Je l’ai déjà rêvé, merci.",
+    "incomplet": "Mmm. C’est quelle gare ?",
+    "cloche": "La cloche tinte. Odilon lit le vieil horaire, d’une voix de gare. Roupillon se redresse, les deux yeux fermés.",
+    "terminus": "Terminus. Tout le monde descend. Sauf un jeune homme.",
+    "homme": "Il a une valise. Il n’a pas de billet, ça se voit à ses oreilles.",
+    "fenetre": "Il regarde par la fenêtre de gauche.",
+    "voit": "Que voit-il ?",
+    "vide": "Un quai vide. Il se rassoit.",
+    "veste": "Il fait froid. Il y a une veste, pendue. Elle a une casquette.",
+    "droite": "Et à droite ?",
+    "personne": "Personne n’a regardé à droite.",
+    "oeil": "Son œil s’ouvre.",
+    "moi": "Moi, si. Je dormais, alors je n’ai rien dit."
+  },
+  "aiguillon3": {
+    "regard": "Il fait les cent pas. Son regard me traverse, et s’arrête derrière moi, sur le papier peint.",
+    "regard2": "Il poinçonne moins fort. Quelque chose le tracasse. Il a de la soupe au coin de la moustache.",
+    "salut": "Monsieur est en règle. C’est très reposant.",
+    "courant": "Un courant d’air. À moustache.",
+    "courant2": "Il n’y a personne ici. Je le sais, je lui parle.",
+    "cloche": "Tiens, ma cloche. Elle se promène toute seule. Tout se promène tout seul, cette nuit.",
+    "horaire": "Il n’est plus valable. Il l’était le jour où… il ne l’est plus."
+  },
+  "billet": {
+    "voici": "Voici un billet.",
+    "pasfi": "(il lit) « M. Ficus, compartiment d’Hortense Terreau. » … Vous n’êtes pas M. Ficus.",
+    "demande": "Non. Vous m’avez demandé si j’avais un billet.",
+    "bienvenue": "… C’est exact. Clac. Bonsoir, monsieur. Vous voilà quelqu’un.",
+    "montrez": "Alors montrez-le. Un billet, cela se montre.",
+    "bigorneau": "J’ai un bi… un bi… un bigorneau.",
+    "bigorneau2": "(au papier peint) Le courant d’air a un bigorneau.",
+    "regard": "« M. Ficus, côté fenêtre. » Poinçonné une fois, à la date d’hier. Il me faut un vrai coup de poinçon d’aujourd’hui.",
+    "poinconner": "Je ne me poinçonne pas moi-même. Ce serait un abus."
+  },
+  "controleur": {
+    "q_cabine": "Je peux voir votre cabine ?",
+    "r_cabine": "Interdite aux voyageurs. Il n’y entre que des bagages. Étiquetés. C’est ma seule compagnie.",
+    "q_article": "L’article 1 dit que tout billet donne droit à un contrôle.",
+    "r_article": "Oui. Un voyageur en règle peut demander qu’on contrôle tout le train. Personne ne le fait. Personne n’est méchant à ce point.",
+    "pasencore": "Pas encore. Si je demande un contrôle, il faut que je sache déjà ce qu’il va trouver."
+  },
+  "hortense2": {
+    "salut": "Oh. On m’a dit que vous n’existiez plus. J’ai arrosé votre place.",
+    "salut2": "M. Ficus vous fait dire bonsoir. Je traduis.",
+    "q_billet": "Vous avez deux billets ?",
+    "r_billet": "Un pour moi, un pour M. Ficus. Côté fenêtre, tous les deux.",
+    "r_billet2": "Le contrôleur les a poinçonnés sans rien demander. Il a seulement dit : « Monsieur a l’air reposé. »",
+    "q_donner": "M. Ficus pourrait-il se passer du sien ?",
+    "r_donner": "Et voyager comment ? En fraude ? À son âge ? Il faudrait qu’un papier dise qu’il n’en a pas besoin. Un vrai papier.",
+    "q_controleur": "Que pensez-vous du contrôleur ?",
+    "r_controleur": "Il regarde les gens descendre. Longtemps. Comme on regarde un gâteau quand on est au régime.",
+    "cloche": "M. Ficus trouve que c’est un ut. Moi, je n’entends rien aux ut."
+  },
+  "donner": {
+    "gratuit": "Un papier, tamponné par le Bureau des Entrées. M. Ficus voyage gratuitement.",
+    "billet": "Il ne lui faudra plus de billet, alors.",
+    "regarde": "Elle le regarde longtemps. Une goutte tombe de la soucoupe.",
+    "jamais": "Il ne lui en a jamais fallu.",
+    "quelquun": "C’est moi qui voulais voyager avec quelqu’un.",
+    "merci": "Merci, madame. Et merci, monsieur Ficus."
+  },
+  "tampon2": {
+    "regard": "Tampon-7. Il répète des phrases à voix basse, et il les tamponne quand elles lui plaisent. Il n’a pas encore tamponné.",
+    "salut": "Vous êtes déclaré inexistant. J’ai demandé un second avis.",
+    "salut2": "Guichet ouvert. Le bouquet aussi.",
+    "billet": "Transfert de billet entre bibelot et bagage. Aucune case ne l’interdit. J’ai cherché.",
+    "horaire": "Un document périmé. Il a gardé toute sa dignité.",
+    "q_sept": "Que savez-vous du wagon 7 ?",
+    "r_sept": "Il n’existe pas. J’ai le formulaire. Il est très épais, pour quelque chose qui n’existe pas.",
+    "q_bouquet": "Votre bouquet tient bon ?",
+    "r_bouquet": "Un accusé s’est ouvert cette nuit. J’ai changé l’eau. Il n’y avait pas d’eau. J’ai rempli la demande."
+  },
+  "certif": {
+    "vague": "Pourriez-vous certifier que M. Ficus peut se passer de billet ?",
+    "fondement": "Au nom de quel règlement ? Il me faut un texte. Affiché, si possible. Je suis très sensible aux textes affichés.",
+    "deja": "C’est déjà certifié. Je peux le recertifier, mais il va se croire malade.",
+    "demande": "« Les objets voyagent gratuitement. » C’est affiché derrière vous. Voulez-vous examiner M. Ficus ?",
+    "examen": "Examen de l’intéressé.",
+    "eloigne": "Tampon-7 éloigne son siège, se penche et soulève une feuille avec deux doigts. Il baisse la voix, ce qui lui prend trois crans.",
+    "racines": "Pas de racines. Une étiquette « Lavable ».",
+    "bibelot": "C’est un bibelot.",
+    "beau": "(plus bas) Un très beau bibelot, madame."
+  },
+  "plan": {
+    "regard": "Un plan du terminus, fait au crayon. Un train au milieu, un quai de chaque côté. Quelqu’un a beaucoup effacé, toujours au même endroit.",
+    "regard2": "Le plan du terminus. Un train, deux quais. Quelqu’un a dessiné un petit bonhomme, puis l’a effacé, toujours du même côté.",
+    "crayon": "J’ai onze crayons. Voyons qui était où, ce soir-là."
+  },
+  "lit": {
+    "regard": "Un lit étroit, fait au carré. L’oreiller est poinçonné. Il a dû faire un mauvais rêve.",
+    "non": "Je suis à la consigne. On ne s’allonge pas, à la consigne. On est posé.",
+    "objet": "Il le retrouverait, et il lui demanderait son billet."
+  },
+  "cloche": {
+    "regard": "La cloche des arrêts. Il la sonnait à chaque gare. Elle a de la poussière du côté du terminus.",
+    "sonner": "Ding. Quelque part, dans le couloir, quelqu’un ronfle plus fort.",
+    "prendre": "Je l’emprunte. Je la rendrai. C’est ce que je fais de mieux.",
+    "objet": "Cela sonnerait moins bien.",
+    "regard2": "La cloche des arrêts. Il faudrait lui trouver un arrêt.",
+    "lui": "Il a frémi. Il faut la sonner près de lui, et annoncer la gare.",
+    "vide": "Ding. Personne ne descend. C’est tout le problème de ce train."
+  },
+  "horaires": {
+    "regard": "Vingt ans d’horaires, empilés sur le clou. Le plus vieux est dessous. Il est corné à la page du terminus.",
+    "prendre": "Le plus vieux. Il ne sert plus à personne, donc il me sert.",
+    "assez": "Un seul suffit. Les autres disent la même chose, en plus neuf."
+  },
+  "etagere": {
+    "regard": "Des bagages oubliés, chacun à sa place. Il les époussette. Il y a un petit mot sur chaque poignée : « Patience ».",
+    "non": "Je ne dérange pas des collègues.",
+    "etiquette": "Ils en ont déjà une. Bien écrite. C’est quelqu’un qui aime les choses perdues.",
+    "objet": "Il n’est pas perdu. Il prendrait la place d’un autre."
+  },
+  "bol": {
+    "regard": "Un bol. « Soupe du 7. À : personne. » C’est mon écriture.",
+    "lave": "Il l’a fini, lavé, et retourné pour qu’il sèche. Il connaît le wagon 7. Il y mange tous les soirs.",
+    "non": "Je le laisse. Il faudra que ce soit lui qui le dise.",
+    "objet": "Le bol est lavé. Ce serait dommage."
+  },
+  "savon": {
+    "regard": "Un savon à la violette, entamé. « Fourniture personnelle. » Le train, lui, n’en fournit pas.",
+    "sentir": "(il sent) C’est exactement l’intérieur de la valise. Vu de l’extérieur.",
+    "objet": "Il n’est pas sale. Il est ancien."
+  },
+  "bibelot": {
+    "regard": "« Bibelot, un. Très beau. Voyage gratuitement. » Avec le tampon « Accepté ». Il s’en est donc servi."
+  },
+  "horaire": {
+    "regard": "Un horaire de vingt ans. Dernière ligne : « Terminus, tout le monde descend. » Quelqu’un a souligné « tout le monde ».",
+    "voix": "(d’une voix de gare) « Terminus. Tout le monde descend. »",
+    "ronfle": "Mmm… Sans cloche, c’est une opinion.",
+    "lire": "« Terminus, tout le monde descend. » Dit ici, cela ne réveille personne."
+  },
+  "coups": {
+    "persil": "Pers… pers… persil, dans la soupe ?",
+    "persil2": "(tout bas) Dites que vous n’êtes personne. C’est ce qu’on fait tous.",
+    "present": "Présent.",
+    "main": "Tout le monde lui met la main sur la bouche. Une aile, aussi.",
+    "vent": "C’était le vent ?",
+    "parfait": "Personne n’est parfait.",
+    "temps": "Derrière la porte, on n’a entendu que le premier mot. Un temps. La porte s’ouvre.",
+    "marmite": "Quelqu’un a oublié ceci. Personne n’en voudra, évidemment.",
+    "referme": "Une manche trop grande pose une marmite pleine, bien chaude. Puis la porte se referme, très doucement.",
+    "formule": "« Personne n’est parfait. » Trente ans que je cherche une formule. (il note, puis il cache le crayon)"
+  },
+  "controle": {
+    "demande": "J’ai un billet. Je demande un contrôle. De tout le monde.",
+    "palit": "M. Aiguillon pâlit, mais l’article 1 est l’article 1.",
+    "clac": "Clac, Hortense. Clac, Roupillon. Clac, Tampon-7.",
+    "bout": "Il arrive au bout du couloir. Il n’y a plus qu’un miroir.",
+    "miroir": "Billet.",
+    "repond": "Le miroir ne répond pas. L’homme au faux nez se lève, et ôte son nez.",
+    "sanzavis": "Hilaire Sanzavis, inspecteur.",
+    "note": "Je note : un passager sans billet. Depuis vingt ans.",
+    "mal": "C’est ma première infraction. Je ne me sens pas bien.",
+    "suffit": "Monsieur Aiguillon, il suffit de…",
+    "parti": "M. Aiguillon n’est plus là. Au bout du train, une porte claque.",
+    "siffle": "La locomotive siffle, et accélère. Dans le haut-parleur, une voix très droite, avec un chat dans la gorge.",
+    "aucun": "Mesdames et messieurs, prochain arrêt : aucun."
+  },
+  "vide": {
+    "file": "Le train file. Sur le toit, une lampe ralentit, puis s’arrête. Devant elle, il n’y a plus rien où poser quoi que ce soit.",
+    "sol": "Plus de sol. Je pose où ?",
+    "devant": "Devant.",
+    "rien": "Y a rien, devant.",
+    "derriere": "Il n’y avait rien non plus derrière. Vous avez toujours fait comme cela.",
+    "tient": "Elle réfléchit. Elle pose le rail dans le vide. Il tient, par habitude.",
+    "deux": "Faudrait être deux.",
+    "ciel": "Le ciel est aussi en dessous, à présent. J’évite de vérifier."
+  },
+  "machine": {
+    "regard": "La locomotive. M. Aiguillon est dedans, avec vingt ans de nuits et un haut-parleur.",
+    "vide": "Pas par là. Y a un trou dans mes rails. Faut les poser d’abord.",
+    "q_freiner": "Il faudrait freiner.",
+    "r_freiner": "Pour s’arrêter où ? Il faut un endroit, pour s’arrêter. Quelqu’un dessus, si possible.",
+    "q_veste": "À qui était cette veste ?",
+    "r_veste": "Au contrôleur d’avant. Il est descendu, lui. Il l’avait laissée au crochet. Il faisait froid. Au matin, on m’a dit « bonjour, monsieur le contrôleur ». Je n’ai pas osé.",
+    "attablon": "Quelqu’un vous att… vous att… vous attache un bouton.",
+    "pourfreiner": "Vous dites cela pour que je freine.",
+    "q_signer": "Qui doit la signer, cette amende ?",
+    "r_signer": "Un agent du Bureau, avec un tampon. Et un inspecteur. Je suis à court des deux. J’ai toujours écrit seul.",
+    "q_boite": "Cette boîte à chapeau, d’où vient-elle ?",
+    "r_boite": "Je ne l’ai jamais vue. Je n’ai pas de chapeau. J’ai une casquette, et elle n’est pas à moi non plus.",
+    "q_tirer": "Vous êtes en règle, monsieur Aiguillon. C’est à vous de tirer.",
+    "coincee": "(il tire de tout son poids, qui est faible) Elle est coincée. Vingt ans. Je l’ai trop astiquée.",
+    "tire": "M. Aiguillon prend la valise à deux mains, avec deux gants. Il tire. La poignée descend jusqu’en bas.",
+    "freine": "Le train freine, longtemps, avec tous ses rails. Puis plus rien. Un oiseau."
+  },
+  "annonce": {
+    "regard": "Sa boîte à outils. Dans le couvercle, une petite annonce, collée depuis longtemps.",
+    "lit": "« Cherche aide pour poser des rails. Aucune expérience. Je vous attendrai au terminus, un rail sous le bras. B. Ballast. »",
+    "dos": "Le coin est décollé. Au dos, au crayon : « Côté droit. C’est par là qu’on pose. »"
+  },
+  "berthe3": {
+    "regard": "Elle tient un rail et regarde le vide. On ne sait pas lequel des deux va céder.",
+    "regard2": "Elle pose, seule, plus vite qu’avant. Elle s’est recoiffée avec un boulon.",
+    "salut": "Quoi.",
+    "salut2": "Vite.",
+    "amende": "Trop de zéros.",
+    "gants": "Pas à moi. À lui.",
+    "q_aide": "Comment pose-t-on plus vite ?",
+    "r_aide": "À plusieurs. Mes rails de réserve sont dans le 7. Faut les amener ici.",
+    "q_chaine": "Faisons une chaîne. Je vous propose des noms.",
+    "q_attendre": "Attendez-vous encore quelqu’un ?",
+    "personne": "Personne ?",
+    "personne2": "Ça se peut, d’attendre personne. Je fais ça bien.",
+    "travail": "Vous n’arrêtez jamais ?",
+    "travail2": "Une fois. Un jour. Jusqu’au soir.",
+    "q_dire": "Je vais lui dire que vous l’attendez.",
+    "r_dire": "Dites-lui taille huit."
+  },
+  "gants": {
+    "tombe": "Un rail tombe. C’est la première fois en vingt ans.",
+    "rarement": "Vous donnez rarement des détails.",
+    "boite": "Elle ouvre sa boîte à outils. Une paire de gants neufs, encore attachés ensemble.",
+    "huit": "Taille huit. Il avait écrit sa taille. J’ai trouvé ça sérieux.",
+    "descendu": "Il n’est pas descendu parce qu’il a regardé à gauche. Le quai était vide. Vous étiez à droite.",
+    "trois": "… Vingt ans. Quel idiot.",
+    "regard": "Des gants de travail, taille huit, neufs, encore attachés. Ils attendent depuis vingt ans et n’ont pas un pli.",
+    "essayer": "Je fais du neuf. Et ce n’est pas moi qu’on attend.",
+    "quelquun": "Quelqu’un vous attend.",
+    "freine": "Vous dites cela pour que je freine.",
+    "faux": "Oui. Mais je ne peux pas le dire si c’est faux.",
+    "pose": "Il pose les gants sur la valise. Ils sont toujours attachés ensemble.",
+    "pleuvu": "Elle a plu… elle a plu… Il a plu.",
+    "pleuvu2": "Il pleut toujours, au terminus.",
+    "depecher": "Il faudrait vous dépêcher.",
+    "depecher2": "Je me suis dépêché une fois. Je suis allé très vite à la mauvaise fenêtre.",
+    "silence": "Odilon ne dit rien. La chaudière non plus. C’est un silence à quatre, avec la valise et les gants.",
+    "enfile": "M. Aiguillon enfile un gant. Taille huit.",
+    "mienne": "C’est ma valise.",
+    "ouvre": "Les deux fermoirs s’ouvrent en même temps.",
+    "pyjama": "Un pyjama plié, un savon à la violette, une petite annonce. Et une boîte à chapeau, qui n’est pas à lui."
+  },
+  "reserve": {
+    "regard": "Les rails de réserve, sous une couverture. Personne n’en a jamais eu besoin d’autant à la fois.",
+    "prendre": "(il tire. Le rail ne le remarque pas) Il faudra être plusieurs.",
+    "objet": "Ils sont très bien rangés. Je leur dois du respect, et un coup de main."
+  },
+  "pingouins2": {
+    "regard": "Trois pingouins en file, devant une banquise. Leur vie s’arrange.",
+    "demande": "Messieurs, il y aurait une autre queue. Elle est plus longue, et il y a quelque chose au bout.",
+    "glissent": "Ils se retournent d’un bloc. L’un se couche sur le ventre et file sous la table, pour montrer. Sur une nappe, ils font glisser n’importe quoi.",
+    "fiers": "Ils ont fait la queue, et la queue a servi. Ils en parleront longtemps, en silence."
+  },
+  "tampon3": {
+    "demande": "Il faudrait déplacer des rails. Vous seriez volontaire ?",
+    "roulettes": "J’ai quatre roulettes et aucun recours. Inscrivez-moi. Au roulage.",
+    "apres": "J’ai roulé onze rails. J’ai demandé un reçu pour chacun. Elle m’a donné un boulon. Je le garde.",
+    "gants": "Pièces à remettre en main propre. En deux mains propres."
+  },
+  "sanzavis2": {
+    "regard": "L’inspecteur Sanzavis, sans son nez. Il a l’air de quelqu’un. Cela lui va bien.",
+    "demande": "Inspecteur, sauriez-vous vous rendre utile sans verbaliser ?",
+    "compte": "Je peux compter. C’est verbaliser, mais sans méchanceté.",
+    "apres": "Onze rails. J’ai compté onze rails, et il y en avait onze. C’est la plus belle nuit de ma carrière.",
+    "gants": "Une paire, deux gants, vingt ans. Le compte y est. Il ne manque que lui."
+  },
+  "roupillon3": {
+    "demande": "Vous dormez toujours debout ?",
+    "toits": "Debout, en marchant, sur les toits. Une nuit, j’ai porté un piano. Mettez-moi où ça monte.",
+    "apres": "J’ai rêvé que je portais des rails. J’ai mal au dos. C’était très réaliste.",
+    "gants": "Ah, ceux-là. Ils étaient dans mon rêve. Du bon côté."
+  },
+  "hortense3": {
+    "regard": "Hortense tient la laisse à deux mains. M. Ficus, lui, ne penche pas. Les grands voyageurs ne penchent jamais.",
+    "vite": "Nous allons très vite. M. Ficus dit que non, mais je vois bien qu’il se tient droit.",
+    "ficus": "Il ne craint rien, vous savez. C’est l’avantage. C’est moi qui tremble pour deux.",
+    "attendre": "Quelqu’un qui attend vingt ans, cela ne m’étonne pas. J’arrose bien depuis neuf.",
+    "gants": "Neufs ! Personne ne garde des gants neufs vingt ans pour rien."
+  },
+  "placer": {
+    "jeune": "Le jeune homme, à la fenêtre de gauche. M. Roupillon l’a vu, les yeux fermés.",
+    "dame": "La dame, sur le quai de droite, un rail sous le bras. C’est écrit de sa main.",
+    "jeune_seul": "Il regarde un quai vide. Mais où est la personne qui l’attend ?",
+    "dame_seul": "Elle attend. Reste à savoir ce que lui regardait.",
+    "jeune_f_droite": "À droite, personne n’a regardé. M. Roupillon a été très clair, pour un homme endormi.",
+    "jeune_q_gauche": "Sur le quai ? Il n’est jamais descendu. C’est même toute l’histoire.",
+    "jeune_q_droite": "S’il était descendu là, il aurait des mains de poseur de rails. Et moi, pas de valise.",
+    "dame_f_gauche": "Dans le train ? Elle n’y monte jamais. Elle est devant.",
+    "dame_f_droite": "Elle attendait dehors. « Au terminus, un rail sous le bras. »",
+    "dame_q_gauche": "Ce quai-là était vide. Il l’a regardé assez longtemps.",
+    "dos": "Deux petits bonshommes, un train entre les deux. Chacun regarde dans le mauvais sens.",
+    "compris": "Elle était là. Il a regardé à gauche. Il ne leur manquait qu’un couloir à traverser."
+  },
+  "fenetre2": {
+    "regard": "La fenêtre de gauche. Usée à hauteur de front."
+  },
+  "chaine": {
+    "pingouins": "Les pingouins aux rails, à la nappe et à la glissade. Ils prennent un numéro.",
+    "tampon": "Tampon-7 au roulage. Il se fait un bon de transport, et se l’accorde.",
+    "roupillon": "M. Roupillon à l’échelle. Il monte un rail sur chaque épaule et dort au milieu.",
+    "sanzavis": "L’inspecteur au comptage. « Un. » Il a les larmes aux yeux.",
+    "moi": "Odilon au dernier rail, avec Berthe. Il prend l’autre bout.",
+    "pingouins_non": "Pas leur métier. Ça glisse, un pingouin.",
+    "pingouins_non2": "Les pingouins essaient. Ils glissent.",
+    "tampon_non": "Trop lourd. Il a des roulettes, non ?",
+    "tampon_non2": "Tampon-7 fait trois pas sans rouler. C’est très courageux, et très court.",
+    "roupillon_non": "Il dort. Il grimpe, en dormant ?",
+    "roupillon_non2": "M. Roupillon accepte, se couche sur le rail, et rêve d’une échelle.",
+    "sanzavis_non": "Lui, il note. Faut lui donner des chiffres.",
+    "sanzavis_non2": "L’inspecteur soulève un rail d’un centimètre, le repose, et note : « Un centimètre. »",
+    "moi_non": "Vous, vous avez tenu l’autre bout. Restez là.",
+    "moi_non2": "Odilon y va. Le dernier rail reste sans personne à l’autre bout. Il revient.",
+    "part": "La chaîne part. Les pingouins, la nappe, les roulettes, le dormeur, le compte. Un rail, puis deux, puis onze, posés dans le vide, bout à bout.",
+    "tient": "Ça tient.",
+    "devant": "Le chemin de la locomotive est posé. Il ne reste qu’à y aller, et à trouver quoi dire."
+  },
+  "chaudiere": {
+    "regard": "La chaudière. Elle mange des billets poinçonnés. Cela brûle bien, un voyage terminé.",
+    "non": "Je n’y connais rien. Et elle a l’air de le savoir.",
+    "objet": "Elle a déjà mangé."
+  },
+  "article2": {
+    "regard": "« Article 2 : nul ne descend sans être en règle. » Voilà pourquoi il ne descend pas. Il a lu le règlement jusqu’au bout."
+  },
+  "fenetre3": {
+    "regard": "Dehors, une lampe court devant nous. Elle a pris de l’avance."
+  },
+  "alarme": {
+    "regard": "« Alarme. Seul celui qui descend peut tirer. » La poignée brille. Il l’astique tous les jours, et ne la tire jamais.",
+    "pasmoi": "Ce n’est pas à moi. Je ne descends pas, j’accompagne.",
+    "essaie": "Je vérifie seulement si elle bouge. (il tire)",
+    "resiste": "La poignée descend d’un doigt, puis remonte. Vingt ans d’astiquage, et pas une goutte d’huile.",
+    "poids": "Il faudrait y pendre quelque chose de lourd. Vingt-trois kilos, par exemple.",
+    "objet": "Trop léger. Elle ne le sent même pas."
+  },
+  "valise2": {
+    "regard": "Un pyjama, un savon, une annonce. Et une boîte à chapeau, au nom de personne, percée de petits trous. Quelqu’un tousse, dedans.",
+    "fermer": "Elle vient de s’ouvrir. On ne referme pas quelqu’un qui vient de s’ouvrir.",
+    "accrocher": "Mademoiselle, vous permettez ? C’est pour descendre.",
+    "pendue": "Odilon met la boîte à chapeau de côté, ferme la valise et la pend à la poignée. Vingt-trois kilos de bonne volonté.",
+    "grince": "Crrr !",
+    "etiquette": "« Une valise. À : Anatole Aiguillon. » Le blanc est rempli.",
+    "recu": "Il signera en bas, sur le quai. On signe quand on est arrivé."
+  },
+  "aiguillon4": {
+    "regard": "Il est debout contre la chaudière, sa casquette à la main. C’est la première fois que je vois ses cheveux. Eux aussi ont l’air perdus.",
+    "regard2": "Il se tient toujours aussi droit, mais il y a quelqu’un dans la veste, maintenant.",
+    "salut2": "Je suis monsieur Aiguillon. Celui de la valise.",
+    "attendait": "Personne ne m’attendait. J’ai regardé.",
+    "gauche": "À gauche.",
+    "cote": "C’était mon côté.",
+    "encore": "Prochain arrêt : aucun. Je l’ai annoncé. On ne revient pas sur une annonce.",
+    "etiquettes": "Écrivez « Perdu ». Non. Écrivez « En cours ».",
+    "recu": "Un reçu… Je n’ai jamais rien reçu."
+  },
+  "amende": {
+    "nom": "Nom ?",
+    "anatole": "Aiguillon, Anatole.",
+    "honte": "Vous n’avez pas honte ?",
+    "debut": "Si. Depuis le début.",
+    "ecrit": "(il écrit) 7 305 nuits sans billet.",
+    "signatures": "Voilà. Il me faut le tampon du Bureau et la signature d’un inspecteur. Sans cela, je ne suis pas en règle. Et nul ne descend.",
+    "regard": "« Aiguillon, Anatole. 7 305 nuits sans billet. » Il s’est appliqué. Il a même ajouté : « Circonstance aggravante : connaissait le règlement. »",
+    "payer": "Je n’ai que de grandes poches. Il n’y a rien dedans qui ressemble à 7 305 nuits.",
+    "regard2": "Solde : zéro. Le tampon dit « Accepté ». Il manque l’inspecteur.",
+    "regard3": "Tamponnée, contresignée, soldée. C’est l’amende la plus propre que j’aie vue.",
+    "nuits": "7 305 nuits sans billet. C’est un très gros dossier. Montant : tout ce qu’il a.",
+    "deja": "C’est tamponné. Ne me le remontrez pas, je serais tenté.",
+    "q_payer": "Peut-il payer en plusieurs fois ?",
+    "r_payer": "En 7 305 fois. Il finirait dans vingt ans. Dans ce train.",
+    "q_pitie": "Vous pourriez ne rien voir.",
+    "r_pitie": "J’ai essayé une fois. J’ai dû me remplir une déclaration.",
+    "q_service": "Il a contrôlé ce train toutes les nuits, pendant vingt ans. L’a-t-on jamais payé ?",
+    "moins": "(les aiguilles tournent) Moins 7 305 nuits de service, jamais réclamées. Solde : zéro.",
+    "accepte": "Il ouvre son dernier tiroir, sort le tampon « Accepté », et souffle dessus.",
+    "habitue": "C’est la deuxième fois cette nuit que je m’en sers. On ne s’habitue pas.",
+    "avant": "Je contresigne. Donc quelqu’un doit avoir signé avant. C’est ma seule faiblesse, et elle est réglementaire.",
+    "contresigne": "Je contresigne.",
+    "rien": "Rien à signaler. (un temps)",
+    "regle": "Enfin, si. Mais c’est réglé.",
+    "fait": "C’est signé. J’ai relu trois fois. J’étais bien.",
+    "pasencore": "Elle n’est ni tamponnée, ni contresignée. Pour l’instant, c’est une lettre.",
+    "pasencore2": "Solde : zéro… (sa voix fait un détour) Il manque l’inspecteur.",
+    "rendre": "Votre amende, monsieur. Tamponnée, contresignée, soldée.",
+    "zero": "(il lit, il relit, et la poinçonne très doucement) Clac. Je suis en règle.",
+    "descendre": "Alors je peux descendre. C’est à moi de tirer. (il ne bouge pas) Dites-le-moi, le moment venu."
+  },
+  "portes": {
+    "deux": "Le terminus. Deux portes, une de chaque côté. M. Aiguillon regarde la première, par habitude.",
+    "encore": "Le train attend, à l’arrêt, avec ses deux portes. M. Aiguillon remonte le dernier."
+  },
+  "gauche": {
+    "vide": "Un quai vide.",
+    "connais": "Je connais.",
+    "remontons": "Remontons. Un train a deux côtés."
+  },
+  "banc": {
+    "regard": "Un banc. Personne ne s’y est assis, et cela se voit.",
+    "non": "Non. C’est ainsi que cela commence. On s’assoit, et c’est dans vingt ans.",
+    "objet": "Il y resterait. J’en suis sûr."
+  },
+  "horloge": {
+    "regard": "Elle est arrêtée. À l’heure exacte où il a regardé, j’imagine."
+  },
+  "aiguillon5": {
+    "regard": "Il regarde le quai vide. Il l’a déjà fait 7 305 fois, mais jamais d’aussi près.",
+    "connais": "Vous voyez. Personne. Je n’avais pas menti.",
+    "autre": "Non. Vous aviez seulement une porte d’avance."
+  },
+  "remonter": {
+    "regard": "Le train. Il a une autre porte, juste en face."
+  },
+  "droite": {
+    "jour": "Le jour se lève. Sur le quai, une femme très large, essoufflée, un rail sous le bras. Elle est descendue avant eux : c’est elle qui pose les rails.",
+    "retard": "Vous êtes en retard.",
+    "vingt": "De vingt ans. Je vous dois des explications. J’ai d’abord cru, enfin, j’ai regardé, mais pas du bon…",
+    "trop": "Trop de détails.",
+    "bout": "Elle lui tend l’autre bout du rail. Il le prend."
+  },
+  "ticket": {
+    "barre": "C’est le seul choix. Il est barré. Odilon le regarde longtemps.",
+    "jamais": "Je n’ai jamais pris ce tr… ce tr… (un temps)",
+    "ah": "Ah.",
+    "repart": "Le train repart.",
+    "coups": "Dans la boîte à chapeau, quelqu’un frappe trois petits coups.",
+    "plainte": "Nous souhaitons porter plainte."
+  },
+  "mensonge": {
+    "bagage": {
+      "dit": "« Je suis un bagage. »",
+      "faux": "Un bagage est étiqueté, pesé, rangé. Je ne suis encore qu’encombrant.",
+      "vrai": "Devenu vrai. On m’a mis dans le filet, la tête vers la fenêtre."
+    },
+    "billet": {
+      "dit": "« J’ai un billet. »",
+      "faux": "Le Bureau n’en a payé qu’un, et il est à la valise.",
+      "vrai": "Devenu vrai. C’est celui de M. Ficus, qui n’en a plus besoin."
+    },
+    "attend": {
+      "dit": "« Quelqu’un vous attend. »",
+      "faux": "J’aimerais bien. Mais il faudrait savoir qui, et où.",
+      "vrai": "Devenu vrai. Ce l’était depuis vingt ans, de l’autre côté."
+    },
+    "personne": {
+      "dit": "« Personne. »",
+      "faux": "Impossible. Il y a toujours quelqu’un, même quand c’est moi.",
+      "vrai": "Il n’y avait personne."
+    },
+    "pleure": {
+      "dit": "« Elle a pleuré. »",
+      "faux": "Elle ne me l’a pas dit. Je n’ai pas à le dire pour elle.",
+      "vrai": "Elle a pleuré."
+    },
+    "train": {
+      "dit": "« Je n’ai jamais pris ce train. »",
+      "faux": "Je n’arrive pas à le dire. Je ne savais pas que c’était un mensonge.",
+      "vrai": "Je n’avais jamais pris ce train."
+    }
+  },
+  "cible": {
+    "planete": "La planète à anneaux",
+    "train": "Le Transversal de nuit",
+    "voie": "Les rails",
+    "tube": "Le tube pneumatique",
+    "reglement": "Le règlement",
+    "bascule": "La bascule",
+    "aiguillon": "M. Aiguillon, contrôleur",
+    "valise": "La valise",
+    "fenetre": "La fenêtre",
+    "filet": "Le filet à bagages",
+    "ecriteau": "L’écriteau « Réservé »",
+    "pencher": "L’écriteau du haut",
+    "objets": "L’écriteau du bas",
+    "porte": "La porte du compartiment",
+    "soucoupe": "La soucoupe",
+    "ficus": "M. Ficus",
+    "hortense": "Hortense Terreau",
+    "bouquet": "Le bouquet de formulaires",
+    "tampon": "Tampon-7",
+    "vers_wagon6": "Le compartiment",
+    "rideaux": "Les couchettes",
+    "pendule": "La pendule",
+    "cabine": "La porte de la cabine",
+    "service": "Le petit cadre",
+    "article": "L’article 1",
+    "miroir": "Le miroir",
+    "roupillon": "Le dormeur",
+    "aiguillon2": "M. Aiguillon",
+    "poele": "Le poêle",
+    "nappe": "La nappe",
+    "calendrier": "Le calendrier",
+    "porte7": "La porte sans poignée",
+    "trappe": "La trappe",
+    "pingouins": "Les pingouins",
+    "pile": "Les pingouins, empilés",
+    "bols": "Les bols de soupe",
+    "table": "La table",
+    "sanzavis": "L’homme au faux nez",
+    "ciel": "Le ciel",
+    "trappe_sept": "La trappe du wagon 7",
+    "cheminee": "La cheminée",
+    "loco": "La locomotive",
+    "trappe_avant": "La trappe du wagon 6",
+    "outils": "La boîte à outils",
+    "berthe": "La poseuse de rails",
+    "berthe2": "Berthe Ballast",
+    "trappe_couloir": "La trappe du toit",
+    "roupillon2": "M. Roupillon",
+    "aiguillon3": "M. Aiguillon",
+    "retour_couloir": "Le couloir",
+    "hortense2": "Hortense Terreau",
+    "tampon2": "Tampon-7",
+    "plan": "Le plan au crayon",
+    "lit": "Le lit",
+    "cloche": "La cloche des arrêts",
+    "horaires": "Les vieux horaires",
+    "etagere": "Les bagages oubliés",
+    "bol": "Le bol retourné",
+    "savon": "Le savon",
+    "retour_cabine": "Le couloir",
+    "machine": "La locomotive",
+    "berthe3": "Berthe Ballast",
+    "reserve": "Les rails de réserve",
+    "pingouins2": "Les pingouins",
+    "tampon3": "Tampon-7",
+    "sanzavis2": "L’inspecteur Sanzavis",
+    "roupillon3": "M. Roupillon",
+    "hortense3": "Hortense et M. Ficus",
+    "fenetre2": "La fenêtre de gauche",
+    "chaudiere": "La chaudière",
+    "article2": "L’article 2",
+    "fenetre3": "La fenêtre",
+    "alarme": "Le signal d’alarme",
+    "retour_toit": "Le toit du train",
+    "valise2": "La valise ouverte",
+    "aiguillon4": "M. Aiguillon",
+    "banc": "Le banc",
+    "horloge": "L’horloge",
+    "aiguillon5": "M. Aiguillon",
+    "remonter": "Le train"
+  },
+  "verbe": {
+    "train": {
+      "use": "Monter"
+    },
+    "tube": {
+      "use": "Écouter"
+    },
+    "bascule": {
+      "use": "Monter dessus"
+    },
+    "valise": {
+      "use": "Ouvrir",
+      "take": "Détacher la ceinture"
+    },
+    "filet": {
+      "use": "Y remonter"
+    },
+    "porte": {
+      "use": "Sortir"
+    },
+    "vers_wagon6": {
+      "use": "Entrer"
+    },
+    "rideaux": {
+      "use": "Ouvrir"
+    },
+    "cabine": {
+      "use": "Entrer"
+    },
+    "poele": {
+      "use": "Se réchauffer"
+    },
+    "nappe": {
+      "take": "Décrocher"
+    },
+    "porte7": {
+      "use": "Ouvrir"
+    },
+    "trappe": {
+      "use": "Grimper"
+    },
+    "bols": {
+      "use": "Prendre le sixième"
+    },
+    "trappe_sept": {
+      "use": "Descendre"
+    },
+    "trappe_avant": {
+      "use": "Descendre"
+    },
+    "outils": {
+      "use": "Ouvrir"
+    },
+    "berthe": {
+      "use": "Prendre l’autre bout du rail"
+    },
+    "trappe_couloir": {
+      "use": "Monter sur le toit"
+    },
+    "roupillon2": {
+      "use": "Le secouer"
+    },
+    "retour_couloir": {
+      "use": "Sortir"
+    },
+    "plan": {
+      "use": "Dessiner dessus"
+    },
+    "lit": {
+      "use": "S’allonger"
+    },
+    "cloche": {
+      "use": "Sonner",
+      "take": "Emprunter"
+    },
+    "horaires": {
+      "take": "Prendre le plus vieux"
+    },
+    "etagere": {
+      "use": "Fouiller"
+    },
+    "savon": {
+      "use": "Sentir"
+    },
+    "retour_cabine": {
+      "use": "Sortir"
+    },
+    "machine": {
+      "use": "Y aller"
+    },
+    "reserve": {
+      "take": "En prendre un"
+    },
+    "chaudiere": {
+      "use": "Toucher aux manettes"
+    },
+    "alarme": {
+      "use": "Tirer"
+    },
+    "retour_toit": {
+      "use": "Retourner sur le toit"
+    },
+    "valise2": {
+      "use": "L’accrocher à la poignée d’alarme"
+    },
+    "banc": {
+      "use": "S’asseoir"
+    },
+    "remonter": {
+      "use": "Remonter"
+    }
+  },
+  "objet": {
+    "etiquettes": "Des étiquettes, avec leur ficelle",
+    "recu": "Le reçu à faire signer",
+    "ceinture": "Une ceinture d’homme, très mince",
+    "bibelot": "Le certificat de M. Ficus",
+    "billet": "Le billet de M. Ficus",
+    "cloche": "La cloche des arrêts",
+    "horaire": "Un horaire de vingt ans",
+    "gants": "Des gants neufs, taille huit",
+    "amende": "L’amende de M. Aiguillon",
+    "amende_tampon": "L’amende, tamponnée",
+    "amende_reglee": "L’amende, réglée"
+  },
+  "usage": {
+    "etiquettes": "S’étiqueter",
+    "recu": "Signer",
+    "ceinture": "M’attacher à la valise",
+    "billet": "Poinçonner",
+    "cloche": "Sonner",
+    "horaire": "Annoncer la gare",
+    "gants": "Essayer",
+    "amende": "Payer"
+  },
+  "note": {
+    "mission": "Une valise de vingt ans, qui s’est mise à rouler toute seule. Trouver à qui elle est. Un seul billet, et il est pour elle.",
+    "poseuse": "Une femme pose les rails en courant, juste devant le train.",
+    "reglement": "« Un voyageur, un bagage. Étiqueté, pesé, rangé. » Le voyageur, c’est la valise.",
+    "veste": "La veste du contrôleur a été coupée pour quelqu’un d’autre.",
+    "etiquete": "Étiqueté : « Odilon Passavant. Contenu : Odilon Passavant. »",
+    "bagage": "M. Aiguillon n’admet que les billets et les bagages. Je n’ai pas de billet.",
+    "vide": "Il n’y a plus de sol sous les rails. Berthe dit qu’il faudrait être deux.",
+    "pesee": "Pesé : 81 kg. Le reste, c’était la valise.",
+    "chercher": "À bord. Chercher qui a laissé cette valise. Tout le monde va me dire que ce n’est pas lui.",
+    "frein": "Quand le train freine, la valise va toujours vers M. Aiguillon. Même en montée.",
+    "promene": "« Aucun bagage seul dans les couloirs. » M. Ficus, lui, a une laisse.",
+    "soucoupe": "L’eau de M. Ficus reste dans la soucoupe. Une plante qui ne boit pas.",
+    "ficus": "M. Ficus voyage en laisse. C’est lui qui choisit la direction.",
+    "bouquet": "Le bouquet de Tampon-7 tremble. Lui dit que tout va bien.",
+    "ceinture": "Une ceinture d’homme serre la valise. Troisième trou, tout usé. Elle ferait une bonne laisse.",
+    "laisse": "La valise me promène. Le règlement est content.",
+    "poinconne": "Quelqu’un poinçonne les rideaux, la nuit. Il a peur de quelque chose.",
+    "service": "« 20 ans de service. Jamais descendu. »",
+    "oeil": "Le dormeur ouvre un œil quand le train freine. Il a vu la valise.",
+    "ficelle": "Le pantalon de M. Aiguillon tient avec de la ficelle. Il lui manque une ceinture.",
+    "indices": "Il me faut des preuves : à qui va la ceinture, d’où vient l’odeur, de quand date la valise.",
+    "trou": "Un détail de trop : M. Ficus n’a jamais perdu une feuille.",
+    "d_feuille": "« Il n’a jamais perdu une feuille. » Pourquoi me dire cela ? Regarder M. Ficus de plus près. Ou ce qu’il y a dessous.",
+    "ind_ceinture": "Hortense : la ceinture est celle d’un homme très, très mince. Troisième trou.",
+    "d_inquietude": "« Aucune inquiétude. » Personne n’en avait parlé. Regarder ce qu’il tient dans la main.",
+    "ind_vingt": "Tampon-7 : la valise a été déposée il y a vingt ans, au terminus, un matin.",
+    "d_monter": "« Je ne l’ai pas vue monter tout à l’heure. » Pour un dormeur, c’est précis. Dort-il des deux yeux ?",
+    "ind_violette": "M. Roupillon : la valise sent le savon à la violette. Comme quelqu’un d’ici. Du côté de la casquette.",
+    "sa_ceinture": "Il a dit « ma ceinture ». Personne n’avait dit qu’elle était à lui.",
+    "d_ceinture": "« Avec ma ceinture autour. » SA ceinture. Il me faut trois preuves avant de le lui faire remarquer.",
+    "sept": "Le wagon 7 n’existe pas. Il est plein.",
+    "neige": "Le calendrier dit janvier : une plaine toute blanche. Les pingouins la regardent souvent.",
+    "trappe": "On sort par la trappe, au-dessus de la table. Il faut être grand. Ou nombreux.",
+    "pile": "Trois pingouins, une nappe, un mois de janvier. Cela fait une échelle.",
+    "compte": "Six bols pour cinq. Quelqu’un d’autre mange ici.",
+    "nuit": "Toutes les nuits, un bol part et revient lavé. Avec une étiquette dessus, je saurais où il va.",
+    "bol": "Le bol étiqueté est parti, dans une manche trop grande. Il faut le retrouver.",
+    "d_bols": "« Je n’ai pas compté six bols pour cinq. » Je n’avais rien demandé. Compter les bols.",
+    "passage": "La poseuse de rails occupe tout le toit. Elle ne peut rien lâcher.",
+    "rail": "Elle porte des rails de trois mètres, toute seule. Un rail a pourtant deux bouts.",
+    "aide": "Berthe Ballast avait trouvé un aide, il y a vingt ans. Il n’est pas descendu.",
+    "consigne": "La cabine : « Interdit aux voyageurs. Consigne des bagages. » Je suis étiqueté.",
+    "article": "Article 1 : tout billet donne droit à un contrôle. De tout le monde.",
+    "gares": "Un œil de M. Roupillon s’ouvre aux gares. Il faut une cloche, et le bon nom.",
+    "annonce_gare": "Une cloche et un vieil horaire : de quoi annoncer le terminus à un dormeur.",
+    "reve": "Il y a vingt ans, un jeune homme sans billet a regardé à gauche. Un quai vide. Il a mis une veste. Personne n’a regardé à droite.",
+    "courant": "Pour M. Aiguillon, je suis un courant d’air. Il ne voit que les gens en règle.",
+    "mensonge_billet": "Il faudrait que « j’ai un billet » devienne vrai. Quelqu’un en a peut-être un de trop.",
+    "deux_billets": "Hortense a deux billets : un pour elle, un pour M. Ficus. Il faudrait un papier disant qu’il n’en a pas besoin.",
+    "objets": "« Les objets voyagent gratuitement. »",
+    "fondement": "Tampon-7 veut un règlement affiché. Relire les écriteaux du compartiment.",
+    "certifie": "M. Ficus est un très beau bibelot. C’est tamponné. À montrer à Hortense, avec délicatesse.",
+    "billet": "J’ai un billet. Il est au nom de M. Ficus.",
+    "en_regle": "Poinçonné. J’existe.",
+    "cloche": "La cloche des arrêts. Poussiéreuse du côté du terminus.",
+    "horaires": "Vingt ans d’horaires. Le plus vieux est corné à la page du terminus.",
+    "bol_vu": "Le bol étiqueté est dans la cabine de M. Aiguillon. Il mange au wagon 7, avec ceux qui n’ont pas de billet.",
+    "savon": "Un savon à la violette, à lui. Le train n’en fournit pas.",
+    "preuves": "Avant de demander un contrôle : savoir où va le bol, et ce que M. Roupillon a vu.",
+    "machine": "M. Aiguillon est dans la locomotive. Entre lui et nous, il manque des rails.",
+    "reserve": "Les rails de réserve sont dans le wagon 7. Il faut une chaîne : demander à chacun ce qu’il sait faire.",
+    "annonce": "L’annonce de Berthe : « Je vous attendrai au terminus. » Au dos : « Côté droit. »",
+    "v_pingouins": "Les pingouins font glisser n’importe quoi sur une nappe.",
+    "v_tampon": "Tampon-7 a des roulettes. Il se propose au roulage.",
+    "v_roupillon": "M. Roupillon marche sur les toits en dormant. Le mettre où ça monte.",
+    "v_sanzavis": "L’inspecteur Sanzavis sait compter. C’est tout, et c’est beaucoup.",
+    "chaine": "Les rails sont posés jusqu’à la locomotive.",
+    "plan": "Le plan du terminus, dans la cabine. Un crayon suffirait à remettre chacun à sa place.",
+    "plan_ok": "Il regardait à gauche. Elle attendait à droite.",
+    "d_gants": "« J’ai pas gardé ses gants. » Quels gants ? Avant d’en parler, poser les rails, et comprendre ce qui s’est passé au terminus.",
+    "attend": "Berthe attend toujours. Taille huit. « Quel idiot. »",
+    "quelquun": "« Quelqu’un vous attend. » Je ne peux pas le dire. Pas encore.",
+    "ouverte": "La valise est à M. Aiguillon. Elle s’est ouverte toute seule.",
+    "amende": "M. Aiguillon s’est mis une amende : 7 305 nuits. Il faut le tampon du Bureau, puis la signature d’un inspecteur. Les deux sont au wagon 7.",
+    "tamponnee": "Vingt ans sans billet, vingt ans de service sans salaire. Solde : zéro. Reste l’inspecteur.",
+    "contresigne": "Contresignée. À rendre à M. Aiguillon.",
+    "article2": "Article 2 : nul ne descend sans être en règle.",
+    "alarme": "L’alarme : seul celui qui descend peut tirer. Ce n’est pas moi.",
+    "regle": "M. Aiguillon est en règle. Il peut descendre. C’est à lui de tirer.",
+    "coince": "La poignée d’alarme est coincée. Il faudrait y pendre quelque chose de lourd.",
+    "pendue": "La valise est pendue à la poignée. Le dire à M. Aiguillon.",
+    "chapeau": "Dans la valise, une boîte à chapeau qui n’est à personne. On y tousse.",
+    "ticket": "Un ticket d’enfant, à mon nom. Aller simple, le Bureau."
+  },
+  "but": {
+    "monter": {
+      "titre": "Monter dans le train",
+      "etiquete": {
+        "nom": "Être étiqueté",
+        "fait": "Je suis étiqueté. Le contenu correspond.",
+        "soi": "Le règlement veut un bagage étiqueté. J’ai des étiquettes dans la sacoche, et je ne suis pas si grand."
+      },
+      "pese": {
+        "nom": "Être pesé",
+        "fait": "81 kg. Moins de quatre-vingt-dix.",
+        "passagere": "L’aiguille saute quand je change la valise de main. Et si ce n’était pas moi, qui pesais trop ?",
+        "bascule": "Un bagage doit être pesé. La bascule est sur le quai.",
+        "avant": "D’abord, être étiqueté."
+      },
+      "range": {
+        "nom": "Être rangé",
+        "fait": "Rangé dans le filet, puis redescendu.",
+        "dire": "Étiqueté, pesé. Il ne reste qu’à dire à M. Aiguillon ce que je suis.",
+        "avant": "D’abord l’étiquette et la bascule. C’est écrit dans l’ordre."
+      }
+    },
+    "valise": {
+      "titre": "Trouver à qui est la valise",
+      "sortir": {
+        "nom": "Circuler dans le couloir",
+        "fait": "La valise me promène.",
+        "poignet": "La ceinture a deux bouts. Un pour la valise. Et l’autre ? L’utiliser, tout simplement.",
+        "ficus": "M. Ficus se promène parce qu’il a une laisse. Quelque chose serre la valise par le milieu : le lui prendre."
+      },
+      "ceinture": {
+        "nom": "À qui irait cette ceinture ?",
+        "fait": "À un homme très, très mince.",
+        "feuille": "Hortense dit que M. Ficus n’a jamais perdu une feuille, et l’eau reste dans la soucoupe. Lui parler de la valise, et relever ce détail.",
+        "soucoupe": "Hortense s’y connaît en choses minces. Mais elle garde un secret. Regarder sous le pot de M. Ficus."
+      },
+      "savon": {
+        "nom": "Que sent cette valise ?",
+        "fait": "Le savon à la violette. Comme quelqu’un d’ici.",
+        "monter": "Le dormeur a ouvert un œil. Lui parler de la valise, et relever ce qu’il n’aurait pas dû voir.",
+        "oeil": "Un dormeur, dans le couloir, ne dort pas des deux yeux. Le regarder de près.",
+        "couloir": "Quelqu’un, dans le couloir, a peut-être le nez fin. Il faut pouvoir y aller."
+      },
+      "date": {
+        "nom": "De quand date-t-elle ?",
+        "fait": "De vingt ans. Un matin, au terminus.",
+        "inquietude": "Tampon-7 dit n’avoir aucune inquiétude, et son bouquet tremble. Le lui faire remarquer, puis l’aider à écrire. Le plus court sera le mieux.",
+        "bouquet": "Tampon-7 sait dater une encre. Mais quelque chose le trouble. Regarder ce qu’il tient."
+      },
+      "rendre": {
+        "nom": "La rendre",
+        "fait": "La ceinture lui va. La valise, il n’en veut pas encore.",
+        "donner": "Ceinture, savon, vingt ans : tout va vers la même veste. Lui parler de la valise et relever sa ceinture, ou la lui tendre.",
+        "avant": "Il me faut trois preuves. Chacun en a une, derrière un détail de trop."
+      }
+    },
+    "sept": {
+      "titre": "Sortir du wagon qui n’existe pas",
+      "coups": {
+        "nom": "Répondre à la porte",
+        "fait": "Personne n’est parfait.",
+        "mot": "Il veut entendre « personne ». Je ne peux pas le dire, ce serait faux. Mais une phrase vraie peut commencer par ce mot."
+      },
+      "toit": {
+        "nom": "Atteindre la trappe",
+        "fait": "Les pingouins sont empilés jusqu’au plafond.",
+        "nappe": "Janvier, une plaine blanche, la banquise. Il y a quelque chose de grand et de blanc sur le fil. À mettre juste sous la trappe.",
+        "calendrier": "Trois pingouins, c’est assez haut, s’ils voulaient bien. Regarder ce qu’eux regardent."
+      },
+      "passer": {
+        "nom": "Passer devant la poseuse de rails",
+        "fait": "J’ai pris l’autre bout.",
+        "bout": "Elle porte tout, toute seule. Un rail a deux bouts.",
+        "avant": "D’abord, monter sur le toit."
+      }
+    },
+    "preuves": {
+      "titre": "Trouver le passager sans billet",
+      "bol": {
+        "nom": "Qui mange le sixième bol ?",
+        "fait": "M. Aiguillon. Il le rend lavé.",
+        "cabine": "Le bol étiqueté est parti dans une manche trop grande. Sa cabine est interdite aux voyageurs, pas aux bagages : montrer mes étiquettes à la porte.",
+        "etiquette": "Un bol disparaît chaque nuit. Une étiquette dessus, et je le reconnaîtrais n’importe où.",
+        "six": "Six bols pour cinq. L’homme au faux nez jure qu’il ne les a pas comptés. Lui parler de la valise, et relever ce détail.",
+        "compter": "Au wagon 7, compter les bols."
+      },
+      "billet": {
+        "nom": "Avoir un billet",
+        "fait": "Celui de M. Ficus. Poinçonné.",
+        "montrer": "J’ai un billet. Le montrer à M. Aiguillon : il a demandé un billet, pas mon nom.",
+        "donner": "Tampon-7 a certifié M. Ficus. Montrer le certificat à Hortense.",
+        "objets": "M. Ficus a un billet dont il n’a pas besoin. Un écriteau du compartiment dit qui voyage gratuitement. Le lire, puis en parler à Tampon-7.",
+        "hortense": "Hortense a pris des billets pour tout le monde. L’interroger.",
+        "avant": "Personne ne vend de billets au wagon 7. Il faut en sortir."
+      },
+      "reve": {
+        "nom": "Savoir ce que M. Roupillon a vu",
+        "fait": "Un quai vide, à gauche. Et personne n’a regardé à droite.",
+        "annoncer": "Une cloche et le nom de la gare. Les faire entendre à M. Roupillon.",
+        "cabine": "Il rêve quand on annonce une gare. Dans la cabine de M. Aiguillon, il y a une cloche et de vieux horaires. Elle n’admet que les bagages.",
+        "avant": "M. Roupillon est dans le couloir du wagon 6. Il faut y retourner, par le toit."
+      },
+      "controle": {
+        "nom": "Demander un contrôle",
+        "fait": "Il manquait un billet. Celui du contrôleur.",
+        "demander": "J’ai un billet, donc j’ai droit à un contrôle. L’article 1 est affiché dans le couloir : le lire, puis le dire à M. Aiguillon.",
+        "avant": "Il me faut le bol, le billet et le rêve. Ils racontent la même histoire."
+      }
+    },
+    "terminus": {
+      "titre": "Faire ouvrir la valise",
+      "chaine": {
+        "nom": "Poser les rails jusqu’à la locomotive",
+        "fait": "Onze rails, posés dans le vide. Ils tiennent.",
+        "postes": "Tout le monde est volontaire. Proposer la chaîne à Berthe, et donner à chacun ce qu’il m’a dit savoir faire.",
+        "volontaires": "Il faut quatre volontaires : trois au wagon 7, un dans le couloir. Leur parler.",
+        "berthe": "Demander à Berthe comment aller plus vite."
+      },
+      "cote": {
+        "nom": "Comprendre ce qui s’est passé au terminus",
+        "fait": "Il regardait à gauche. Elle attendait à droite.",
+        "placer": "Je sais où elle attendait, et où il regardait. Le dessiner sur le vieux plan, dans la cabine.",
+        "annonce": "Berthe garde quelque chose dans le couvercle de sa boîte à outils. Le lire."
+      },
+      "berthe": {
+        "nom": "Savoir si Berthe attend encore",
+        "fait": "Oui. Taille huit.",
+        "demander": "Lui demander si elle attend encore quelqu’un, et relever le détail de trop.",
+        "avant": "Avec Berthe, on parle après le travail. Poser les rails, et comprendre le terminus."
+      },
+      "taire": {
+        "nom": "Faire dire à M. Aiguillon que c’est la sienne",
+        "fait": "« C’est ma valise. »",
+        "gants": "Lui donner les gants, dans la locomotive. Ensuite, ne rien ajouter. Vraiment rien.",
+        "avant": "Il ne freinera que si quelqu’un l’attend. Il faut que ce soit vrai avant que je le dise."
+      }
+    },
+    "regle": {
+      "titre": "Descendre du train",
+      "amende": {
+        "nom": "Régler l’amende",
+        "fait": "7 305 moins 7 305. Il est en règle.",
+        "rendre": "L’amende est réglée. La rendre à M. Aiguillon.",
+        "sanzavis": "Elle est tamponnée. Il faut la signature de l’inspecteur Sanzavis, au wagon 7.",
+        "tampon": "Vingt ans sans billet, mais vingt ans de service. Montrer l’amende à Tampon-7 et le lui rappeler.",
+        "service": "Combien de nuits a-t-il travaillé ? Il y a un petit cadre dans le couloir du wagon 6."
+      },
+      "alarme": {
+        "nom": "Débloquer l’alarme",
+        "fait": "La valise est pendue à la poignée.",
+        "poids": "La poignée résiste. Il faut un poids. Vingt-trois kilos, grande ouverte, juste à côté.",
+        "essayer": "M. Aiguillon est en règle. Voir si la poignée d’alarme bouge.",
+        "avant": "D’abord, l’amende. Nul ne descend sans être en règle."
+      },
+      "droite": {
+        "nom": "Descendre du bon côté",
+        "fait": "Elle lui a tendu l’autre bout.",
+        "tirer": "Dire à M. Aiguillon que c’est à lui de tirer. Puis choisir la porte qu’il n’a jamais regardée.",
+        "avant": "Seul celui qui descend peut tirer. Il n’est pas encore prêt."
+      }
+    }
+  }
+}
