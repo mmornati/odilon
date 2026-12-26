@@ -6,5 +6,5 @@
   "toast_item": "Dans la sacoche : {nom}", "toast_lie": "Au carnet : un mensonge à rendre vrai", "toast_truth": "Devenu vrai : {nom}", "toast_note": "Noté dans le carnet",
   "tourner": "Tournez le téléphone : le village est plus large que haut.", "chargement": "Le bus arrive. Un jour.", "recommencer": "Effacer la partie en cours ?", "episodes": "Choisir un épisode", "suivant": "Continuer avec {nom}", "actes": "Rejouer un acte", "piste": "Une piste ?", "exporter": "Enregistrer une copie", "importer": "Reprendre une copie", "importe": "Partie retrouvée. Fermez, puis continuez.", "importe_non": "Ce fichier n’est pas une copie de cette partie.", "sans_sauvegarde": "Ce navigateur refuse d’enregistrer la partie.",
   "oui": "Oui, recommencer", "non": "Non, continuer", "erreur": "L’image du jeu n’a pas pu s’afficher dans ce navigateur.",
-  "echo_titre": "Le dire à l’écho", "echo_ferme": "Fermé", "echo_quart": "Un quart de tour", "echo_demi": "Un demi-tour", "echo_entendra": "On entendra :", "echo_rien": "rien du tout", "crier": "Crier", "partir_echo": "Reposer le bocal"
+  "echo_titre": "Le dire à l’écho", "echo_ferme": "Fermé", "echo_quart": "Un quart de tour", "echo_demi": "Un demi-tour", "echo_entendra": "On entendra :", "echo_rien": "rien du tout", "morceaux": "Relever un morceau de la réponse ({nom})", "crier": "Crier", "partir_echo": "Reposer le bocal"
 } }

@@ -17,6 +17,8 @@ export type Step =
   | { go: string }
   | { walk: [number, number] }
   | { anim: string; actor: string }
+  /** Le compagnon roule tout seul jusque-là ; il rejoindra Odilon à son prochain pas. */
+  | { slide: [number, number] }
   | { mood: string }
   | { sfx: string }
   /** Écran noir : une nuit passe. Les bulles restent visibles. */
@@ -42,6 +44,8 @@ export interface Hotspot {
   verbs: Partial<Record<Verb, Step[]>>;
   /** Objet utilisé sur la cible. « _ » : réponse à tous les autres objets. */
   items: Record<string, Step[]> & { _: Step[] };
+  /** La zone suit le compagnon : `rect` se compte alors depuis ses pieds, et Odilon agit de là où il est. */
+  follow?: boolean;
 }
 export interface ActorSpec {
   rig: string;
@@ -61,7 +65,9 @@ export interface ActorSpec {
 }
 export interface Dress { piece: string; when?: Cond; hide?: boolean; tint?: number; /** La pièce tremble (un bruit). */ shake?: boolean; }
 /** « top » : par-dessus tout, même la nuit (une lumière). */
-export interface PropSpec { image: string; when?: Cond; top?: boolean; /** L’accessoire tremble tant que c’est vrai (un bruit). */ shake?: Cond; }
+export interface PropSpec { image: string; when?: Cond; top?: boolean; /** L’accessoire tremble tant que c’est vrai (un bruit). */ shake?: Cond; /** Posé parmi les personnages, à cette profondeur : il cache ceux qui sont derrière. */ z?: number; }
+/** Celui qui suit Odilon de lieu en lieu, à quelques pas. « held » : il le porte à la main. */
+export interface CompanionSpec { id: string; rig: string; scale: number; head: number; gap: number; when?: Cond; held?: Cond; dress?: Dress[]; shadow?: number; }
 export interface LabelSpec {
   key: string;
   at: [number, number];
@@ -98,6 +104,8 @@ export interface SceneSpec {
   labels: LabelSpec[];
   hotspots: Hotspot[];
   music: string;
+  /** Le fond défile (un train) : unités de scène par seconde. */
+  travel?: number;
 }
 export interface ItemSpec {
   use?: Step[];
@@ -109,12 +117,15 @@ export interface Choice {
   pick?: [string, string];
   /** Un geste ou un silence, plutôt qu’une phrase. */
   quiet?: boolean;
+  /** Un morceau de ce que l’autre vient de dire, à relever (`grid: 'morceaux'`). */
+  piece?: boolean;
 }
 /**
  * `grid` range les choix à deux moitiés sur une planchette au lieu d’une liste.
  * « echo » : une phrase et un réglage du couvercle ; « paires » : un début et une fin à recoller.
+ * « morceaux » : la réponse de l’autre reste affichée, et chaque morceau (`piece`) se relève d’un clic.
  */
-export interface Dialogue { with: string; choices: Choice[]; grid?: 'echo' | 'paires'; /** On ne peut pas s’en aller sans répondre. */ stay?: boolean; }
+export interface Dialogue { with: string; choices: Choice[]; grid?: 'echo' | 'paires' | 'morceaux'; /** On ne peut pas s’en aller sans répondre. */ stay?: boolean; }
 /** Un mensonge connu devient vrai dès que sa condition est remplie. */
 export interface LieSpec { truth: Cond; }
 /** Un point de départ : le début de l'épisode, ou un chapitre qu'on veut essayer directement. */
@@ -127,6 +138,7 @@ export interface Episode {
   speakers: Record<string, SpeakerSpec>;
   /** Ce qui change sur Odilon selon l'histoire, dans tous les lieux. */
   hero?: Dress[];
+  companion?: CompanionSpec;
   start: StartSpec;
   /** Départs directs, pour essayer une partie sans rejouer le début : « ?chapitre=nom » dans l'adresse. */
   chapters?: Record<string, StartSpec>;
@@ -189,6 +201,7 @@ export type Event =
   | { e: 'scene'; scene: string; from: string }
   | { e: 'walk'; to: [number, number] }
   | { e: 'anim'; actor: string; name: string }
+  | { e: 'slide'; to: [number, number] }
   | { e: 'mood'; name: string }
   | { e: 'sfx'; name: string }
   | { e: 'dark'; on: boolean }
@@ -299,6 +312,7 @@ function run(ep: Episode, state: State, script: Step[]): { state: State; events:
         changed();
       } else if ('go' in s) { state.from = state.scene; state.scene = s.go; state.talk = null; events.push({ e: 'scene', scene: s.go, from: state.from }); changed(); }
       else if ('walk' in s) events.push({ e: 'walk', to: s.walk });
+      else if ('slide' in s) events.push({ e: 'slide', to: s.slide });
       else if ('anim' in s) events.push({ e: 'anim', actor: s.actor, name: s.anim });
       else if ('mood' in s) events.push({ e: 'mood', name: s.mood });
       else if ('sfx' in s) events.push({ e: 'sfx', name: s.sfx });

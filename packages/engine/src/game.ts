@@ -274,8 +274,9 @@ export class Game {
       else if (e.e === 'dark') { this.view.classList.toggle('od-dark', e.on); await this.wait(900); }
       else if (e.e === 'act') await this.card(e.act, run);
       else if (e.e === 'anim') void this.stage.anim(e.actor, e.name);
+      else if (e.e === 'slide') { this.stage.slide(...e.to); this.sound.play('roulettes'); await this.wait(700); }
       else if (e.e === 'mood') this.stage.mood(e.name);
-      else if (e.e === 'sfx') { this.sound.play(e.name); await this.wait(e.name === 'pas' ? 0 : 420); }
+      else if (e.e === 'sfx') { if (e.name === 'frein') this.stage.jolt(); this.sound.play(e.name); await this.wait(e.name === 'pas' ? 0 : 420); }
       else if (e.e === 'toast') {
         const nom = e.kind === 'item' ? this.item(e.id) : e.kind === 'note' ? '' : this.t(`mensonge.${e.id}.dit`);
         this.toast(this.t(`ui.toast_${e.kind}`, { nom }), e.kind, e.kind === 'item' ? e.id : undefined);
@@ -334,7 +335,7 @@ export class Game {
     if (this.busy || this.state?.talk) return;
     if (this.held) { this.held = null; this.refresh(); return; }
     const r = this.view.getBoundingClientRect();
-    void this.stage.walk(((e.clientX - r.left) / r.width) * W, ((e.clientY - r.top) / r.height) * H).then(() => { if (!this.busy) this.save(); });
+    void this.stage.walk(((e.clientX - r.left) / r.width) * W, ((e.clientY - r.top) / r.height) * H).then(() => { if (!this.busy) { this.save(); if (this.ep.companion) this.refresh(); } });
   }
 
   private key(e: KeyboardEvent) {
@@ -352,7 +353,7 @@ export class Game {
 
   private zoneMenu(id: string, at: HTMLElement, e: MouseEvent) {
     const h = hotspots(this.ep, this.state).find((x) => x.id === id)!;
-    const target = { stand: h.stand, look: h.rect[0] + h.rect[2] / 2 };
+    const target = h.follow ? { stand: this.stage.spot, look: this.stage.pet[0] } : { stand: h.stand, look: h.rect[0] + h.rect[2] / 2 };
     const name = this.t(`cible.${id}`);
     if (this.held) { void this.act({ t: 'item', item: this.held, on: id }, target); return; }
     const entries: [string, () => void][] = VERBS.filter((v) => h.verbs[v]).map((v) => [this.verb(id, v), () => void this.act({ t: 'verb', on: id, verb: v }, target)]);
@@ -400,12 +401,15 @@ export class Game {
     const id = this.state.talk!;
     const said = (c: string) => this.state.said.includes(`${id}/${c}`);
     const all = choices(this.ep, this.state);
-    const grid = all.some((c) => c.pick) ? this.ep.dialogues[id]!.grid : undefined;
+    const kind = this.ep.dialogues[id]!.grid;
+    const grid = kind !== 'morceaux' && all.some((c) => c.pick) ? kind : undefined;
+    const pieces = all.filter((c) => c.piece);
     const bye = `choix.${id}.partir`;
-    this.talkBox.classList.toggle('od-withgrid', !!grid);
+    this.talkBox.classList.toggle('od-withgrid', !!grid || pieces.length > 0);
     this.talkBox.replaceChildren(
       ...(grid ? [this.grid(id, grid, all.filter((c) => c.pick))] : []),
-      ...all.filter((c) => !grid || !c.pick).map((c) => {
+      ...(pieces.length ? [this.pieces(id, pieces, said)] : []),
+      ...all.filter((c) => !c.piece && (!grid || !c.pick)).map((c) => {
         const lie = !!c.lie && !isTrue(this.ep, this.state, c.lie);
         const text = this.t(`choix.${id}.${c.id}`);
         return ink('papier', el('button', `${lie ? 'od-lie' : ''} ${c.quiet ? 'od-quiet' : ''} ${said(c.id) && !(c.lie && !lie) ? 'od-said' : ''}`, { 'data-choice': c.id, onclick: () => void this.act({ t: 'say', choice: c.id }) }, lie ? el('s', '', {}, text) : text));
@@ -413,6 +417,14 @@ export class Game {
       ...(this.ep.dialogues[id]!.stay ? [] : [ink('papier', el('button', 'od-leave', { onclick: () => void this.act({ t: 'leave' }) }, this.t(this.i18n.has(bye) ? bye : grid === 'echo' ? 'ui.partir_echo' : id === 'montre' ? 'ui.partir_montre' : 'ui.partir')))]));
     this.talkBox.hidden = false;
     this.talkBox.querySelector('button')!.focus({ preventScroll: true });
+  }
+
+  /** Ce que l’autre vient de dire, en morceaux : chacun se relève. Ceux déjà relevés pâlissent. */
+  private pieces(id: string, all: Choice[], said: (c: string) => boolean): HTMLElement {
+    const who = this.t(`qui.${Object.entries(this.ep.speakers).find(([, s]) => s.actors.includes(this.ep.dialogues[id]!.with))?.[0] ?? 'n'}`);
+    const title = this.t('ui.morceaux', { nom: who });
+    return ink('papier', el('div', 'od-grid od-morceaux', { role: 'group', 'aria-label': title }, el('p', 'od-gridtitle', {}, title),
+      el('div', 'od-saying', {}, ...all.map((c) => el('button', said(c.id) ? 'od-said' : '', { 'data-choice': c.id, onclick: () => void this.act({ t: 'say', choice: c.id }) }, this.t(`choix.${id}.${c.id}`))))));
   }
 
   /** La moitié gauche et la moitié droite choisies en dernier, pour chaque planchette. */
@@ -467,7 +479,8 @@ export class Game {
       const name = this.t(`cible.${h.id}`);
       const say = (on: boolean) => { this.hint.textContent = on ? (this.held ? `${this.t('ui.sur', { objet: this.item(this.held) }).replace('…', '')} ${name}` : name) : this.held ? this.t('ui.sur', { objet: this.item(this.held) }) : ''; };
       const b = el('button', 'od-zone', { 'aria-label': name, 'data-id': h.id, onclick: (e: MouseEvent) => { e.stopPropagation(); if (this.pop) this.closePop(); this.zoneMenu(h.id, b, e); }, onpointerenter: () => say(true), onpointerleave: () => say(false), onfocus: () => say(true), onblur: () => say(false) });
-      const [x, y, w, hh] = h.rect;
+      const [px, py] = h.follow ? this.stage.pet : [0, 0];
+      const [x, y, w, hh] = [h.rect[0] + px, h.rect[1] + py, h.rect[2], h.rect[3]];
       Object.assign(b.style, { left: `${(x / W) * 100}%`, top: `${(y / H) * 100}%`, width: `${(w / W) * 100}%`, height: `${(hh / H) * 100}%` });
       return b;
     }));

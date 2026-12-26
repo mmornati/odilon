@@ -13,6 +13,7 @@ const EPISODES = {
   ep01: { files: ['jeu', 'village', 'acte2', 'acte3'], rigs: ['odilon', 'barnabe', 'ernestine', 'chevre', 'maire', 'honorine', 'philibert', 'celestine', 'grimbert'] },
   ep02: { files: ['jeu', 'village', 'acte2', 'acte3', 'ep02/cast', 'ep02/decors'], rigs: ['odilon', 'barnabe', 'rose', 'gaetan', 'solange', 'loic', 'nounou', 'tampon', 'rivet', 'borne'] },
   ep03: { files: ['jeu', 'village', 'acte2', 'acte3', 'ep03/cast', 'ep03/decors'], rigs: ['odilon', 'philomene', 'philomene_crie', 'clotilde', 'placide', 'mirette', 'tintouin', 'fracasse', 'fracasse_assis', 'amorce', 'echo', 'echo_ravi'] },
+  ep04: { files: ['jeu', 'village', 'acte2', 'acte3', 'ep04/avant', 'ep02/cast', 'ep04/cast', 'ep04/decors'], rigs: ['odilon', 'valise', 'valise_ouverte', 'aiguillon', 'aiguillon_panique', 'aiguillon_emu', 'aiguillon_sans', 'berthe', 'berthe_gants', 'hortense', 'hortense_peine', 'ficus', 'roupillon', 'sanzavis', 'sanzavis_nu', 'tampon4', 'pingouin', 'pingouin2', 'pingouin3'] },
 };
 const episode = args[0] in EPISODES ? args.shift() : 'ep01';
 const { files, rigs: RIGS } = EPISODES[episode];

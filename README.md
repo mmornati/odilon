@@ -11,8 +11,9 @@
 - **[Épisode 1, « Le Mardi sans fin »](https://odilon.mornati.net/?episode=ep01)** : un village où il est mardi depuis quarante ans.
 - **[Épisode 2, « La mer est fermée »](https://odilon.mornati.net/?episode=ep02)** : une station balnéaire dont la mer a disparu. On peut y jouer sans connaître le premier.
 - **[Épisode 3, « L’écho de personne »](https://odilon.mornati.net/?episode=ep03)** : deux lunes qui ne se parlent plus, et un écho dans un bocal de cornichons.
+- **[Épisode 4, « La valise du wagon 6 »](https://odilon.mornati.net/?episode=ep04)** : un train de nuit, une valise que personne ne reconnaît, et des gens qui donnent toujours un détail de trop.
 
-Odilon Passavant travaille au Bureau des Objets Perdus. Il voyage pour rendre ce que les gens ont perdu : un battant de cloche à un village où l'on est mardi, une bonde de baignoire à une plage sans mer, un écho à personne. Personne n'a l'air pressé de récupérer ses affaires, et Odilon a un défaut gênant pour enquêter : il est incapable de mentir. Quand un mensonge l'arrangerait, il doit d'abord le rendre vrai.
+Odilon Passavant travaille au Bureau des Objets Perdus. Il voyage pour rendre ce que les gens ont perdu : un battant de cloche à un village où l'on est mardi, une bonde de baignoire à une plage sans mer, un écho à personne, une valise à quelqu'un qui jure ne pas en avoir. Personne n'a l'air pressé de récupérer ses affaires, et Odilon a un défaut gênant pour enquêter : il est incapable de mentir. Quand un mensonge l'arrangerait, il doit d'abord le rendre vrai.
 
 C'est une aventure point and click dans l'esprit des classiques des années 90 : des dessins à l'encre, des personnages exagérés, des énigmes absurdes mais logiques. On ne peut ni mourir ni se bloquer, et chaque mauvaise idée a droit à sa réponse.
 
@@ -45,7 +46,7 @@ npm start
 | Dossier | Rôle |
 | --- | --- |
 | `packages/engine` | L'engine, commun à tous les épisodes : règles (`core.ts`), écran PixiJS, sons, interface, testeur automatique |
-| `episodes/ep01`, `episodes/ep02`, `episodes/ep03` | Les épisodes : histoire (`src/episode.ts`), textes (`locales/`), images fabriquées (`assets/`) |
+| `episodes/ep01`, `episodes/ep02`, `episodes/ep03`, `episodes/ep04` | Les épisodes : histoire (`src/episode.ts`), textes (`locales/`), images fabriquées (`assets/`) |
 | `apps/web` | La page web qui réunit l'engine et les épisodes ; elle ne charge que celui que l'on joue |
 | `art` | Les dessins vectoriels et le script qui en tire les images |
 
@@ -57,8 +58,8 @@ L'engine ne connaît rien de l'histoire, et un épisode ne contient aucune phras
 npm test            # essaie toutes les actions depuis tous les états : la partie se termine, sans impasse
 npm run typecheck
 npx playwright install chromium   # une seule fois, pour les deux commandes suivantes
-npm run build && npm run play     # joue la partie entière dans un vrai navigateur (--episode=ep02 ou ep03, --acte=acte2 ou acte3, --mobile, --canvas, --browser=firefox)
-npm run art         # refait les images de l'épisode 1 après un changement de dessin (npm run art -- ep02 pour le 2, ep03 pour le 3)
+npm run build && npm run play     # joue la partie entière dans un vrai navigateur (--episode=ep02 à ep04, --acte=acte2 ou acte3, --mobile, --canvas, --browser=firefox)
+npm run art         # refait les images de l'épisode 1 après un changement de dessin (npm run art -- ep02 pour le 2, et ainsi de suite)
 ```
 
 `CHROME_PATH=/chemin/vers/chrome` permet d'utiliser un Chrome déjà installé.
