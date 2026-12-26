@@ -35,7 +35,7 @@ jobs:
   jouer:
     name: ${{ matrix.episode }} ${{ matrix.acte }} dans ${{ matrix.navigateur }}
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix:
@@ -50,7 +50,8 @@ jobs:
           cache: npm
       - run: npm ci
       # Le téléchargement reste parfois bloqué : on le relance au bout de quatre minutes, après avoir arrêté l'installation en cours, qui garde sinon le verrou.
-      - run: for i in 1 2 3; do timeout 240 npx playwright install --with-deps ${{ matrix.navigateur }} && exit 0; sudo pkill -x apt-get || true; sleep 5; sudo dpkg --configure -a || true; done; exit 1
+      # Ce qui est déjà téléchargé est gardé d'un essai à l'autre : les jours où le miroir est lent, il en faut plus de trois.
+      - run: for i in 1 2 3 4 5; do timeout 240 npx playwright install --with-deps ${{ matrix.navigateur }} && exit 0; sudo pkill -x apt-get || true; sleep 5; sudo dpkg --configure -a || true; done; exit 1
       - run: npm run build
       - run: npm run play -- --episode=${{ matrix.episode }} --acte=${{ matrix.acte }} --browser=${{ matrix.navigateur }} --shots=captures
       - uses: actions/upload-artifact@v7
