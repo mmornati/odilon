@@ -55,6 +55,7 @@ html, body { margin: 0; height: 100%; background: var(--ink); overscroll-behavio
 .od-talk button { text-align: left; padding: .5em 1.1em .65em 1em; font-size: 1.08em; }
 .od-talk button:nth-child(odd) { transform: rotate(-.35deg); } .od-talk button:nth-child(even) { transform: rotate(.3deg); }
 .od-talk button:hover, .od-talk button:focus-visible { --fill: #fffaf0; --dark: #ead08c; }
+.od-talk .od-fib { color: #6a2f9c; font-style: italic; }
 .od-talk .od-said { --fill: #d8cbb2; --dark: #baa987; }
 .od-talk .od-leave { --fill: #7f94a0; --dark: #5b707d; }
 .od-talk .od-leave:hover, .od-talk .od-leave:focus-visible { --fill: #9db1bc; }
@@ -101,6 +102,12 @@ html, body { margin: 0; height: 100%; background: var(--ink); overscroll-behavio
 .od-new::after { content: '!'; position: absolute; right: -.3em; top: -.45em; width: 1.35em; height: 1.35em; border-radius: 52% 48% 45% 55%; background: var(--red); color: var(--paper); border: .17em solid var(--ink); font: 400 .8em/1.05 var(--painted); }
 .od-right .od-tool { bottom: auto; top: .7em; width: 46px; height: 46px; }
 .od-gear { right: .8em; } .od-eye { right: calc(1.5em + 46px); }
+/* Les portraits, quand on dirige plusieurs héros. */
+.od-heroes { position: absolute; top: .6em; left: 50%; transform: translateX(-50%); display: flex; gap: .5em; }
+.od-heroes button { position: relative; width: max(46px, 4em); height: max(46px, 4em); padding: .15em; border: 0; background: none; cursor: pointer; transition: transform .12s; }
+.od-heroes button[aria-pressed=true] { --fill: var(--gold); --dark: var(--gold-shade); transform: translateY(.3em) scale(1.12); }
+.od-heroes button:hover { transform: translateY(.2em); } .od-busy .od-heroes { opacity: .55; }
+.od-heroes img { position: absolute; inset: 7%; width: 86%; height: 86%; pointer-events: none; }
 /* En conversation, les choix prennent le bas de l'écran : le carnet monte à côté des réglages. */
 .od-talking .od-bag { display: none; } .od-talking .od-book { left: auto; right: calc(2.2em + 92px); bottom: auto; top: .7em; width: 46px; height: 46px; }
 .od-items { position: absolute; left: calc(2.4em + 2 * max(46px, 3.6em)); bottom: .45em; display: flex; max-width: calc(100% - 3.2em - 2 * max(46px, 3.6em)); gap: .3em; padding: .75em 1em .95em .85em; --fill: #a5672d; --dark: #7a4719; pointer-events: auto; }

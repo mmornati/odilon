@@ -1,0 +1,1614 @@
+{
+  "titre": {
+    "serie": "Le Bureau des Objets Perdus",
+    "episode": "Épisode 7",
+    "nom": "Odilon en trois exemplaires",
+    "partie": "En trois actes"
+  },
+  "fin": {
+    "titre": "Fin d’Odilon en trois exemplaires",
+    "texte": "Le scrupule est rendu. Il gêne, donc il fonctionne. Quant à Odilon, il en manque un tiers. Le tiers qui le faisait rire.",
+    "bilan": "Mensonges rendus vrais : {n}",
+    "manteau": "Un éclair, moins fort que le premier. Le manteau se referme sur deux Odilon. Il flotte un peu, à gauche."
+  },
+  "acte": {
+    "acte1": {
+      "menu": "Acte 1"
+    },
+    "acte2": {
+      "menu": "Acte 2",
+      "titre": "Acte 2 : Le Reste",
+      "texte": "Pour rendre un scrupule, il faut une chaussure. Celle de Gaspard est tombée en route, comme tout ce que perdent les voyageurs. Tout cela arrive quelque part. La maison Illico n’en parle pas."
+    },
+    "acte3": {
+      "menu": "Acte 3",
+      "titre": "Acte 3 : Encore temps",
+      "texte": "Gaspard sait maintenant où il allait. Il lui manque un pied pour y aller, une ombre pour être reconnu, et le courage d’arriver neuf ans en retard."
+    }
+  },
+  "qui": {
+    "o": "Odilon",
+    "p": "Le Poli",
+    "r": "Le Pressé",
+    "m": "Le Menteur",
+    "c": "La cabine",
+    "b": "La Borne",
+    "v": "Le vigile",
+    "s": "Le guichet",
+    "e": "Célérine Presto",
+    "h": "Honoré",
+    "g": "Gaspard Illico",
+    "k": "Colombe",
+    "z": "Balthazar",
+    "f": "Des fins de phrases",
+    "a": "Le monsieur en orange",
+    "i": "Le monsieur en bleu",
+    "j": "La dame au petit chapeau",
+    "l": "Le monsieur en vert",
+    "d": "Le liftier",
+    "u": "Un enfant",
+    "q": "Mme Quittance",
+    "n": "Le récit"
+  },
+  "lieu": {
+    "tour": "La tour Illico, hall des départs",
+    "apresvous": "La planète Après-Vous",
+    "daredare": "La planète Dare-Dare",
+    "conference": "La conférence",
+    "reste": "Le Reste",
+    "scrupule": "Le Reste",
+    "colombe": "Chez Colombe",
+    "bureau": "Le bureau de Gaspard Illico",
+    "porte": "La place d’Après-Vous, le soir",
+    "recomposition": "La salle de recomposition"
+  },
+  "panneau": {
+    "enseigne": "TOUT LE MONDE ARRIVE",
+    "presque": "(presque)",
+    "voyageurs": "voyageurs",
+    "trois": "3",
+    "apresvous": "Après-Vous",
+    "hier": "hier",
+    "daredare": "Dare-Dare",
+    "avanthier": "avant-hier",
+    "reste": "Le Reste",
+    "tiret": "—",
+    "apres": "APRÈS VOUS",
+    "ferme": "FERMÉ",
+    "ouvert": "OUVERT",
+    "express": "EXPRESS",
+    "lundi": "Lundi",
+    "h1": "8 h 02",
+    "mardi": "Mardi",
+    "h2": "8 h 10",
+    "mercredi": "Mercredi",
+    "h3": "8 h 18",
+    "juste": "juste…",
+    "mais_bon": "mais bon",
+    "gaspard": "Gaspard",
+    "affiche": "Tout le monde arrive",
+    "hier_bureau": "HIER",
+    "deux": "2"
+  },
+  "intro": {
+    "etiquette": "L’étiquette du jour : « Un scrupule. Trouvé dans une chaussure vernie. À rendre à M. Gaspard Illico. »",
+    "caillou": "C’est un caillou pointu, dans un écrin de bague. Il ne pèse rien. Il gêne déjà.",
+    "voyage": "Le deuxième prix de Bobard-les-Bains était un voyage en téléportation. Il reste un billet. Il n’y a pas de retour marqué dessus.",
+    "gratuit": "C’est gratuit. J’ai connu des choses gratuites qui m’ont coûté un manteau."
+  },
+  "note": {
+    "scrupule": "Un scrupule à rendre à M. Gaspard Illico, fondateur. C’est un caillou.",
+    "tarif": "Chez Illico, il existe un tarif de groupe, à partir de trois voyageurs.",
+    "trois": "Je suis trois. Le Poli est sur Après-Vous, le Pressé sur Dare-Dare. (Et le meilleur est resté dans la tour.)",
+    "lignes": "La Borne a trois lignes sans étiquette. Elle peut en brancher deux ensemble. Il faut les essayer avec quelque chose du Bureau.",
+    "conference": "Les trois lignes se parlent. On peut s’envoyer des objets par les tubes. Et le Poli a le droit de citer le Menteur : « Il dit que… »",
+    "ligne1": "Ligne de gauche : l’étiquette revient à moitié. Ce n’est aucun de nous.",
+    "ligne2": "Ligne du milieu : l’étiquette revient avec une excuse. C’est le Poli, sur Après-Vous.",
+    "ligne3": "Ligne de droite : l’étiquette revient avant de partir. C’est le Pressé, sur Dare-Dare.",
+    "temoin": "Le vigile ne laissera ouvrir le registre que si un témoin honnête parle pour moi. (Je connais quelqu’un d’honnête. C’est moi, en bleu.)",
+    "citer": "Le Menteur dit, le Poli cite, et tout le monde y croit. Le vigile laisse ouvrir le registre.",
+    "gauche": "Gaspard Illico n’a plus sa chaussure gauche. Sans elle, on ne peut pas lui rendre son scrupule.",
+    "porte": "Honoré tient la porte pour que je passe. Moi aussi, j’attends qu’il passe. Cela peut durer. Cela dure depuis neuf ans.",
+    "quart": "Honoré offre à chaque visiteur un quart d’heure de politesse, en bocal. Il n’y a qu’à l’ouvrir.",
+    "honore": "Honoré tient la porte depuis neuf ans, pour quelqu’un qui a dit : « J’arrive tout de suite. »",
+    "coince": "Le Poli est coincé dans la porte. Il est pressé. Au sens propre.",
+    "sortie": "Sur Après-Vous, on ne peut pas entrer. Mais on sort très bien : personne ne retient quelqu’un qui s’en va.",
+    "guichet": "Le guichet de Dare-Dare ferme avant la fin de chaque phrase. Il faudrait du temps en plus.",
+    "express": "Le guichet express ne donne l’horaire qu’à quelqu’un qui dit « Je suis pressé », en entier, et que l’on croit. Le Pressé ne finit pas ses phrases.",
+    "huit": "Sur Dare-Dare, une journée dure huit minutes.",
+    "avance": "Gaspard est toujours en avance d’une journée. Si on lui donne rendez-vous demain, il est là aujourd’hui.",
+    "horaire": "« Je suis pressé » : c’était vrai, coincé dans une porte. Le Pressé a reçu l’horaire de Dare-Dare.",
+    "reste": "Ce que les voyageurs perdent en route arrive au Reste. La cabine du hall y va, mais personne ne sait comment.",
+    "dame": "La cabine a déposé le Poli chez Colombe, une dame d’Après-Vous qui met toujours une assiette de trop.",
+    "morceaux": "Une caisse de cinq morceaux de voyageurs : un sourcil, un accent, un fou rire, une fin de phrase et un mot. Leurs propriétaires sont dans le hall. Quelqu’un de rapide pourrait distribuer.",
+    "chaussure": "La chaussure gauche de Gaspard sert de barque à une famille de fins de phrases.",
+    "nomme": "Balthazar porte une étiquette à son nom. Il nous laisse prendre dans les collines.",
+    "assiettes": "Colombe pose toujours trois assiettes. Elle attend quelqu’un.",
+    "rond": "Chez Colombe, le rond de serviette de l’assiette vide porte le nom de Gaspard.",
+    "balthazar": "Au Reste, un homme élégant, Balthazar, range tout ce que les voyageurs ont perdu. Il en est fait.",
+    "plan": "Le Reste n’a pas de plan : « Ceux qui savent y aller n’y arrivent pas. » Il faut être perdu, et ne pas s’en douter.",
+    "onze": "Balthazar porte onze étiquettes, toutes à d’autres noms. Il n’en a pas à lui.",
+    "nom": "Il s’appelle Balthazar. Ce nom n’est écrit nulle part. Il faudrait quelqu’un qui sache l’écrire sans tricher.",
+    "mot": "Le tri est fini, l’ascenseur remarche. Au fond de la caisse, il restait un mot que personne n’a réclamé : « Merci ».",
+    "pointure": "La chaussure gauche de Gaspard fait du quarante-deux et demi. Exactement notre pointure. Il reste à y remettre le scrupule.",
+    "souviens": "(dans la marge, d’une écriture qui penche) Moi, je m’en souviens.",
+    "moins_le_quart": "Colombe attend quelqu’un pour huit heures. Il est huit heures moins le quart. Depuis longtemps.",
+    "mere": "Gaspard Illico est le fils de Colombe. Il est attendu pour dîner depuis neuf ans. Il faudrait le lui dire.",
+    "dit_mere": "Le Menteur a dit la vérité à Gaspard : « Votre mère vous attend. » Gaspard ne l’a pas cru. (Moi, on ne me croit pas. Mais lui, on le croit quand il me cite.)",
+    "gratin": "Gaspard se souvient : c’est là qu’il allait. Chez sa mère, pour huit heures.",
+    "ecrit": "Le Poli a écrit une étiquette au nom de Balthazar.",
+    "elle": "Qui a dit cela ?",
+    "essayer": "Le scrupule est dans la chaussure. Avant de la rendre, il faudrait l’essayer. (C’est ma pointure. Tant pis pour moi.)",
+    "pied": "Gaspard ne peut pas s’arrêter : il n’a pas de quoi poser le pied gauche. C’est le Menteur qui a la chaussure. Il faudrait la lui passer au vol.",
+    "trop_tard": "Gaspard croit qu’il est trop tard. « Il est encore temps » : la phrase est barrée, il faudrait qu’elle soit exacte, officiellement.",
+    "ombre": "Gaspard n’a plus d’ombre. Sur Dare-Dare, les ombres arrivent avant leur propriétaire.",
+    "queue": "L’ombre de Gaspard fait la queue sur Dare-Dare depuis neuf ans. Elle n’ose pas passer la première.",
+    "apresvous": "Pour faire avancer l’ombre, il faut lui dire « Après vous », en entier. Le Pressé en est incapable. Le Poli connaît un spécialiste.",
+    "ombre_partie": "L’ombre de Gaspard a son billet de retour. Elle est partie le rejoindre.",
+    "vient": "Gaspard s’est mis en route. À pied. Il sera sur la place d’Après-Vous.",
+    "four": "Le four de Dare-Dare compte en journées. Pour un gratin : deux journées à feu doux.",
+    "horloge": "L’horloge d’Après-Vous marque huit heures moins le quart. Elle laisse toujours passer la minute suivante d’abord. Ici, il n’est jamais huit heures.",
+    "chaud": "Le gratin est chaud, la table est mise.",
+    "recomposer": "Il ne reste qu’à se recomposer. Le Menteur est encore dans le hall. Le compteur de la salle affiche 2.",
+    "phrase": "Honoré ne lâchera la porte que pour une phrase, celle que l’on n’a jamais dite sur cette place. Gaspard en a perdu le premier mot.",
+    "merci": "« Merci de m’avoir attendu. » Honoré a lâché la porte. Gaspard rentre chez lui.",
+    "vol": "Le Pressé est plus rapide que Gaspard. S’il reçoit la chaussure, il peut la lui passer au vol.",
+    "constat": "La Borne peut tamponner l’heure officielle d’Après-Vous. Il faut que quelqu’un d’honnête la lise sur l’horloge et la lui dise par le tube.",
+    "journee": "Deux journées de Dare-Dare font à peu près un quart d’heure. Juste ce qu’il faut pour un gratin.",
+    "bocal": "Honoré a mis un « Après vous » en bocal, prononcé jusqu’au bout.",
+    "froid": "Le gratin de Colombe a refroidi. Il lui faudrait un four rapide. Il y en a un à la gare de Dare-Dare.",
+    "gratin_chaud": "Le gratin est chaud, doré, prêt. Il faut le renvoyer vite au Poli.",
+    "officiel": "L’heure officielle d’Après-Vous est tamponnée : huit heures moins le quart. Colombe attend Gaspard à huit heures.",
+    "temps": "« Il est encore temps » : c’est devenu exact, avec un tampon.",
+    "deux": "Nous sommes deux."
+  },
+  "cible": {
+    "cabine": "La cabine",
+    "enseigne": "L’enseigne",
+    "compteur": "Le compteur",
+    "tableau": "Le tableau des arrivées",
+    "voyageurs": "Les voyageurs",
+    "borne": "La Borne",
+    "vigile": "Le vigile",
+    "pupitre": "Le registre des rendez-vous",
+    "tube": "La bouche de tube",
+    "porte": "La porte",
+    "honore": "Honoré",
+    "file": "La file",
+    "horloge": "L’horloge",
+    "maisons": "Les maisons",
+    "guichet": "Le guichet",
+    "express": "Le guichet express",
+    "horaires": "Les horaires",
+    "ombres": "Les ombres",
+    "soleil": "Le soleil",
+    "four": "Le four de la gare",
+    "celerine": "Célérine",
+    "voyageur1": "Le voyageur en orange",
+    "voyageur2": "Le voyageur en bleu",
+    "voyageur3": "La dame au petit chapeau",
+    "voyageur4": "Le voyageur en vert",
+    "voyageur5": "Le liftier",
+    "ascenseur": "L’ascenseur",
+    "retour_hall": "Retour au hall",
+    "parapluies": "La colline de parapluies",
+    "sourcils": "La colline de sourcils",
+    "chaussure": "La chaussure qui flotte",
+    "balthazar": "Balthazar",
+    "tubes": "Les tubes",
+    "colombe": "Colombe",
+    "table": "La table",
+    "rond": "Le rond de serviette",
+    "portraits": "Les portraits",
+    "descendre": "Redescendre",
+    "gaspard": "Gaspard Illico",
+    "trophees": "Les trophées",
+    "affiche": "L’affiche encadrée",
+    "fenetre": "La fenêtre",
+    "ombre": "L’ombre à perruque",
+    "maison": "Chez Colombe",
+    "sortir": "Sortir",
+    "manteau": "Le grand manteau"
+  },
+  "cabine": {
+    "regard": "Une cabine dorée, tapissée de lumière. Il y a un paillasson. Il dit « Déjà ? ».",
+    "regard2": "J’y suis entré une fois. J’en suis sorti trois fois. Je m’y retrouve.",
+    "non": "Un tiers de moi suffit pour aujourd’hui.",
+    "bienvenue": "Bienvenue chez Illico. Combien de voyageurs ?",
+    "objet2": "Je ne lui confie plus rien. Elle rend la monnaie.",
+    "objet": "Les bagages voyagent avec leur propriétaire. En général.",
+    "trois": "Je compte trois.",
+    "regarde": "Odilon regarde derrière lui. Il vérifie dans la sacoche. Il ôte son chapeau et le remet.",
+    "place": "Nous ne faisons pas d’erreur. Nous faisons de la place.",
+    "sacoche": "Odilon pose sa sacoche. Le compteur cligne.",
+    "sacoche2": "Trois. Dont trois sans sacoche.",
+    "manteau": "Odilon ôte son manteau. Il se sent très observé, et par plusieurs personnes.",
+    "manteau2": "Trois. Dont un qui a froid, un qui s’excuse, et un qui trouve cela très bien.",
+    "groupe": "Tarif de groupe accordé. Serrez-vous. Partez avant d’être parti.",
+    "eclair": "Un éclair. Plus personne. Trois ombres.",
+    "neuf_heures": "Il est entré dans la cabine à neuf heures. Il arrive à neuf heures, à neuf heures et à neuf heures.",
+    "reste": {
+      "poli": "La cabine. Je lui demanderais bien mon chemin. J’aime demander mon chemin.",
+      "presse": "La cabine. On y v…",
+      "menteur": "La cabine. Elle attend qu’on lui dise où aller. Je connais bien cette faiblesse."
+    },
+    "pardon": "Pardon, je cherche mon chemin. J’ai aussi un petit creux, mais je ne voudrais pas mélanger.",
+    "dame": "Une dame d’Après-Vous garde toujours une assiette de trop. Je vous y dépose. Essuyez-vous les pieds.",
+    "traverse": "Le Pressé entre dans la cabine. Il en ressort par le même côté, plus vite.",
+    "arrete": "Elle ne va nulle p…",
+    "pas_arrete": "Il faut s’arrêter une seconde, Monsieur. La destination est derrière vous.",
+    "ou": "Bienvenue chez Illico. Où allez-vous ? Répondez franchement."
+  },
+  "enseigne": {
+    "regard2": "« Tout le monde arrive, presque. » C’est le mensonge le mieux imprimé que je connaisse. Je suis admiratif.",
+    "regard": "« Tout le monde arrive. » Et en dessous, en tout petit : « presque ».",
+    "petit": "Plus petit encore : « Tarif de groupe à partir de trois voyageurs. »"
+  },
+  "haut": {
+    "objet": "C’est trop haut. Et cela ne sert à rien. Deux bonnes raisons.",
+    "objets": {
+      "poli": "C’est trop haut. Et je ne voudrais pas le vexer en visant.",
+      "presse": "Trop hau…",
+      "menteur": "J’y arriverais sans effort. Mais je me retiens."
+    }
+  },
+  "compteur": {
+    "regard2": "Trois voyageurs. Il avait raison depuis le début. Je déteste cela.",
+    "regard": "« Voyageurs : 3 ». Je suis seul. J’ai recompté."
+  },
+  "tableau": {
+    "regard2": "Après-Vous : arrivé hier. Dare-Dare : arrivé avant-hier. Je suis donc le retardataire. C’est vexant.",
+    "regard": "Trois destinations. On arrive hier sur la première, avant-hier sur la deuxième. Pour la troisième, il n’y a qu’un tiret.",
+    "reste": {
+      "poli": "Le Reste n’a pas d’heure d’arrivée. Seulement un tiret. Je n’ose pas demander.",
+      "presse": "Un tiret ? C’est une heure, ç…",
+      "menteur": "« Le Reste : — ». J’y suis allé cent fois. (Jamais.)"
+    }
+  },
+  "voyageurs": {
+    "regard2": "Ils sont tous arrivés. À peu près. Aucun n’est complet, et ils ont payé plein tarif.",
+    "regard": "Des voyageurs satisfaits. Il manque un sourcil à celui de gauche. Il n’a pas l’air étonné. Il ne peut plus.",
+    "comte": "Je suis comte, mon petit. J’ai un château avec un fossé, et des crocodiles diplômés.",
+    "semblant": "Il fait semblant de mentir.",
+    "enfant": "Je n’ai jamais menti de ma vie.",
+    "triche": "Maman, le monsieur est triste.",
+    "parler": "Bonjour. Vous avez fait bon voyage ?",
+    "main": "Ils répondent tous oui. L’un d’eux lève le pouce, puis cherche l’autre.",
+    "objet2": "Ils ont déjà perdu assez de choses pour aujourd’hui.",
+    "objet": "Ce n’est pas à eux. J’ai demandé à la chaussure."
+  },
+  "borne": {
+    "regard2": "Ma vieille amie la Borne. À la mer, elle disait non. Ici, elle dit « ne quittez pas ». C’est une promotion.",
+    "regard": "La Borne de la mer ! Elle a trouvé une place de standardiste. Elle a gardé son œil, et son papier.",
+    "standard": "Standard, j’écoute. À qui ai-je l’honneur, Monsieur le troisième ?",
+    "encore": "Vous êtes toujours en ligne. Et toujours en trois.",
+    "bonjour": "Monsieur Odilon. La dernière fois, vous vouliez une mer. Aujourd’hui, quoi ?",
+    "horaire": "Un horaire de Dare-Dare. Il sera périmé dans huit minutes. Dépêchez-vous, Monsieur le troisième.",
+    "scrupule": "Un scrupule. Je n’ai pas de case pour cela. La maison non plus.",
+    "objet": "Non. L’habitude.",
+    "danger": "Tout le monde arrive.",
+    "danger2": "Il y a un mot après, en petit. Je ne suis pas autorisée à le grandir.",
+    "illico": "Parti. Quand vous poserez la question suivante, il sera parti aussi.",
+    "compte": "Alors, prenez le tarif de groupe. À partir de trois, c’est moins cher par personne. Je ne vois pas le problème.",
+    "moi": "Je vous vouvoie séparément. Vous, Monsieur le premier. Vous, Monsieur le deuxième. Et vous. Vous, je vous surveille.",
+    "lignes": "J’ai trois lignes. Une à gauche, une au milieu, une à droite. Les étiquettes sont tombées.",
+    "lignes2": "Je peux en brancher deux ensemble. Essayez-les d’abord. Envoyez quelque chose que vos deux autres reconnaîtront.",
+    "gaspard": "Il est toujours déjà parti. Il faut un rendez-vous. Le registre est au pupitre, derrière le vigile.",
+    "regard3": {
+      "poli": "Madame la Borne. Elle nous vouvoie séparément. C’est du travail bien fait.",
+      "presse": "La Borne. Trop de fi…",
+      "menteur": "Elle me surveille. Je la surveille. Nous avons beaucoup en commun."
+    }
+  },
+  "lignes": {
+    "essayer": "On va lui envoyer une étiquette du Bureau. La politesse laisse des traces.",
+    "l1": "L’étiquette part à gauche. Elle revient à moitié. L’autre moitié sent la poussière et le parapluie.",
+    "r1": "Une moitié d’étiquette. Il n’y a personne de moi là-bas. Pas encore.",
+    "l2": "L’étiquette part au milieu. Elle revient repassée, avec un mot : « Pardon de vous la rendre. »",
+    "r2": "Une excuse. Je me reconnais. Hélas.",
+    "l3": "L’étiquette revient de la droite avant d’y être partie. Quelqu’un a écrit dessus : « Pas le te… »",
+    "r3": "Il n’a même pas fini le mot. C’est bien moi, en plus fatigant."
+  },
+  "vigile": {
+    "regard2": "Il est payé pour ne croire personne. Avec moi, il a de l’avance.",
+    "regard": "Un vigile. Il garde un ascenseur et un pupitre. Il a l’air de croire en l’ascenseur.",
+    "passe": "Un monsieur très bien m’a parlé de vous. Le registre est là. Ne léchez pas les pages.",
+    "autorise": "Vous êtes autorisé, vous ?",
+    "un_seul": "Une personne à la fois. Je vous compte trois.",
+    "etiquette": "Une étiquette vide ? J’ai la même à la maison. Elle ne prouve rien non plus.",
+    "horaire": "Pour le registre, l’horaire. Pas pour moi. Moi, je sais quelle heure il est. Il est tard.",
+    "objet2": "Ce n’est pas un badge. J’ai été formé une journée entière à les reconnaître.",
+    "objet": "Ce n’est pas un badge.",
+    "inspecteur": "Bien sûr. Et moi, je suis l’ascenseur.",
+    "temoin": "Trouvez-moi un témoin honnête. Quelqu’un qui le dise à votre place. Vous, c’est votre tête que je ne crois pas.",
+    "patron": "Mon patron n’a pas de moustache. Certains jours, il n’a pas d’oreilles non plus.",
+    "danseuse": "Celle-là, j’aurais aimé y croire.",
+    "honnete": "Qu’il me le dise lui-même. J’ai l’oreille fine. C’est la seule chose que j’ai de fine."
+  },
+  "pupitre": {
+    "regard2": "Le registre des rendez-vous de M. Illico. Il n’y a que des rendez-vous manqués. De peu.",
+    "regard": "Un registre. « Rendez-vous avec M. Illico. » Tous sont barrés, avec la mention « déjà parti ».",
+    "horaire": "Il me faut l’horaire. Celui de Dare-Dare. C’est là-bas qu’il fait ses horaires, il trouve les nôtres mous.",
+    "non": "Le registre est réservé aux personnes autorisées. Et aux personnes honnêtes. Cela réduit.",
+    "ouvre": "Le registre s’ouvre à une page vide. L’horaire a huit jours sur une seule ligne. Le vigile prend un crayon.",
+    "objet2": "On n’écrit pas avec ça.",
+    "objet": "On ne touche pas au registre."
+  },
+  "tube": {
+    "regard": "Une bouche de tube pneumatique. Elle aspire doucement. On dirait qu’elle hésite à parler.",
+    "sourd": "Allô ? Personne. Il faudrait savoir qui est au bout. Le standard, peut-être.",
+    "utiliser": "Je préfère entrer par la porte. Pour une fois qu’il y en a une.",
+    "garder": "Celui-là, je le garde. Pour une fois qu’on me confie quelque chose.",
+    "objet": "Il partirait sans moi. Nous n’en sommes pas là.",
+    "a_moi": "Les autres n’en feraient rien. Moi non plus, mais avec plus de style.",
+    "regard_poli": "Une bouche de tube. Elle est très bien tenue. On a mis un napperon à l’intérieur.",
+    "sourd_poli": "Allô ? Pardon ? Il n’y a personne, ou bien il n’ose pas. Il faudra attendre qu’on m’appelle.",
+    "derriere": "Il est de l’autre côté de la porte. On n’y va pas sans être passé. Cela ne se fait pas.",
+    "regard_presse": "Un tube. Enfin quelque chose de rap…",
+    "sourd_presse": "Allô ? Allô ? All…",
+    "quart": "Il est pour moi, celui-l…",
+    "ventre_presse": "Tu as pris du ven…",
+    "ventre_menteur": "Vous êtes superbes, tous les deux. Surtout de loin.",
+    "ventre_poli": "Je trouvais justement que vous aviez pris du ventre. Mais je ne l’aurais pas dit. Pardon, je l’ai dit.",
+    "ventre2_poli": "Bonjour. Vous avez l’air en forme. Une forme un peu ronde, peut-être. Pardon.",
+    "ventre2_menteur": "Quelle ligne ! On dirait moi.",
+    "ventre2_presse": "Vous deux, vous avez pris du v…",
+    "soi": "Ça ira plus vi…",
+    "lacets": "Il part. Il revient. Il n’a plus ses lacets.",
+    "ventre3_poli": "Bonjour. Sans vouloir vous vexer, votre voix a pris du ventre.",
+    "ventre3_presse": "Pas le tem…",
+    "ventre3_menteur": "Ils m’adorent.",
+    "majeste": "Votre Majesté. Nous en avons déjà parlé.",
+    "danem": "Dane-qu…",
+    "arrive_presse": "Cela arrive aussitôt sur Dare-Dare, un peu tiède.",
+    "arrive_menteur": "Cela arrive aussitôt chez le Menteur, un peu tiède.",
+    "arrive_poli": "Cela arrive aussitôt sur Après-Vous, un peu tiède.",
+    "revient": "L’objet revient par le même tube, un peu vexé.",
+    "regard2": "La bouche de tube respire. De temps en temps, elle sent le gratin.",
+    "rien_presse": "Rien à dir…",
+    "ligne_menteur": "Je n’appelle pas. Quand j’appelle, ils raccrochent. Je préfère envoyer des cadeaux.",
+    "morceaux_presse": "Pas dans le tube, ils sont à eux, l…",
+    "colombe": "Un tube, à côté du buffet. Il est poli : il a un rond de serviette, lui aussi.",
+    "vierge": "Je préfère ne rien envoyer d’inachevé. On me jugerait.",
+    "bureau": "Un tube privé, en or. Il n’a jamais servi à recevoir. L’étiquette dit « Départs ».",
+    "bureau2": "Si l’un des deux autres voulait lui parler, cela sonnerait ici. Pour une fois, je me tairais.",
+    "courant_menteur": "Très bien. Je suis riche et bronzé. (il est assis par terre)",
+    "courant_presse": "Bien, merci, au rev…",
+    "mot_tot": "Pas encore, il lui faut un pi…",
+    "lestee": "C’est pour lui. Il est là. Je cour…",
+    "froid": "Froid, c’est pas la pei… Le four d’ab…",
+    "apresvous": "Non, c’est pour l’omb…",
+    "garder_poli": "Je préfère le remettre en main propre. C’est plus poli, et c’est ici qu’on l’attend.",
+    "la_poli": "Oui, oui. Un instant. Nous sommes un peu occupés, tous les deux.",
+    "la_presse": "Plus t…",
+    "besoin_poli": "Très bien. Alors, à tout à l’heure.",
+    "besoin_rien": "Il attend un peu, devant le tube. On ne sait jamais."
+  },
+  "choix": {
+    "cabine": {
+      "un": "Un.",
+      "erreur": "Il doit y avoir une erreur.",
+      "sacoche": "Poser la sacoche.",
+      "manteau": "Ôter le manteau.",
+      "groupe": "Alors, un tarif de groupe."
+    },
+    "borne0": {
+      "danger": "C’est sans danger ?",
+      "illico": "Où trouver M. Illico ?",
+      "compte": "La cabine en compte trois."
+    },
+    "borne": {
+      "moi": "Vous me reconnaissez ?",
+      "lignes": "Où mènent vos lignes ?",
+      "gm": "Branchez la gauche et le milieu.",
+      "gd": "Branchez la gauche et la droite.",
+      "md": "Branchez le milieu et la droite.",
+      "gaspard": "Passez-moi M. Illico."
+    },
+    "lignes": {
+      "l1": "Envoyer l’étiquette à gauche.",
+      "l2": "Envoyer l’étiquette au milieu.",
+      "l3": "Envoyer l’étiquette à droite."
+    },
+    "vigile": {
+      "inspecteur": "Je suis inspecteur.",
+      "patron": "Je suis votre patron.",
+      "danseuse": "Je suis danseuse étoile.",
+      "honnete": "J’ai un témoin honnête, au bout du tube."
+    },
+    "rendezvous": {
+      "demain": "Pour demain.",
+      "aujourdhui": "Pour aujourd’hui.",
+      "hier": "Pour hier. Midi."
+    },
+    "porte": {
+      "apres": "Après vous.",
+      "devant": "Passer le premier.",
+      "contourner": "Contourner la porte.",
+      "dos": "Entrer de dos, comme si je sortais."
+    },
+    "honore": {
+      "longtemps": "Vous tenez cette porte depuis longtemps ?",
+      "gaspard": "Connaissez-vous M. Illico ?",
+      "fatigue": "Votre bras n’est pas fatigué ?",
+      "tenir": "Je vous en prie, laissez-moi la tenir."
+    },
+    "celerine": {
+      "jour": "Quel jour somm…",
+      "gaspard": "Où est M. Illi…",
+      "age": "Vous avez quel â…",
+      "attendre": "Une seconde, att…"
+    },
+    "tube_poli": {
+      "coucou": "Bonjour. C’est moi.",
+      "temoin": "Il dit qu’il est inspecteur.",
+      "presse": "Je suis pressé."
+    },
+    "tube_presse": {
+      "coucou": "Salut, c’est m…",
+      "soi": "S’envoyer soi-même par le tube."
+    },
+    "tube_menteur": {
+      "coucou": "Bonjour, les deux autres.",
+      "danemark": "Ici le roi du Danemark."
+    },
+    "envoi_quart": {
+      "presse": "Au Pressé.",
+      "menteur": "Au Menteur."
+    },
+    "envoi_scrupule": {
+      "presse": "Au Pressé.",
+      "menteur": "Au Menteur."
+    },
+    "envoi_horaire": {
+      "poli": "Au Poli.",
+      "menteur": "Au Menteur."
+    },
+    "destination": {
+      "sais": "Je sais très bien où je vais.",
+      "perdu": "Je suis perdu.",
+      "reste": "Au Reste."
+    },
+    "borne2": {
+      "reste": "Avez-vous un plan du Reste ?",
+      "gaspard": "Où est le bureau de M. Illico ?",
+      "liftier": "Qu’est-ce qu’il a, le liftier ?"
+    },
+    "balthazar": {
+      "prendre": "Je peux prendre un petit quelque chose ?",
+      "etiquettes": "Vous portez onze étiquettes.",
+      "nom": "Et vous, comment vous appelez-vous ?",
+      "gaspard": "Vous connaissez M. Illico ?",
+      "entier": "Moi, il ne me manque rien."
+    },
+    "tri": {
+      "titre": "Un morceau, puis un voyageur.",
+      "debuts": "La caisse",
+      "fins": "Les voyageurs",
+      "coller": "Rendre",
+      "sourcil": "Un sourcil pour…",
+      "accent": "Un accent pour…",
+      "rire": "Un fou rire pour…",
+      "phrase": "Une fin de phrase pour…",
+      "mot": "Un petit mot rond pour…",
+      "v1": "… le monsieur en orange.",
+      "v2": "… le monsieur en bleu.",
+      "v3": "… la dame au petit chapeau.",
+      "v4": "… le monsieur en vert.",
+      "v5": "… le liftier."
+    },
+    "fins": {
+      "titre": "Un début, puis sa fin.",
+      "debuts": "Ce qu’elles disent",
+      "fins": "Ce qui rame",
+      "coller": "Finir",
+      "d1": "Je voudrais juste…",
+      "d2": "Elle est partie avec…",
+      "d3": "C’est laid, mais bon…",
+      "verre": "… un verre d’eau.",
+      "gateau": "… mon frère et le gâteau.",
+      "moderne": "… c’est moderne."
+    },
+    "elle": {
+      "amie": "Une amie.",
+      "sais_plus": "Je ne sais plus.",
+      "oter": "Ôter la chaussure."
+    },
+    "colombe": {
+      "heure": "À quelle heure devait-il venir ?",
+      "depuis": "Depuis combien de temps est-il moins le quart, madame ?",
+      "gaspard": "Gaspard, c’est votre fils ?",
+      "croute": "Ce gratin est remarquable."
+    },
+    "gaspard2": {
+      "vite": "Pourquoi si vite ?",
+      "chaussure": "Il vous manque une chaussure.",
+      "mere": "Votre mère vous attend.",
+      "pdg": "Je suis votre associé."
+    },
+    "tube2_poli": {
+      "coucou": "Bonjour. Tout va bien, chez vous ?",
+      "citer": "M. Illico ? Il dit que votre mère vous attend."
+    },
+    "envoi_etiquette": {
+      "poli": "Au Poli.",
+      "presse": "Au Pressé."
+    },
+    "envoi_nom": {
+      "presse": "Au Pressé.",
+      "menteur": "Au Menteur."
+    },
+    "envoi_morceaux": {
+      "poli": "Au Poli.",
+      "presse": "Au Pressé."
+    },
+    "gaspard3": {
+      "tenez": "Tenez-vous tranquille, monsieur.",
+      "mere": "Votre mère a gardé votre assiette.",
+      "pied": "Comment vous rendre votre chaussure ?"
+    },
+    "borne3": {
+      "moi": "Vous me surveillez toujours ?",
+      "heure": "Quelle est l’heure officielle ?",
+      "heure_dite": "Il est huit heures moins le quart, parole."
+    },
+    "celerine3": {
+      "four": "Le four, il chauffe vi…",
+      "ombre": "L’ombre, là, c’est qu…",
+      "dimanche": "Vous ne vous arrêtez jam…"
+    },
+    "honore3": {
+      "monsieur": "Il va peut-être revenir, vous savez.",
+      "bocal": "Pourriez-vous me mettre un « Après vous » en bocal ?",
+      "bras": "Votre bras tremble."
+    },
+    "colombe3": {
+      "vient": "Il pense à venir.",
+      "froid": "Le gratin a un peu refroidi, madame."
+    },
+    "four": {
+      "minutes": "Deux minu…",
+      "deux": "Deux journ…",
+      "neuf": "Neuf a…"
+    },
+    "tube3_poli": {
+      "coucou": "Bonjour. Tout va bien, chez vous ?",
+      "heure": "Madame la Borne ? Il est huit heures moins le quart.",
+      "temps": "Monsieur Illico ? Il est encore temps."
+    },
+    "tube3_menteur": {
+      "coucou": "Allô, là-haut ?",
+      "besoin": "Je n’ai besoin de personne."
+    },
+    "envoi_lestee": {
+      "poli": "Au Poli.",
+      "presse": "Au Pressé."
+    },
+    "envoi_mot": {
+      "poli": "Au Poli.",
+      "menteur": "Au Menteur."
+    },
+    "envoi_apresvous": {
+      "presse": "Au Pressé.",
+      "menteur": "Au Menteur."
+    },
+    "envoi_froid": {
+      "presse": "Au Pressé.",
+      "menteur": "Au Menteur."
+    },
+    "envoi_gratin": {
+      "poli": "Au Poli.",
+      "menteur": "Au Menteur."
+    },
+    "adeux": {
+      "nous": "Il est à nous.",
+      "convenables": "Nous serions très convenables.",
+      "taire": "Se taire."
+    },
+    "complet": {
+      "complet": "Je suis au complet.",
+      "entrer": "Entrer dans le manteau. À deux."
+    }
+  },
+  "apresvous": {
+    "place": "Une place ronde. Cent douze personnes devant une porte ouverte. Aucune ne bouge.",
+    "pardon": "Pardon. Bonjour. Pardon encore. Je me sens très bien élevé, tout à coup.",
+    "portraits": "En haut, trois portraits viennent d’apparaître. Ce sont tous des portraits d’Odilon. L’un d’eux tire la langue."
+  },
+  "brancher": {
+    "gm": "Je branche.",
+    "gm2": "À gauche, quelqu’un range des sourcils. Au milieu, on s’excuse d’avoir décroché. Ce n’est pas une conversation.",
+    "gd": "Je branche.",
+    "gd2": "À droite, on a déjà raccroché. À gauche, la fin de la phrase arrive toute seule.",
+    "md": "Je branche. Ne quittez pas. Personne. Aucun de vous.",
+    "attend": "Je branche. Le milieu ne répond pas.",
+    "attend2": "Au milieu, on entend « Après vous », puis « Je n’en ferai rien ». Celui-là est coincé derrière une porte ouverte. Le tube est de l’autre côté."
+  },
+  "conference": {
+    "cornets": "L’écran se coupe en trois. Chaque Odilon tient un cornet de tube.",
+    "honneur": "Bonjour. À qui ai-je l’honneur ?",
+    "moi": "À m…",
+    "danemark": "Au roi du Danemark.",
+    "silence": "Un silence. Le Poli regarde son cornet.",
+    "begaye": "Vous n’avez pas bégayé.",
+    "delicieux": "Non. C’est délicieux. Je suis grand, blond et ponctuel.",
+    "bas": "Un temps. Puis, plus bas.",
+    "parler": "Il y a combien de temps que vous ne m’avez pas laissé parler ?"
+  },
+  "rendezvous": {
+    "demain": "Demain, il sera déjà parti après-demain.",
+    "aujourdhui": "Aujourd’hui, il est venu hier. Vous l’avez manqué de peu.",
+    "hier": "Hier, midi. Alors, il arrive.",
+    "motif": "Motif du rendez-vous ? « Un scrupule à rendre. » Montrez. Vous ne l’avez pas ? Alors, allez le chercher."
+  },
+  "gaspard": {
+    "hier": "Hier, à midi. C’est-à-dire maintenant.",
+    "apparait": "Un homme doré apparaît, son sourire un peu à côté.",
+    "retard": "Je suis déjà parti. Vous parlez à mon retard.",
+    "rendre": "Nous avons quelque chose à vous rendre. C’est petit et cela gêne.",
+    "ecrin": "Le Menteur ouvre l’écrin. Gaspard regarde le caillou. Son sourire se remet en face, une seconde.",
+    "jamais": "Je n’ai jamais eu ça. Je m’en… je m’en sou…",
+    "cherche": "Il cherche un mot. Il ne l’a plus.",
+    "au_revoir": "Au revoir hier !",
+    "perruque": "Il disparaît. Sa perruque reste en l’air un moment, puis comprend.",
+    "chaussure": "Il n’avait qu’une chaussure. Il lui manque la gauche. Où voulez-vous mettre un scrupule, sans chaussure ?"
+  },
+  "porte": {
+    "regard2": "De ce côté-ci, elle est exactement pareille. J’en suis confus.",
+    "regard": "Une porte ouverte, au milieu d’une place. Il n’y a pas de mur. On pourrait la contourner. Personne n’a osé le dire.",
+    "coince": "Je suis coincé. Elle me serre les côtes. Je ne voudrais pas la déranger.",
+    "deja": "Je suis déjà passé. Repasser serait insister.",
+    "apres": "Après vous.",
+    "rien": "Je n’en ferai rien.",
+    "insiste": "J’insiste.",
+    "confus": "Je suis confus.",
+    "nuit": "La nuit tombe. Elle s’excuse.",
+    "quart2": "Gardez-le, je vous en prie. Une porte a tout son temps.",
+    "objet": "Elle n’a besoin de rien. Seulement qu’on passe.",
+    "encore1": "Non, vraiment, après vous.",
+    "encore2": "Vous êtes trop aimable. Après vous.",
+    "encore3": "Je pourrais tenir ainsi des années. J’en ai la preuve.",
+    "devant": "Je ne peux pas. Mes pieds ont demandé pardon et sont restés là.",
+    "contourner": "Je pourrais passer… à côté.",
+    "contourner2": "Oh.",
+    "dos": "Le Poli se tourne. Il recule vers la porte, en saluant.",
+    "sortez": "Vous sortez déjà ? Je ne voudrais pas vous retenir.",
+    "passe": "Et le Poli passe. Cent douze personnes applaudissent, chacune attendant que l’autre commence.",
+    "pareil": "C’est la même place. Mais vue d’ici.",
+    "visiteur": "Un visiteur ! Permettez. Nous offrons à chacun un quart d’heure de politesse. Il est en bocal. Pardon pour l’étiquette, elle colle."
+  },
+  "honore": {
+    "regard2": "Il s’étire enfin. On entend neuf ans craquer.",
+    "regard": "Un monsieur long comme une révérence. Il tient la porte. Son bras a pris la forme de la porte.",
+    "pardon": "Pardon, je vous écoute. Pardon si j’écoute mal.",
+    "pardon2": "Pardon, c’est encore moi.",
+    "scrupule": "Oh, j’en ai déjà beaucoup. Pardon.",
+    "quart": "Il est à vous. Le reprendre serait impoli. Le garder aussi. Offrez-le.",
+    "objet": "Je n’ai qu’une main, pardon. L’autre est une porte.",
+    "neuf_ans": "Neuf ans. Pardon, neuf ans et un soir.",
+    "tout_de_suite": "Un jeune homme m’a dit : « J’arrive tout de suite. » Je ne voudrais pas qu’il se cogne.",
+    "gaspard": "De dos, pardon. Il partait.",
+    "fatigue": "Il dort. Le reste de moi aimerait bien s’étirer. Mais il faudrait que quelqu’un tienne la porte, pardon d’y penser.",
+    "tenir": "Vous feriez cela ? Une minute. Pardon, une petite minute.",
+    "etire": "Honoré lâche la porte et s’étire. Le Poli la tient. Puis il la tient de plus près. Puis c’est elle qui le tient.",
+    "referme": "La porte s’est refermée sur le Poli. Il est pressé, de la troisième à la septième côte.",
+    "coince": "Ce n’est rien. Je respirerai plus tard.",
+    "coince2": "Pardon ! Je finis mon dos et j’arrive !"
+  },
+  "file": {
+    "regard": "Cent douze personnes. Elles font la queue par gentillesse.",
+    "sortie": "Une dame rentre chez elle. Elle quitte la place en trois pas, de dos à la porte. Personne ne lui dit « Après vous ».",
+    "retenir": "On ne retient pas quelqu’un qui sort. Ce serait impoli.",
+    "parler": "Bonjour. Vous attendez depuis longtemps ?",
+    "salut": "Tous répondent « Je vous en prie ». En chœur, mais chacun un peu après l’autre.",
+    "couper": "Pardon, puis-je passer devant ?",
+    "cent_douze": "Il s’excuse auprès de la file, une personne à la fois. Il y a cent douze personnes. À la fin, il reprend sa place.",
+    "quart": "Ils ont tous le même. Personne n’a osé l’ouvrir le premier.",
+    "objet": "Si j’en donne à l’un, il faudra en donner à cent douze."
+  },
+  "horloge": {
+    "regard": "Huit heures moins le quart. L’horloge a l’air gênée.",
+    "hesite": "La grande aiguille tremble. Elle avance d’un cheveu, puis recule pour laisser passer la minute suivante.",
+    "objet": "Elle ne prend rien. Elle a peur d’abuser."
+  },
+  "maisons": {
+    "regard": "Elles s’inclinent l’une vers l’autre. Le facteur passe entre les deux en saluant.",
+    "frapper": "On répond « Entrez » de partout, et personne n’ouvre avant le voisin.",
+    "objet": "On n’offre rien à une maison sans y être invité."
+  },
+  "guichet": {
+    "regard2": "Ouvert un quart d’heu…",
+    "regard": "Un guich… Ah. Fer…",
+    "encore": "Il me reste onze minutes. Je ne sais pas quoi en faire. J’ai regardé ma main.",
+    "suivant": "Suivant ! Nous sommes ouverts, que désirez…",
+    "voudrais": "Je voudr…",
+    "ferme": "C’est fermé.",
+    "bocal": "Le Pressé ouvre le bocal. Un quart d’heure en sort, tout doucement, et s’assoit sur le comptoir.",
+    "phrase": "Un quart d’heure ! Je vais pouvoir finir une phrase. J’en ai une commencée depuis mars.",
+    "rendezvous": "M. Illico ? Il faut un rendez-vous. Pour le rendez-vous, il faut l’horaire. Et l’horaire, c’est le guichet express.",
+    "presses": "Le guichet express ne sert que les gens pressés. Il faut le dire. En entier.",
+    "suis": "Je suis pre…",
+    "pre": "Pré quoi ? Prévoyant ? Préfet ? Il faut finir le mot, monsieur.",
+    "objet": "Le guichet ne prend pas les objets. Le guichet ne prend pas grand-ch…"
+  },
+  "express": {
+    "regard": "Express. Réservé aux gens pr…",
+    "servi": "Vous avez été servi. Express. Ne revenez pas trop vite.",
+    "press": "Je suis press…",
+    "finir": "« Press » ? Presse-purée ? Presse-citron ? La phrase entière, s’il vous plaît. Ou faites-la dire par quelqu’un.",
+    "ferme": "Express fermé. Voyez le guichet normal. Il est fermé aussi, mais plus gentiment.",
+    "quart": "Un quart d’heure, ici ? Vous voulez nous tuer ?",
+    "objet": "Trop lent.",
+    "murmure": "Il le dit dans le tube, avec l’air qui lui reste. À l’autre bout, le guichet express se lève.",
+    "enfin": "Un homme vraiment pressé. On l’entend. On entend même la porte.",
+    "tenez": "L’horaire est au guichet, votre collègue l’a déjà pris. Avant qu’on le lui donne.",
+    "libre": "Pardon, j’ai fini de m’étirer ! Je vous la reprends. Vous avez une très belle marque.",
+    "libre2": "Merci. J’ai été pressé. C’était très instructif.",
+    "bafouille": "Je suis pr… je suis pré… je suis prêt à attendre.",
+    "finir2": "Vous n’avez pas l’air pressé, monsieur. Vous avez l’air assis."
+  },
+  "horaires": {
+    "regard": "Lundi, mardi, mercr…",
+    "huit": "Lundi, huit heures deux. Mardi, huit heures dix. Ici, une journée dure huit minutes. La semaine tient dans une chanson.",
+    "objet": "Pas le temps de l’accroch…",
+    "aiguillon": "En bas du tableau, une correspondance : « Aiguillon, 5 h 12. En retard de cinquante-huit ans. Arrivé. »"
+  },
+  "ombres": {
+    "regard": "Des ombres. Sans pers…",
+    "perruque": "Sur Dare-Dare, les ombres arrivent avant leur propriétaire. Elles gardent la place. Celle du milieu porte une perruque.",
+    "parler": "Vous attendez qu…",
+    "rien": "Les ombres ne répondent pas. Celle à la perruque regarde le guichet.",
+    "objet": "Ça passe au trav…"
+  },
+  "soleil": {
+    "regard": "Tiens, le sol… Ah. Le suiv…",
+    "passe": "Le soleil passe. Il a une gare à desservir toutes les huit minutes, il ne s’attarde pas.",
+    "objet": "Trop haut. Trop vi…"
+  },
+  "four": {
+    "regard": "Un four. Pas f…",
+    "utiliser": "Je mets quoi d…",
+    "utiliser2": "Il chauffe pendant deux jours si vous le laissez faire. Une fois, il a fait un week-end entier.",
+    "quart": "Réchauffer du temps ? Il devient élastique, après.",
+    "objet": "Ça ne se mange p…"
+  },
+  "celerine": {
+    "regard": "Trois montres par bras. Des patins. Je l’aim…",
+    "bonjour": "Bonjour ! Bonne journée ! Bonsoir !",
+    "bonsoir": "Encore vous ! On s’est vus la semaine dernière. Il y a une heure.",
+    "diamant": "Elle le regarde comme un diamant.",
+    "quart": "C’est deux journées, ça.",
+    "horaire": "Gardez-le bien. Il est encore bon pendant quatre jours. Une demi-heure, quoi.",
+    "objet": "Pas le temps, mon chou, j’ai un mercredi qui entre en gare.",
+    "jour": "Mardi. Enfin, c’était mardi quand j’ai commencé la phrase.",
+    "gaspard": "Lui ? Déjà parti. Il fait ses horaires chez nous, et même nous, on n’arrive pas à le suivre.",
+    "avance": "Il me dit toujours : « Je suis toujours en avance d’une journée. » Vous lui dites demain, il est là aujourd’hui.",
+    "age": "Quatre mille ans. Je m’excuse de ne pas les faire. C’est le patin.",
+    "attendre": "Une seconde entière ? Et puis quoi encore, un dimanche ?"
+  },
+  "citer": {
+    "repetez": "Il le dit ?",
+    "vrai": "C’est exact, il le dit. Je l’ai entendu. Et vous, on voit que vous repassez vos lacets. Qu’il ouvre le registre."
+  },
+  "envoi": {
+    "quart_presse": "Un quart d’h… Pour moi ? Mer…",
+    "quart_menteur": "De la politesse ? En bocal ? Je n’ai pas l’ouvre-boîte.",
+    "scrupule_presse": "Un caillou ? Pas le te…",
+    "scrupule_menteur": "Un scrupule. Pour moi. On aura tout vu.",
+    "horaire_poli": "C’est très aimable, mais il a l’air attendu ailleurs. Je vous le rends avec mes excuses.",
+    "horaire_menteur": "Un horaire où l’on arrive avant de partir. Enfin un document honnête.",
+    "etiquette_poli": "Une étiquette vierge. Elle attend un nom. Je vais tailler ma plume.",
+    "etiquette_presse": "Écrire ? Moi ? J’ai fait une croix, ça suf…",
+    "nom_presse": "Pas à mon n…",
+    "nom_menteur": "Belle écriture. Elle se tient droite. On voit que ce n’est pas la mienne.",
+    "morceaux_poli": "Des morceaux de gens ? Je serais incapable de choisir par qui commencer. Je vous les rends, pardon.",
+    "morceaux_presse": "Cinq colis ? Deux minu…",
+    "lestee_poli": "Je n’arriverai jamais à la lui passer. Chaque fois que je dis « permettez », il est ailleurs. Je vous la rends.",
+    "lestee_presse": "Donne. Je l’attr…",
+    "mot_poli": "« Merci. » Tout neuf. Je sais à qui il manque, je crois.",
+    "mot_menteur": "Merci ? À moi ? C’est une erreur de tri.",
+    "apresvous_presse": "Une phrase entiè… en boc… Mer…",
+    "apresvous_menteur": "« Après vous. » Toujours après. J’ai l’habitude, je vous le rends.",
+    "froid_presse": "Froid. Je vois. Au fou…",
+    "froid_menteur": "Vous m’envoyez le plat froid. Je le prends pour une image. Je vous le rends.",
+    "gratin_poli": "Il est brûlant. C’est parfait. Je souffle dessus en m’excusant.",
+    "gratin_menteur": "Du gratin ! Pour moi ! Ah. Non. Il y a marqué « Gaspard » sur la croûte."
+  },
+  "objet": {
+    "billet": "Un voyage gratuit",
+    "billet_regard": "« Un voyage. » Il n’est pas écrit « aller-retour ». Il n’est pas écrit non plus « entier ».",
+    "scrupule": "Un scrupule, dans son écrin",
+    "scrupule_regard": "Un scrupule. En latin, c’est un petit caillou pointu, dans une chaussure. En français aussi, mais on l’a oublié.",
+    "quart": "Un quart d’heure de politesse",
+    "quart_presse": "Quinze minu… C’est éno…",
+    "quart_regard": "Un quart d’heure en conserve. À consommer avec quelqu’un qui n’a pas le temps.",
+    "quart_ouvrir": "Pas ici. Au guich…",
+    "quart_garder": "Je n’en ai pas besoin. J’ai déjà toute la politesse qu’il me faut, et même un peu trop.",
+    "horaire": "L’horaire de Dare-Dare",
+    "horaire_presse": "Tout est à l’heure. Avant l’heu…",
+    "horaire_regard": "On y prend le train d’hier. En bas, au crayon : « M. Illico, toujours une journée d’avance. »",
+    "etiquette": "Une étiquette du Bureau, vierge",
+    "etiquette_poli": "Une étiquette du Bureau. Le carton est neuf. Je n’ose pas respirer dessus.",
+    "etiquette_regard": "Une étiquette du Bureau, vierge. Une étiquette vierge, c’est quelqu’un qui n’a pas encore été perdu.",
+    "etiquette_nom": "Une étiquette au nom de Balthazar",
+    "nom_poli": "« Balthazar. » Sans rature. Elle est attendue, je crois.",
+    "nom_menteur": "« Balthazar », tout court. Pas même un petit titre. Le Poli manque d’ambition pour les autres.",
+    "parapluie": "Un parapluie percé",
+    "parapluie_regard": "À l’endroit, il laisse passer l’eau. À l’envers, il la garde dehors. Tout dépend de qui est assis dedans.",
+    "parapluie_ouvrir": "Pas ici, cela porte malheur. Sur l’eau, en revanche…",
+    "morceaux": "Une caisse de morceaux",
+    "morceaux_presse": "Un sourcil, un acc… Bref. À rend…",
+    "morceaux_regard": "Un sourcil, un accent, un fou rire, une fin de phrase, un petit mot. Quelqu’un va devoir courir. Pas moi.",
+    "chaussure": "La chaussure gauche de Gaspard",
+    "chaussure_regard": "Vernie, pied gauche, quarante-deux et demi. Elle est vide. Elle a l’air de le savoir.",
+    "chaussure_enfiler": "Sans le caillou, ce n’est qu’une chaussure. Et moi, je ne mets que des choses qui font de l’effet.",
+    "lestee": "La chaussure et son scrupule",
+    "lestee_presse": "Une chaussure. Pour le doré. Quand il pas…",
+    "lestee_regard": "Quarante-deux et demi. Le caillou est dedans. Avant de l’envoyer, il faudrait savoir si elle le tient bien.",
+    "lestee_presse2": "Pas ma poin… Si. Mais n…",
+    "lestee_jamais": "Une fois suffit. Je n’en parle pas. Je n’en ai pas parlé.",
+    "lestee_assis": "Il faudrait s’asseoir. Au Reste, il y a une pile de parapluies très bien.",
+    "mot": "Un mot non réclamé",
+    "mot_poli": "« Merci. » C’est un mot que je connais bien. Celui-ci n’a jamais servi. Il a encore son papier.",
+    "mot_regard": "« Mer… » Je le finirai plus t…",
+    "apresvous": "Un « Après vous » en bocal",
+    "apresvous_presse": "Ça parle, là-ded…",
+    "apresvous_regard": "Un « Après vous » entier, prononcé par un maître. On voit la buée du « vous ».",
+    "apresvous_ouvrir": "Pas ici, il faut quelqu’un qui atten…",
+    "apresvous_garder": "Je sais déjà le dire. C’est l’autre qui n’y arrive pas.",
+    "gratin_froid": "Un gratin tiède de neuf ans",
+    "froid_presse": "Un grat… Fr…",
+    "froid_regard": "Il a neuf ans. Il est encore tiède, à force d’être surveillé.",
+    "gratin": "Un gratin brûlant",
+    "gratin_presse": "Ça brû…",
+    "gratin_regard": "La croûte est parfaite. Deux journées de cuisson, un quart d’heure de patience."
+  },
+  "objet_scrupule": {
+    "poli": "Un scrupule. J’en ai toujours sur moi. Celui-ci n’est pas à moi.",
+    "menteur": "Il est tout petit. Il me regarde."
+  },
+  "usage": {
+    "quart": "Ouvrir le bocal",
+    "etiquette": "Écrire dessus",
+    "parapluie": "L’ouvrir",
+    "chaussure": "L’enfiler",
+    "lestee": "L’enfiler",
+    "apresvous": "Ouvrir le bocal"
+  },
+  "combo": {
+    "billet": "Un billet, un caillou. Je suis équipé pour un très petit voyage.",
+    "quart_scrupule": "Un scrupule dans de la politesse, cela ne se dissout pas.",
+    "etiquette_scrupule": "« Un scrupule. » L’étiquette est vierge et le restera. Je n’écris rien d’exact.",
+    "scrupule": "Le caillou n’en veut pas. Il a l’air de juger.",
+    "horaire": "L’horaire est déjà passé à autre chose.",
+    "lestee": "Le caillou retombe dans la chaussure avec un petit bruit content. Il a retrouvé son trou.",
+    "rien": "Une étiquette, cela se met sur quelqu’un. Pas sur quelque chose qui a déjà l’air vexé.",
+    "parapluie": "Un parapluie n’a besoin que d’eau. Et de quelqu’un d’étourdi.",
+    "morceaux": "Non, non. On ne mélange pas. C’est ainsi que Balthazar a commencé.",
+    "chaussure": "Il faut y mettre quelque chose de petit et de gênant. Pas cela.",
+    "lestee_objet": "Elle est déjà pleine. C’est petit, un scrupule, mais cela prend toute la place.",
+    "mot": "Ça ne va avec ri…",
+    "gratin": "On ne met rien dans un gratin de mère. Surtout pas un avis.",
+    "apresvous": "Le bocal refuse. Il laisse passer l’autre objet d’abord."
+  },
+  "gauche": {
+    "hall": "Les trois Odilon se retrouvent dans le hall. Ils se saluent. Cela prend un moment, à cause du Poli.",
+    "chaussure": "Il lui manque la chaussure gauche. On ne peut pas rendre un scrupule à un pied nu. Ce serait un caillou.",
+    "cour": "Alors on cher…",
+    "ou": "Et où vont les choses que l’on perd en route ? Je demande pour un ami. L’ami, c’est vous deux.",
+    "reste": "Au Reste. Troisième ligne du tableau. Je ne vous ai rien dit, Messieurs. Séparément."
+  },
+  "colombe": {
+    "entrez": "Entrez, entrez ! Vous n’êtes pas lui, mais vous avez le même appétit. Asseyez-vous.",
+    "regard": "Une dame toute petite avec un gant de cuisine. Elle regarde la porte, puis moi, puis la porte.",
+    "mangez": "Mangez, mangez. Il y en a pour trois. Il y en a toujours pour trois.",
+    "reprenez": "Reprenez du gratin. Vous parlez comme quelqu’un qui a faim.",
+    "asseyez": "Asseyez-vous d’abord. On ne discute pas debout, chez moi, on refroidit.",
+    "objet": "Posez cela, vous allez tacher la nappe. Ou elle va vous tacher.",
+    "fils": "Vous le connaissez ? Il est toujours aussi maigre ? Il a inventé une cabine pour rentrer plus vite.",
+    "tout_de_suite": "Il a dit : « J’arrive tout de suite. » Alors je n’ai pas débarrassé.",
+    "croute": "C’est la croûte. On ne la presse pas. La croûte sait très bien quand elle est prête, elle."
+  },
+  "v1": {
+    "merci": "Mon sourcil ! Merci. Je suis étonné. Regardez, là, je suis étonné !",
+    "regard": "Un homme en orange. Il essaie d’avoir l’air surpris. Seule la moitié gauche de son front ne suit pas.",
+    "parle": "On m’a annoncé que j’avais gagné un lot. J’ai répondu « Ah », et ils l’ont repris.",
+    "geste": "Il lève un sourcil. Il ne se passe rien. Il lève l’autre avec le doigt.",
+    "objet": "Je vous dirais bien ma surprise, mais cela ne se verrait pas.",
+    "retrouve": "Mon sourcil ! Celui des grandes occasions ! Je peux douter de nouveau !",
+    "pas_a_moi": "Ce n’est pas à moi. J’aurais levé un sourcil."
+  },
+  "v2": {
+    "merci": "Et bonne journéeuh, hein ! Ah, qué bonheur !",
+    "regard": "Un homme en bleu. Il parle du temps qu’il fait, très correctement. Il a l’air de s’ennuyer lui-même.",
+    "parle": "Je suis de Marseille. Personne ne me croit. Je dis « le port », et l’on n’entend même pas la mer.",
+    "geste": "Il arrondit la bouche et fait danser sa main, comme pour tenir une voyelle au chaud.",
+    "objet": "Je vous remercie. Sans façon. Voyez, même cela, je ne le dis plus bien.",
+    "retrouve": "Oh fan ! Il est revenuuuh, mon accent ! Peuchère, il est tout poussiéreux !",
+    "pas_a_moi": "Je regrette, ceci n’est pas à moi. Ce que j’ai perdu chantait davantage."
+  },
+  "v3": {
+    "merci": "Hi hi hi ! Pardon. Hi hi ! C’est la moquette !",
+    "regard": "Une dame avec un tout petit chapeau. On lui raconte une histoire drôle. Elle dit « Très amusant », et prend des notes.",
+    "parle": "Mon mari a glissé sur un canard. J’ai dit : « En effet. » Avant, j’en aurais eu pour la semaine.",
+    "geste": "Elle se tient les côtes, secoue les épaules, et attend. Rien ne sort.",
+    "objet": "C’est sans doute très drôle. En effet.",
+    "retrouve": "Hi… hi hi… HA HA HA ! Le canard ! Il a glissé sur un CANARD !",
+    "pas_a_moi": "Non. En temps normal, cela m’aurait fait rire."
+  },
+  "v4": {
+    "merci": "Et c’est pour cela que je ne mange plus de radis. Voilà. Cela fait du bien de finir.",
+    "regard": "Un homme en vert. Il commence une histoire devant trois personnes. Elles attendent la suite depuis lundi.",
+    "parle": "Alors le lion me regarde, il ouvre la gueule, et là",
+    "geste": "Il tend l’index vers la suite. La suite ne vient pas. Il garde le doigt en l’air.",
+    "objet": "C’est très aimable, mais ce que je cherche, moi, c’est",
+    "retrouve": "… et là, il me demande l’heure. VOILÀ ! C’était cela, la fin !",
+    "pas_a_moi": "Ah non, cela, ce n’est pas du tout le"
+  },
+  "v5": {
+    "merci": "Neuvième étage ! Neuvième ! Je le dis même quand on descend !",
+    "regard": "Un liftier en uniforme. L’ascenseur est en panne depuis qu’il a perdu un mot. Un seul. Le mot utile.",
+    "parle": "M. Illico, il est au… au… Attendez. C’est après « huitième ». Je l’ai sur le bout.",
+    "geste": "Il se montre le bout de la langue. Il n’y a rien dessus.",
+    "objet": "Ce n’est pas le mot. Le mot est plus court.",
+    "retrouve": "NEUVIÈME ! Neuvième étage ! Je l’avais sur le bout de la langue, et la langue était ailleurs !",
+    "pas_a_moi": "Non, non. Le mien tenait sur le bout de la langue. Un petit mot, rond, avec un étage dedans."
+  },
+  "borne2": {
+    "bonjour": "Messieurs. Les trois lignes sont ouvertes. Parlez l’un après l’autre, dans l’ordre d’arrivée.",
+    "encore": "Ne quittez pas. Je dis cela à tout le monde, mais à vous, je le pense.",
+    "etiquette_nom": "Une étiquette avec un nom à soi. J’en connais un qui en porte onze, et aucune n’est à lui.",
+    "morceaux": "Je ne trie plus. J’ai arrêté le tri pour ma santé.",
+    "lestee": "Une chaussure avec un caillou dedans. À la mer, j’aurais mis cela dans « plage ».",
+    "plan": "Aucun plan. Ceux qui savent y aller n’y arrivent pas.",
+    "etage": "Au neu… Je ne peux pas le dire. C’est le métier du liftier, et il est susceptible.",
+    "liftier": "Il a voyagé en cabine un jour de grève des escaliers. Il est arrivé entier, moins un mot."
+  },
+  "ascenseur": {
+    "regard2": {
+      "poli": "L’ascenseur marche. Il dit bonjour à chaque étage. C’est un ascenseur bien élevé.",
+      "presse": "Trop l…",
+      "menteur": "Direction : la direction. J’ai une tête à prendre l’ascenseur."
+    },
+    "panne": "En panne. Le liftier a perdu le numéro de l’étage. Il l’a sur le bout de la langue.",
+    "deranger": "Je ne voudrais pas déranger M. Illico pour rien. Et je n’ai rien à lui dire. Pas encore.",
+    "monte": "J’y v…",
+    "redescend": "Il monte au neuvième. Il redescend. M. Illico était là, mais le Pressé était déjà reparti.",
+    "rien": "Je n’ai encore rien à lui remettre. Et je refuse de mentir à un homme important les mains vides."
+  },
+  "bureau": {
+    "salle": "Le neuvième étage. Un immense bureau, une vue sur trois planètes, et personne derrière. Puis quelqu’un.",
+    "recu": "Vous avez rendez-vous ? Vous l’avez eu ! C’était charmant ! Au revoir hier !",
+    "encore": "Encore vous ? Moi aussi, encore moi. Enfin, une partie."
+  },
+  "retour_hall": {
+    "regard": "La cabine du retour. Elle ne demande rien. Elle sait que l’on rentre.",
+    "objet": "Non. Ici, tout ce que l’on pose devient à quelqu’un."
+  },
+  "parapluies": {
+    "regard": "Une colline de parapluies. Aucun n’a été perdu un jour de pluie. C’est leur façon de se venger.",
+    "assez": "Une flotte entière, ce serait prétentieux. Un seul parapluie flotte très bien.",
+    "deja": "J’en ai déjà un. Avec deux, on devient quelqu’un de prudent.",
+    "un": "Prenez celui du dessus. Il est percé, mais dans l’autre sens il fait un très bon bol."
+  },
+  "balthazar": {
+    "pas_touche": "Pas touche ! C’est moi, tout cela. Vous aimeriez que l’on vous prenne un genou ?",
+    "regard": "Un homme très élégant, cousu dans des morceaux d’autres gens. Le nez est distingué. Les oreilles ne se connaissent pas.",
+    "regard2": "Il porte onze étiquettes. Onze noms. Aucun n’a l’air de se retourner quand on l’appelle.",
+    "bonjour": "Que puis-je pour vous ? (autre voix) Il veut quelque chose. (accent du Sud) Ils veulent toujours quelque chose, té.",
+    "encore": "Encore vous. Je vous reconnais de la main gauche.",
+    "vide": "Il manque le nom. Vous avez une écriture, tout de même ?",
+    "vide0": "Une étiquette sans nom. J’en ai onze avec, ce n’est pas mieux.",
+    "lit": "« Balthazar. » C’est écrit… poliment. Il n’y a pas d’autre nom dessous ? Vous avez regardé ?",
+    "accroche": "Il ôte les onze étiquettes, une par une. Il accroche la sienne. Il se tient plus droit, d’un seul côté d’abord.",
+    "a_moi": "Voilà. Tout ceci est d’occasion, mais le nom est neuf.",
+    "servez": "Servez-vous, mon ami. Un parapluie, une caisse, ce que vous voudrez. Pas le nez.",
+    "scrupule": "J’en ai trois comme celui-là. Un jour, je les ai mis dans la même chaussure. Je suis resté assis un an.",
+    "chaussure": "Vernie, pied gauche. Quarante-deux et demi. Je les reconnais au gros orteil.",
+    "lestee": "Avant de rendre une chaussure, on l’essaie. C’est la règle chez les gens qui en ont deux. Prenez donc la pile de parapluies, elle est confortable.",
+    "objet": "Merci, j’ai déjà ce qu’il me faut, et même en double.",
+    "onze": "Henri, Mme Ledoux, « fragile », Auguste… (il les tourne une à une) Elles sont venues avec les morceaux.",
+    "aucune": "Aucune n’est à moi. J’en ai cherché une. J’ai cherché partout, et partout, c’est moi.",
+    "nom": "Balthazar. (toutes les voix, ensemble) Balthazar. C’est la seule chose que j’aie trouvée tout seul.",
+    "gaspard": "Par cœur. J’ai trois de ses souvenirs et sa chaussure. Dans l’un, on l’appelle pour manger. Il répond qu’il arrive.",
+    "entier": "C’est ce que disent les gens dont j’ai le reste."
+  },
+  "collines": {
+    "objet": "N’ajoutez rien ! Je viens de ranger. Je sais exactement où je ne suis pas."
+  },
+  "sourcils": {
+    "regard": "Une colline de sourcils. Quand le vent passe dessus, elle a l’air de douter.",
+    "deja": "Vous avez déjà la caisse. Le reste, c’est ma pommette.",
+    "prenez": "Prenez donc cette caisse. Cinq morceaux du jour, arrivés ce matin, encore tièdes. Je n’avais pas commencé à m’y attacher."
+  },
+  "chaussure": {
+    "flaque": "Il ne reste que la flaque. Elle a l’air soulagée.",
+    "regard": "Une chaussure vernie, qui flotte sur une rivière de rien du tout. Des fins de phrases rament dedans.",
+    "marque": "Pied gauche. Sous la semelle : « G. Illico ». Et de petits rideaux aux œillets.",
+    "rame": "Je voudrais juste… mais bon… (elles passent en ramant)",
+    "finissez": "Un bateau de secours, c’est bien… Mais on ne s’en va pas au milieu d’une… Trouvez-nous nos fins…",
+    "habitee": "C’est habité… Si seulement on avait un autre… quelque chose qui flotte et qui…",
+    "demenage": "Le Menteur retourne le parapluie et le pose sur l’eau. Cela fait un bateau rond, avec un mât. Les fins de phrases le visitent.",
+    "scrupule": "Un caillou à bord… et puis quoi enc…",
+    "objet": "C’est gentil, mais nous sommes déjà cinq dans la pointu…"
+  },
+  "tubes": {
+    "regard": "Tous les tubes de la maison Illico passent ici. Ils ont l’air de savoir ce qu’ils font.",
+    "crache": "L’un d’eux tousse, puis crache une moitié de parapluie. L’autre moitié est arrivée à l’heure."
+  },
+  "table": {
+    "regard": "Une nappe et trois assiettes. Colombe habite seule. Je n’ai rien dit.",
+    "assis": "Je suis déjà resservi. Deux fois. J’ai dit « juste un peu », et elle a entendu « juste ».",
+    "objet": "On ne pose rien sur la nappe des gens. C’est la première chose que l’on m’ait apprise. Ou la deuxième.",
+    "contretemps": "Tu as eu un petit contretemps. Assieds-toi, mange, tu es tout maigre.",
+    "partis": "Le Poli se lève sans faire grincer sa chaise. Il prend la dernière cabine en service. Le Pressé y est déjà."
+  },
+  "diner": {
+    "fume": "Une petite maison sur Après-Vous. Une nappe, trois assiettes. Le gratin fume.",
+    "contretemps": "Il a un petit contretemps. Vous prendrez bien le croûton.",
+    "huit_heures": "À huit heures. Nous avons le temps, il est moins le quart.",
+    "aiguille": "Il regarde l’horloge. L’aiguille des minutes tremble, puis laisse passer la suivante. La suivante n’en fait rien.",
+    "rond": "Elle remet le rond de serviette bien droit.",
+    "chaud": "Mangez pendant que c’est chaud."
+  },
+  "rond": {
+    "regard": "Un rond de serviette, devant l’assiette vide. Un nom est gravé, à la main : « Gaspard ».",
+    "loin": "Il y a un nom gravé, mais je ne vois pas bien d’ici. Il faudrait que l’on m’invite à m’asseoir.",
+    "prendre": "Il est à quelqu’un. Et ce quelqu’un est attendu."
+  },
+  "horloge2": {
+    "regard": "Huit heures moins le quart. Comme dehors. Comme hier, sans doute.",
+    "tremble": "L’aiguille des minutes tremble, puis laisse passer la suivante. La suivante n’en fait rien."
+  },
+  "portraits": {
+    "regard": "Un petit garçon qui court. Le même, plus grand, qui court. Puis un cadre où l’on ne voit que le bout d’une chaussure."
+  },
+  "descendre": {
+    "regard": "L’ascenseur. À la descente, il dit « Neuvième » à tous les étages. Il est heureux.",
+    "objet": "L’ascenseur ne prend que des gens. Il est devenu difficile."
+  },
+  "gaspard2": {
+    "regard": "Des morceaux dorés, qui se tiennent par habitude. Une chaussure vernie. Une seule. Il s’arrange pour que l’on regarde ailleurs.",
+    "bonjour": "Asseyez-vous ! Vous étiez très bien assis. Que voulez-vous, vite ?",
+    "encore": "Je vous écoutais. J’ai fini. C’était passionnant.",
+    "lestee": "Votre chaussure, monsieur. Elle est à votre…",
+    "plus_la": "Il n’est déjà plus à cet endroit. Puis il y est de nouveau, mais l’air de rien. Il faudrait être plus rapide que lui.",
+    "objet": "Merci, je l’ai déjà perdu !",
+    "vite": "Pour arriver à temps ! Quelque part. Il y avait un quelque part. Il sentait bon.",
+    "vite2": "Son sourire se décale d’un cran. Il le remet du doigt.",
+    "chaussure": "La gauche ? Un détail ! Je n’ai jamais posé ce pied-là. On va bien plus vite en ne posant rien.",
+    "vrai": "Le Menteur l’a dit sans ornement. Il en a l’air gêné.",
+    "ponctuel": "Vous m’avez dit tout à l’heure que vous étiez grand, blond et ponctuel ! Très drôle ! Suivant !",
+    "pour_une_fois": "Pour une fois que c’est vrai. Personne ne me croit. Il faudrait quelqu’un qui ait l’air honnête.",
+    "pdg": "Impossible, je l’ai quitté avant de le rencontrer."
+  },
+  "trophees": {
+    "regard": "« Premier arrivé. » « Premier parti. » « Premier. » Sur le dernier, il n’y a même pas de nom de course.",
+    "reponse": "Celui-là, je l’ai gagné avant le départ !"
+  },
+  "affiche": {
+    "regard": "« Tout le monde arrive. » La première affiche de la maison. Il y a un mot en dessous, minuscule.",
+    "loupe": "À côté, sur un clou, pend une loupe. Elle est couverte de poussière."
+  },
+  "fenetre": {
+    "regard": "Trois planètes. Sur la bleue, une toute petite fenêtre est allumée. J’en parle comme ça."
+  },
+  "destination": {
+    "sais": "Vous êtes complètement perdu, Monsieur. Donc, vous êtes arrivé.",
+    "perdu": "Quelqu’un de perdu qui le sait n’est pas perdu, Monsieur. Il est dans le hall.",
+    "reste": "Vous connaissez l’adresse ? Alors, je ne peux pas vous y conduire. C’est l’inverse."
+  },
+  "reste": {
+    "plaine": "Une plaine douce, couverte de choses à moitié. Un tube crache un demi-chapeau. Un homme élégant en fait des piles.",
+    "fermes": "Nous sommes fermés. (autre voix) Entrez donc. (accent du Sud) Essuyez vos pieds, si vous en avez deux.",
+    "entier": "Je suis entier.",
+    "aussi": "Moi aussi. (il se recoud une oreille) Cela demande de l’entretien.",
+    "fait": "Vous êtes fait de ce que les autres ont perdu.",
+    "coutures": "Comme tout le monde. Chez moi, on voit les coutures."
+  },
+  "tri": {
+    "tenez": "Tenez, c’est à v…",
+    "etage": "Montez, messieurs ! L’ascenseur est réparé ! C’est au… neuvième ! Ha !",
+    "dessous": "Tiens. Au fond, il reste un m…"
+  },
+  "fins": {
+    "verre": "« Je voudrais juste un verre d’eau. » Oh. C’était donc cela. On avait imaginé un royaume.",
+    "gateau": "« Elle est partie avec mon frère et le gâteau. » Le gâteau nous manque.",
+    "moderne": "« C’est laid, mais bon, c’est moderne. » Voilà qui met tout le monde d’accord.",
+    "partent": "Finies, les fins de phrases sautent dans le parapluie et s’en vont au fil de l’eau, avec un point au bout.",
+    "pointure": "La chaussure gauche. Quarante-deux et demi. Tiens, comme moi. Comme nous.",
+    "d1_gateau": "« Je voudrais juste mon frère et le gâteau. » C’est beaucoup, pour « juste ».",
+    "d1_moderne": "« Je voudrais juste c’est moderne. » On nous l’a déjà faite, au musée.",
+    "d2_verre": "« Elle est partie avec un verre d’eau. » Ce n’est pas un drame, ça. Il nous faut le drame.",
+    "d2_moderne": "« Elle est partie avec c’est moderne. » Il paraît qu’il joue du saxophone.",
+    "d3_verre": "« C’est laid, mais bon, un verre d’eau. » On a déjà vu des critiques plus dures.",
+    "d3_gateau": "« C’est laid, mais bon, mon frère et le gâteau. » Laissez notre frère en dehors de cela."
+  },
+  "elle": {
+    "amie": "(d’une seule voix) Vous mentez très bien. Sauf là.",
+    "sais_plus": "(d’une seule voix) Si c’était vrai, ce serait ici. J’ai tout rangé moi-même, et je ne l’ai pas.",
+    "ote": "Il ôte la chaussure, très vite. Mais dans la marge du carnet, quelqu’un a écrit : « Moi, je m’en souviens. »",
+    "rien_dit": "Je n’ai rien entendu. J’ai des oreilles de deux paires différentes, elles ne se racontent rien."
+  },
+  "appel": {
+    "allo": "Un appel entrant ? Dans mon tube ? Personne ne m’appelle. J’ai fait en sorte.",
+    "dit_que": "Bonsoir, monsieur. Pardon de vous déranger. Il dit que votre mère vous attend.",
+    "pale": "Il devient très pâle, là où il a encore un visage.",
+    "gratin": "Il est… quelle heure est-il ? Cela sent le gratin. Le tube sent le gratin.",
+    "demander": "Je le lui ai dit avant vous. Je tiens à le signaler."
+  },
+  "etiquette": {
+    "ecrit": "« Balthazar. » Avec un B qui se tient bien. Voilà, monsieur.",
+    "qui": "Au nom de qui ? Je ne vais pas écrire « quelqu’un ». Il se vexerait.",
+    "penche": "« Prince Balthazar Ier, propriétaire. » C’est mieux, non ?",
+    "efface": "L’encre rougit et s’efface toute seule. Les étiquettes du Bureau ne supportent que l’exact. Il faudrait une main honnête.",
+    "moi": "J’y mettrais bien mon nom, mais il est déjà pris par deux autres."
+  },
+  "caillou": {
+    "enfile": "Le Menteur s’assoit sur une pile de parapluies. Il enfile la chaussure vernie. Il pose le pied. Il grimace.",
+    "scrupule": "J’ai un scrupule.",
+    "un_pas": "Il l’a dit sans sourire. Il fait un pas. Encore un.",
+    "vieux": "Aïe. Cela ne fait pas mal au pied. Cela fait mal… plus vieux.",
+    "pensez": "À quoi pensez-vous ?",
+    "elle": "À rien. Ce n’est pas moi, c’est elle.",
+    "taisent": "Il porte la main à sa bouche. Le vent tombe sur la plaine. Même les fins de phrases se taisent.",
+    "qui": "Elle, qui ?"
+  },
+  "encore": {
+    "bureau": "Le bureau de Gaspard Illico. Le Poli et le Pressé sont montés. Le Menteur est resté dans le hall, avec la chaussure.",
+    "neuf_ans": "Huit heures. Elle a dit huit heures. J’ai fait un petit détour. Combien de temps, le détour ?",
+    "asseyez": "Neuf ans, monsieur. Asseyez-vous donc.",
+    "pas_pied": "Je ne peux pas ! Je n’ai pas de pied à poser ! Je ne m’arrête pas, je n’ai jamais su où étaient les freins !"
+  },
+  "gaspard3": {
+    "regard": {
+      "poli": "Il est là, puis là. Je lui dis bonjour une fois sur deux.",
+      "presse": "Pas si vi…"
+    },
+    "bonjour": "Je devrais partir ! Je pars ! Je suis parti ! Je suis toujours là ?",
+    "encore": "Quelle heure est-il, maintenant ? Et maintenant ?",
+    "parler": "Restez en pla…",
+    "pareil": "Je ne sais pas faire ! Vous non plus, on dirait !",
+    "mot": "Un mot ? Pour moi ? Je n’ai pas le temps de le dire ! À qui, d’abord ?",
+    "tenir": "Je me tiens ! (il se tient à trois endroits)",
+    "trois_fauteuils": "Il s’assoit dans son fauteuil, à côté, et devant. Aucun ne lui convient.",
+    "gratin": "Avec la croûte ? Elle garde toujours la croûte. Je m’en souviens. Je m’en souviens !",
+    "pied": "Il faudrait m’attraper ! Personne n’y arrive ! Je me suis raté moi-même deux fois !",
+    "presse": "J’ai un collègue qui va plus vite que ses phrases. Il pourrait vous la passer au vol."
+  },
+  "pose": {
+    "vol": "Gaspard passe à gauche. Gaspard passe à droite. Le Pressé est déjà des deux côtés. Il lui glisse la chaussure au vol, entre deux pas.",
+    "arrete": "Gaspard pose le pied. Il s’arrête. C’est la première fois depuis neuf ans.",
+    "assis": "Il s’est assis. C’est nouveau pour lui, il a cherché la chaise.",
+    "aie": "Aïe.",
+    "normal": "C’est normal.",
+    "voyageurs": "Mes voyageurs… il leur manque des choses. Je l’ai écrit en petit.",
+    "oui": "Oui.",
+    "petit": "Très petit.",
+    "bouge": "Il bouge le pied.",
+    "habitue": "Aïe. On s’y habitue ?",
+    "non": "J’espère que non.",
+    "trop_tard": "C’est trop tard. On n’arrive pas neuf ans après, avec un bouquet.",
+    "ombre": "Et puis elle ne me reconnaîtra pas. Je n’ai même plus d’ombre. Elle est partie devant.",
+    "partons": "Ne bougez pas, monsieur. Pour une fois, c’est facile. Je vais voir l’heure, mon collègue va voir l’ombre."
+  },
+  "affiche3": {
+    "poli": "« Tout le monde arrive. » Je me suis permis de décrocher la loupe. « Presque », en effet.",
+    "presse": "« Tout le monde arr… »"
+  },
+  "fenetre3": {
+    "poli": "Sur la planète bleue, une fenêtre est allumée. Le couvert est mis.",
+    "presse": "Une fenêtre, trois plan…"
+  },
+  "cabine3": {
+    "regard": "La cabine. Le compteur affiche toujours trois. Il est fidèle, lui.",
+    "seul": "Je ne pars pas sans eux. Je dis cela pour voir l’effet que cela fait."
+  },
+  "voyageurs3": {
+    "regard": "Ils ont tous retrouvé quelque chose. Ils se montrent leurs morceaux. On dirait une photo de famille.",
+    "parler": "Je suis chirurgien. C’est moi qui ai recousu tout le monde.",
+    "reponse": "Vous voyez ce sourcil ? Eh bien, il se lève."
+  },
+  "ascenseur3": {
+    "regard": "L’ascenseur. Les deux autres sont là-haut, avec le patron. Moi, on m’a dit : « Garde la chaussure. »",
+    "non": "Ils ont dit deux personnes. J’ai demandé pour vous. Ils ont dit : « Deux. »",
+    "lestee": "Pas de colis par l’ascenseur. Il y a un tube pour cela."
+  },
+  "borne3": {
+    "regard": "La Borne. Elle me surveille. Moins qu’avant. Je suis presque déçu.",
+    "bonjour": "Vous. Vous êtes resté. Je note.",
+    "encore": "Toujours vous. Je n’ai rien contre. Je le note aussi.",
+    "lestee": "Un scrupule. Il vous va moins mal que je ne l’aurais cru.",
+    "moi": "Oui. Mais je ne sais plus pourquoi. Avant, c’était pour que vous ne partiez pas avec les stylos.",
+    "heure": "Laquelle ? Ici, il est neuf heures. Ailleurs, je ne tamponne que ce que l’on a constaté sur place.",
+    "temoin": "Pour Après-Vous, il me faut quelqu’un d’honnête devant l’horloge. Qu’il m’appelle.",
+    "pas_vous": "Même si c’était vrai, je ne pourrais pas le tamponner. L’encre refuse."
+  },
+  "tube3": {
+    "regard": "La bouche de tube. On m’entend, à l’autre bout. On m’écoute rarement, mais on m’entend.",
+    "ecoute": "Ils sont en bas, dans la salle de recomposition. J’entends leurs pas. Deux paires."
+  },
+  "guichet3": {
+    "regard": "Ouv… Il y a la queue. Une om…",
+    "tour": "C’est au tour du monsieur à la perruque. Il n’avance pas. Personne ne passe avant lui, c’est le règlement.",
+    "moi": "Mais il est pla…",
+    "apresvous": "Pas pour nous, merci. Ici, quand on dit « après vous », on ferme."
+  },
+  "ombre": {
+    "regard": "Une ombre. À perruq…",
+    "neuf_ans": "Elle fait la queue au guichet depuis neuf ans, pour un billet de retour. Sur le sol, elle a usé la place de deux pieds.",
+    "apres": "Allez-y, après v…",
+    "attend": "L’ombre se penche. Elle attend la fin. « Après v », ce n’est pas une politesse. C’est un éternuement.",
+    "passer": "Je passe dev…",
+    "passer2": "Il passe au travers. Il ressort décoiffé, et sans billet.",
+    "phrase": "Le Pressé ouvre le bocal. Une voix très douce en sort, et prend tout son temps : « Je vous en prie, monsieur. Après vous. »",
+    "suivant": "Suivant ! Un retour ? Pour qui ? Ah. Cela fait neuf ans qu’il est prêt, monsieur.",
+    "billet": "L’ombre prend son billet, soulève sa perruque et s’en va par le train de mardi, à la recherche de ses pieds.",
+    "objet": "L’objet passe au travers. L’ombre fait semblant de l’avoir pris, par politesse."
+  },
+  "vient": {
+    "pied": "J’ai une ombre, et il est moins le quart. J’y vais. À pied ! Combien de temps faut-il, à pied ?"
+  },
+  "four3": {
+    "regard": "Un four. Il y a un mode d’empl…",
+    "mode": "« Gratin : deux journées à feu doux. Rôti : une petite semaine. Ne pas laisser tout un dimanche. »",
+    "quoi": "Et qu’est-ce qu’on y met, mon chou ? Il n’aime pas chauffer à vide, cela le fait réfléchir.",
+    "combien": "Un gratin ! Il a au moins neuf ans, celui-là. Combien de temps ?",
+    "deja": "Chaud. Tout chau…",
+    "objet": "Ça ne se cuit pas, ça. J’ai essayé en mars.",
+    "minutes": "Deux minutes ? C’est une matinée. Il aura juste le temps de s’inquiéter.",
+    "jour1": "La nuit tombe. Le jour se lève. Le gratin réfléchit.",
+    "jour2": "La nuit retombe. Le jour revient. Une odeur de croûte traverse toute la semaine.",
+    "pret": "Il fume. Vi…",
+    "neuf": "Neuf ans ? Il vient de les faire, le pauvre."
+  },
+  "celerine3": {
+    "bonjour": "Bonjour ! Bon week-end ! Il est passé !",
+    "encore": "Déjà la semaine prochaine ? Vous n’avez pas vieilli !",
+    "froid": "Neuf ans, et il est resté tiède ! Au four, vite, avant jeudi !",
+    "gratin": "Il est doré comme un samedi. Portez-le vite, il refroidit d’un jour par minute.",
+    "apresvous": "« Après vous » ? Je l’ai entendu une fois. J’avais déjà fait le tour.",
+    "mot": "Un merci tout neuf ! Gardez-le, il y a bien quelqu’un qui l’attend. On attend toujours celui-là.",
+    "four": "Deux journées pour un gratin, mon chou. Un quart d’heure, comme disent les lents.",
+    "journee": "Ici, une journée dure huit minutes. J’ai une nièce qui a fait ses études entre deux trains.",
+    "ombre": "Celle à la perruque ? Elle est polie, la pauvre. Elle attend qu’on lui dise de passer. Chez nous ! Autant attendre un dimanche.",
+    "dimanche": "J’ai failli prendre un dimanche, une fois. J’ai cligné des yeux."
+  },
+  "porte3": {
+    "regard": "Elle est toujours ouverte. Je suis très fier de l’avoir traversée. De dos, mais tout de même."
+  },
+  "honore3": {
+    "regard": "Il a repris la porte. Il regarde le bout de la place, là d’où quelqu’un devait revenir.",
+    "bonjour": "Pardon, je vous croyais parti. Pardon d’avoir cru.",
+    "gratin": "Oh, je ne voudrais pas en priver quelqu’un. Je connais l’odeur. Cela fait neuf ans que je la garde pour lui.",
+    "mot": "Il est joli. Pardon, je ne peux pas me le dire moi-même. Cela ne compterait pas.",
+    "monsieur": "Oh, je n’en ai jamais douté. Pardon. J’en ai douté un mardi, un tout petit moment.",
+    "bocal": "Avec plaisir. J’en fais des conserves pour l’hiver. (il souffle doucement dans un bocal) Tenez. Pardon, il est frais de ce matin.",
+    "bras": "Il a hâte. Moi, je n’oserais pas."
+  },
+  "file3": {
+    "regard": "Cent douze personnes. Elles ont dressé une table, mais personne ne s’assoit le premier."
+  },
+  "horloge3": {
+    "regard": "Huit heures moins le quart. C’est l’heure officielle de toute la planète. Je l’ai vue de mes yeux.",
+    "laisse": "L’aiguille laisse passer la minute suivante. La minute suivante insiste. Personne ne passe."
+  },
+  "maison": {
+    "regard": "Une petite maison allumée. Cela sent la croûte."
+  },
+  "sortir": {
+    "regard": "La porte de Colombe. Elle ne ferme pas à clé, au cas où.",
+    "finir": "On ne quitte pas la table avant le gratin."
+  },
+  "colombe3": {
+    "regard": "Elle a remis un coup de fer à la nappe. Sans la retirer de la table.",
+    "bonjour": "Vous revoilà ! Vous tombez bien, il n’est pas encore huit heures.",
+    "encore": "Je n’ai pas débarrassé, vous voyez.",
+    "froid": "Il est tiède, mon petit. On n’accueille pas quelqu’un avec du tiède.",
+    "chaud": "Oh. Il fume. Il fume comme le premier soir.",
+    "fume": "Colombe pose le gratin au milieu de la table et ajoute un peu de croûte, là où il en manquait.",
+    "mot": "C’est gentil, mais on dit merci après le dessert.",
+    "vient2": "Je l’entends d’ici. Il marche. Il n’a jamais marché, ce petit, il courait.",
+    "vient": "Bien sûr qu’il vient. Il a dit huit heures. Il n’est que moins le quart.",
+    "tiede": "Neuf ans, même tiède, cela refroidit. Mon four n’en peut plus. Prenez le plat, ne le renversez pas.",
+    "four": "Je connais un four, sur une planète où l’on ne traîne pas."
+  },
+  "recomposition": {
+    "salle": "La salle de recomposition. Le grand manteau attend. Le tube, au mur, est resté ouvert.",
+    "bienvenue": "Dernier service. On entre à trois, on sort à un. Tout doit y être."
+  },
+  "table3": {
+    "regard": "Trois assiettes. Au milieu, la place du plat. Elle a la forme d’un oubli.",
+    "gratin": "C’est à elle de le poser. Je ne suis que le livreur."
+  },
+  "arrive": {
+    "regard": "M. Illico, entier ou presque. Il a une ombre, deux chaussures, et il boite un peu. C’est bon signe.",
+    "sais_pas": "Il faut que je lui dise quelque chose. Je l’avais. C’était court.",
+    "mot": "Il cherche un mot. Il ne l’a plus. Il l’a perdu en route, il y a longtemps.",
+    "a_pied": "La place d’Après-Vous. Gaspard Illico est venu à pied. Honoré tient la porte. Son bras tremble un peu.",
+    "tout_de_suite": "Vous aviez dit : « J’arrive tout de suite. »",
+    "oui": "Oui.",
+    "croire": "Je me suis permis de vous croire.",
+    "la": "Gaspard cherche un mot. Cette fois, il l’a.",
+    "merci": "Merci de m’avoir attendu.",
+    "lache": "Honoré lâche la porte. Il regarde sa main. Il ne se souvenait plus de sa forme.",
+    "passe": "La porte ne se referme pas. Gaspard passe, sans dire « après vous ». Il a déjà assez attendu, et surtout les autres.",
+    "gratin": "Il est à deux pas de la table. Il ne manque qu’un gratin chaud.",
+    "sent": "Cela sent… Ne me le donnez pas. Je veux le manger à table.",
+    "sent_froid": "C’est le sien. Il est tiède. C’est ma faute."
+  },
+  "honore4": {
+    "regard2": "Il s’est assis. Il regarde sa main s’ouvrir et se fermer. Il a l’air d’avoir reçu un cadeau.",
+    "regard": "Son bras tremble. Neuf ans, c’est long, surtout le dernier soir.",
+    "assis": "Je suis assis. Pardon. Non. Je suis assis, voilà tout.",
+    "attends": "Pardon, je ne peux pas vous parler. J’attends qu’il me dise quelque chose."
+  },
+  "porte4": {
+    "regard2": "Une porte ouverte, sans personne pour la tenir. Elle s’en sort très bien.",
+    "regard": "La porte. De ce côté, on voit la lumière de la maison à travers."
+  },
+  "manteau": {
+    "regard": {
+      "poli": "Un grand manteau vide, sur un cintre. Il est à notre taille. À notre taille à trois.",
+      "presse": "Un manteau. On entr…"
+    },
+    "tout_y_est": "Tout y est ?",
+    "objet": {
+      "poli": "Les poches sont vides. Je préfère qu’elles le restent.",
+      "presse": "Rien à me… On y v…"
+    }
+  },
+  "adeux": {
+    "deux": "On pourrait le fai… à deux. Ce serait plus vi…",
+    "ment": "Il ment. Il fait des promesses. Il a dit à une dame qu’il était comte.",
+    "nous": "Le Poli l’a dit tout bas. Le Pressé regardait déjà le manteau.",
+    "respire": "Dans le tube, quelqu’un respire. Puis plus personne.",
+    "tout_y_est": "Tout y est ?",
+    "rien": "Le Poli ouvre la bouche. Rien ne sort. Même lui sait que ce serait faux.",
+    "portrait": "En haut, il n’y a plus que deux portraits. Le troisième cadre n’a pas fait de bruit en partant.",
+    "convenables": "Convena… Oui. Rapides et convena…",
+    "taire": "Personne ne dit rien. Dans un tube, cela s’entend très bien."
+  },
+  "compteur3": {
+    "poli": "Le compteur affiche deux. Il ne dit pas que c’est une erreur.",
+    "presse": "Deux. C’est b…"
+  },
+  "tube_ouvert": {
+    "vide": {
+      "poli": "Le tube est ouvert. Il n’y a plus rien dedans. Seulement un courant d’air.",
+      "presse": "Vide. Il est peut-êt…"
+    },
+    "regard": {
+      "poli": "Le tube est resté ouvert. Il fait sombre à l’intérieur. J’ai cru voir quelque chose briller. Deux choses.",
+      "presse": "Ouvert. Pas le te…"
+    },
+    "appeler": {
+      "poli": "Allô ? Vous êtes là ? Nous disions cela… comme on dit des choses.",
+      "presse": "Hé. Revi…"
+    },
+    "rien": "Personne ne répond. Pas même un mensonge.",
+    "respire": "Dans le tube, quelqu’un retient sa respiration."
+  },
+  "constat": {
+    "heure": "Vous l’avez vu ? De vos yeux ? Vous ne savez pas mentir, Monsieur le premier. C’est très pratique.",
+    "officiel": "Je tamponne. Heure officielle d’Après-Vous : huit heures moins le quart. Jusqu’à nouvel ordre.",
+    "temps": "Encore temps ? Vous l’avez dit sans bégayer.",
+    "moins_le_quart": "Moins le quart. Officiel. Alors… je ne suis pas en retard ? (il bouge le pied) Aïe. Si. Mais un peu moins.",
+    "sans_ombre": "Mais sans ombre, elle me prendra pour un courant d’air.",
+    "bafouille": "Il est enc… il est encore t… il est encore tôt pour le dire.",
+    "trop_tard": "Vous voyez. Même vous, vous n’arrivez pas à le dire."
+  },
+  "complet": {
+    "bafouille": "Je suis au com… au com… je suis au courant.",
+    "entendu": "Dernier service, Messieurs. Avec ou sans."
+  },
+  "epilogue": {
+    "colombe": "Chez Colombe, il est huit heures. L’aiguille est passée la première, on ne sait pas ce qui lui a pris. Gaspard reprend du gratin.",
+    "illico": "La maison Illico devient un service de tubes. On y met des lettres. Les gens prennent le train.",
+    "honore": "Honoré s’est assis. Cent douze personnes ont franchi la porte en se bousculant. Elles ont adoré.",
+    "celerine": "Célérine a pris un dimanche. Il a duré huit minutes. Elle parle encore du repas.",
+    "balthazar": "Balthazar a gardé ses morceaux. Les voyageurs sont venus les voir. Personne n’a rien repris, sauf un accent.",
+    "recu": "Le reçu : « Un scrupule. Rendu. Il gêne. Signé : G. Illico. »",
+    "large": "Le manteau est trop large à gauche. Odilon serre la ceinture.",
+    "poche": "Dans la poche gauche, un mot, d’une écriture qui penche.",
+    "mot": "« Vous serez très bien sans moi. Je vais chercher ce qui est à nous. »",
+    "tube": "Un tube arrive. Deux lignes, à la machine.",
+    "rentrez": "Rentrez immédiatement. Quelqu’un vous ressemble au guichet.",
+    "note": "En note de bas de page :",
+    "drole": "Il est drôle. Cela m’inquiète.",
+    "complet": "Je suis au com… au com…",
+    "manche": "Il regarde sa manche, vide de quelque chose.",
+    "rentre": "Je rentre."
+  },
+  "mensonge": {
+    "presse": {
+      "dit": "Je suis pressé.",
+      "faux": "Le Poli n’a jamais été pressé de sa vie.",
+      "vrai": "Vrai, coincé dans une porte, de la troisième à la septième côte."
+    },
+    "scrupule": {
+      "dit": "J’ai un scrupule.",
+      "faux": "Le Menteur ? Allons.",
+      "vrai": "Vrai. Il était dans la chaussure gauche. Il faisait mal plus vieux."
+    },
+    "temps": {
+      "dit": "Il est encore temps.",
+      "faux": "Neuf ans de retard, cela ne se rattrape pas.",
+      "vrai": "Vrai. Sur Après-Vous, il est officiellement moins le quart."
+    },
+    "complet": {
+      "dit": "Je suis au complet.",
+      "faux": "Le compteur affiche 2.",
+      "vrai": "Pas encore."
+    }
+  },
+  "but": {
+    "partir": {
+      "titre": "Voyager chez Illico",
+      "cabine": {
+        "nom": "Faire partir la cabine",
+        "fait": "Je suis parti. Trois fois.",
+        "groupe": "La cabine compte trois voyageurs, et il existe un tarif de groupe. Autant le demander.",
+        "tarif": "La cabine compte trois. L’enseigne, ou la Borne, parlent peut-être de ce cas-là.",
+        "parler": "La cabine pose une question. Il faut y répondre."
+      }
+    },
+    "retrouver": {
+      "titre": "Se retrouver, à trois",
+      "porte": {
+        "nom": "Faire entrer le Poli sur Après-Vous",
+        "fait": "Le Poli est entré, de dos.",
+        "dos": "On ne retient jamais quelqu’un qui sort. Et si l’on entrait comme on sort ?",
+        "file": "Honoré dit « après vous », le Poli aussi. Regarder la file : il y en a bien qui passent.",
+        "parler": "Une porte ouverte, un monsieur qui la tient. Essayer de passer."
+      },
+      "lignes": {
+        "nom": "Savoir où mènent les trois lignes de la Borne",
+        "fait": "À gauche, personne. Au milieu, le Poli. À droite, le Pressé.",
+        "etiquette": "Demander à la Borne où vont ses lignes, puis lui confier l’étiquette du Bureau, une ligne après l’autre."
+      },
+      "relier": {
+        "nom": "Parler aux deux autres",
+        "fait": "Les trois Odilon se parlent. L’un des trois n’avait pas parlé depuis longtemps.",
+        "attendre": "Le Poli ne peut pas décrocher : son tube est derrière la porte.",
+        "brancher": "Demander à la Borne de brancher les deux bonnes lignes ensemble.",
+        "avant": "Il faut d’abord savoir qui est au bout de chaque ligne."
+      }
+    },
+    "rattraper": {
+      "titre": "Voir M. Illico",
+      "guichet": {
+        "nom": "Faire ouvrir le guichet de Dare-Dare",
+        "fait": "Le guichet est resté ouvert un quart d’heure.",
+        "quart": "Il faudrait un peu de temps en plus. Le Poli en a reçu un bocal. Un tube, et un clic sur le guichet.",
+        "essayer": "Le Pressé peut essayer le guichet."
+      },
+      "express": {
+        "nom": "Obtenir l’horaire au guichet express",
+        "fait": "Le Poli a dit « Je suis pressé », et c’était vrai.",
+        "dire": "Le Poli est coincé dans la porte. Il est pressé. Il peut le dire dans le tube.",
+        "tenir": "Honoré a envie de s’étirer. Le Poli pourrait tenir la porte à sa place.",
+        "fatigue": "Il faut quelqu’un de vraiment pressé, qui finit ses phrases. Pressé, comme dans une porte. Le bras d’Honoré doit être fatigué.",
+        "avant": "Il faut d’abord savoir ce que demande le guichet express."
+      },
+      "vigile": {
+        "nom": "Convaincre le vigile",
+        "fait": "Le vigile laisse ouvrir le registre.",
+        "citer": "Le Poli ne ment jamais, mais il peut répéter ce que dit le Menteur : « Il dit que… » Le tube porte jusqu’au vigile.",
+        "parler": "Le Menteur peut toujours tenter sa chance auprès du vigile."
+      },
+      "hier": {
+        "nom": "Prendre rendez-vous avec M. Illico",
+        "fait": "Rendez-vous pris pour hier. Il est venu, presque.",
+        "scrupule": "Il vient hier à midi, mais il faut avoir le scrupule sur soi. Le Poli l’a gardé.",
+        "pupitre": "Utiliser l’horaire sur le registre. Il est toujours en avance d’une journée : il faut l’attendre la veille.",
+        "celerine": "Célérine connaît les habitudes de M. Illico.",
+        "avant": "Il faut un vigile convaincu et un horaire de Dare-Dare."
+      }
+    },
+    "reste": {
+      "titre": "Retrouver ce qui est tombé en route",
+      "entrer": {
+        "nom": "Entrer au Reste",
+        "fait": "Le Menteur savait très bien où il allait. Il était donc perdu.",
+        "perdu": "Ceux qui savent y aller n’y arrivent pas. Il faut être perdu et soutenir le contraire. Le Menteur, dans la cabine."
+      },
+      "nommer": {
+        "nom": "Amadouer Balthazar",
+        "fait": "Balthazar porte une étiquette à son nom.",
+        "ecrire": "Les étiquettes du Bureau ne supportent que l’exact. Envoyer l’étiquette au Poli, qui écrira le nom, puis la donner à Balthazar.",
+        "nom_piste": "Lui demander son nom à lui.",
+        "etiquettes": "Il porte onze étiquettes. Lui en parler.",
+        "prendre": "Tout ce qui est ici est à lui. Essayer de prendre quelque chose.",
+        "avant": "Il faut d’abord trouver le Reste."
+      },
+      "trier": {
+        "nom": "Rendre leurs morceaux aux voyageurs",
+        "fait": "Cinq morceaux rendus. Il restait un mot.",
+        "rendre": "Envoyer la caisse au Pressé, puis l’utiliser sur un voyageur. Chacun répète le geste de ce qui lui manque.",
+        "sourcils": "Balthazar veut bien que l’on se serve. Essayer la colline de sourcils.",
+        "avant": "Des morceaux de voyageurs, il y en a au Reste. Mais ils sont à Balthazar."
+      },
+      "chaussure": {
+        "nom": "Récupérer la chaussure gauche de Gaspard",
+        "fait": "Quarante-deux et demi. Notre pointure.",
+        "finir": "Les fins de phrases ont un autre bateau. Il reste à finir leurs phrases.",
+        "parapluie": "La chaussure est habitée. Il faut un autre bateau : un parapluie à l’envers flotte très bien.",
+        "avant": "Elle est tombée au Reste. Il faut que Balthazar nous laisse prendre des choses."
+      },
+      "essayer": {
+        "nom": "Vérifier que la chaussure tient le scrupule",
+        "fait": "Il tient. Il gêne. N’en parlons plus.",
+        "asseoir": "Remettre le scrupule dans la chaussure, puis l’essayer, au Reste. C’est notre pointure.",
+        "avant": "Il faut d’abord la chaussure."
+      },
+      "diner": {
+        "nom": "Savoir où allait Gaspard",
+        "fait": "Chez sa mère, pour huit heures.",
+        "demander": "Demander à Colombe si Gaspard est son fils.",
+        "regarder": "Regarder ce qu’il y a près de l’assiette vide, et parler de l’heure avec Colombe.",
+        "chemin": "Le Poli demande toujours son chemin. Qu’il le demande à la cabine, puis qu’il accepte de dîner."
+      },
+      "dire": {
+        "nom": "Annoncer la nouvelle à Gaspard",
+        "fait": "Le Menteur a dit la vérité. On ne l’a pas cru.",
+        "monter": "Le Menteur peut monter au bureau par l’ascenseur, et le dire à Gaspard.",
+        "avant": "Il faut un ascenseur qui marche, une chaussure essayée, et savoir qui l’attend."
+      },
+      "citer": {
+        "nom": "Se faire croire",
+        "fait": "« Il dit que votre mère vous attend. »",
+        "tube": "Le Poli n’a qu’à répéter dans le tube ce que le Menteur vient de dire.",
+        "avant": "Il faut d’abord que quelqu’un parle à Gaspard."
+      }
+    },
+    "pied": {
+      "titre": "Arrêter Gaspard",
+      "rendre": {
+        "nom": "Rendre la chaussure et le scrupule",
+        "fait": "Il a posé le pied. Aïe.",
+        "envoyer": "Le Menteur a la chaussure, dans le hall. Seul le Pressé est assez rapide pour la passer à Gaspard. Un tube relie les deux."
+      }
+    },
+    "table": {
+      "titre": "Mettre Gaspard à table",
+      "ombre": {
+        "nom": "Libérer l’ombre de Gaspard",
+        "fait": "L’ombre a pris son billet de retour.",
+        "donner": "Envoyer le bocal d’« Après vous » au Pressé, qui l’ouvrira devant l’ombre.",
+        "honore": "Il faut un « Après vous » entier. Honoré en met en bocal.",
+        "parler": "Sur Dare-Dare, une ombre à perruque attend au guichet. Lui céder son tour."
+      },
+      "heure": {
+        "nom": "Prouver qu’il est encore temps",
+        "fait": "Il est moins le quart, avec un tampon.",
+        "dire": "L’heure est officielle. Le Poli peut maintenant le dire à Gaspard, par le tube.",
+        "temoigner": "Le Poli a vu l’horloge. Qu’il le dise à la Borne, par le tube.",
+        "horloge": "La Borne veut un témoin honnête. Le Poli peut regarder l’horloge de la place.",
+        "borne": "Dans le hall, le Menteur peut demander l’heure officielle à la Borne."
+      },
+      "merci": {
+        "nom": "Faire lâcher la porte à Honoré",
+        "fait": "« Merci de m’avoir attendu. »",
+        "mot": "Gaspard est sur la place, et il lui manque un mot. Le Pressé en a trouvé un que personne n’a réclamé.",
+        "avant": "Honoré attend quelqu’un. Il faut d’abord que ce quelqu’un vienne, avec son ombre et du courage."
+      },
+      "gratin": {
+        "nom": "Réchauffer le gratin",
+        "fait": "Il fume comme le premier soir.",
+        "four": "Le four de Dare-Dare, deux journées à feu doux. Tube aller, tube retour.",
+        "prendre": "Neuf ans, cela refroidit. En parler à Colombe."
+      }
+    },
+    "adeux": {
+      "titre": "Se recomposer",
+      "manteau": {
+        "nom": "Entrer dans le grand manteau",
+        "fait": "Il flotte un peu, à gauche.",
+        "partir": "La phrase restera barrée. Il n’y a plus qu’à partir. À deux.",
+        "complet": "La cabine demande si tout y est. Il faudrait pouvoir le dire.",
+        "parler": "Le manteau attend trois voyageurs. Ils sont deux dans la salle."
+      }
+    }
+  }
+}

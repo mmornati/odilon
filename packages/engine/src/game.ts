@@ -23,7 +23,7 @@ const btn = (cls: string, go: () => void, text: string, props: Record<string, un
 
 interface Prefs { lang?: string; music: boolean; fx: boolean; auto: boolean; plain: boolean; }
 /** `next` : la scène que le joueur était en train de regarder. On la rejoue à la reprise, depuis l'état d'avant. */
-interface Save { state: State; spot: [number, number]; next?: Action | { start: string | null }; }
+interface Save { state: State; spot: [number, number]; /** Où se tiennent les héros que l'on ne dirige pas. */ spots?: Record<string, [number, number]>; next?: Action | { start: string | null }; }
 
 const store = {
   get<T>(key: string): T | null { try { return JSON.parse(localStorage.getItem(key) ?? 'null') as T | null; } catch { return null; } },
@@ -47,6 +47,7 @@ export class Game {
   private run = 0;
   private unread = false;
   private warned = false;
+  private spots: Record<string, [number, number]> = {};
 
   private frame = el('div', 'od-frame');
   private view = el('div', 'od-view');
@@ -167,6 +168,7 @@ export class Game {
     this.sound.start();
     this.show(el('p', 'od-wait', { role: 'status' }, this.t('ui.chargement')));
     this.held = null; this.bagOpen = false;
+    this.spots = save?.spots ?? {};
     const run = ++this.run;
     while (!this.root.dataset.ready) await new Promise((r) => setTimeout(r, 50));
     let { state, next } = save ?? { state: null, next: { start: chapter } };
@@ -180,7 +182,7 @@ export class Game {
     const first: State = state ?? { ...game.state, notes: [] };
     await this.stage.enter(first, save?.spot);
     if (run !== this.run) return;
-    this.sound.scene(this.ep.scenes[first.scene]!.music);
+    this.sound.scene(this.tune(first));
     this.show(null);
     this.save(next && { state: first, next });
     void navigator.storage?.persist?.().catch(() => false);
@@ -189,7 +191,7 @@ export class Game {
 
   private save(during?: Pick<Save, 'state' | 'next'>) {
     if (!this.state) return;
-    const ok = store.set(this.saveKey, { state: this.state, spot: this.stage.spot, ...during } satisfies Save);
+    const ok = store.set(this.saveKey, { state: this.state, spot: this.stage.spot, ...(this.state.hero ? { spots: this.spots } : {}), ...during } satisfies Save);
     store.set(this.actKey, Math.max(store.get<number>(this.actKey) ?? 0, this.reached({ state: this.state })));
     if (!ok && !this.warned) { this.warned = true; this.toast(this.t('ui.sans_sauvegarde'), 'lieu'); }
   }
@@ -205,9 +207,9 @@ export class Game {
   }
   private async importSave(file: File): Promise<boolean> {
     try {
-      const { odilon, state, spot, next } = JSON.parse(await file.text()) as Save & { odilon: string };
+      const { odilon, state, spot, spots, next } = JSON.parse(await file.text()) as Save & { odilon: string };
       if (odilon !== this.ep.id || !validState(this.ep, state) || !Array.isArray(spot) || spot.length !== 2 || !spot.every(Number.isFinite)) return false;
-      return store.set(this.saveKey, { state, spot, next } satisfies Save);
+      return store.set(this.saveKey, { state, spot, spots, next } satisfies Save);
     } catch { return false; }
   }
 
@@ -254,13 +256,18 @@ export class Game {
     await this.play(r.events);
   }
 
+  /** La musique du lieu, ou celle du héros quand ils sont plusieurs. */
+  private tune = (s: State) => this.ep.heroes?.[s.hero ?? '']?.music ?? this.ep.scenes[s.scene]!.music;
+  /** La lettre des répliques de celui que l'on dirige. */
+  private me = (s: State) => this.ep.heroes?.[s.hero ?? '']?.speaker ?? 'o';
+
   private async play(events: Event[]) {
     const run = this.run;
     const last = this.state;
     this.busy = true;
     this.refresh();
     let shown = events.length ? { ...last } : last;
-    for (const e of events) {
+    for (const [i, e] of events.entries()) {
       if (run !== this.run) return;
       if (e.e === 'say') await this.say(e.who, e.key, shown);
       else if (e.e === 'state') { shown = e.state; this.stage.sync(e.state); }
@@ -269,8 +276,11 @@ export class Game {
         if (e.by) this.sound.play('lorgnette');
         this.view.classList.add(cut);
         await this.wait(e.by ? 520 : 320);
-        await this.stage.enter({ ...last, scene: e.scene, from: e.from });
-        this.sound.scene(this.ep.scenes[e.scene]!.music);
+        // L'état qui suit dit qui l'on dirige maintenant.
+        const next = events[i + 1];
+        const now = next?.e === 'state' ? next.state : { ...last, scene: e.scene, from: e.from };
+        await this.stage.enter(now, shown.hero !== now.hero && now.hero ? this.kept(now) : undefined);
+        this.sound.scene(this.tune(now));
         this.view.classList.remove(cut);
         this.toast(this.t(`lieu.${this.ep.scenes[e.scene]!.art ?? e.scene}`), 'lieu');
       } else if (e.e === 'walk') { this.skip = () => this.stage.hurry(); await this.stage.walk(...e.to, true); this.skip = null; }
@@ -303,9 +313,9 @@ export class Game {
   private async say(who: string, key: string, state: State) {
     const text = this.t(key);
     const by = this.ep.speakers[who]!;
-    const actor = who === 'o' ? 'odilon' : this.stage.visibleActor(by.actors, state);
+    const actor = this.stage.visibleActor(by.actors, state) ?? (who === this.me(state) ? 'odilon' : by.style ? null : this.stage.pipe);
     // Odilon regarde celui qui lui parle, et reste tourné vers lui pour répondre.
-    if (actor && actor !== 'odilon' && actor !== 'sacoche') this.stage.look(this.stage.mouth(actor)[0]);
+    if (actor && actor !== 'odilon' && actor !== 'sacoche' && actor !== 'tube') this.stage.look(this.stage.mouth(actor)[0]);
     const [x, y] = actor ? this.stage.mouth(actor) : [W / 2, 520];
     this.bubble.className = `od-bubble ${by.style ? `od-${by.style}` : ''}`;
     this.bubble.style.setProperty('--c', by.color);
@@ -351,11 +361,21 @@ export class Game {
     void this.stage.walk(((e.clientX - r.left) / r.width) * W, ((e.clientY - r.top) / r.height) * H).then(() => { if (!this.busy) { this.save(); if (this.ep.companion) this.refresh(); } });
   }
 
+  /** Où se tenait ce héros quand on l'a quitté, s'il n'a pas changé de lieu depuis. */
+  private kept(s: State) { const at = this.spots[`${s.hero}/${s.scene}`]; this.spots = Object.fromEntries(Object.entries(this.spots).filter(([k]) => !k.startsWith(`${s.hero}/`))); return at; }
+  private become(hero: string) {
+    if (this.busy || this.state.talk || !this.state.others?.[hero]) return;
+    this.spots[`${this.state.hero}/${this.state.scene}`] = this.stage.spot;
+    void this.act({ t: 'hero', hero });
+  }
+
   private key(e: KeyboardEvent) {
     if (this.sheet) { if (e.key === 'Escape') this.sheet.querySelector<HTMLElement>('[data-close]')?.click(); return; }
     if (this.skip && ['Escape', ' ', 'Enter'].includes(e.key)) { e.preventDefault(); this.skip(); return; }
     if (e.key === 'Escape') { if (this.pop) this.closePop(); else if (this.held) { this.held = null; this.refresh(); } }
     if (e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
+    const hero = Object.keys(this.ep.heroes ?? {})[+e.key - 1];
+    if (hero) this.become(hero);
     if (e.key === 'Tab' && !this.busy) this.view.classList.add('od-keys');
   }
 
@@ -425,7 +445,7 @@ export class Game {
       ...all.filter((c) => !c.piece && (!grid || !c.pick)).map((c) => {
         const lie = !!c.lie && !isTrue(this.ep, this.state, c.lie);
         const text = this.t(`choix.${id}.${c.id}`);
-        return ink('papier', el('button', `${lie ? 'od-lie' : ''} ${c.quiet ? 'od-quiet' : ''} ${c.flip ? 'od-flip' : ''} ${said(c.id) && !(c.lie && !lie) ? 'od-said' : ''}`, { 'data-choice': c.id, onclick: () => void this.act({ t: 'say', choice: c.id }) }, c.flip && el('em', '', {}, this.t('ui.retourner')), lie ? el('s', '', {}, text) : text));
+        return ink('papier', el('button', `${lie ? 'od-lie' : ''} ${c.fib ? 'od-fib' : ''} ${c.quiet ? 'od-quiet' : ''} ${c.flip ? 'od-flip' : ''} ${said(c.id) && !(c.lie && !lie) ? 'od-said' : ''}`, { 'data-choice': c.id, onclick: () => void this.act({ t: 'say', choice: c.id }) }, c.flip && el('em', '', {}, this.t('ui.retourner')), lie ? el('s', '', {}, text) : text));
       }),
       ...(this.ep.dialogues[id]!.stay ? [] : [ink('papier', el('button', 'od-leave', { onclick: () => void this.act({ t: 'leave' }) }, this.t(this.i18n.has(bye) ? bye : grid === 'echo' ? 'ui.partir_echo' : id === 'montre' ? 'ui.partir_montre' : 'ui.partir')))]));
     this.talkBox.hidden = false;
@@ -506,6 +526,11 @@ export class Game {
         const b = el('button', this.held === i ? 'od-held' : '', { 'aria-label': this.item(i), title: this.item(i), 'data-item': i, onclick: (e: MouseEvent) => { e.stopPropagation(); if (this.skip) { this.skip(); return; } this.itemMenu(i, b); } }, this.icon(i));
         return b;
       })))] : []),
+      ...(this.state.others && !this.state.talk ? [el('div', 'od-heroes', { role: 'group', 'aria-label': this.t('ui.heros') }, ...Object.keys(this.ep.heroes!).filter((h) => h === this.state.hero || this.state.others![h]).map((h) => {
+        const news = this.state.news?.includes(h);
+        const name = this.t(`qui.${this.ep.heroes![h]!.speaker}`);
+        return ink('papier', el('button', news ? 'od-new' : '', { 'data-hero': h, 'aria-pressed': String(h === this.state.hero), 'aria-label': news ? `${name}, ${this.t('ui.nouveau')}` : name, title: name, onclick: (e: MouseEvent) => { e.stopPropagation(); if (this.skip) { this.skip(); return; } this.closePop(); this.become(h); } }, this.icon(`portrait_${h}`)));
+      }))] : []),
       el('div', 'od-right', {},
         tool('od-eye', this.t('ui.indices'), () => { this.view.classList.add('od-reveal'); setTimeout(() => this.view.classList.remove('od-reveal'), 2500); }, '?'),
         tool('od-gear', this.t('ui.reglages'), () => this.settings(false), '≡')));

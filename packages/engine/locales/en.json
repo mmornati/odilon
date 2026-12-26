@@ -58,6 +58,8 @@
     "crier": "Shout it",
     "partir_echo": "Put the jar away"
   },
+  "ui.heros": "The three Odilons",
+  "ui.nouveau": "something new",
   "ui.retourner": "Turn it around",
   "ui.cocarde_rouge": "Red rosette, professional",
   "ui.cocarde_bleue": "Blue rosette, amateur: sentence {n}"

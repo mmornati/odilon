@@ -32,6 +32,7 @@ export class Stage {
   private spec!: SceneSpec;
   private sceneId = '';
   private hero!: Rig;
+  private heroId: string | undefined;
   private path: { x: number; y: number; from: [number, number]; size: number; done: () => void } | null = null;
   private quality = 'hd';
   /** Le compagnon : où il roule tout seul, et s’il attend le prochain pas d’Odilon. */
@@ -76,7 +77,7 @@ export class Stage {
     return [
       ...PLANES.map((p) => `scenes/${this.quality}/${scene}-${p}`).filter((n) => this.assets.urls[`${n}.avif`]),
       ...s.props.map((p) => `props/${p.image}`),
-      ...new Set(['odilon', ...Object.values(s.actors).map((a) => a.rig), ...(this.ep.companion ? [this.ep.companion.rig] : [])].map((r) => `rigs/${r}`)),
+      ...new Set([...(this.ep.heroes ? Object.values(this.ep.heroes).map((h) => h.rig) : []), 'odilon', ...Object.values(s.actors).map((a) => a.rig), ...(this.ep.companion ? [this.ep.companion.rig] : [])].map((r) => `rigs/${r}`)),
     ];
   }
   private known = new Set<string>();
@@ -128,7 +129,7 @@ export class Stage {
       text.scale.set(1 / FINE);
       text.position.set(...l.at);
       text.angle = l.angle ?? 0;
-      if (l.z !== undefined) { text.zIndex = l.z; this.people.addChild(text); } else over.addChild(text);
+      if (l.z !== undefined) { text.zIndex = l.z; this.people.addChild(text); } else (l.top ? top : over).addChild(text);
       return { text, when: l.when };
     });
     this.actors.clear();
@@ -142,7 +143,8 @@ export class Stage {
       this.actors.set(name, r);
       this.people.addChild(r);
     }
-    this.hero = this.rig('odilon');
+    this.hero = this.rig(this.ep.heroes?.[state.hero ?? '']?.rig ?? 'odilon', 170);
+    this.heroId = state.hero;
     this.actors.set('odilon', this.hero);
     this.people.addChild(this.hero);
     this.place(...(spot ?? this.spec.enter[state.from] ?? Object.values(this.spec.enter)[0]!));
@@ -179,7 +181,7 @@ export class Stage {
 
   /** Met l'image en accord avec l'histoire. */
   sync(state: State) {
-    if (state.scene !== this.sceneId) return;
+    if (state.scene !== this.sceneId || state.hero !== this.heroId) return;
     this.dusk = this.spec.night && check(state, this.spec.night) ? this.spec.dusk ?? 1 : 0;
     for (const p of this.props) {
       p.sprite.visible = check(state, p.when);
@@ -275,10 +277,12 @@ export class Stage {
     if (actor === 'sacoche') return [this.hero.x + this.hero.facing * 190 * this.hero.size, this.hero.y - 560 * this.hero.size];
     if (this.pal && actor === this.ep.companion!.id) return [this.pal.x, this.pal.y - this.ep.companion!.head * this.pal.size];
     const a = this.spec.actors[actor];
-    return a ? [a.at[0], a.at[1] + (a.upside ? a.head : -a.head)] : [W / 2, 300];
+    return a ? [a.at[0], a.at[1] + (a.upside ? a.head : -a.head)] : this.spec.pipe && actor === 'tube' ? this.spec.pipe : [W / 2, 300];
   }
   /** Celui-là parle la tête en bas : sa bulle se place dessous. */
   upside(actor: string) { return !!this.spec.actors[actor]?.upside; }
+  /** La voix des absents sort du tube, s'il y en a un. */
+  get pipe() { return this.spec.pipe ? 'tube' : null; }
   visibleActor(names: string[], state: State) { const c = this.ep.companion; return names.find((n) => n === 'sacoche' || n === c?.id && check(state, c.when) || this.spec.actors[n] && check(state, this.spec.actors[n]!.when)) ?? null; }
 
   private paint(l: LabelSpec) { return Texture.from(paintLabel(this.t(l.key), l), true); }

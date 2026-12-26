@@ -16,6 +16,7 @@ const EPISODES = {
   ep04: { files: ['jeu', 'village', 'acte2', 'acte3', 'ep04/avant', 'ep02/cast', 'ep04/cast', 'ep04/decors'], rigs: ['odilon', 'valise', 'valise_ouverte', 'aiguillon', 'aiguillon_panique', 'aiguillon_emu', 'aiguillon_sans', 'berthe', 'berthe_gants', 'hortense', 'hortense_peine', 'ficus', 'roupillon', 'sanzavis', 'sanzavis_nu', 'tampon4', 'pingouin', 'pingouin2', 'pingouin3'] },
   ep05: { files: ['jeu', 'village', 'acte2', 'acte3', 'ep05/cast', 'ep05/decors'], rigs: ['odilon', 'theodule', 'theodule_casquette', 'theodule_fier', 'parangon', 'parangon_trouble', 'vrac', 'paulette', 'paulette_sans', 'germaine', 'virgule', 'rat0', 'rat1', 'rat2', 'rat3'] },
   ep06: { files: ['jeu', 'village', 'acte2', 'acte3', 'ep06/cast', 'ep06/decors'], rigs: ['odilon', 'leonie', 'leonie_triste', 'leonie_emue', 'craque', 'craque_bloque', 'baron', 'gerard', 'vera', 'vera_salle', 'sincere', 'sincere_verte', 'sincere_rouge', 'cafard', 'curiste', 'guichetier'] },
+  ep07: { files: ['jeu', 'village', 'acte2', 'acte3', 'ep07/cast', 'ep07/decors'], rigs: ['odilon', 'poli', 'presse', 'menteur', 'borne', 'gaspard', 'gaspard_scrupule', 'honore', 'honore_libre', 'colombe', 'colombe_sans', 'celerine', 'balthazar', 'vigile', 'voyageur1', 'voyageur2', 'voyageur3', 'voyageur4', 'voyageur5'] },
 };
 const episode = args[0] in EPISODES ? args.shift() : 'ep01';
 const { files, rigs: RIGS } = EPISODES[episode];
@@ -104,9 +105,9 @@ if (want('rigs')) for (const name of only(RIGS)) {
       return walk(root, { n: 'racine', p: [0, 0], c: [] });
     };
     const base = parse(A.C[name]());
-    if (name === 'odilon') for (const ex of ['gene', 'mensonge']) { // expressions : variantes « piece@expression »
+    if (['odilon', 'poli', 'presse', 'menteur'].includes(name)) for (const ex of ['gene', 'mensonge']) { // expressions : variantes « piece@expression »
       const find = (t, n) => t.c.flatMap((k) => typeof k === 'number' ? [] : k.n === n ? [[t, k]] : find(k, n));
-      const alt = parse(A.C.odilon(ex));
+      const alt = parse(A.C[name](ex));
       for (const n of ['visage', 'yeux', 'goutte']) {
         const [[, node]] = find(alt, n).concat([[null, null]]); if (!node) continue;
         node.n = `${n}@${ex}`;

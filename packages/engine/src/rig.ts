@@ -90,7 +90,7 @@ export class Rig extends Container {
     for (const m of this.moods) if (m.name === 'yeux') m.part.scale.set(1, lid);
     const speech = this.talking ? Math.abs(Math.sin(t * 11)) : 0;
 
-    if (this.kind === 'odilon') {
+    if (this.parts.has('echarpe-pan') && this.parts.has('jambe-avant')) {
       this.phase += this.walking ? dt * 9.5 : 0;
       const step = this.walking ? Math.sin(this.phase) : 0;
       turn('jambe-avant', step * 0.5);

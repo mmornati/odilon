@@ -1,5 +1,5 @@
 // Joue la partie entière dans un vrai navigateur, avec les clics du joueur, en suivant la solution trouvée par le testeur.
-// Avant : npm run build. Options : --episode=ep02 à ep06 (ep01 sinon), --acte=acte2 (cet acte seulement), --mobile, --canvas (sans WebGL), --shots=dossier, --browser=firefox|webkit, --langue=en (français sinon)
+// Avant : npm run build. Options : --episode=ep02 à ep07 (ep01 sinon), --acte=acte2 (cet acte seulement), --mobile, --canvas (sans WebGL), --shots=dossier, --browser=firefox|webkit, --langue=en (français sinon)
 import { mkdirSync } from 'node:fs';
 import * as playwright from 'playwright';
 import { preview } from 'vite';
@@ -82,6 +82,7 @@ for (const [i, a] of solution.entries()) {
       await page.locator('[data-go]').click();
     } else await page.locator(`[data-choice="${a.choice}"]`).click();
   }
+  else if (a.t === 'hero') await page.locator(`[data-hero=${a.hero}]`).click();
   else if (a.t === 'leave') await page.locator('.od-leave').click();
   else {
     await bag();
@@ -95,7 +96,7 @@ for (const [i, a] of solution.entries()) {
     }
   }
   await page.waitForFunction(() => document.querySelector('.od-bubble:not([hidden])') || !document.querySelector('.od-busy') || document.querySelector('.od-end'));
-  const key = a.on ?? a.choice ?? a.item;
+  const key = a.on ?? a.hero ?? a.choice ?? a.item;
   if (!known.has(key)) { known.add(key); await page.waitForTimeout(250); await shot(key ?? a.t); }
   await settle();
   if (await page.locator('.od-talk:not([hidden])').count() && !known.has('choix')) { known.add('choix'); await shot('choix'); }
