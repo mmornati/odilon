@@ -73,9 +73,10 @@ html, body { margin: 0; height: 100%; background: var(--ink); overscroll-behavio
 /* En conversation, les choix prennent le bas de l'écran : le carnet monte à côté des réglages. */
 .od-talking .od-bag { display: none; } .od-talking .od-book { left: auto; right: calc(2.2em + 92px); bottom: auto; top: .7em; width: 46px; height: 46px; }
 .od-items { position: absolute; left: calc(2.4em + 2 * max(46px, 3.6em)); bottom: .45em; display: flex; max-width: calc(100% - 3.2em - 2 * max(46px, 3.6em)); gap: .3em; padding: .75em 1em .95em .85em; --fill: #a5672d; --dark: #7a4719; pointer-events: auto; }
-.od-items button { flex: 0 1 max(44px, 3.7em); aspect-ratio: 1; min-width: 0; padding: .1em; border: 0; border-radius: 46% 54% 50% 50% / 52% 48% 54% 46%; background: rgb(255 236 196 / .3); transition: transform .12s; }
+.od-items button { position: relative; flex: 0 1 auto; width: max(44px, 3.7em); aspect-ratio: 1; min-width: 0; padding: .1em; border: 0; border-radius: 46% 54% 50% 50% / 52% 48% 54% 46%; background: rgb(255 236 196 / .3); transition: transform .12s; }
 .od-items button:hover { background: var(--paper); transform: translateY(-.25em) rotate(-3deg); } .od-items .od-held { background: var(--gold); transform: translateY(-.45em); }
-.od-items img { width: 100%; height: 100%; display: block; pointer-events: none; }
+/* Hors du calcul de largeur : sinon la sacoche change de taille pendant que les icônes se chargent (Safari). */
+.od-items img { position: absolute; inset: 4%; width: 92%; height: 92%; pointer-events: none; }
 .od-busy .od-items img { opacity: .55; }
 
 .od-toasts { position: absolute; left: .9em; top: .9em; display: grid; justify-items: start; gap: .5em; pointer-events: none; }

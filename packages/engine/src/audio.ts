@@ -46,7 +46,7 @@ export class Sound {
 
   /** Les navigateurs n'autorisent le son qu'après un premier geste. */
   start() {
-    if (this.ctx) { void this.ctx.resume(); return; }
+    if (this.ctx) { this.ctx.resume().catch(() => {}); return; }
     try {
       const c = (this.ctx = new AudioContext());
       const out = c.createDynamicsCompressor();
@@ -59,7 +59,7 @@ export class Sound {
       for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
       this.next = c.currentTime + 0.1;
       setInterval(() => this.schedule(), 60);
-      document.addEventListener('visibilitychange', () => void (document.hidden ? c.suspend() : c.resume()));
+      document.addEventListener('visibilitychange', () => (document.hidden ? c.suspend() : c.resume()).catch(() => {})); // refusé quand la page se ferme : sans importance
       this.apply();
       this.scene(this.place);
     } catch { this.ctx = null; }
