@@ -1,0 +1,1614 @@
+{
+  "titre": {
+    "serie": "The Lost Property Office",
+    "episode": "Episode 7",
+    "nom": "Odilon in Triplicate",
+    "partie": "In three acts"
+  },
+  "fin": {
+    "titre": "The end of Odilon in Triplicate",
+    "texte": "The scruple has been returned. It hurts, so it works. As for Odilon, a third of him is missing. The third that made him laugh.",
+    "bilan": "Lies made true: {n}",
+    "manteau": "A flash, weaker than the first. The coat closes on two Odilons. It hangs a little loose, on the left."
+  },
+  "acte": {
+    "acte1": {
+      "menu": "Act 1"
+    },
+    "acte2": {
+      "menu": "Act 2",
+      "titre": "Act 2: The Remainder",
+      "texte": "To return a scruple, you need a shoe. Gaspard’s fell off along the way, like everything travellers lose. It all lands somewhere. The Illico company does not discuss it."
+    },
+    "acte3": {
+      "menu": "Act 3",
+      "titre": "Act 3: Still Time",
+      "texte": "Gaspard now knows where he was going. He lacks a foot to get there, a shadow to be recognised by, and the courage to turn up nine years late."
+    }
+  },
+  "qui": {
+    "o": "Odilon",
+    "p": "The Polite One",
+    "r": "The Hurried One",
+    "m": "The Liar",
+    "c": "The booth",
+    "b": "The Terminal",
+    "v": "The guard",
+    "s": "The counter",
+    "e": "Célérine Presto",
+    "h": "Honoré",
+    "g": "Gaspard Illico",
+    "k": "Colombe",
+    "z": "Balthazar",
+    "f": "Some ends of sentences",
+    "a": "The man in orange",
+    "i": "The man in blue",
+    "j": "The lady in the tiny hat",
+    "l": "The man in green",
+    "d": "The lift attendant",
+    "u": "A child",
+    "q": "Madame Quittance",
+    "n": "The narrator"
+  },
+  "lieu": {
+    "tour": "Illico Tower, departures hall",
+    "apresvous": "The planet After-You",
+    "daredare": "The planet Double-Quick",
+    "conference": "The conference call",
+    "reste": "The Remainder",
+    "scrupule": "The Remainder",
+    "colombe": "Colombe’s house",
+    "bureau": "Gaspard Illico’s office",
+    "porte": "After-You square, in the evening",
+    "recomposition": "The recomposition room"
+  },
+  "panneau": {
+    "enseigne": "EVERYBODY ARRIVES",
+    "presque": "(almost)",
+    "voyageurs": "travellers",
+    "trois": "3",
+    "apresvous": "After-You",
+    "hier": "yesterday",
+    "daredare": "Double-Quick",
+    "avanthier": "the day before",
+    "reste": "The Remainder",
+    "tiret": "—",
+    "apres": "AFTER YOU",
+    "ferme": "CLOSED",
+    "ouvert": "OPEN",
+    "express": "EXPRESS",
+    "lundi": "Monday",
+    "h1": "8:02",
+    "mardi": "Tuesday",
+    "h2": "8:10",
+    "mercredi": "Wednesday",
+    "h3": "8:18",
+    "juste": "just…",
+    "mais_bon": "oh well",
+    "gaspard": "Gaspard",
+    "affiche": "Everybody arrives",
+    "hier_bureau": "YESTERDAY",
+    "deux": "2"
+  },
+  "intro": {
+    "etiquette": "Today’s label: “One scruple. Found in a patent shoe. To be returned to Mr Gaspard Illico.”",
+    "caillou": "It’s a pointed little stone in a ring box. It weighs nothing. It already bothers me.",
+    "voyage": "Second prize at Fibbing-on-Sea was a trip by teleportation. One ticket is left. It says nothing about coming back.",
+    "gratuit": "It’s free. I have known free things that cost me a coat."
+  },
+  "note": {
+    "scrupule": "One scruple to return to Mr Gaspard Illico, founder. It is a small stone.",
+    "tarif": "Illico offers a group rate, for three travellers or more.",
+    "trois": "There are three of me. The Polite One is on After-You, the Hurried One on Double-Quick. (And the best one stayed in the tower.)",
+    "lignes": "The Terminal has three unlabelled lines. She can connect two of them. They need testing with something from the Office.",
+    "conference": "The three of us are connected. We can send each other things through the tubes. And the Polite One is allowed to quote the Liar: “He says that…”",
+    "ligne1": "Left line: half the label comes back. That is none of us.",
+    "ligne2": "Middle line: the label comes back with an apology. That’s the Polite One, on After-You.",
+    "ligne3": "Right line: the label comes back before it leaves. That’s the Hurried One, on Double-Quick.",
+    "temoin": "The guard will only allow the register if an honest witness speaks for me. (I know someone honest. He’s me, in blue.)",
+    "citer": "The Liar says it, the Polite One quotes it, and everyone believes it. The guard allows the register.",
+    "gauche": "Gaspard Illico has lost his left shoe. Without it, his scruple can’t be returned.",
+    "porte": "Honoré holds the door so I can go first. I’m waiting for him to go first. This could take a while. It has been nine years.",
+    "quart": "Honoré gives every visitor a grace period, fifteen minutes, in a jar. Just open it.",
+    "honore": "Honoré has held the door for nine years, for somebody who said, “I’ll be right there.”",
+    "coince": "The Polite One is caught in the door. He is pressed. Quite literally.",
+    "sortie": "On After-You, nobody can get in. But leaving is easy: no one holds up a person on their way out.",
+    "guichet": "The Double-Quick counter closes before the end of every sentence. Some spare time would help.",
+    "express": "The express counter only gives the timetable to someone who says “I’m pressed”, in full, and is believed. The Hurried One never finishes a sentence.",
+    "huit": "On Double-Quick, a day lasts eight minutes.",
+    "avance": "Gaspard is always a day early. Make an appointment for tomorrow, and he turns up today.",
+    "horaire": "“I’m pressed”: true, when caught in a door. The Hurried One has the Double-Quick timetable.",
+    "reste": "What travellers lose on the way ends up at the Remainder. The booth in the hall goes there, though nobody knows how.",
+    "dame": "The booth dropped the Polite One at Colombe’s, a lady on After-You who always lays one plate too many.",
+    "morceaux": "A crate with five pieces of travellers: an eyebrow, an accent, a fit of giggles, the end of a sentence and a word. Their owners are in the hall. Somebody fast could deliver them.",
+    "chaussure": "Gaspard’s left shoe is being used as a boat by a family of ends of sentences.",
+    "nomme": "Balthazar wears a label with his own name. He lets us take things from the hills.",
+    "assiettes": "Colombe always lays three plates. She’s expecting someone.",
+    "rond": "At Colombe’s, the napkin ring by the empty plate bears the name Gaspard.",
+    "balthazar": "At the Remainder, an elegant man called Balthazar tidies up all that travellers have lost. He’s made of it.",
+    "plan": "There is no map of the Remainder: “Those who know the way never get there.” You have to be lost, and not suspect it.",
+    "onze": "Balthazar wears eleven labels, all with other people’s names. He has none of his own.",
+    "nom": "His name is Balthazar. It isn’t written anywhere. It would take someone who can write it without cheating.",
+    "mot": "Sorting done, and the lift works again. At the bottom of the crate was one word nobody had claimed: “Thank you”.",
+    "pointure": "Gaspard’s left shoe is a size eight and a half. Exactly our size. Now the scruple has to go back in.",
+    "souviens": "(in the margin, in slanting handwriting) I remember, though.",
+    "moins_le_quart": "Colombe expects someone at eight o’clock. It is a quarter to eight. It has been for a long time.",
+    "mere": "Gaspard Illico is Colombe’s son. He has been expected for dinner for nine years. Someone should tell him.",
+    "dit_mere": "The Liar told Gaspard the truth: “Your mother is waiting for you.” Gaspard didn’t believe him. (Nobody believes me. But they believe him when he quotes me.)",
+    "gratin": "Gaspard remembers: that’s where he was going. To his mother’s, for eight o’clock.",
+    "ecrit": "The Polite One has written a label with Balthazar’s name.",
+    "elle": "Who said that?",
+    "essayer": "The scruple is in the shoe. Before returning it, someone should try it on. (It’s my size. Too bad for me.)",
+    "pied": "Gaspard can’t stop: he has nothing to put his left foot down with. The Liar has the shoe. Someone has to hand it to him on the fly.",
+    "trop_tard": "Gaspard thinks it’s too late. “There is still time”: the line is crossed out. It would have to be true, officially.",
+    "ombre": "Gaspard has lost his shadow. On Double-Quick, shadows arrive before their owners.",
+    "queue": "Gaspard’s shadow has been queueing on Double-Quick for nine years. It doesn’t dare go first.",
+    "apresvous": "To make the shadow move, somebody has to tell it “After you”, in full. The Hurried One can’t. The Polite One knows a specialist.",
+    "ombre_partie": "Gaspard’s shadow has its return ticket. It has gone to join him.",
+    "vient": "Gaspard has set off. On foot. He’ll be on the square on After-You.",
+    "four": "The Double-Quick oven counts in days. For a gratin: two days on low.",
+    "horloge": "The clock on After-You says a quarter to eight. It always lets the next minute go first. It is never eight o’clock here.",
+    "chaud": "The gratin is hot, the table is laid.",
+    "recomposer": "All that’s left is to be put back together. The Liar is still in the hall. The counter in the room says 2.",
+    "phrase": "Honoré will only let go of the door for one sentence, the one nobody has ever said on this square. Gaspard has lost its first words.",
+    "merci": "“Thank you for waiting for me.” Honoré let go of the door. Gaspard is going home.",
+    "vol": "The Hurried One is faster than Gaspard. If he gets the shoe, he can slip it on him in mid-air.",
+    "constat": "The Terminal can stamp the official time on After-You. Somebody honest must read it off the clock and tell her down the tube.",
+    "journee": "Two days on Double-Quick make about fifteen minutes. Just right for a gratin.",
+    "bocal": "Honoré has bottled an “After you”, spoken right to the end.",
+    "froid": "Colombe’s gratin has gone cold. It needs a fast oven. There’s one at the Double-Quick station.",
+    "gratin_chaud": "The gratin is hot, golden and ready. It must go back to the Polite One, quickly.",
+    "officiel": "The official time on After-You is stamped: a quarter to eight. Colombe expects Gaspard at eight.",
+    "temps": "“There is still time”: it has become true, with a stamp on it.",
+    "deux": "There are two of us."
+  },
+  "cible": {
+    "cabine": "The booth",
+    "enseigne": "The sign",
+    "compteur": "The counter",
+    "tableau": "The arrivals board",
+    "voyageurs": "The travellers",
+    "borne": "The Terminal",
+    "vigile": "The guard",
+    "pupitre": "The appointments register",
+    "tube": "The tube mouth",
+    "porte": "The door",
+    "honore": "Honoré",
+    "file": "The queue",
+    "horloge": "The clock",
+    "maisons": "The houses",
+    "guichet": "The counter",
+    "express": "The express counter",
+    "horaires": "The timetable board",
+    "ombres": "The shadows",
+    "soleil": "The sun",
+    "four": "The station oven",
+    "celerine": "Célérine",
+    "voyageur1": "The traveller in orange",
+    "voyageur2": "The traveller in blue",
+    "voyageur3": "The lady in the tiny hat",
+    "voyageur4": "The traveller in green",
+    "voyageur5": "The lift attendant",
+    "ascenseur": "The lift",
+    "retour_hall": "Back to the hall",
+    "parapluies": "The hill of umbrellas",
+    "sourcils": "The hill of eyebrows",
+    "chaussure": "The floating shoe",
+    "balthazar": "Balthazar",
+    "tubes": "The tubes",
+    "colombe": "Colombe",
+    "table": "The table",
+    "rond": "The napkin ring",
+    "portraits": "The portraits",
+    "descendre": "Back down",
+    "gaspard": "Gaspard Illico",
+    "trophees": "The trophies",
+    "affiche": "The framed poster",
+    "fenetre": "The window",
+    "ombre": "The shadow in the wig",
+    "maison": "Colombe’s house",
+    "sortir": "Go out",
+    "manteau": "The big coat"
+  },
+  "cabine": {
+    "regard": "A golden booth, papered with light. There is a doormat. It says “Already?”",
+    "regard2": "I went in once. I came out three times. I consider that a profit.",
+    "non": "A third of me is plenty for one day.",
+    "bienvenue": "Welcome to Illico. How many travellers?",
+    "objet2": "I’m not trusting it with anything else. It gives change.",
+    "objet": "Luggage travels with its owner. As a rule.",
+    "trois": "I count three.",
+    "regarde": "Odilon looks behind him. He checks his satchel. He takes off his hat and puts it back on.",
+    "place": "We do not make mistakes. We make room.",
+    "sacoche": "Odilon puts down his satchel. The counter blinks.",
+    "sacoche2": "Three. None of whom has a satchel.",
+    "manteau": "Odilon takes off his coat. He feels closely watched, and by several people.",
+    "manteau2": "Three. One is cold, one is sorry, and one is quite enjoying it.",
+    "groupe": "Group rate granted. Squeeze in. Leave before you have left.",
+    "eclair": "A flash. Nobody. Three shadows.",
+    "neuf_heures": "He stepped into the booth at nine o’clock. He arrives at nine o’clock, at nine o’clock and at nine o’clock.",
+    "reste": {
+      "poli": "The booth. I should so like to ask it for directions. I love asking for directions.",
+      "presse": "The booth. Let’s g…",
+      "menteur": "The booth. It’s waiting to be told where to go. I know that weakness well."
+    },
+    "pardon": "Excuse me, I’m looking for my way. I’m also a little peckish, but I wouldn’t want to confuse matters.",
+    "dame": "A lady on After-You always lays one plate too many. I shall drop you there. Wipe your feet.",
+    "traverse": "The Hurried One goes into the booth. He comes out the same side, faster.",
+    "arrete": "It doesn’t go anywh…",
+    "pas_arrete": "You must stop for one second, sir. Your destination is behind you.",
+    "ou": "Welcome to Illico. Where are you going? Answer frankly."
+  },
+  "enseigne": {
+    "regard2": "“Everybody arrives, almost.” The best printed lie I’ve ever seen. I’m impressed.",
+    "regard": "“Everybody arrives.” And underneath, very small: “almost”.",
+    "petit": "Smaller still: “Group rate for three travellers or more.”"
+  },
+  "haut": {
+    "objet": "It’s too high. And it’s pointless. Two good reasons.",
+    "objets": {
+      "poli": "It’s too high. And I’d hate to offend it by aiming.",
+      "presse": "Too hi…",
+      "menteur": "I could reach it with no effort. I’m holding back."
+    }
+  },
+  "compteur": {
+    "regard2": "Three travellers. It was right all along. I hate that.",
+    "regard": "“Travellers: 3.” I’m alone. I counted again."
+  },
+  "tableau": {
+    "regard2": "After-You: arrived yesterday. Double-Quick: arrived the day before. So I’m the late one. How annoying.",
+    "regard": "Three destinations. You reach the first one yesterday, and the second the day before. The third just has a dash.",
+    "reste": {
+      "poli": "The Remainder has no arrival time. Only a dash. I don’t dare ask.",
+      "presse": "A dash? Is that a ti…",
+      "menteur": "“The Remainder: —”. I’ve been a hundred times. (Never.)"
+    }
+  },
+  "voyageurs": {
+    "regard2": "They all arrived. More or less. Not one is complete, and they paid full fare.",
+    "regard": "Satisfied travellers. The one on the left is missing an eyebrow. He doesn’t look surprised. He no longer can.",
+    "comte": "I am a count, my child. I have a castle with a moat, and fully qualified crocodiles.",
+    "semblant": "He’s pretending to lie.",
+    "enfant": "I have never told a lie in my life.",
+    "triche": "Mummy, that man is sad.",
+    "parler": "Hello. Did you have a pleasant trip?",
+    "main": "They all say yes. One gives a thumbs-up, then looks for the other thumb.",
+    "objet2": "They’ve lost enough things for one day.",
+    "objet": "It isn’t theirs. The label is quite clear."
+  },
+  "borne": {
+    "regard2": "My old friend the Terminal. At the seaside she said no. Here she says “please hold”. It’s a promotion.",
+    "regard": "The Terminal from the seaside! She’s found a job as a switchboard operator. She kept her eye, and her paper.",
+    "standard": "Switchboard. To whom do I have the honour, third sir?",
+    "encore": "You are still on the line. And still in three.",
+    "bonjour": "Mr Odilon. Last time you wanted a sea. What is it today?",
+    "horaire": "A Double-Quick timetable. It expires in eight minutes. Do hurry, third sir.",
+    "scrupule": "A scruple. I have no box for that. Neither does the company.",
+    "objet": "No. Force of habit.",
+    "danger": "Everybody arrives.",
+    "danger2": "There is a word after that, in small print. I’m not authorised to enlarge it.",
+    "illico": "Gone. By your next question he will have gone again.",
+    "compte": "Then take the group rate. From three up, it’s cheaper per head. I see no problem.",
+    "moi": "I address you separately. You, first sir. You, second sir. And you. You, I keep an eye on.",
+    "lignes": "I have three lines. One on the left, one in the middle, one on the right. The labels fell off.",
+    "lignes2": "I can connect two of them. Try them first. Send something your other two would recognise.",
+    "gaspard": "He has always already left. You need an appointment. The register is on the lectern, behind the guard.",
+    "regard3": {
+      "poli": "Madam Terminal. She addresses us separately. That is quality work.",
+      "presse": "The Terminal. Too many wir…",
+      "menteur": "She keeps an eye on me. I keep an eye on her. We have a lot in common."
+    }
+  },
+  "lignes": {
+    "essayer": "Let’s send it a label from the Office. Politeness leaves traces.",
+    "l1": "The label goes left. Half of it comes back. The other half smells of dust and umbrellas.",
+    "r1": "Half a label. There’s none of me over there. Not yet.",
+    "l2": "The label goes down the middle. It comes back ironed, with a note: “So sorry to return this.”",
+    "r2": "An apology. I recognise myself. Alas.",
+    "l3": "The label comes back from the right before it has left. Someone has scribbled on it: “No ti…”",
+    "r3": "He didn’t even finish the word. That’s me all right, only more tiring."
+  },
+  "vigile": {
+    "regard2": "He’s paid to believe nobody. With me, he has a head start.",
+    "regard": "A guard. He watches a lift and a lectern. He seems to believe in the lift.",
+    "passe": "A very decent gentleman told me about you. The register is there. Do not lick the pages.",
+    "autorise": "Are you authorised?",
+    "un_seul": "One person at a time. I count three of you.",
+    "etiquette": "A blank label? I’ve got one at home. It proves nothing either.",
+    "horaire": "The timetable is for the register. Not for me. I know what time it is. It’s late.",
+    "objet2": "That is not a badge. I had a full day’s training in spotting them.",
+    "objet": "That is not a badge.",
+    "inspecteur": "Of course you are. And I’m the lift.",
+    "temoin": "Find me an honest witness. Someone to say it for you. It’s your face I don’t believe.",
+    "patron": "My boss has no moustache. Some days he has no ears either.",
+    "danseuse": "Now that one I’d have liked to believe.",
+    "honnete": "Let him tell me himself. I have a delicate ear. It’s the only delicate thing about me."
+  },
+  "pupitre": {
+    "regard2": "Mr Illico’s appointments register. Nothing but missed appointments. Narrowly missed.",
+    "regard": "A register. “Appointments with Mr Illico.” All crossed out and marked “already gone”.",
+    "horaire": "I need the timetable. The Double-Quick one. That’s where he does his schedules. He finds ours limp.",
+    "non": "The register is for authorised persons. And honest ones. It narrows things down.",
+    "ouvre": "The register opens at a blank page. The timetable fits eight days on a single line. The guard picks up a pencil.",
+    "objet2": "You can’t write with that.",
+    "objet": "Hands off the register."
+  },
+  "tube": {
+    "regard": "A pneumatic tube mouth. It breathes in softly, as if about to speak.",
+    "sourd": "Hello? Nobody. I’d need to know who’s at the other end. The switchboard might.",
+    "utiliser": "I’d rather use the door. For once there is one.",
+    "garder": "I’m keeping this one. For once somebody trusts me with something.",
+    "objet": "It would leave without me. We’re not there yet.",
+    "a_moi": "The others would do nothing with it. Neither would I, but with more style.",
+    "regard_poli": "A tube mouth. Beautifully kept. Someone has put a doily inside.",
+    "sourd_poli": "Hello? Pardon? There’s nobody there, or else they’re shy. I shall have to wait to be called.",
+    "derriere": "It’s on the other side of the door. One can’t get there without going through. It isn’t done.",
+    "regard_presse": "A tube. At last, something fas…",
+    "sourd_presse": "Hello? Hello? Hell…",
+    "quart": "This one’s for m…",
+    "ventre_presse": "You’ve put on wei…",
+    "ventre_menteur": "You both look wonderful. Especially from a distance.",
+    "ventre_poli": "I was just thinking you’d both put on weight. But I’d never say so. Pardon me, I said it.",
+    "ventre2_poli": "Good day. You seem in good shape. A slightly round shape, perhaps. Pardon.",
+    "ventre2_menteur": "What a figure! You look just like me.",
+    "ventre2_presse": "You two have put on w…",
+    "soi": "It’ll be quick…",
+    "lacets": "Off he goes. Back he comes. Without his laces.",
+    "ventre3_poli": "Good day. I don’t mean to offend, but your voice has put on weight.",
+    "ventre3_presse": "No tim…",
+    "ventre3_menteur": "They adore me.",
+    "majeste": "Your Majesty. We have already discussed this.",
+    "danem": "Den-wh…",
+    "arrive_presse": "It arrives at once on Double-Quick, slightly warm.",
+    "arrive_menteur": "It reaches the Liar at once, slightly warm.",
+    "arrive_poli": "It arrives at once on After-You, slightly warm.",
+    "revient": "The object comes back up the same tube, slightly offended.",
+    "regard2": "The tube mouth is breathing. Now and then it smells of gratin.",
+    "rien_presse": "Nothing to sa…",
+    "ligne_menteur": "I don’t call. When I call, they hang up. I prefer sending presents.",
+    "morceaux_presse": "Not down the tube, they belong to th…",
+    "colombe": "A tube, next to the sideboard. It’s polished, and it has a napkin ring of its own.",
+    "vierge": "I’d rather not send anything unfinished. People would talk.",
+    "bureau": "A private tube, in gold. It has never been used for receiving. The label says “Departures”.",
+    "bureau2": "If one of the other two wanted a word with him, it would ring here. For once I’d keep quiet.",
+    "courant_menteur": "Splendid. I’m rich and tanned. (he’s sitting on the floor)",
+    "courant_presse": "Fine, thanks, goodb…",
+    "mot_tot": "Not yet, he needs a fo…",
+    "lestee": "It’s for him. He’s here. I’ll ru…",
+    "froid": "Cold? No poi… Oven fir…",
+    "apresvous": "No, it’s for the shad…",
+    "garder_poli": "I’d rather deliver this by hand. It’s more polite, and it’s expected right here.",
+    "la_poli": "Yes, yes. One moment. We’re rather busy, the two of us.",
+    "la_presse": "Lat…",
+    "besoin_poli": "Very well. Until later, then.",
+    "besoin_rien": "He waits a little, in front of the tube. You never know."
+  },
+  "choix": {
+    "cabine": {
+      "un": "One.",
+      "erreur": "There must be some mistake.",
+      "sacoche": "Put down the satchel.",
+      "manteau": "Take off the coat.",
+      "groupe": "A group ticket, then."
+    },
+    "borne0": {
+      "danger": "Is it safe?",
+      "illico": "Where can I find Mr Illico?",
+      "compte": "The booth counts three."
+    },
+    "borne": {
+      "moi": "Do you recognise me?",
+      "lignes": "Where do your lines go?",
+      "gm": "Connect left and middle.",
+      "gd": "Connect left and right.",
+      "md": "Connect middle and right.",
+      "gaspard": "Put me through to Mr Illico."
+    },
+    "lignes": {
+      "l1": "Send the label left.",
+      "l2": "Send the label down the middle.",
+      "l3": "Send the label right."
+    },
+    "vigile": {
+      "inspecteur": "I’m an inspector.",
+      "patron": "I’m your boss.",
+      "danseuse": "I’m a prima ballerina.",
+      "honnete": "I have an honest witness, down the tube."
+    },
+    "rendezvous": {
+      "demain": "For tomorrow.",
+      "aujourdhui": "For today.",
+      "hier": "For yesterday. Noon."
+    },
+    "porte": {
+      "apres": "After you.",
+      "devant": "Go first.",
+      "contourner": "Walk round the door.",
+      "dos": "Go in backwards, as if I were leaving."
+    },
+    "honore": {
+      "longtemps": "Have you been holding this door long?",
+      "gaspard": "Do you know Mr Illico?",
+      "fatigue": "Isn’t your arm tired?",
+      "tenir": "Please, let me hold it."
+    },
+    "celerine": {
+      "jour": "What day is i…",
+      "gaspard": "Where’s Mr Illi…",
+      "age": "How old are y…",
+      "attendre": "One second, wai…"
+    },
+    "tube_poli": {
+      "coucou": "Good day. It’s me.",
+      "temoin": "He says he’s an inspector.",
+      "presse": "I’m pressed."
+    },
+    "tube_presse": {
+      "coucou": "Hi, it’s m…",
+      "soi": "Send yourself down the tube."
+    },
+    "tube_menteur": {
+      "coucou": "Hello, you other two.",
+      "danemark": "This is the King of Denmark."
+    },
+    "envoi_quart": {
+      "presse": "To the Hurried One.",
+      "menteur": "To the Liar."
+    },
+    "envoi_scrupule": {
+      "presse": "To the Hurried One.",
+      "menteur": "To the Liar."
+    },
+    "envoi_horaire": {
+      "poli": "To the Polite One.",
+      "menteur": "To the Liar."
+    },
+    "destination": {
+      "sais": "I know exactly where I’m going.",
+      "perdu": "I’m lost.",
+      "reste": "To the Remainder."
+    },
+    "borne2": {
+      "reste": "Do you have a map of the Remainder?",
+      "gaspard": "Where is Mr Illico’s office?",
+      "liftier": "What’s wrong with the lift attendant?"
+    },
+    "balthazar": {
+      "prendre": "May I take a little something?",
+      "etiquettes": "You’re wearing eleven labels.",
+      "nom": "And what’s your own name?",
+      "gaspard": "Do you know Mr Illico?",
+      "entier": "As for me, I’m missing nothing."
+    },
+    "tri": {
+      "titre": "A piece, then a traveller.",
+      "debuts": "The crate",
+      "fins": "The travellers",
+      "coller": "Give back",
+      "sourcil": "An eyebrow for…",
+      "accent": "An accent for…",
+      "rire": "A fit of giggles for…",
+      "phrase": "The end of a sentence for…",
+      "mot": "A small round word for…",
+      "v1": "… the man in orange.",
+      "v2": "… the man in blue.",
+      "v3": "… the lady in the tiny hat.",
+      "v4": "… the man in green.",
+      "v5": "… the lift attendant."
+    },
+    "fins": {
+      "titre": "A beginning, then its ending.",
+      "debuts": "What they say",
+      "fins": "What’s rowing",
+      "coller": "Finish",
+      "d1": "I’d just like…",
+      "d2": "She ran off with…",
+      "d3": "It’s ugly, but oh well…",
+      "verre": "… a glass of water.",
+      "gateau": "… my brother and the cake.",
+      "moderne": "… it’s modern."
+    },
+    "elle": {
+      "amie": "A friend.",
+      "sais_plus": "I’ve forgotten.",
+      "oter": "Take off the shoe."
+    },
+    "colombe": {
+      "heure": "What time was he supposed to come?",
+      "depuis": "How long has it been a quarter to, madam?",
+      "gaspard": "Is Gaspard your son?",
+      "croute": "This gratin is remarkable."
+    },
+    "gaspard2": {
+      "vite": "Why so fast?",
+      "chaussure": "You’re missing a shoe.",
+      "mere": "Your mother is waiting for you.",
+      "pdg": "I’m your business partner."
+    },
+    "tube2_poli": {
+      "coucou": "Good day. Is everything all right at your end?",
+      "citer": "Mr Illico? He says that your mother is waiting for you."
+    },
+    "envoi_etiquette": {
+      "poli": "To the Polite One.",
+      "presse": "To the Hurried One."
+    },
+    "envoi_nom": {
+      "presse": "To the Hurried One.",
+      "menteur": "To the Liar."
+    },
+    "envoi_morceaux": {
+      "poli": "To the Polite One.",
+      "presse": "To the Hurried One."
+    },
+    "gaspard3": {
+      "tenez": "Do hold still, sir.",
+      "mere": "Your mother has kept your plate.",
+      "pied": "How can we return your shoe?"
+    },
+    "borne3": {
+      "moi": "Are you still keeping an eye on me?",
+      "heure": "What is the official time?",
+      "heure_dite": "It’s a quarter to eight, upon my word."
+    },
+    "celerine3": {
+      "four": "The oven, is it fas…",
+      "ombre": "That shadow, who’s it belon…",
+      "dimanche": "Don’t you ever st…"
+    },
+    "honore3": {
+      "monsieur": "He may come back, you know.",
+      "bocal": "Could you put an “After you” in a jar for me?",
+      "bras": "Your arm is trembling."
+    },
+    "colombe3": {
+      "vient": "He’s thinking of coming.",
+      "froid": "The gratin has cooled a little, madam."
+    },
+    "four": {
+      "minutes": "Two minu…",
+      "deux": "Two da…",
+      "neuf": "Nine ye…"
+    },
+    "tube3_poli": {
+      "coucou": "Good day. Is everything all right at your end?",
+      "heure": "Madam Terminal? It is a quarter to eight.",
+      "temps": "Mr Illico? There is still time."
+    },
+    "tube3_menteur": {
+      "coucou": "Hello up there?",
+      "besoin": "I don’t need anybody."
+    },
+    "envoi_lestee": {
+      "poli": "To the Polite One.",
+      "presse": "To the Hurried One."
+    },
+    "envoi_mot": {
+      "poli": "To the Polite One.",
+      "menteur": "To the Liar."
+    },
+    "envoi_apresvous": {
+      "presse": "To the Hurried One.",
+      "menteur": "To the Liar."
+    },
+    "envoi_froid": {
+      "presse": "To the Hurried One.",
+      "menteur": "To the Liar."
+    },
+    "envoi_gratin": {
+      "poli": "To the Polite One.",
+      "menteur": "To the Liar."
+    },
+    "adeux": {
+      "nous": "He’s ours.",
+      "convenables": "We would be very respectable.",
+      "taire": "Say nothing."
+    },
+    "complet": {
+      "complet": "I am all here.",
+      "entrer": "Step into the coat. The two of us."
+    }
+  },
+  "apresvous": {
+    "place": "A round square. One hundred and twelve people in front of an open door. Nobody moves.",
+    "pardon": "Pardon me. Good day. Pardon again. I feel terribly well brought up, all of a sudden.",
+    "portraits": "Three portraits have just appeared at the top. All of them are portraits of Odilon. One is sticking out its tongue."
+  },
+  "brancher": {
+    "gm": "Connecting.",
+    "gm2": "On the left, somebody is stacking eyebrows. In the middle, somebody apologises for picking up. It isn’t a conversation.",
+    "gd": "Connecting.",
+    "gd2": "On the right, they’ve already hung up. On the left, the end of the sentence turns up on its own.",
+    "md": "Connecting. Please hold. All of you. Each of you.",
+    "attend": "Connecting. The middle isn’t answering.",
+    "attend2": "In the middle you can hear “After you”, then “I wouldn’t dream of it”. That one is stuck behind an open door. The tube is on the other side."
+  },
+  "conference": {
+    "cornets": "The picture splits in three. Each Odilon is holding a speaking tube.",
+    "honneur": "Good day. To whom do I have the honour?",
+    "moi": "To m…",
+    "danemark": "The King of Denmark.",
+    "silence": "A silence. The Polite One looks at his speaking tube.",
+    "begaye": "You didn’t stammer.",
+    "delicieux": "No. It’s delicious. I am tall, blond and punctual.",
+    "bas": "A pause. Then, more quietly.",
+    "parler": "How long is it since you two last let me speak?"
+  },
+  "rendezvous": {
+    "demain": "By tomorrow he’ll have left for the day after.",
+    "aujourdhui": "For today, he came yesterday. You just missed him.",
+    "hier": "Yesterday, noon. Then he’s on his way.",
+    "motif": "Purpose of appointment? “To return a scruple.” Show me. You haven’t got it? Then go and get it."
+  },
+  "gaspard": {
+    "hier": "Yesterday, at noon. That is to say, now.",
+    "apparait": "A golden man appears, his smile slightly to one side.",
+    "retard": "I have already left. You’re talking to my delay.",
+    "rendre": "We have something to return to you. It’s small, and it’s uncomfortable.",
+    "ecrin": "The Liar opens the box. Gaspard looks at the little stone. For a second, his smile slides back into place.",
+    "jamais": "I never had that. I rem… I’d rem…",
+    "cherche": "He looks for a word. He no longer has it.",
+    "au_revoir": "Goodbye yesterday!",
+    "perruque": "He vanishes. His wig stays in the air for a moment, then understands.",
+    "chaussure": "He only had one shoe. The left one’s missing. Where are you supposed to put a scruple without a shoe?"
+  },
+  "porte": {
+    "regard2": "From this side it looks exactly the same. I’m embarrassed for it.",
+    "regard": "An open door in the middle of a square. There is no wall. One could walk round it. Nobody has dared to say so.",
+    "coince": "I’m stuck. It’s squeezing my ribs. I wouldn’t want to be a bother.",
+    "deja": "I’ve been through already. Going again would be pushy.",
+    "apres": "After you.",
+    "rien": "I wouldn’t dream of it.",
+    "insiste": "I insist.",
+    "confus": "I’m mortified.",
+    "nuit": "Night falls. It apologises.",
+    "quart2": "Do keep it, please. A door has all the time in the world.",
+    "objet": "It needs nothing. Only for someone to go through.",
+    "encore1": "No, really, after you.",
+    "encore2": "You are too kind. After you.",
+    "encore3": "I could go on like this for years. I have proof.",
+    "devant": "I can’t. My feet apologised and stayed where they were.",
+    "contourner": "I could go… round the side.",
+    "contourner2": "Oh.",
+    "dos": "The Polite One turns round. He backs towards the door, bowing.",
+    "sortez": "Leaving already? I wouldn’t dream of keeping you.",
+    "passe": "And the Polite One goes through. One hundred and twelve people applaud, each waiting for the next to start.",
+    "pareil": "It’s the same square. Only seen from here.",
+    "visiteur": "A visitor! Allow me. We give each one a fifteen-minute grace period. It comes in a jar. Forgive the label, it’s sticky."
+  },
+  "honore": {
+    "regard2": "He’s stretching at last. You can hear nine years crack.",
+    "regard": "A man as long as a bow. He’s holding the door. His arm has taken the shape of it.",
+    "pardon": "Forgive me, I’m listening. Forgive me if I listen badly.",
+    "pardon2": "Forgive me, it’s still me.",
+    "scrupule": "Oh, I have plenty already. Forgive me.",
+    "quart": "It’s yours. Taking it back would be rude. So would keeping it. Give it away.",
+    "objet": "I only have one hand, forgive me. The other is a door.",
+    "neuf_ans": "Nine years. Forgive me, nine years and one evening.",
+    "tout_de_suite": "A young man said to me, “I’ll be right there.” I wouldn’t want him to bump into it.",
+    "gaspard": "From behind, forgive me. He was leaving.",
+    "fatigue": "It’s asleep. The rest of me would love to stretch. But someone would have to hold the door. Forgive me for thinking of it.",
+    "tenir": "You’d do that? One minute. Forgive me, one small minute.",
+    "etire": "Honoré lets go of the door and stretches. The Polite One holds it. Then he holds it closer. Then it holds him.",
+    "referme": "The door has closed on the Polite One. He is pressed, from the third rib to the seventh.",
+    "coince": "It’s nothing. I’ll breathe later.",
+    "coince2": "Forgive me! I’ll just finish my back and I’ll be there!"
+  },
+  "file": {
+    "regard": "One hundred and twelve people. They’re queueing out of kindness.",
+    "sortie": "A lady heads home. She leaves the square in three steps, her back to the door. Nobody says “After you”.",
+    "retenir": "One doesn’t hold up a person who is leaving. It would be rude.",
+    "parler": "Good day. Have you been waiting long?",
+    "salut": "They all reply “Not at all”. In chorus, each a little after the next.",
+    "couper": "Excuse me, may I go ahead?",
+    "cent_douze": "He apologises to the queue, one person at a time. There are one hundred and twelve people. When he’s done, he goes back to his place.",
+    "quart": "They all have one. Nobody has dared to open theirs first.",
+    "objet": "If I give to one, I’ll have to give to one hundred and twelve."
+  },
+  "horloge": {
+    "regard": "A quarter to eight. The clock looks embarrassed.",
+    "hesite": "The minute hand trembles. It edges forward a hair, then steps back to let the next minute go first.",
+    "objet": "It won’t take anything. It would hate to impose."
+  },
+  "maisons": {
+    "regard": "They bow to each other. The postman walks between them, nodding.",
+    "frapper": "Everyone calls “Come in”, and nobody opens before next door does.",
+    "objet": "One doesn’t give things to a house without an invitation."
+  },
+  "guichet": {
+    "regard2": "Open for fifteen minu…",
+    "regard": "A count… Oh. Clo…",
+    "encore": "I’ve eleven minutes left. I don’t know what to do with them. I looked at my hand.",
+    "suivant": "Next! We are open, what would you l…",
+    "voudrais": "I’d li…",
+    "ferme": "We’re closed.",
+    "bocal": "The Hurried One opens the jar. Fifteen minutes climb out, very gently, and sit down on the counter.",
+    "phrase": "Fifteen minutes! I can finish a sentence. I’ve had one on the go since March.",
+    "rendezvous": "Mr Illico? You need an appointment. For an appointment, you need the timetable. And the timetable is at the express counter.",
+    "presses": "The express counter only serves people who are pressed. You have to say so. The whole sentence.",
+    "suis": "I’m pre…",
+    "pre": "Pre what? Prepared? Premature? You must finish the word, sir.",
+    "objet": "This counter doesn’t take objects. This counter doesn’t take mu…"
+  },
+  "express": {
+    "regard": "Express. For people who are pr…",
+    "servi": "You have been served. Express. Don’t come back too fast.",
+    "press": "I’m press…",
+    "finir": "“Press”? Press-stud? Press gang? The whole sentence, please. Or have someone say it for you.",
+    "ferme": "Express closed. Try the normal counter. It’s closed too, but more kindly.",
+    "quart": "Fifteen minutes, here? Are you trying to kill us?",
+    "objet": "Too slow.",
+    "murmure": "He says it into the tube with what breath he has left. At the other end, the express counter stands up.",
+    "enfin": "A man who is truly pressed. You can hear it. You can even hear the door.",
+    "tenez": "The timetable’s at the counter, your colleague already took it. Before we handed it over.",
+    "libre": "Forgive me, I’ve finished stretching! I’ll take it back. You have a very handsome mark.",
+    "libre2": "Thank you. I have been pressed. It was most instructive.",
+    "bafouille": "I’m pr… I’m pre… I’m prepared to wait.",
+    "finir2": "You don’t sound pressed, sir. You sound seated."
+  },
+  "horaires": {
+    "regard": "Monday, Tuesday, Wednesd…",
+    "huit": "Monday, 8:02. Tuesday, 8:10. A day here lasts eight minutes. A week fits inside a song.",
+    "objet": "No time to hang it u…",
+    "aiguillon": "At the bottom of the board, a connection: “Aiguillon, 5:12. Fifty-eight years late. Arrived.”"
+  },
+  "ombres": {
+    "regard": "Shadows. With nobo…",
+    "perruque": "On Double-Quick, shadows arrive before their owners. They save the place. The middle one is wearing a wig.",
+    "parler": "Who are you wait…",
+    "rien": "The shadows don’t answer. The one with the wig watches the counter.",
+    "objet": "It goes right throu…"
+  },
+  "soleil": {
+    "regard": "Oh look, the su… Ah. The next o…",
+    "passe": "The sun goes by. It has a station to serve every eight minutes and doesn’t linger.",
+    "objet": "Too high. Too fa…"
+  },
+  "four": {
+    "regard": "An oven. Not hun…",
+    "utiliser": "What do I put i…",
+    "utiliser2": "It’ll bake for two days if you let it. Once it did a whole weekend.",
+    "quart": "Warm up time? It goes all stretchy afterwards.",
+    "objet": "You can’t eat th…"
+  },
+  "celerine": {
+    "regard": "Three watches on each arm. Skates. I like h…",
+    "bonjour": "Good morning! Good afternoon! Good night!",
+    "bonsoir": "You again! We met last week. An hour ago.",
+    "diamant": "She looks at it as if it were a diamond.",
+    "quart": "That’s two whole days, that is.",
+    "horaire": "Take good care of it. It’s valid for four more days. Half an hour, that is.",
+    "objet": "No time, my duck, I’ve a Wednesday pulling in.",
+    "jour": "Tuesday. Well, it was Tuesday when I started the sentence.",
+    "gaspard": "Him? Already gone. He does his schedules with us, and even we can’t keep up.",
+    "avance": "He always tells me, “I’m always a day early.” You say tomorrow, he turns up today.",
+    "age": "Four thousand. I’m sorry I don’t look it. It’s the skating.",
+    "attendre": "A whole second? What next, a Sunday?"
+  },
+  "citer": {
+    "repetez": "He says so?",
+    "vrai": "That’s true, he does say so. I heard him. And you sound like a man who irons his laces. He may open the register."
+  },
+  "envoi": {
+    "quart_presse": "Fifteen min… For me? Than…",
+    "quart_menteur": "Politeness? In a jar? I don’t have the opener.",
+    "scrupule_presse": "A stone? No ti…",
+    "scrupule_menteur": "A scruple. For me. Now I’ve seen everything.",
+    "horaire_poli": "Most kind, but it seems to be expected elsewhere. I return it with my apologies.",
+    "horaire_menteur": "A timetable where you arrive before you leave. An honest document at last.",
+    "etiquette_poli": "A blank label. It’s waiting for a name. I shall sharpen my pen.",
+    "etiquette_presse": "Write? Me? I’ve put a cross, that’ll d…",
+    "nom_presse": "That’s not my na…",
+    "nom_menteur": "Lovely handwriting. It stands up straight. You can tell it isn’t mine.",
+    "morceaux_poli": "Pieces of people? I could never choose whom to serve first. I return them, forgive me.",
+    "morceaux_presse": "Five parcels? Two minu…",
+    "lestee_poli": "I shall never get it on him. Each time I say “allow me”, he’s elsewhere. I’m sending it back.",
+    "lestee_presse": "Give it here. I’ll catch hi…",
+    "mot_poli": "“Thank you.” Brand new. I think I know who’s missing it.",
+    "mot_menteur": "Thank you? To me? That’s a sorting error.",
+    "apresvous_presse": "A whole senten… in a ja… Than…",
+    "apresvous_menteur": "“After you.” Always after. I’m used to it. Take it back.",
+    "froid_presse": "Cold. I see. To the ov…",
+    "froid_menteur": "You’re sending me the cold dish. I’ll take that as a figure of speech. Have it back.",
+    "gratin_poli": "It’s piping hot. Perfect. I’m blowing on it and apologising.",
+    "gratin_menteur": "Gratin! For me! Oh. No. It says “Gaspard” on the crust."
+  },
+  "objet": {
+    "billet": "A free trip",
+    "billet_regard": "“One trip.” It doesn’t say “return”. It doesn’t say “in one piece” either.",
+    "scrupule": "A scruple, in its box",
+    "scrupule_regard": "A scruple. In Latin, it’s a small sharp stone in your shoe. It still is, but we forgot.",
+    "quart": "A fifteen-minute grace period",
+    "quart_presse": "Fifteen minu… That’s hu…",
+    "quart_regard": "A quarter of an hour, preserved. Best enjoyed with someone who has no time.",
+    "quart_ouvrir": "Not here. At the count…",
+    "quart_garder": "I don’t need it. I have all the grace I require, and a little over.",
+    "horaire": "The Double-Quick timetable",
+    "horaire_presse": "Everything on time. Before ti…",
+    "horaire_regard": "You can catch yesterday’s train. At the bottom, in pencil: “Mr Illico, always a day early.”",
+    "etiquette": "A blank label from the Office",
+    "etiquette_poli": "A label from the Office. The card is brand new. I hardly dare breathe on it.",
+    "etiquette_regard": "A blank label from the Office. A blank label is somebody who hasn’t been lost yet.",
+    "etiquette_nom": "A label with Balthazar’s name",
+    "nom_poli": "“Balthazar.” No crossings-out. I believe it’s expected.",
+    "nom_menteur": "“Balthazar”, plain and simple. Not even a small title. The Polite One has no ambition for others.",
+    "parapluie": "A leaky umbrella",
+    "parapluie_regard": "Right way up, it lets water in. Upside down, it keeps it out. It all depends who’s sitting in it.",
+    "parapluie_ouvrir": "Not here, it’s bad luck. On water, on the other hand…",
+    "morceaux": "A crate of pieces",
+    "morceaux_presse": "An eyebrow, an acc… Anyway. To give ba…",
+    "morceaux_regard": "An eyebrow, an accent, a fit of giggles, the end of a sentence, a small word. Somebody will have to run. Not me.",
+    "chaussure": "Gaspard’s left shoe",
+    "chaussure_regard": "Patent, left foot, size eight and a half. It’s empty. It seems to know.",
+    "chaussure_enfiler": "Without the stone it’s only a shoe. And I only wear things that make an impression.",
+    "lestee": "The shoe and its scruple",
+    "lestee_presse": "A shoe. For the golden one. When he com…",
+    "lestee_regard": "Size eight and a half. The stone is inside. Before sending it, we ought to know whether it holds.",
+    "lestee_presse2": "Not my si… Yes it is. But n…",
+    "lestee_jamais": "Once is enough. I’m not talking about it. I didn’t talk about it.",
+    "lestee_assis": "I’d need to sit down. There’s a very decent pile of umbrellas at the Remainder.",
+    "mot": "An unclaimed word",
+    "mot_poli": "“Thank you.” I know the word well. This one has never been used. It’s still in its wrapper.",
+    "mot_regard": "“Than…” I’ll finish it lat…",
+    "apresvous": "An “After you” in a jar",
+    "apresvous_presse": "It’s talking, in the…",
+    "apresvous_regard": "A complete “After you”, spoken by a master. You can see the “you” misting the glass.",
+    "apresvous_ouvrir": "Not here, it needs someone who’s waiti…",
+    "apresvous_garder": "I can say it myself. It’s the other one who can’t.",
+    "gratin_froid": "A lukewarm gratin, nine years old",
+    "froid_presse": "A grat… Col…",
+    "froid_regard": "It’s nine years old. Still lukewarm, from being watched so hard.",
+    "gratin": "A piping hot gratin",
+    "gratin_presse": "It’s burni…",
+    "gratin_regard": "The crust is perfect. Two days of baking, fifteen minutes of patience."
+  },
+  "objet_scrupule": {
+    "poli": "A scruple. I always carry a few. This one isn’t mine.",
+    "menteur": "It’s tiny. It’s looking at me."
+  },
+  "usage": {
+    "quart": "Open the jar",
+    "etiquette": "Write on it",
+    "parapluie": "Open it",
+    "chaussure": "Put it on",
+    "lestee": "Put it on",
+    "apresvous": "Open the jar"
+  },
+  "combo": {
+    "billet": "A ticket and a stone. I’m equipped for a very small journey.",
+    "quart_scrupule": "A scruple won’t dissolve in politeness.",
+    "etiquette_scrupule": "“One scruple.” The label is blank and will stay so. I don’t write accurate things.",
+    "scrupule": "The stone won’t have it. It seems to be judging me.",
+    "horaire": "The timetable has already moved on.",
+    "lestee": "The stone drops into the shoe with a small contented sound. It has found its old spot.",
+    "rien": "A label goes on somebody. Not on something that already looks offended.",
+    "parapluie": "An umbrella only needs water. And somebody absent-minded.",
+    "morceaux": "No, no. No mixing. That’s how Balthazar got started.",
+    "chaussure": "It needs something small and uncomfortable inside. Not that.",
+    "lestee_objet": "It’s already full. A scruple is small, but it takes up all the room.",
+    "mot": "It goes with noth…",
+    "gratin": "You don’t add anything to a mother’s gratin. Especially not an opinion.",
+    "apresvous": "The jar declines. It would rather let the other object go first."
+  },
+  "gauche": {
+    "hall": "The three Odilons meet in the hall. They greet one another. It takes a while, because of the Polite One.",
+    "chaussure": "His left shoe is missing. One can’t return a scruple to a bare foot. It would be a stone.",
+    "cour": "Then we look f…",
+    "ou": "And where do things go when you lose them on the way? I’m asking for a friend. The friend is you two.",
+    "reste": "To the Remainder. Third line on the board. I told you nothing, sirs. Individually."
+  },
+  "colombe": {
+    "entrez": "Come in, come in! You’re not him, but you look just as hungry. Do sit down.",
+    "regard": "A tiny lady with an oven glove. She looks at the door, then at me, then at the door.",
+    "mangez": "Eat, eat. There’s enough for three. There’s always enough for three.",
+    "reprenez": "Have some more gratin. You talk like a hungry man.",
+    "asseyez": "Sit down first. We don’t talk standing up in this house, it lets the cold in.",
+    "objet": "Put that down, you’ll stain the tablecloth. Or it’ll stain you.",
+    "fils": "You know him? Is he still so thin? He invented a booth so he could get home faster.",
+    "tout_de_suite": "He said, “I’ll be right there.” So I haven’t cleared the table.",
+    "croute": "It’s the crust. You mustn’t rush it. A crust knows perfectly well when it’s ready."
+  },
+  "v1": {
+    "merci": "My eyebrow! Thank you. I’m surprised. Look, there, I’m surprised!",
+    "regard": "A man in orange. He’s trying to look surprised. One half of his forehead isn’t joining in.",
+    "parle": "They told me I’d won a prize. I said “Oh”, and they took it back.",
+    "geste": "He raises an eyebrow. Nothing happens. He raises the spot with one finger.",
+    "objet": "I’d show you my surprise, but you wouldn’t notice.",
+    "retrouve": "My eyebrow! The one for special occasions! I can be doubtful again!",
+    "pas_a_moi": "That isn’t mine. I’d have raised an eyebrow."
+  },
+  "v2": {
+    "merci": "And a grand wee day to ye! Och, what joy!",
+    "regard": "A man in blue. He is discussing the weather, very correctly. He seems to be boring himself.",
+    "parle": "I am from Glasgow. Nobody believes me. I say “the river”, and you cannot even hear the rain.",
+    "geste": "He rounds his mouth and lets his hand dance, as if keeping a vowel warm.",
+    "objet": "Thank you, no. You see, I cannot even say that properly any more.",
+    "retrouve": "Och aye! It’s back, ma accent! Puir wee thing, it’s all dusty!",
+    "pas_a_moi": "I am sorry, this is not mine. What I lost was rather more musical."
+  },
+  "v3": {
+    "merci": "Hee hee hee! Sorry. Hee hee! It’s the carpet!",
+    "regard": "A lady in a tiny hat. Someone is telling her a joke. She says “Most amusing”, and takes notes.",
+    "parle": "My husband slipped on a duck. I said, “Indeed.” Once, that would have kept me going all week.",
+    "geste": "She clutches her sides, shakes her shoulders, and waits. Nothing comes out.",
+    "objet": "No doubt that’s very funny. Indeed.",
+    "retrouve": "Hee… hee hee… HA HA HA! The duck! He slipped on a DUCK!",
+    "pas_a_moi": "No. In normal times that would have made me laugh."
+  },
+  "v4": {
+    "merci": "And that is why I no longer eat radishes. There. It’s good to finish.",
+    "regard": "A man in green. He began a story in front of three people. They’ve been waiting for the rest since Monday.",
+    "parle": "So the lion looks at me, opens its mouth, and then",
+    "geste": "He points towards what happens next. It doesn’t happen. He keeps his finger in the air.",
+    "objet": "That’s very kind, but what I’m really after is",
+    "retrouve": "… and then it asks me the time. THERE! That was the ending!",
+    "pas_a_moi": "Oh no, that’s not at all the"
+  },
+  "v5": {
+    "merci": "Ninth floor! Ninth! I even say it going down!",
+    "regard": "A lift attendant in uniform. The lift has been out of order since he lost a word. Just one. The useful one.",
+    "parle": "Mr Illico is on the… on the… Hang on. It comes after “eighth”. It’s on the tip of it.",
+    "geste": "He points to the tip of his tongue. There is nothing on it.",
+    "objet": "That’s not the word. The word is shorter.",
+    "retrouve": "NINTH! Ninth floor! It was on the tip of my tongue, and my tongue was elsewhere!",
+    "pas_a_moi": "No, no. Mine fitted on the tip of my tongue. A small round word, with a floor in it."
+  },
+  "borne2": {
+    "bonjour": "Sirs. All three lines are open. Speak one at a time, in order of arrival.",
+    "encore": "Please hold. I say it to everyone, but to you I mean it.",
+    "etiquette_nom": "A label with one’s own name. I know someone who wears eleven, and none of them is his.",
+    "morceaux": "I no longer do sorting. I gave it up for my health.",
+    "lestee": "A shoe with a stone in it. At the seaside I’d have filed that under “beach”.",
+    "plan": "No map. Those who know the way never get there.",
+    "etage": "On the ni… I mustn’t say. That’s the lift attendant’s job, and he’s touchy.",
+    "liftier": "He took the booth on a day the stairs were on strike. He arrived complete, minus one word."
+  },
+  "ascenseur": {
+    "regard2": {
+      "poli": "The lift is working. It says hello at every floor. A well-raised lift, if I may.",
+      "presse": "Too sl…",
+      "menteur": "Going up, to the management. I have the face for it."
+    },
+    "panne": "Out of order. The attendant has lost the floor number. It’s on the tip of his tongue.",
+    "deranger": "I shouldn’t disturb Mr Illico for nothing. And I have nothing to tell him. Not yet.",
+    "monte": "I’m goin…",
+    "redescend": "He goes up to the ninth. He comes back down. Mr Illico was there, but the Hurried One had already left.",
+    "rien": "I’ve nothing to give him yet. And I refuse to lie to an important man empty-handed."
+  },
+  "bureau": {
+    "salle": "The ninth floor. A huge desk, a view of three planets, and nobody behind it. Then somebody.",
+    "recu": "Do you have an appointment? You’ve had it! It was charming! Goodbye yesterday!",
+    "encore": "You again? Me again too. Well, some of me."
+  },
+  "retour_hall": {
+    "regard": "The booth back. It asks no questions. It knows you’re going home.",
+    "objet": "No. Whatever you put down here becomes somebody’s."
+  },
+  "parapluies": {
+    "regard": "A hill of umbrellas. Not one was lost on a rainy day. That’s how they take revenge.",
+    "assez": "A whole fleet would be showing off. One umbrella floats perfectly well.",
+    "deja": "I’ve got one already. With two, one becomes a careful person.",
+    "un": "Take the top one. It leaks, but upside down it makes a very good bowl."
+  },
+  "balthazar": {
+    "pas_touche": "Hands off! That’s me, all of it. How would you like someone to take your knee?",
+    "regard": "A most elegant man, stitched together from other people. The nose is distinguished. The ears have never met.",
+    "regard2": "He’s wearing eleven labels. Eleven names. None of them seems to answer when called.",
+    "bonjour": "What can I do for you? (another voice) He wants something. (a Highland accent) Aye, they always want something.",
+    "encore": "You again. My left hand recognises you.",
+    "vide": "The name is missing. You do have handwriting, surely?",
+    "vide0": "A label with no name. I have eleven with, and it’s no better.",
+    "lit": "“Balthazar.” It’s written so… politely. Is there no other name underneath? Did you look?",
+    "accroche": "He takes off the eleven labels, one by one. He pins on his own. He stands up straighter, one side first.",
+    "a_moi": "There. Everything here is second-hand, but the name is new.",
+    "servez": "Help yourself, my friend. An umbrella, a crate, whatever you like. Not the nose.",
+    "scrupule": "I have three like that. Once I put them all in the same shoe. I sat down for a year.",
+    "chaussure": "Patent, left foot. Size eight and a half. I can tell by the big toe.",
+    "lestee": "Before returning a shoe, one tries it on. That’s the rule for people who own two. Do sit on the pile of umbrellas, it’s comfortable.",
+    "objet": "Thank you, I have everything I need, in duplicate.",
+    "onze": "Henry, Mrs Sweeting, “fragile”, Augustus… (he turns them over one by one) They came with the pieces.",
+    "aucune": "None of them is mine. I’ve looked for one. I’ve looked everywhere, and everywhere is me.",
+    "nom": "Balthazar. (all the voices together) Balthazar. It’s the only thing I ever found by myself.",
+    "gaspard": "By heart. I have three of his memories, and his shoe. In one, he’s being called to supper. He says he’s coming.",
+    "entier": "That’s what people say when I have the rest of them."
+  },
+  "collines": {
+    "objet": "Don’t add anything! I’ve just tidied up. I know exactly where I’m not."
+  },
+  "sourcils": {
+    "regard": "A hill of eyebrows. When the wind blows across it, it looks doubtful.",
+    "deja": "You’ve got the crate already. The rest is my cheekbone.",
+    "prenez": "Do take this crate. Five fresh pieces, in this morning, still warm. I hadn’t begun to get attached to them."
+  },
+  "chaussure": {
+    "flaque": "Only the puddle is left. It looks relieved.",
+    "regard": "A patent shoe, floating on a trickle of a river. Ends of sentences are rowing it.",
+    "marque": "Left foot. Under the sole: “G. Illico”. And tiny curtains in the eyelets.",
+    "rame": "I’d just like… oh well… (they row past)",
+    "finissez": "A spare boat is very nice… But one doesn’t leave in the middle of a… Find us our endings…",
+    "habitee": "Occupied… If only we had another… something that floats and that…",
+    "demenage": "The Liar turns the umbrella over and sets it on the water. It makes a round boat, with a mast. The ends of sentences take a tour.",
+    "scrupule": "A stone on board… and what nex…",
+    "objet": "That’s kind, but there are already five of us in the toe ca…"
+  },
+  "tubes": {
+    "regard": "All the Illico tubes run through here. They look as though they know what they’re doing.",
+    "crache": "One of them coughs and spits out half an umbrella. The other half arrived on time."
+  },
+  "table": {
+    "regard": "A tablecloth and three plates. Colombe lives alone. I said nothing.",
+    "assis": "I’ve already had seconds. And thirds. I said “just a little”, and she heard “just”.",
+    "objet": "One doesn’t put things on people’s tablecloths. It’s the first thing I was ever taught. Or the second.",
+    "contretemps": "You were held up a little. Sit down, eat, you’re skin and bone.",
+    "partis": "The Polite One gets up without scraping his chair. He takes the last booth still running. The Hurried One is already in it."
+  },
+  "diner": {
+    "fume": "A small house on After-You. A tablecloth, three plates. The gratin is steaming.",
+    "contretemps": "He’s been held up a little. You’ll have the crusty bit, won’t you?",
+    "huit_heures": "At eight. We have time, it’s a quarter to.",
+    "aiguille": "He looks at the clock. The minute hand trembles, then lets the next minute go first. The next minute wouldn’t dream of it.",
+    "rond": "She sets the napkin ring perfectly straight.",
+    "chaud": "Eat while it’s hot."
+  },
+  "rond": {
+    "regard": "A napkin ring, by the empty plate. A name is engraved on it, by hand: “Gaspard”.",
+    "loin": "There’s a name engraved on it, but I can’t read it from here. I’d have to be invited to sit down.",
+    "prendre": "It belongs to someone. And that someone is expected."
+  },
+  "horloge2": {
+    "regard": "A quarter to eight. Same as outside. Same as yesterday, no doubt.",
+    "tremble": "The minute hand trembles, then lets the next minute go first. The next minute wouldn’t dream of it."
+  },
+  "portraits": {
+    "regard": "A little boy running. The same boy, bigger, running. Then a frame showing only the tip of a shoe."
+  },
+  "descendre": {
+    "regard": "The lift. On the way down it says “Ninth” at every floor. It’s happy.",
+    "objet": "The lift only takes people. It’s grown fussy."
+  },
+  "gaspard2": {
+    "regard": "Golden pieces, holding together out of habit. One patent shoe. Only one. He makes sure you look elsewhere.",
+    "bonjour": "Do sit down! You sat beautifully. What do you want, quickly?",
+    "encore": "I was listening. I’ve finished. It was fascinating.",
+    "lestee": "Your shoe, sir. It is just your…",
+    "plus_la": "He’s no longer in that spot. Then he is again, looking innocent. One would have to be faster than he is.",
+    "objet": "Thank you, I’ve already lost it!",
+    "vite": "To get there in time! Somewhere. There was a somewhere. It smelled nice.",
+    "vite2": "His smile slips a notch. He pushes it back with a finger.",
+    "chaussure": "The left one? A detail! I never put that foot down. You go much faster if you put nothing down.",
+    "vrai": "The Liar said it with no trimmings. He looks embarrassed.",
+    "ponctuel": "You also claim to be tall, blond and punctual! Very funny! Next!",
+    "pour_une_fois": "The one time it’s true. Nobody believes me. It would take someone with an honest face.",
+    "pdg": "Impossible, I left him before we met."
+  },
+  "trophees": {
+    "regard": "“First to arrive.” “First to leave.” “First.” The last one doesn’t even name the race.",
+    "reponse": "I won that one before the start!"
+  },
+  "affiche": {
+    "regard": "“Everybody arrives.” The company’s very first poster. There’s a word underneath, minute.",
+    "loupe": "Beside it, on a nail, hangs a magnifying glass. It’s covered in dust."
+  },
+  "fenetre": {
+    "regard": "Three planets. On the blue one, one very small window is lit. I’m only mentioning it."
+  },
+  "destination": {
+    "sais": "You are completely lost, sir. Therefore you have arrived.",
+    "perdu": "A lost person who knows it is not lost, sir. He is in the hall.",
+    "reste": "You know the address? Then I can’t take you there. It works the other way round."
+  },
+  "reste": {
+    "plaine": "A gentle plain, covered with halves of things. A tube spits out half a hat. An elegant man is stacking them.",
+    "fermes": "We’re closed. (another voice) Do come in. (a Highland accent) Wipe yer feet, if ye’ve got two.",
+    "entier": "I’m all here.",
+    "aussi": "So am I. (he sews an ear back on) It takes some upkeep.",
+    "fait": "You’re made of what other people have lost.",
+    "coutures": "Like everyone. On me, the seams show."
+  },
+  "tri": {
+    "tenez": "Here, this is yo…",
+    "etage": "Going up, gentlemen! The lift is mended! It’s on the… ninth! Ha!",
+    "dessous": "Hey. At the bottom there’s one more wo…"
+  },
+  "fins": {
+    "verre": "“I’d just like a glass of water.” Oh. So that was it. We’d imagined a kingdom.",
+    "gateau": "“She ran off with my brother and the cake.” We do miss the cake.",
+    "moderne": "“It’s ugly, but oh well, it’s modern.” That settles it for everyone.",
+    "partent": "Finished at last, the ends of sentences hop into the umbrella and drift off downstream, with a full stop at the end.",
+    "pointure": "The left shoe. Size eight and a half. Well, well, same as me. Same as us.",
+    "d1_gateau": "“I’d just like my brother and the cake.” That’s a lot, for “just”.",
+    "d1_moderne": "“I’d just like it’s modern.” We’ve had that one before, at the museum.",
+    "d2_verre": "“She ran off with a glass of water.” That’s no tragedy. We need the tragedy.",
+    "d2_moderne": "“She ran off with it’s modern.” We hear he plays the saxophone.",
+    "d3_verre": "“It’s ugly, but oh well, a glass of water.” We’ve read harsher reviews.",
+    "d3_gateau": "“It’s ugly, but oh well, my brother and the cake.” Leave our brother out of this."
+  },
+  "elle": {
+    "amie": "(all in one voice) You lie very well. Except just now.",
+    "sais_plus": "(all in one voice) If that were true, it would be here. I tidied everything myself, and I haven’t got it.",
+    "ote": "He takes the shoe off, very quickly. But in the margin of the notebook, someone has written: “I remember, though.”",
+    "rien_dit": "I didn’t hear a thing. My ears come from two different pairs. They never compare notes."
+  },
+  "appel": {
+    "allo": "An incoming call? On my tube? Nobody calls me. I made sure of it.",
+    "dit_que": "Good evening, sir. Forgive the intrusion. He says that your mother is waiting for you.",
+    "pale": "He turns very pale, wherever he still has a face.",
+    "gratin": "It’s… what time is it? I smell gratin. The tube smells of gratin.",
+    "demander": "I told him first. I’d like that noted."
+  },
+  "etiquette": {
+    "ecrit": "“Balthazar.” With a B that knows how to behave. There you are, sir.",
+    "qui": "In whose name? I can’t just write “someone”. He’d take offence.",
+    "penche": "“Prince Balthazar the First, landlord.” Better, isn’t it?",
+    "efface": "The ink blushes and wipes itself off. Office labels can only bear the truth. This calls for an honest hand.",
+    "moi": "I’d put my own name on it, but two other people are using it."
+  },
+  "caillou": {
+    "enfile": "The Liar sits down on a pile of umbrellas. He puts on the patent shoe. He sets his foot down. He winces.",
+    "scrupule": "I have a scruple.",
+    "un_pas": "He said it without smiling. He takes a step. Then another.",
+    "vieux": "Ow. It doesn’t hurt my foot. It hurts… further back.",
+    "pensez": "What are you thinking about?",
+    "elle": "Nothing. It’s not me, it’s her.",
+    "taisent": "He puts his hand to his mouth. The wind drops over the plain. Even the ends of sentences fall silent.",
+    "qui": "Her? Who?"
+  },
+  "encore": {
+    "bureau": "Gaspard Illico’s office. The Polite One and the Hurried One have come up. The Liar stayed in the hall, with the shoe.",
+    "neuf_ans": "Eight o’clock. She said eight o’clock. I took a little detour. How long was the detour?",
+    "asseyez": "Nine years, sir. Do sit down.",
+    "pas_pied": "I can’t! I’ve no foot to put down! I don’t stop, I never found out where the brakes were!"
+  },
+  "gaspard3": {
+    "regard": {
+      "poli": "He’s here, then there. I manage to greet him every other time.",
+      "presse": "Not that fa…"
+    },
+    "bonjour": "I should go! I’m going! I’m gone! Am I still here?",
+    "encore": "What time is it now? And now?",
+    "parler": "Stay sti…",
+    "pareil": "I don’t know how! Neither do you, by the look of it!",
+    "mot": "A word? For me? I’ve no time to say it! To whom, anyway?",
+    "tenir": "I am holding! (he’s holding in three places)",
+    "trois_fauteuils": "He sits in his armchair, beside it, and in front of it. None of them suits him.",
+    "gratin": "With the crusty bit? She always keeps the crusty bit. I remember. I remember!",
+    "pied": "You’d have to catch me! Nobody can! I’ve missed myself twice!",
+    "presse": "I have a colleague who is faster than his own sentences. He could hand it to you on the fly."
+  },
+  "pose": {
+    "vol": "Gaspard darts left. Gaspard darts right. The Hurried One is already on both sides. He slips the shoe on him in mid-air, between two steps.",
+    "arrete": "Gaspard puts his foot down. He stops. It’s the first time in nine years.",
+    "assis": "He has sat down. It’s new to him, he had to look for the chair.",
+    "aie": "Ow.",
+    "normal": "That’s normal.",
+    "voyageurs": "My travellers… they’re missing things. I put it in small print.",
+    "oui": "Yes.",
+    "petit": "Very small print.",
+    "bouge": "He moves his foot.",
+    "habitue": "Ow. Do you get used to it?",
+    "non": "I hope not.",
+    "trop_tard": "It’s too late. You can’t turn up nine years on, with a bunch of flowers.",
+    "ombre": "Besides, she won’t recognise me. I haven’t even got a shadow. It went on ahead.",
+    "partons": "Don’t move, sir. For once that’s easy. I’ll see about the time, my colleague will see about the shadow."
+  },
+  "affiche3": {
+    "poli": "“Everybody arrives.” I took the liberty of using the magnifying glass. “Almost”, indeed.",
+    "presse": "“Everybody arri…”"
+  },
+  "fenetre3": {
+    "poli": "On the blue planet, one window is lit. The table is laid.",
+    "presse": "A window, three plane…"
+  },
+  "cabine3": {
+    "regard": "The booth. The counter still says three. That one’s loyal.",
+    "seul": "I’m not leaving without them. I’m only saying it to see how it feels."
+  },
+  "voyageurs3": {
+    "regard": "They’ve each found something. They’re showing each other their pieces. It looks like a family photo.",
+    "parler": "I’m a surgeon. I stitched everyone back together.",
+    "reponse": "See this eyebrow? Well, it’s going up."
+  },
+  "ascenseur3": {
+    "regard": "The lift. The other two are up there, with the boss. I was told, “Mind the shoe.”",
+    "non": "They said two people. I asked about you. They said, “Two.”",
+    "lestee": "No parcels in the lift. There’s a tube for that."
+  },
+  "borne3": {
+    "regard": "The Terminal. She’s watching me. Less than before. I’m almost disappointed.",
+    "bonjour": "You. You stayed. I’m noting that.",
+    "encore": "Still you. I’ve nothing against it. I’m noting that too.",
+    "lestee": "A scruple. It suits you less badly than I’d have thought.",
+    "moi": "Yes. But I’ve forgotten why. It used to be so you wouldn’t leave with the pens.",
+    "heure": "Which one? Here, it’s nine. Elsewhere, I only stamp what has been witnessed on the spot.",
+    "temoin": "For After-You, I need somebody honest in front of the clock. Have him call me.",
+    "pas_vous": "Even if it were true, I couldn’t stamp it. The ink refuses."
+  },
+  "tube3": {
+    "regard": "The tube mouth. They can hear me at the other end. They seldom listen, but they can hear.",
+    "ecoute": "They’re downstairs, in the recomposition room. I can hear their footsteps. Two pairs."
+  },
+  "guichet3": {
+    "regard": "Ope… There’s a queue. A sha…",
+    "tour": "It’s the gentleman in the wig next. He won’t step forward. Nobody goes before him, those are the rules.",
+    "moi": "But he’s fla…",
+    "apresvous": "Not for us, thanks. Around here, if you say “after you”, we close."
+  },
+  "ombre": {
+    "regard": "A shadow. In a wi…",
+    "neuf_ans": "It has been queueing at the counter for nine years, for a return ticket. It has worn two footprints into the floor.",
+    "apres": "Go on, after y…",
+    "attend": "The shadow leans in. It waits for the end. “After y” isn’t a courtesy. It’s a sneeze.",
+    "passer": "I’ll just go ahe…",
+    "passer2": "He goes straight through. He comes out with his hair ruffled and no ticket.",
+    "phrase": "The Hurried One opens the jar. A very gentle voice comes out and takes its time: “I beg you, sir. After you.”",
+    "suivant": "Next! A return? Who for? Ah. It’s been ready for nine years, sir.",
+    "billet": "The shadow takes its ticket, raises its wig, and leaves on the Tuesday train, to look for its feet.",
+    "objet": "It goes right through. The shadow pretends to have taken it, out of politeness."
+  },
+  "vient": {
+    "pied": "I have a shadow, and it’s a quarter to. I’m going. On foot! How long does it take, on foot?"
+  },
+  "four3": {
+    "regard": "An oven. There’s an instruct…",
+    "mode": "“Gratin: two days on low. Roast: just under a week. Do not leave in for an entire Sunday.”",
+    "quoi": "And what are we putting in it, my duck? It hates running empty, it starts to think.",
+    "combien": "A gratin! That one’s nine years old if it’s a day. How long for?",
+    "deja": "Hot. All ho…",
+    "objet": "You can’t bake that. I tried in March.",
+    "minutes": "Two minutes? That’s a morning. It’ll only have time to worry.",
+    "jour1": "Night falls. Day breaks. The gratin is thinking.",
+    "jour2": "Night falls again. Day comes back. A smell of crust drifts through the whole week.",
+    "pret": "It’s steaming. Qui…",
+    "neuf": "Nine years? The poor thing’s just done nine years."
+  },
+  "celerine3": {
+    "bonjour": "Hello! Have a nice weekend! It’s over!",
+    "encore": "Next week already? You haven’t aged a bit!",
+    "froid": "Nine years, and still lukewarm! In the oven, quick, before Thursday!",
+    "gratin": "Golden as a Saturday. Take it away quickly, it loses a day a minute.",
+    "apresvous": "“After you”? I heard that once. I’d already gone round.",
+    "mot": "A brand new thank-you! Keep it, somebody’s bound to be waiting for it. People always are.",
+    "four": "Two days for a gratin, my duck. Fifteen minutes, as slow people say.",
+    "journee": "A day here lasts eight minutes. I’ve a niece who went to university between two trains.",
+    "ombre": "The one with the wig? Poor thing, it’s polite. It’s waiting to be told to go ahead. Here! You might as well wait for a Sunday.",
+    "dimanche": "I nearly took a Sunday once. I blinked."
+  },
+  "porte3": {
+    "regard": "It’s still open. I’m rather proud of having gone through it. Backwards, but all the same."
+  },
+  "honore3": {
+    "regard": "He’s holding the door again. He’s looking at the far end of the square, where someone was meant to come back.",
+    "bonjour": "Forgive me, I thought you’d left. Forgive me for thinking.",
+    "gratin": "Oh, I wouldn’t want to deprive anyone. I know the smell. I’ve been saving it for him for nine years.",
+    "mot": "It’s pretty. Forgive me, I can’t say it to myself. It wouldn’t count.",
+    "monsieur": "Oh, I never doubted it. Forgive me. I doubted it one Tuesday, for a very short moment.",
+    "bocal": "With pleasure. I preserve them for the winter. (he breathes gently into a jar) Here. Forgive me, it’s only this morning’s.",
+    "bras": "It’s eager. I wouldn’t dare to be."
+  },
+  "file3": {
+    "regard": "One hundred and twelve people. They have set up a table, but nobody will sit down first."
+  },
+  "horloge3": {
+    "regard": "A quarter to eight. That’s official time for the whole planet. I’ve seen it with my own eyes.",
+    "laisse": "The hand lets the next minute go first. The next minute insists. Nobody goes."
+  },
+  "maison": {
+    "regard": "A small house, lit up. It smells of crust."
+  },
+  "sortir": {
+    "regard": "Colombe’s front door. She doesn’t lock it, just in case.",
+    "finir": "One doesn’t leave the table before the gratin."
+  },
+  "colombe3": {
+    "regard": "She’s ironed the tablecloth again. Without taking it off the table.",
+    "bonjour": "There you are again! Good timing, it isn’t eight yet.",
+    "encore": "I haven’t cleared the table, as you see.",
+    "froid": "It’s lukewarm, dear. You don’t welcome someone with lukewarm.",
+    "chaud": "Oh. It’s steaming. It’s steaming like the first night.",
+    "fume": "Colombe puts the gratin in the middle of the table and adds a bit of crust where some was missing.",
+    "mot": "That’s sweet, but one says thank you after pudding.",
+    "vient2": "I can hear him from here. He’s walking. That boy never walked, he always ran.",
+    "vient": "Of course he’s coming. He said eight. It’s only a quarter to.",
+    "tiede": "Nine years, even kept warm, it does cool down. My oven has given up. Take the dish, and don’t spill it.",
+    "four": "I know of an oven, on a planet where nobody dawdles."
+  },
+  "recomposition": {
+    "salle": "The recomposition room. The big coat is waiting. The tube on the wall has been left open.",
+    "bienvenue": "Last run. Three go in, one comes out. Everything must be there."
+  },
+  "table3": {
+    "regard": "Three plates. In the middle, the space for the dish. It’s the shape of something forgotten.",
+    "gratin": "It’s for her to put it down. I’m only the delivery man."
+  },
+  "arrive": {
+    "regard": "Mr Illico, complete or nearly. He has a shadow, two shoes and a slight limp. That’s a good sign.",
+    "sais_pas": "I have to tell him something. I had it. It was short.",
+    "mot": "He’s looking for a word. He no longer has it. He lost it on the way, long ago.",
+    "a_pied": "After-You square. Gaspard Illico has come on foot. Honoré is holding the door. His arm is trembling a little.",
+    "tout_de_suite": "You did say, “I’ll be right there.”",
+    "oui": "Yes.",
+    "croire": "I took the liberty of believing you.",
+    "la": "Gaspard looks for a word. This time, he has it.",
+    "merci": "Thank you for waiting for me.",
+    "lache": "Honoré lets go of the door. He looks at his hand. He had forgotten its shape.",
+    "passe": "The door doesn’t close. Gaspard walks through, without saying “after you”. There’s been enough waiting, mostly by other people.",
+    "gratin": "He’s two steps from the table. All that’s missing is a hot gratin.",
+    "sent": "It smells of… Don’t give it to me. I want to eat it at the table.",
+    "sent_froid": "It’s hers. It’s lukewarm. That’s my fault."
+  },
+  "honore4": {
+    "regard2": "He’s sitting down. He’s watching his hand open and close. He looks as if he’d been given a present.",
+    "regard": "His arm is trembling. Nine years is long, especially the last evening.",
+    "assis": "I’m sitting down. Forgive me. No. I’m sitting down, that’s all.",
+    "attends": "Forgive me, I can’t talk. I’m waiting for him to tell me something."
+  },
+  "porte4": {
+    "regard2": "An open door, with nobody to hold it. It’s doing very well.",
+    "regard": "The door. From this side you can see the light of the house through it."
+  },
+  "manteau": {
+    "regard": {
+      "poli": "A big empty coat on a hanger. It’s our size. The size of the three of us.",
+      "presse": "A coat. In we g…"
+    },
+    "tout_y_est": "Is everything there?",
+    "objet": {
+      "poli": "The pockets are empty. I’d rather they stayed that way.",
+      "presse": "Nothing to pu… Let’s g…"
+    }
+  },
+  "adeux": {
+    "deux": "We could do i… just the two of us. It’d be quick…",
+    "ment": "He lies. He makes promises. He told a lady he was a count.",
+    "nous": "He said it very quietly. The other was already looking at the coat.",
+    "respire": "In the tube, somebody breathes. Then nobody does.",
+    "tout_y_est": "Is everything there?",
+    "rien": "The Polite One opens his mouth. Nothing comes out. Even he knows it would be untrue.",
+    "portrait": "At the top, only two portraits are left. The third frame made no noise when it went.",
+    "convenables": "Respecta… Yes. Fast and respecta…",
+    "taire": "Nobody says anything. In a tube, that carries very well."
+  },
+  "compteur3": {
+    "poli": "The counter says two. It doesn’t say it’s a mistake.",
+    "presse": "Two. That’s fi…"
+  },
+  "tube_ouvert": {
+    "vide": {
+      "poli": "The tube is open. There’s nothing in it any more. Only a draught.",
+      "presse": "Empty. Perhaps he’s ju…"
+    },
+    "regard": {
+      "poli": "The tube has been left open. It’s dark inside. I thought I saw something shine. Two things.",
+      "presse": "Open. No ti…"
+    },
+    "appeler": {
+      "poli": "Hello? Are you there? We were just… saying things, as people do.",
+      "presse": "Hey. Come ba…"
+    },
+    "rien": "No answer. Not even a lie.",
+    "respire": "In the tube, somebody is holding their breath."
+  },
+  "constat": {
+    "heure": "You saw it? With your own eyes? You can’t lie, first sir. It’s most convenient.",
+    "officiel": "Stamped. Official time on After-You: a quarter to eight. Until further notice.",
+    "temps": "Still time? You said it without stammering.",
+    "moins_le_quart": "A quarter to. Official. So… I’m not late? (he moves his foot) Ow. Yes I am. But a little less.",
+    "sans_ombre": "But with no shadow, she’ll take me for a draught.",
+    "bafouille": "There is st… there is still t… there is still talk of it.",
+    "trop_tard": "You see. Even you can’t say it."
+  },
+  "complet": {
+    "bafouille": "I am all h… all h… I am all ears.",
+    "entendu": "Last run, sirs. With or without."
+  },
+  "epilogue": {
+    "colombe": "At Colombe’s, it is eight o’clock. The hand went first, nobody knows what came over it. Gaspard is having more gratin.",
+    "illico": "The Illico company becomes a tube service. You put letters in it. People take the train.",
+    "honore": "Honoré has sat down. One hundred and twelve people pushed and shoved their way through the door. They loved it.",
+    "celerine": "Célérine took a Sunday off. It lasted eight minutes. She still talks about the meal.",
+    "balthazar": "Balthazar kept his pieces. The travellers came to see them. Nobody took anything back, except one accent.",
+    "recu": "The receipt: “One scruple. Returned. It is uncomfortable. Signed: G. Illico.”",
+    "large": "The coat is too wide on the left. Odilon tightens his belt.",
+    "poche": "In the left pocket, a note, in slanting handwriting.",
+    "mot": "“You’ll be very well without me. I’m going to fetch what is ours.”",
+    "tube": "A tube arrives. Two typed lines.",
+    "rentrez": "Return immediately. Someone at the counter looks like you.",
+    "note": "In a footnote:",
+    "drole": "He is funny. It worries me.",
+    "complet": "I am all h… all h…",
+    "manche": "He looks at his sleeve, empty of something.",
+    "rentre": "I’m going home."
+  },
+  "mensonge": {
+    "presse": {
+      "dit": "I’m pressed.",
+      "faux": "The Polite One has never been pressed in his life.",
+      "vrai": "True, caught in a door, from the third rib to the seventh."
+    },
+    "scrupule": {
+      "dit": "I have a scruple.",
+      "faux": "The Liar? Come now.",
+      "vrai": "True. It was in the left shoe. It hurt further back."
+    },
+    "temps": {
+      "dit": "There is still time.",
+      "faux": "Nine years late can’t be made up.",
+      "vrai": "True. On After-You, it’s officially a quarter to."
+    },
+    "complet": {
+      "dit": "I am all here.",
+      "faux": "The counter says 2.",
+      "vrai": "Not yet."
+    }
+  },
+  "but": {
+    "partir": {
+      "titre": "Travelling with Illico",
+      "cabine": {
+        "nom": "Get the booth to leave",
+        "fait": "I left. Three times.",
+        "groupe": "The booth counts three travellers, and there is a group rate. Might as well ask for it.",
+        "tarif": "The booth counts three. The sign, or the Terminal, may cover that case.",
+        "parler": "The booth is asking a question. It needs an answer."
+      }
+    },
+    "retrouver": {
+      "titre": "Getting back together, all three",
+      "porte": {
+        "nom": "Get the Polite One into After-You",
+        "fait": "The Polite One went in, backwards.",
+        "dos": "Nobody holds up a person who’s leaving. What if one went in the way one goes out?",
+        "file": "Honoré says “after you”, and so does the Polite One. Watch the queue: some of them do get through.",
+        "parler": "An open door, a man holding it. Try to go through."
+      },
+      "lignes": {
+        "nom": "Find out where the Terminal’s three lines go",
+        "fait": "Left, nobody. Middle, the Polite One. Right, the Hurried One.",
+        "etiquette": "Ask the Terminal about her lines, then hand her the Office label, one line at a time."
+      },
+      "relier": {
+        "nom": "Talk to the other two",
+        "fait": "The three Odilons are talking. One of them hadn’t talked for a long time.",
+        "attendre": "The Polite One can’t pick up: his tube is behind the door.",
+        "brancher": "Ask the Terminal to connect the right two lines.",
+        "avant": "First, find out who’s at the end of each line."
+      }
+    },
+    "rattraper": {
+      "titre": "Seeing Mr Illico",
+      "guichet": {
+        "nom": "Get the Double-Quick counter to stay open",
+        "fait": "The counter stayed open for fifteen minutes.",
+        "quart": "A little extra time would help. The Polite One was given a jar of it. One tube, then use it on the counter.",
+        "essayer": "The Hurried One can try the counter."
+      },
+      "express": {
+        "nom": "Get the timetable from the express counter",
+        "fait": "The Polite One said “I’m pressed”, and it was true.",
+        "dire": "The Polite One is stuck in the door. He is pressed. He can say so down the tube.",
+        "tenir": "Honoré longs to stretch. The Polite One could hold the door for him.",
+        "fatigue": "It takes someone truly pressed, who finishes his sentences. Pressed, as in a door. Honoré’s arm must be tired.",
+        "avant": "First, find out what the express counter wants."
+      },
+      "vigile": {
+        "nom": "Win over the guard",
+        "fait": "The guard allows the register to be opened.",
+        "citer": "The Polite One never lies, but he may repeat what the Liar says: “He says that…” The tube carries as far as the guard.",
+        "parler": "The Liar can always try his luck with the guard."
+      },
+      "hier": {
+        "nom": "Make an appointment with Mr Illico",
+        "fait": "Appointment made for yesterday. He came, almost.",
+        "scrupule": "He’s coming yesterday at noon, but you need the scruple on you. The Polite One still has it.",
+        "pupitre": "Use the timetable on the register. He’s always a day early, so wait for him the day before.",
+        "celerine": "Célérine knows Mr Illico’s habits.",
+        "avant": "It takes a guard on our side and a Double-Quick timetable."
+      }
+    },
+    "reste": {
+      "titre": "Finding what fell off along the way",
+      "entrer": {
+        "nom": "Get into the Remainder",
+        "fait": "The Liar knew exactly where he was going. So he was lost.",
+        "perdu": "Those who know the way never get there. You must be lost and insist you’re not. The Liar, in the booth."
+      },
+      "nommer": {
+        "nom": "Win over Balthazar",
+        "fait": "Balthazar wears a label with his own name.",
+        "ecrire": "Office labels can only bear the truth. Send the label to the Polite One, let him write the name, then give it to Balthazar.",
+        "nom_piste": "Ask him for his own name.",
+        "etiquettes": "He’s wearing eleven labels. Mention them.",
+        "prendre": "Everything here is his. Try to take something.",
+        "avant": "First, find the Remainder."
+      },
+      "trier": {
+        "nom": "Give the travellers back their pieces",
+        "fait": "Five pieces returned. One word was left over.",
+        "rendre": "Send the crate to the Hurried One, then use it on a traveller. Each one repeats the gesture of what they’re missing.",
+        "sourcils": "Balthazar is happy for us to help ourselves. Try the hill of eyebrows.",
+        "avant": "There are pieces of travellers at the Remainder. But they belong to Balthazar."
+      },
+      "chaussure": {
+        "nom": "Recover Gaspard’s left shoe",
+        "fait": "Size eight and a half. Our size.",
+        "finir": "The ends of sentences have another boat. Now finish their sentences.",
+        "parapluie": "The shoe is occupied. They need another boat: an upside-down umbrella floats very well.",
+        "avant": "It fell into the Remainder. Balthazar has to let us take things."
+      },
+      "essayer": {
+        "nom": "Check that the shoe holds the scruple",
+        "fait": "It holds. It hurts. Let’s say no more about it.",
+        "asseoir": "Put the scruple back in the shoe, then try it on, at the Remainder. It’s our size.",
+        "avant": "First we need the shoe."
+      },
+      "diner": {
+        "nom": "Find out where Gaspard was going",
+        "fait": "To his mother’s, for eight o’clock.",
+        "demander": "Ask Colombe whether Gaspard is her son.",
+        "regarder": "Look at what’s next to the empty plate, and talk to Colombe about the time.",
+        "chemin": "The Polite One always asks for directions. Let him ask the booth, then accept dinner."
+      },
+      "dire": {
+        "nom": "Break the news to Gaspard",
+        "fait": "The Liar told the truth. He wasn’t believed.",
+        "monter": "The Liar can take the lift up to the office, and tell Gaspard.",
+        "avant": "It takes a working lift, a shoe that’s been tried on, and knowing who’s waiting for him."
+      },
+      "citer": {
+        "nom": "Be believed",
+        "fait": "“He says that your mother is waiting for you.”",
+        "tube": "The Polite One need only repeat down the tube what the Liar has just said.",
+        "avant": "First, somebody has to talk to Gaspard."
+      }
+    },
+    "pied": {
+      "titre": "Stopping Gaspard",
+      "rendre": {
+        "nom": "Return the shoe and the scruple",
+        "fait": "He put his foot down. Ow.",
+        "envoyer": "The Liar has the shoe, in the hall. Only the Hurried One is quick enough to slip it onto Gaspard. A tube links the two."
+      }
+    },
+    "table": {
+      "titre": "Getting Gaspard to the table",
+      "ombre": {
+        "nom": "Free Gaspard’s shadow",
+        "fait": "The shadow took its return ticket.",
+        "donner": "Send the jar of “After you” to the Hurried One, who’ll open it in front of the shadow.",
+        "honore": "It takes a complete “After you”. Honoré bottles them.",
+        "parler": "On Double-Quick, a shadow in a wig is waiting at the counter. Let it go first."
+      },
+      "heure": {
+        "nom": "Prove there is still time",
+        "fait": "It’s a quarter to, with a stamp on it.",
+        "dire": "The time is official. The Polite One can now tell Gaspard, down the tube.",
+        "temoigner": "The Polite One has seen the clock. Let him tell the Terminal, down the tube.",
+        "horloge": "The Terminal wants an honest witness. The Polite One can look at the clock on the square.",
+        "borne": "In the hall, the Liar can ask the Terminal for the official time."
+      },
+      "merci": {
+        "nom": "Get Honoré to let go of the door",
+        "fait": "“Thank you for waiting for me.”",
+        "mot": "Gaspard is on the square, and he’s short of a word. The Hurried One found one that nobody claimed.",
+        "avant": "Honoré is waiting for someone. First that someone has to come, with his shadow and some courage."
+      },
+      "gratin": {
+        "nom": "Warm up the gratin",
+        "fait": "It’s steaming like the first night.",
+        "four": "The Double-Quick oven, two days on low. Tube there, tube back.",
+        "prendre": "Nine years is a long time to stay warm. Mention it to Colombe."
+      }
+    },
+    "adeux": {
+      "titre": "Putting ourselves back together",
+      "manteau": {
+        "nom": "Step into the big coat",
+        "fait": "It hangs a little loose, on the left.",
+        "partir": "The line will stay crossed out. All that’s left is to go. The two of us.",
+        "complet": "The booth asks whether everything is there. It would be nice to be able to say so.",
+        "parler": "The coat is waiting for three travellers. There are two in the room."
+      }
+    }
+  }
+}

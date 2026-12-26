@@ -4,7 +4,8 @@ import { type Action, type Episode, type State, actions, goals, newGame, perform
 /** Le carnet ne compte dans l'état que si une condition le consulte (« lie:… »). */
 const idFor = (ep: Episode) => {
   const lies = JSON.stringify([ep.scenes, ep.dialogues, ep.items, ep.combos]).includes('lie:');
-  return (s: State) => JSON.stringify([s.scene, [...s.flags].sort(), [...s.items].sort(), lies ? [...s.lies].sort() : [], s.talk, s.done]);
+  return (s: State) => JSON.stringify([s.scene, [...s.flags].sort(), [...s.items].sort(), lies ? [...s.lies].sort() : [], s.talk, s.done,
+    ...(s.others ? [s.hero, Object.entries(s.others).sort(([a], [b]) => (a < b ? -1 : 1)).map(([h, o]) => [h, o.scene, [...o.items].sort()])] : [])]);
 };
 
 export interface Report {

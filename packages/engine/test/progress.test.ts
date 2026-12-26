@@ -21,7 +21,7 @@ async function steps(id: string) {
 }
 
 describe('les étapes de la mesure', () => {
-  it.each(['ep01', 'ep02', 'ep03', 'ep04', 'ep05', 'ep06'])('%s : chaque acte se voit avancer', async (id) => {
+  it.each(['ep01', 'ep02', 'ep03', 'ep04', 'ep05', 'ep06', 'ep07'])('%s : chaque acte se voit avancer', async (id) => {
     const seen = await steps(id);
     expect([...seen].filter((s) => s.startsWith('act:'))).toEqual(['act:acte2', 'act:acte3']);
     expect([...seen].some((s) => s.startsWith('goal:'))).toBe(true);

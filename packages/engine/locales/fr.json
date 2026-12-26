@@ -60,6 +60,8 @@
     "crier": "Crier",
     "partir_echo": "Reposer le bocal"
   },
+  "ui.heros": "Les trois Odilon",
+  "ui.nouveau": "du nouveau",
   "ui.retourner": "Retourner",
   "ui.cocarde_rouge": "Cocarde rouge, professionnel",
   "ui.cocarde_bleue": "Cocarde bleue, amateur : phrase {n}"
