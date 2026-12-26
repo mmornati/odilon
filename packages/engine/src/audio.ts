@@ -1,0 +1,168 @@
+/**
+ * Musique et bruitages fabriqués par le navigateur : aucun fichier à télécharger.
+ * Une seule valse continue ; chaque lieu fait entendre ses instruments, et l'on passe de l'un à l'autre en fondu.
+ */
+type Layer = 'basse' | 'harpe' | 'clarinette' | 'basson' | 'tambour';
+
+const MIX: Record<string, Partial<Record<Layer, number>>> = {
+  titre: { basse: 0.7, harpe: 0.7, clarinette: 0.5 },
+  arret: { basse: 0.6, harpe: 0.45, clarinette: 0.6 },
+  porte: { basse: 0.7, harpe: 0.25, basson: 0.7, tambour: 0.6 },
+  place: { basse: 0.65, harpe: 0.4, clarinette: 0.45, basson: 0.4, tambour: 0.35 },
+  auberge: { basse: 0.45, harpe: 0.85 },
+  beffroi: { harpe: 0.4, clarinette: 0.4 },
+  fournil: { basse: 0.6, clarinette: 0.55, tambour: 0.2 },
+  poste: { harpe: 0.4, basson: 0.5 },
+  mairie: { basse: 0.6, basson: 0.7, tambour: 0.3 },
+  nuit: { harpe: 0.55, basson: 0.35 },
+  bal: { basse: 0.7, harpe: 0.8, clarinette: 0.6, basson: 0.3 },
+};
+const LAYERS: Layer[] = ['basse', 'harpe', 'clarinette', 'basson', 'tambour'];
+const BEAT = 60 / 132;
+// Accords (notes MIDI) : huit mesures à trois temps, en la.
+const CHORDS = [[45, 61, 64, 69], [40, 59, 64, 68], [42, 57, 61, 66], [38, 57, 62, 66], [45, 61, 64, 69], [47, 59, 62, 66], [40, 56, 62, 64], [45, 57, 61, 64]];
+// [temps, durée, note]
+const CLARINET: [number, number, number][] = [
+  [0, 1, 76], [1, 0.5, 78], [1.5, 0.5, 76], [2, 1, 73], [3, 2, 71], [5, 0.5, 68], [5.5, 0.5, 71], [6, 1, 73], [7, 1, 69], [8, 0.5, 66], [8.5, 0.5, 68], [9, 2, 69],
+  [12, 1, 76], [13, 0.5, 78], [13.5, 0.5, 80], [14, 1, 81], [15, 1.5, 78], [16.5, 0.5, 76], [17, 1, 74], [18, 1, 71], [19, 1, 74], [20, 1, 68], [21, 2, 69],
+];
+const BASSOON: [number, number, number][] = [
+  [0, 0.4, 57], [1, 0.4, 57], [2, 0.4, 61], [3, 1.4, 59], [5, 0.4, 56], [6, 0.4, 54], [7, 0.4, 57], [8, 0.4, 61], [9, 1.6, 62],
+  [12, 0.4, 57], [13, 0.4, 61], [14, 0.4, 64], [15, 1.4, 62], [17, 0.4, 59], [18, 0.4, 56], [19, 0.4, 59], [20, 0.4, 52], [21, 1.4, 57],
+];
+const hz = (n: number) => 440 * 2 ** ((n - 69) / 12);
+
+export class Sound {
+  private ctx: AudioContext | null = null;
+  private music!: GainNode;
+  private fx!: GainNode;
+  private layers = {} as Record<Layer, GainNode>;
+  private noise!: AudioBuffer;
+  private next = 0;
+  private beat = 0;
+  private place = 'titre';
+
+  constructor(public musicOn: boolean, public fxOn: boolean) {}
+
+  /** Les navigateurs n'autorisent le son qu'après un premier geste. */
+  start() {
+    if (this.ctx) { void this.ctx.resume(); return; }
+    try {
+      const c = (this.ctx = new AudioContext());
+      const out = c.createDynamicsCompressor();
+      out.connect(c.destination);
+      this.music = c.createGain(); this.music.connect(out);
+      this.fx = c.createGain(); this.fx.connect(out);
+      for (const l of LAYERS) { this.layers[l] = c.createGain(); this.layers[l].gain.value = 0; this.layers[l].connect(this.music); }
+      this.noise = c.createBuffer(1, c.sampleRate, c.sampleRate);
+      const d = this.noise.getChannelData(0);
+      for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+      this.next = c.currentTime + 0.1;
+      setInterval(() => this.schedule(), 60);
+      document.addEventListener('visibilitychange', () => void (document.hidden ? c.suspend() : c.resume()));
+      this.apply();
+      this.scene(this.place);
+    } catch { this.ctx = null; }
+  }
+
+  apply() {
+    if (!this.ctx) return;
+    this.music.gain.setTargetAtTime(this.musicOn ? 0.32 : 0, this.ctx.currentTime, 0.1);
+    this.fx.gain.setTargetAtTime(this.fxOn ? 0.55 : 0, this.ctx.currentTime, 0.02);
+  }
+
+  scene(name: string) {
+    this.place = name;
+    if (!this.ctx) return;
+    for (const l of LAYERS) this.layers[l].gain.setTargetAtTime(MIX[name]?.[l] ?? 0, this.ctx.currentTime, 0.7);
+  }
+
+  private schedule() {
+    const c = this.ctx!;
+    if (c.state !== 'running') return;
+    if (this.next < c.currentTime - 0.5) this.next = c.currentTime + 0.05;
+    while (this.next < c.currentTime + 0.25) {
+      const b = this.beat % 24;
+      const chord = CHORDS[Math.floor(b / 3)]!;
+      if (b % 3 === 0) { this.pluck(chord[0]!, this.next, 0.5, 0.9, this.layers.basse, 'triangle'); this.hit(this.next, 90, 0.5, this.layers.tambour); }
+      else {
+        for (const [i, n] of chord.slice(1).entries()) this.pluck(n, this.next + i * 0.022, 0.13, 0.7, this.layers.harpe, 'triangle');
+        this.tap(this.next, 0.14, this.layers.tambour);
+        if (b % 3 === 2) this.tap(this.next + BEAT / 2, 0.07, this.layers.tambour);
+      }
+      const loop = Math.floor(this.beat / 24);
+      // La clarinette se tait une fois sur trois, pour laisser respirer.
+      if (loop % 3 !== 2) for (const [at, len, n] of CLARINET) if (Math.floor(at) === b) this.reed(n, this.next + (at - b) * BEAT, len * BEAT, 0.11, this.layers.clarinette, 1400, 'square');
+      for (const [at, len, n] of BASSOON) if (Math.floor(at) === b) this.reed(n, this.next + (at - b) * BEAT, len * BEAT, 0.16, this.layers.basson, 700, 'sawtooth');
+      this.beat++;
+      this.next += BEAT;
+    }
+  }
+
+  private osc(type: OscillatorType, f: number, at: number, len: number, into: AudioNode, shape: (g: AudioParam) => void) {
+    const c = this.ctx!;
+    const o = c.createOscillator();
+    const g = c.createGain();
+    o.type = type; o.frequency.value = f;
+    g.gain.value = 0; shape(g.gain);
+    o.connect(g).connect(into);
+    o.start(at); o.stop(at + len + 0.05);
+    return o;
+  }
+  private pluck(n: number, at: number, vol: number, len: number, into: AudioNode, type: OscillatorType = 'triangle', cents = 0) {
+    this.osc(type, hz(n + cents / 100), at, len, into, (g) => { g.setValueAtTime(0, at); g.linearRampToValueAtTime(vol, at + 0.006); g.exponentialRampToValueAtTime(0.0008, at + len); });
+  }
+  private reed(n: number, at: number, len: number, vol: number, into: AudioNode, cut: number, type: OscillatorType) {
+    const f = this.ctx!.createBiquadFilter();
+    f.type = 'lowpass'; f.frequency.value = cut; f.connect(into);
+    this.osc(type, hz(n), at, len, f, (g) => { g.setValueAtTime(0, at); g.linearRampToValueAtTime(vol, at + 0.04); g.setValueAtTime(vol, at + Math.max(0.05, len - 0.08)); g.linearRampToValueAtTime(0, at + len); });
+  }
+  private hit(at: number, f: number, vol: number, into: AudioNode) {
+    const o = this.osc('sine', f, at, 0.25, into, (g) => { g.setValueAtTime(vol, at); g.exponentialRampToValueAtTime(0.001, at + 0.25); });
+    o.frequency.setValueAtTime(f * 1.6, at); o.frequency.exponentialRampToValueAtTime(f * 0.6, at + 0.2);
+  }
+  private tap(at: number, vol: number, into: AudioNode, cut = 3200, len = 0.07, sweep = cut) {
+    const c = this.ctx!;
+    const s = c.createBufferSource(); s.buffer = this.noise;
+    const f = c.createBiquadFilter(); f.type = 'bandpass'; f.frequency.setValueAtTime(cut, at); f.frequency.exponentialRampToValueAtTime(sweep, at + len);
+    const g = c.createGain(); g.gain.setValueAtTime(vol, at); g.gain.exponentialRampToValueAtTime(0.001, at + len);
+    s.connect(f).connect(g).connect(into);
+    s.start(at, Math.random() * 0.5); s.stop(at + len + 0.02);
+  }
+
+  play(name: string) {
+    const c = this.ctx;
+    if (!c || !this.fxOn || c.state !== 'running') return;
+    const t = c.currentTime + 0.01;
+    const fx = this.fx;
+    const beh = (base: number, len: number) => {
+      const o = this.osc('sawtooth', base, t, len, fx, (g) => { for (let i = 0; i < len * 22; i++) g.linearRampToValueAtTime(i % 2 ? 0.08 : 0.26, t + i / 22); g.linearRampToValueAtTime(0, t + len); });
+      o.frequency.linearRampToValueAtTime(base * 0.82, t + len);
+    };
+    const sounds: Record<string, () => void> = {
+      pas: () => this.tap(t, 0.12, fx, 420, 0.06),
+      clic: () => this.pluck(81, t, 0.1, 0.08, fx),
+      la: () => { for (const [k, v, l] of [[1, 0.5, 2.6], [2.76, 0.16, 1.4], [5.4, 0.08, 0.7]] as const) this.osc('sine', 440 * k, t, l, fx, (g) => { g.setValueAtTime(v, t); g.exponentialRampToValueAtTime(0.0008, t + l); }); },
+      harpe: () => [69, 73, 76, 81, 85, 88].forEach((n, i) => this.pluck(n, t + i * 0.09, 0.3, 1.1, fx)),
+      ding: () => this.pluck(81, t, 0.4, 1.4, fx),
+      ronfle: () => { for (let i = 0; i < 2; i++) { this.tap(t + i * 1.5, 0.4, fx, 160, 0.7, 320); this.tap(t + 0.8 + i * 1.5, 0.12, fx, 1800, 0.5, 900); } },
+      faux: () => [69, 73, 76, 81].forEach((n, i) => this.pluck(n, t + i * 0.09, 0.28, 0.5, fx, 'triangle', [45, -60, 70, -38][i]!)),
+      papier: () => { for (let i = 0; i < 5; i++) this.tap(t + i * 0.07, 0.25, fx, 2600 + i * 500, 0.06); },
+      plouf: () => { this.tap(t, 0.6, fx, 1500, 0.45, 260); for (let i = 0; i < 4; i++) this.pluck(60 + i * 5, t + 0.25 + i * 0.09, 0.16, 0.12, fx, 'sine'); },
+      beh: () => beh(330, 0.75),
+      saut: () => { const o = this.osc('sine', 700, t, 0.4, fx, (g) => { g.setValueAtTime(0.2, t); g.linearRampToValueAtTime(0, t + 0.4); }); o.frequency.exponentialRampToValueAtTime(160, t + 0.4); this.hit(t + 0.4, 80, 0.6, fx); beh(360, 0.4); },
+      tampon: () => { this.hit(t, 110, 0.9, fx); this.tap(t, 0.3, fx, 900, 0.08); },
+      cloche: () => { for (const [k, v, l] of [[0.5, 0.3, 4.5], [1, 0.4, 3.8], [1.19, 0.16, 3], [2, 0.14, 2.2], [2.66, 0.08, 1.4]] as const) this.osc('sine', 220 * k, t, l, fx, (g) => { g.setValueAtTime(v, t); g.exponentialRampToValueAtTime(0.0008, t + l); }); this.hit(t, 180, 0.4, fx); },
+      dong: () => { for (const [k, v, l] of [[1, 0.45, 1.6], [2.4, 0.14, 0.9]] as const) this.osc('sine', 196 * k, t, l, fx, (g) => { g.setValueAtTime(v, t); g.exponentialRampToValueAtTime(0.0008, t + l); }); this.tap(t, 0.3, fx, 700, 0.08); },
+      coupe: () => { for (let i = 0; i < 5; i++) this.tap(t + i * 0.085, 0.22, fx, i % 2 ? 2600 : 3800, 0.07); },
+      pneumatique: () => { this.tap(t, 0.5, fx, 300, 0.7, 2600); this.hit(t + 0.72, 260, 0.7, fx); },
+      tictac: () => { for (let i = 0; i < 6; i++) this.pluck(i % 2 ? 91 : 96, t + i * 0.22, 0.16, 0.04, fx, 'square'); },
+      porte: () => { const o = this.osc('sawtooth', 70, t, 1.1, fx, (g) => { for (let i = 0; i < 24; i++) g.linearRampToValueAtTime(i % 2 ? 0.02 : 0.13, t + i * 0.045); g.linearRampToValueAtTime(0, t + 1.1); }); o.frequency.linearRampToValueAtTime(130, t + 1); this.hit(t + 1.1, 70, 0.8, fx); },
+      item: () => [76, 81].forEach((n, i) => this.pluck(n, t + i * 0.08, 0.22, 0.4, fx)),
+      note: () => this.tap(t, 0.16, fx, 5200, 0.16, 3000),
+      lie: () => { const o = this.osc('triangle', 300, t, 0.5, fx, (g) => { g.setValueAtTime(0.25, t); g.linearRampToValueAtTime(0, t + 0.5); }); o.frequency.linearRampToValueAtTime(170, t + 0.5); },
+      truth: () => [69, 73, 76, 81].forEach((n, i) => this.pluck(n, t + i * 0.07, 0.24, 1.2, fx, 'sine')),
+    };
+    sounds[name]?.();
+  }
+}

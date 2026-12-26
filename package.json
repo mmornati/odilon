@@ -1,0 +1,33 @@
+{
+  "name": "odilon",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Le Bureau des Objets Perdus : une série d'aventures point and click dans le navigateur.",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "episodes/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "start": "npm run dev -w @odilon/web -- --open",
+    "dev": "npm run dev -w @odilon/web",
+    "build": "npm run build -w @odilon/web",
+    "preview": "npm run preview -w @odilon/web",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "play": "node apps/web/playthrough.mjs",
+    "art": "node art/build.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "playwright": "^1.66.1",
+    "sharp": "^0.35.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

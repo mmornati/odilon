@@ -1,0 +1,2205 @@
+{
+  "titre": {
+    "serie": "Le Bureau des Objets Perdus",
+    "episode": "Épisode 1",
+    "nom": "Le Mardi sans fin",
+    "partie": "En trois actes"
+  },
+  "fin": {
+    "titre": "Fin du Mardi sans fin",
+    "texte": "Le battant est rendu, la corde est réparée, et Sursis-le-Haut en est à mercredi. Jeudi n’est pas loin, mais personne ne veut le brusquer.",
+    "bilan": "Mensonges rendus vrais : {n}"
+  },
+  "qui": {
+    "o": "Odilon",
+    "b": "Barnabé",
+    "e": "Ernestine",
+    "c": "La chèvre",
+    "q": "Mme Quittance, par pneumatique",
+    "m": "Le maire",
+    "h": "Honorine",
+    "p": "Philibert",
+    "l": "Célestine",
+    "g": "M. Grimbert",
+    "n": "Narration"
+  },
+  "lieu": {
+    "sursis": "Sursis-le-Haut",
+    "arret": "L’arrêt de bus",
+    "porte": "La porte du village",
+    "place": "La place",
+    "auberge": "L’auberge",
+    "beffroi": "Le beffroi",
+    "fournil": "Le fournil",
+    "poste": "La poste",
+    "mairie": "La mairie"
+  },
+  "panneau": {
+    "bus": "BUS",
+    "unjour": "un jour",
+    "horaires": "Horaires",
+    "horaires_detail": "lundi : 9 h\nmardi : jamais\nmercredi : 9 h",
+    "noussommes": "Nous sommes",
+    "mardi": "MARDI",
+    "regard": "« Nous sommes mardi. » Les deux premiers mots ont été repeints. Le troisième, jamais.",
+    "retourner": "Au dos, il est écrit : « Toujours mardi. »",
+    "etiquette": "« Panneau, affirmatif. » Voilà. Maintenant il est affirmatif et étiqueté.",
+    "objet": "Le panneau ne change pas d’avis. Il a une bonne vis.",
+    "boulangerie": "Boulangerie",
+    "mardi_horloge": "mardi",
+    "auberge": "Au\nLendemain",
+    "depart": "Départ :\ndemain",
+    "devise": "JE NE SONNE QU’À L’HEURE",
+    "mairie": "Mairie",
+    "poste": "Poste",
+    "pour_mercredi": "Pour\nmercredi",
+    "restante": "Poste restante",
+    "levee": "Prochaine\nlevée :\ndemain",
+    "mer": "La mer.\nUn jour.",
+    "mercredi_horloge": "mercredi",
+    "vers_mer": "La mer",
+    "aujourdhui": "aujourd’hui"
+  },
+  "cible": {
+    "village": "Sursis-le-Haut",
+    "mures": "Roncier",
+    "abri": "Abribus",
+    "horaires": "Horaires",
+    "poteau": "Poteau de l’arrêt",
+    "perchee": "Chèvre perchée",
+    "chevre": "Chèvre",
+    "ernestine": "Ernestine",
+    "chemin": "Chemin de l’arrêt",
+    "abreuvoir": "Abreuvoir",
+    "panneau": "Panneau",
+    "portail": "Porte du village",
+    "barnabe": "Garde",
+    "boulangerie": "Étal de pains",
+    "statue": "Statue voilée",
+    "horloge": "Horloge",
+    "porte_beffroi": "Porte du beffroi",
+    "porte_auberge": "Auberge",
+    "rue": "Rue de la porte",
+    "honorine": "Honorine",
+    "maire": "Monsieur le maire",
+    "philibert": "Facteur",
+    "cheminee": "Cheminée",
+    "encoches": "Encoches",
+    "fenetre": "Fenêtre",
+    "harpe": "Harpe",
+    "sortie": "Vers la place",
+    "celestine": "Célestine",
+    "grimbert": "Client en bonnet",
+    "devise": "Devise",
+    "vue": "Vue sur le village",
+    "cloche": "Cloche",
+    "corde_cloche": "Corde de la cloche",
+    "escalier": "Échelle",
+    "harpe2": "Harpe",
+    "sortie2": "Vers la place",
+    "celestine2": "Célestine",
+    "grimbert2": "M. Grimbert",
+    "boulangerie2": "Boulangerie",
+    "fleche_mairie": "Vers la mairie",
+    "fleche_poste": "Vers la poste",
+    "porte_beffroi2": "Porte du beffroi",
+    "porte_auberge2": "Auberge",
+    "statue2": "Statue voilée",
+    "statue_nue": "Statue du maire",
+    "barnabe2": "Barnabé",
+    "cloche2": "Cloche",
+    "corde2": "Corde coupée",
+    "escalier2": "Échelle",
+    "sortie_fournil": "Vers la place",
+    "farine": "Sacs de farine",
+    "gateau": "Pièce montée",
+    "miche": "Miche du mariage",
+    "four": "Four",
+    "honorine2": "Honorine",
+    "sortie_poste": "Vers la place",
+    "boite": "Boîte aux lettres",
+    "tuyau": "Tuyau",
+    "affiche": "Affiche",
+    "casiers": "Casiers",
+    "philibert2": "Philibert",
+    "sortie_mairie": "Vers la place",
+    "portrait": "Portrait",
+    "calendrier": "Éphéméride",
+    "bureau": "Bureau du maire",
+    "classeurs": "Classeurs",
+    "courrier": "Courrier en retard",
+    "maire2": "Monsieur le maire",
+    "lampions": "Lampions",
+    "miche2": "Miche du mariage",
+    "honorine3": "Honorine",
+    "maire3": "Monsieur le maire",
+    "philibert3": "Philibert",
+    "barnabe3": "Barnabé",
+    "celestine3": "Célestine",
+    "grimbert3": "M. Grimbert",
+    "fournil_nuit": "Fournil",
+    "mairie_nuit": "Vers la mairie",
+    "poste_nuit": "Vers la poste",
+    "auberge_nuit": "Auberge",
+    "beffroi_nuit": "Porte du beffroi",
+    "statue3": "Statue du maire",
+    "contrat": "Contrat qui traîne",
+    "grimbert4": "M. Grimbert",
+    "barnabe4": "Barnabé",
+    "ernestine4": "Ernestine",
+    "chevre4": "Chèvre",
+    "honorine4": "Honorine",
+    "maire4": "Monsieur le maire",
+    "philibert4": "Philibert",
+    "sortie_auberge3": "Vers la place",
+    "harpe3": "Harpe",
+    "encoches3": "Encoches",
+    "celestine3b": "Célestine",
+    "sortie_poste3": "Vers la place",
+    "casiers3": "Casiers",
+    "tampon": "Tampon et buvard",
+    "philibert5": "Philibert",
+    "sortie_fournil3": "Vers la place",
+    "four3": "Four",
+    "gateau3": "Pièce montée",
+    "farine3": "Sac de farine",
+    "honorine5": "Honorine",
+    "sortie_mairie3": "Vers la place",
+    "bureau3": "Bureau du maire",
+    "maire5": "Monsieur le maire",
+    "vue3": "Vue sur le village",
+    "cloche3": "Cloche",
+    "corde3": "Corde",
+    "escalier3": "Échelle",
+    "horloge5": "Horloge",
+    "village5": "Les villageois",
+    "maire6": "Monsieur le maire",
+    "grimbert5": "M. Grimbert",
+    "celestine5": "Célestine",
+    "barnabe5": "Barnabé"
+  },
+  "verbe": {
+    "village": {
+      "use": "Y aller"
+    },
+    "chemin": {
+      "use": "Y retourner"
+    },
+    "abri": {
+      "use": "S’asseoir"
+    },
+    "poteau": {
+      "use": "Toquer dessus"
+    },
+    "abreuvoir": {
+      "use": "Tremper la main"
+    },
+    "panneau": {
+      "use": "Retourner"
+    },
+    "portail": {
+      "use": "Pousser"
+    },
+    "chevre": {
+      "take": "Porter"
+    },
+    "perchee": {
+      "take": "Attraper"
+    },
+    "mures": {
+      "take": "Cueillir"
+    },
+    "statue": {
+      "use": "Soulever le drap"
+    },
+    "porte_beffroi": {
+      "use": "Entrer"
+    },
+    "porte_auberge": {
+      "use": "Entrer"
+    },
+    "rue": {
+      "use": "Sortir du village"
+    },
+    "encoches": {
+      "use": "Compter"
+    },
+    "harpe": {
+      "use": "Jouer"
+    },
+    "sortie": {
+      "use": "Sortir"
+    },
+    "cloche": {
+      "use": "Toquer dessus"
+    },
+    "corde_cloche": {
+      "use": "Tirer",
+      "take": "Gratter les fibres"
+    },
+    "escalier": {
+      "use": "Descendre"
+    },
+    "boulangerie2": {
+      "use": "Entrer"
+    },
+    "porte_beffroi2": {
+      "use": "Entrer"
+    },
+    "porte_auberge2": {
+      "use": "Entrer"
+    },
+    "sortie2": {
+      "use": "Sortir"
+    },
+    "sortie_fournil": {
+      "use": "Sortir"
+    },
+    "sortie_poste": {
+      "use": "Sortir"
+    },
+    "sortie_mairie": {
+      "use": "Sortir"
+    },
+    "fleche_mairie": {
+      "use": "Y aller"
+    },
+    "fleche_poste": {
+      "use": "Y aller"
+    },
+    "harpe2": {
+      "use": "Jouer"
+    },
+    "statue2": {
+      "use": "Soulever le drap"
+    },
+    "statue_nue": {
+      "take": "Prendre les lunettes"
+    },
+    "cloche2": {
+      "use": "Toquer dessus"
+    },
+    "corde2": {
+      "take": "Prélever un bout"
+    },
+    "escalier2": {
+      "use": "Descendre"
+    },
+    "miche": {
+      "use": "Toquer dessus"
+    },
+    "miche2": {
+      "use": "Toquer dessus"
+    },
+    "boite": {
+      "use": "Glisser la main"
+    },
+    "casiers": {
+      "take": "Se servir"
+    },
+    "calendrier": {
+      "take": "Arracher la page"
+    },
+    "bureau": {
+      "use": "Ranger un peu"
+    },
+    "courrier": {
+      "take": "Se servir"
+    },
+    "fournil_nuit": {
+      "use": "Entrer"
+    },
+    "mairie_nuit": {
+      "use": "Y aller"
+    },
+    "poste_nuit": {
+      "use": "Y aller"
+    },
+    "auberge_nuit": {
+      "use": "Entrer"
+    },
+    "beffroi_nuit": {
+      "use": "Entrer"
+    },
+    "statue3": {
+      "take": "Prendre le ruban"
+    },
+    "sortie_auberge3": {
+      "use": "Sortir"
+    },
+    "sortie_poste3": {
+      "use": "Sortir"
+    },
+    "sortie_fournil3": {
+      "use": "Sortir"
+    },
+    "sortie_mairie3": {
+      "use": "Sortir"
+    },
+    "encoches3": {
+      "use": "Compter"
+    },
+    "tampon": {
+      "take": "Prendre le buvard"
+    },
+    "farine3": {
+      "take": "Prendre de la farine",
+      "use": "Fouiller"
+    },
+    "gateau3": {
+      "take": "Prendre"
+    },
+    "vue3": {
+      "use": "Appeler"
+    },
+    "cloche3": {
+      "use": "Toucher"
+    },
+    "corde3": {
+      "use": "Tirer"
+    },
+    "escalier3": {
+      "use": "Descendre"
+    }
+  },
+  "objet": {
+    "battant": "Battant de cloche",
+    "montre": "Montre (jeudi)",
+    "montre_mardi": "Montre (mardi)",
+    "montre_arretee": "Montre arrêtée (mardi)",
+    "sandwich": "Sandwich étiqueté",
+    "etiquettes": "Étiquettes",
+    "horaire": "Horaires du bus",
+    "mures": "Mûres bien mûres",
+    "coupe_oeuf": "Coupe-œuf",
+    "coupe_oeuf_accorde": "Coupe-œuf accordé",
+    "formulaire": "Formulaire 12-B",
+    "attestation": "Attestation signée",
+    "corde": "Ficelle qui fait ding",
+    "cle": "Clé du beffroi",
+    "miettes": "Miettes suspectes",
+    "pain": "Grosse miche",
+    "aveux": "Formulaire d’aveu",
+    "bout_corde": "Bout de corde",
+    "demi_sandwich": "Demi-sandwich",
+    "preuve": "Preuve étiquetée",
+    "carte": "Carte postale",
+    "ciseaux": "Ciseaux d’inauguration",
+    "lunettes": "Lunettes du maire",
+    "lettre": "Lettre « À qui de droit »",
+    "lettre_ouverte": "Lettre ouverte",
+    "couteau": "Couteau à pain",
+    "centaines": "Encoches, par centaines",
+    "total": "Compte d’Ernestine",
+    "farine": "Sachet de farine",
+    "buvard": "Buvard de la poste",
+    "buvard_marque": "Buvard aux quarante cercles",
+    "bougies": "Quarante boîtes de bougies",
+    "echarpe": "Écharpe du maire",
+    "ruban": "Ruban d’inauguration",
+    "ficelle": "Pelote de ficelle",
+    "tablier": "Tablier d’Honorine"
+  },
+  "usage": {
+    "montre": "Régler",
+    "montre_mardi": "Régler",
+    "montre_arretee": "Remonter",
+    "sandwich": "Manger",
+    "etiquettes": "Étiqueter",
+    "mures": "Goûter",
+    "coupe_oeuf": "Jouer",
+    "coupe_oeuf_accorde": "Jouer",
+    "formulaire": "Signer",
+    "corde": "Pincer",
+    "miettes": "Goûter",
+    "pain": "Manger",
+    "aveux": "Signer",
+    "demi_sandwich": "Manger",
+    "lunettes": "Essayer",
+    "lettre": "Ouvrir",
+    "bougies": "Souffler"
+  },
+  "choix": {
+    "ernestine": {
+      "chevre": "« C’est votre chèvre, là-haut ? »",
+      "chevre2": "« Comment va la chèvre ? »",
+      "village": "« Que faut-il savoir sur Sursis-le-Haut ? »",
+      "casque": "« Que faites-vous d’un casque ? »",
+      "cloche": "« Entend-on la cloche du village, d’ici ? »",
+      "harpe": "« Où trouve-t-on une harpe, par ici ? »",
+      "temoin": "« Accepteriez-vous d’être témoin ? »"
+    },
+    "barnabe": {
+      "accordeur": "« Je suis l’accordeur de harpe. »",
+      "rendezvous": "« J’ai un rendez-vous au village. »",
+      "objet": "« Je viens rendre un objet perdu. »",
+      "attendez": "« Qui attendez-vous, aujourd’hui ? »",
+      "preuve": "« Comment reconnaît-on un accordeur ? »",
+      "montre": "« Reparlons de ma montre. »"
+    },
+    "montre": {
+      "apresmardi": "« Je n’ai rien qui date d’après mardi. »",
+      "quel": "Montrer la montre.",
+      "pourquoi": "« Pourquoi cette question ? »"
+    },
+    "maire": {
+      "harpe": "« J’ai accordé la harpe. »",
+      "sonner": "« Je ne sonnerai pas la cloche. »",
+      "demain": "« Je ne la sonnerai pas demain. »",
+      "cle": "« Puis-je avoir la clé du beffroi ? »",
+      "recu": "« Pouvez-vous signer mon reçu ? »",
+      "statue": "« Qui est sous le drap ? »",
+      "cloche": "« Pourquoi la cloche ne sonne-t-elle plus ? »"
+    },
+    "philibert": {
+      "courrier": "« Beaucoup de courrier, aujourd’hui ? »",
+      "vous": "« Et vous, recevez-vous des lettres ? »",
+      "ficelle": "« Votre paquet a fait un bruit. »",
+      "lettre": "« Et celle que vous tenez ? »",
+      "demain": "« Quand arrive le courrier de demain ? »"
+    },
+    "honorine": {
+      "pain": "« Il me faudrait un pain. »",
+      "bougies": "« Vous avez des bougies dans les cheveux. »",
+      "mariage": "« Le bal de mercredi, c’est pour quoi ? »",
+      "couteau": "« Vous coupez beaucoup, avec ce couteau ? »"
+    },
+    "age": {
+      "trenteneuf": "« Trente-neuf ans. »",
+      "vrai": "« Soixante-dix-neuf ans. »",
+      "pasvotreage": "« Vous ne faites pas votre âge. »"
+    },
+    "celestine": {
+      "chambre": "« Il me faudrait une chambre. »",
+      "encoches": "« Que comptez-vous, sur ce mur ? »",
+      "harpe": "« Qu’est-il arrivé à la harpe ? »",
+      "grimbert": "« Votre client a l’air installé. »"
+    },
+    "grimbert": {
+      "attendre": "« Vous attendez quelqu’un ? »",
+      "contrat": "« C’est un long papier. »",
+      "note": "« La chambre est chère, ici ? »"
+    },
+    "celestine2": {
+      "nuit": "« Vous n’avez rien vu, cette nuit ? »",
+      "jouer": "« Vous savez jouer de la harpe ? »",
+      "coupables": "« Qui pourrait m’en vouloir ? »"
+    },
+    "grimbert2": {
+      "nuit": "« Avez-vous entendu quelqu’un, cette nuit ? »",
+      "payer": "« Allez-vous régler votre chambre ? »"
+    },
+    "barnabe2": {
+      "dedans": "« Vous ne gardez plus la porte ? »",
+      "cles": "« Qui a les clés du village ? »",
+      "mer": "« Que ferez-vous mercredi ? »"
+    },
+    "honorine2": {
+      "nuit": "« Où étiez-vous, cette nuit ? »",
+      "couteau": "« C’est un beau couteau. »",
+      "marie": "« Et le marié ? »"
+    },
+    "philibert2": {
+      "carte": "« Pourquoi ne pas livrer la carte de Barnabé ? »",
+      "perdue": "« Cette carte est un objet perdu. »",
+      "peur": "« Vous avez l’air inquiet. »",
+      "repetition": "« Il y a une répétition du bal, ce soir. »",
+      "reunir": "« Comment réunir quatre personnes qui s’évitent ? »"
+    },
+    "maire2": {
+      "lire": "« Vous avez lu tout ça ? »",
+      "signer": "« Vous signez beaucoup ? »",
+      "statue": "« Peut-on découvrir la statue ? »",
+      "repeter": "« Et si l’on répétait l’inauguration ? »",
+      "droit": "« Je suis qui de droit. »",
+      "contrat": "« Avez-vous relu l’emprunt ? »"
+    },
+    "ordre": {
+      "barnabe": "« Barnabé, à vous. »",
+      "maire": "« Monsieur le maire, à vous. »",
+      "honorine": "« Honorine, à vous. »",
+      "philibert": "« Philibert, à vous. »"
+    },
+    "question": {
+      "non": "« Non. »",
+      "quel": "« Quel battant ? »",
+      "pourquoi": "« Pourquoi cette question ? »",
+      "oui": "« Oui. »"
+    },
+    "grimbert4": {
+      "nuits": "« Combien de nuits à l’auberge ? »",
+      "argent": "« Que ferez-vous de l’argent ? »",
+      "dormir": "« Asseyez-vous donc. »"
+    },
+    "barnabe4": {
+      "ernestine": "« Où est Ernestine ? »",
+      "age": "« Quel âge avez-vous ? »",
+      "sac": "« Que feriez-vous d’un mercredi ? »"
+    },
+    "celestine4": {
+      "encoches": "« Combien d’encoches ? »",
+      "note": "« M. Grimbert a-t-il payé ? »",
+      "compter": "« Feriez-vous l’addition ? »"
+    },
+    "philibert5": {
+      "tampon": "« Vous tamponnez depuis longtemps ? »",
+      "lettre": "« À qui est cette lettre ? »",
+      "encre": "« On ne voit rien sur ce buvard. »"
+    },
+    "maire5": {
+      "lunettes": "« Puis-je emprunter vos lunettes ? »",
+      "contrat": "« Qu’avez-vous signé ? »",
+      "peur": "« Vous avez peur de demain ? »"
+    },
+    "honorine5": {
+      "sac": "« Ce sac de farine est bien profond. »",
+      "demain": "« Vous vous mariez demain ? »",
+      "temoin": "« Quelqu’un doit dire combien de temps a passé. »"
+    },
+    "bougies": {
+      "levure": "« Non. »",
+      "quarante": "« Quarante boîtes de levure ? »",
+      "fete": "« Vous les avez fêtés toute seule. »"
+    },
+    "age3": {
+      "trenteneuf": "« Trente-neuf ans. »",
+      "pasage": "« Vous ne faites pas votre âge. »",
+      "premiere": "« Dites-le la première. »"
+    }
+  },
+  "mensonge": {
+    "accordeur": {
+      "dit": "« Je suis l’accordeur de harpe. »",
+      "faux": "Il faudrait une harpe. Ou quelque chose avec des cordes. Et quelqu’un pour en témoigner.",
+      "vrai": "Devenu vrai. À dire au garde, sans rougir."
+    },
+    "rendezvous": {
+      "dit": "« J’ai un rendez-vous au village. »",
+      "faux": "Il faudrait que quelqu’un m’y attende. Même fâché.",
+      "vrai": "Barnabé m’attendait. Il me l’a dit, fâché."
+    },
+    "apresmardi": {
+      "dit": "« Je n’ai rien qui date d’après mardi. »",
+      "faux": "Ma montre affiche jeudi. Elle a toujours été franche, et elle avance.",
+      "vrai": "Ma montre est à mardi pour de bon. Paix à ses rouages."
+    },
+    "harpe": {
+      "dit": "« J’ai accordé la harpe. »",
+      "faux": "Il faudrait la réparer, puis l’accorder. Le maire a l’oreille, ou du moins il en a deux.",
+      "vrai": "Devenu vrai. Toutes les cordes sont là, et elles sont d’accord."
+    },
+    "sonner": {
+      "dit": "« Je ne sonnerai pas la cloche. »",
+      "faux": "Je compte bien la rendre, donc la faire sonner. Il faudrait choisir un jour où ce soit vrai.",
+      "vrai": "Pas demain, en tout cas. Et ici, demain n’arrive jamais."
+    },
+    "age": {
+      "dit": "« Vous avez trente-neuf ans. »",
+      "faux": "Elle les a eus. Il faudra attendre qu’elle veuille bien le dire elle-même.",
+      "vrai": "Elle l’a dit elle-même."
+    },
+    "perdue": {
+      "dit": "« Cette carte est un objet perdu. »",
+      "faux": "Tout le monde sait où elle est. Pour qu’elle soit perdue, il faudrait que le facteur ne la retrouve plus.",
+      "vrai": "Devenu vrai. Les casiers sont si bien étiquetés que plus personne ne s’y retrouve."
+    },
+    "droit": {
+      "dit": "« Je suis qui de droit. »",
+      "faux": "Il me faudrait un papier signé qui le dise.",
+      "vrai": "Devenu vrai. C’est écrit, et c’est signé par la mairie."
+    },
+    "repetition": {
+      "dit": "« Il y a une répétition du bal, ce soir. »",
+      "faux": "Sans musique, ce n’est pas une répétition. C’est un attroupement.",
+      "vrai": "Devenu vrai. Célestine a retrouvé sa première note, et les autres ont suivi."
+    },
+    "non": {
+      "dit": "« Non. »",
+      "faux": "Je l’ai dans la main.",
+      "vrai": "Cela n’arrivera pas."
+    }
+  },
+  "note": {
+    "mission": "Mission : rendre un battant de cloche à Sursis-le-Haut. Signature exigée.",
+    "horaires": "Le bus passe le lundi et le mercredi. Le mardi, jamais. C’est écrit sur du papier officiel.",
+    "poteau": "Le poteau de l’arrêt donne un la parfait. C’est la seule chose à l’heure, ici.",
+    "chevre": "La chèvre ne mange que du papier officiel. Elle a refusé mon brouillon, puis avalé le tampon.",
+    "mardi": "Le panneau dit mardi. Le garde aussi. Ma montre dit jeudi. Nous sommes deux contre deux si je compte le bus.",
+    "barbe": "Le garde a vingt ans. Sa barbe en a davantage.",
+    "volee": "« Depuis qu’on nous a volé la… » La quoi ?",
+    "accordeur": "Le garde attend un accordeur de harpe depuis neuf heures. Neuf heures de quelle année ?",
+    "preuve": "Mêmes dents, même couteau. À montrer à Honorine.",
+    "formulaire": "Formulaire 12-B : il me faut la signature d’un témoin. Espèce non précisée.",
+    "encre": "Témoin possible : quatre sabots, pas d’encre. Le jus de mûre tache tout, paraît-il.",
+    "apresmardi": "Rien de ce qui date d’après mardi n’entre au village. Ma montre est visée.",
+    "tictac": "Une montre qui marche finit toujours par arriver à mercredi. Il faudrait qu’elle ne marche plus.",
+    "montre": "Heure du décès de la montre : mardi. Cause : zèle.",
+    "attendu": "J’ai quarante ans de retard à un rendez-vous que je n’avais pas ce matin.",
+    "bal": "La harpe du bal est à l’auberge. Le maire attend de moi un travail d’accordeur. C’est normal, j’en suis un.",
+    "beffroi": "Le beffroi est fermé à clé. La clé pend au cou du maire, sous l’écharpe.",
+    "conditions": "Pour la clé, le maire veut deux choses : une harpe accordée, et une cloche muette.",
+    "silence": "Le maire veut l’assurance que la cloche se taira. Il n’a pas précisé quand.",
+    "ailleurs": "Le maire dit qu’il « regardait ailleurs ». Personne ne lui avait demandé où il regardait.",
+    "harpe": "Il manque une corde à la harpe. Elle a sauté « ce matin », et le facteur a ramassé le bout.",
+    "ficelle": "La ficelle du facteur fait « ding ». Une ficelle ordinaire fait « flop ».",
+    "philibert": "Le facteur n’a jamais reçu de lettre. Il lui en faudrait une. Avec une adresse, même courte.",
+    "corde": "J’ai la corde de la harpe. Le facteur a sa première lettre. L’échange me paraît juste.",
+    "harpe_ok": "La harpe est accordée. Le dire au maire, pendant que c’est vrai.",
+    "demain": "Ici, demain n’a jamais été livré. On peut donc tout promettre pour demain.",
+    "cle": "J’ai la clé du beffroi. J’ai promis pour demain, et seulement pour demain.",
+    "encoches": "L’aubergiste fait une encoche chaque soir. Pour une seule nuit, cela fait beaucoup de soirs.",
+    "dette": "M. Grimbert attend douze mille écus, « mercredi, au premier coup de cloche ». Voilà donc pourquoi on n’aime pas la cloche.",
+    "proprietaire": "Le battant va à cette cloche. Il faut la signature du propriétaire, et tout le monde nie.",
+    "coupee": "La corde de la cloche a été tranchée net. Il y a des miettes dans les fibres.",
+    "dormir": "La nuit tombe. L’auberge d’abord, les questions ensuite.",
+    "pain": "La chambre coûte un pain. La boulangère est encore à son étal.",
+    "miettes": "Honorine a reconnu les miettes avant que je les lui montre.",
+    "couteau": "Le couteau d’Honorine coupe « tout ce qui est trop long ». Une corde, c’est long.",
+    "memes": "Les miettes de la corde et la miche d’Honorine sont de la même famille.",
+    "aveu": "Le Bureau veut un aveu. Un seul coupable, une seule ligne.",
+    "brille": "Quelque chose brille sous le drap de la statue, à hauteur de nez.",
+    "nez": "La statue du maire porte de vraies lunettes.",
+    "dents": "La corde a été coupée par une lame à dents. Il faudrait comparer avec une autre coupe du même couteau.",
+    "miche": "La miche du mariage est lourde, et elle fait « dong ». Je ne suis pas boulanger, mais tout de même.",
+    "carte": "Une carte postale attend Barnabé à la poste. Elle est datée de mercredi, donc elle n’est pas encore arrivée.",
+    "perdre": "Philibert sait où est la carte. S’il l’égarait, elle serait de mon ressort.",
+    "egaree": "La carte est perdue. C’est de ma faute, et c’est de mon métier.",
+    "portrait": "Sur son portrait, le maire porte des… non, justement. Il plisse les yeux.",
+    "droit": "Dans le courrier de la mairie, une lettre est adressée « À qui de droit ». Personne ne sait qui c’est.",
+    "signer": "Le maire signe tout ce qu’on lui tend, sans lire. Même une étiquette, sans doute.",
+    "officiel": "Je suis officiellement « qui de droit ». Cela ne change rien à ma démarche.",
+    "lunettes": "Le maire a perdu ses lunettes mardi, avant de signer l’emprunt. Le sculpteur les lui avait empruntées.",
+    "repeter": "On ne peut rien inaugurer avant mercredi. Mais on peut répéter : une répétition, ça ne compte pas.",
+    "contrat": "Le contrat dit que « toute dette » est due mercredi. Le maire trouve ça triste. Moi, je trouve le mot « toute » intéressant.",
+    "premiere": "Célestine sait jouer, mais elle a oublié la première note. J’ai quelque chose qui sonne juste dans ma sacoche.",
+    "musique": "Célestine rejoue. Il y a de la musique au village.",
+    "mer": "Barnabé veut voir la mer. Il avait même écrit au port.",
+    "trancher": "Honorine tranche tout ce qu’on lui donne. Il me faudrait quelque chose à trancher.",
+    "mairie": "Philibert a mis quelque chose dans le courrier de la mairie, il y a longtemps.",
+    "lettre": "La lettre dit : « C’est moi. » Elle est signée Philibert.",
+    "aveu_h": "Aveu d’Honorine : elle a coupé la corde. La porte du beffroi était déjà ouverte.",
+    "aveu_b": "Aveu de Barnabé : il a ouvert la porte du beffroi. La cloche allait encore très bien.",
+    "aveu_m": "Aveu du maire : il a vu de la lumière par la porte ouverte, il a regardé ailleurs, et il a entendu « tchac ».",
+    "aveu_p": "Aveu de Philibert : il a décroché le battant, dans le noir. La corde était déjà par terre.",
+    "reunir": "Quatre aveux pour une ligne. Il faut les réunir, et ils ne se parlent que pour se dire « à demain ».",
+    "bal_idee": "Ils ne viendraient tous que pour le bal, ou au moins pour sa répétition.",
+    "inviter": "Il faut des invitations. J’ai des étiquettes, et Philibert a des jambes.",
+    "ordre": "Chacun a fait un geste. Remis dans l’ordre, cela devrait faire une nuit.",
+    "pain_battant": "Le battant est dans la miche du mariage. J’ai le couteau, avec la permission.",
+    "question": "M. Grimbert pose une question directe. J’ai horreur de ça.",
+    "veille": "Avant l’aube, il faut prouver que quarante ans ont passé. Chercher ce qui se répète chaque jour : à l’auberge, à la poste, au fournil. Et lire le contrat de M. Grimbert.",
+    "contrat3": "Le contrat de M. Grimbert traîne au sol, mais la fin est écrite trop petit pour moi. Il me faudrait de bons yeux, ou ceux du maire.",
+    "clause": "« Toute dette » sera payée mercredi. M. Grimbert doit sa chambre. Reste à prouver combien de nuits il y a passées.",
+    "temoins": "J’ai toutes les preuves. Il manque quelqu’un pour dire tout haut que quarante ans ont passé. Honorine, au fournil.",
+    "total": "Quatorze mille six cent dix encoches, soit quatorze mille six cent dix nuits. Quarante ans tout rond, années bissextiles comprises.",
+    "encoches3": "Le mur de l’auberge compte les soirs, mais je m’y perds. Il faudrait marquer chaque centaine.",
+    "addition": "Les encoches sont rangées par centaines. Il me faut quelqu’un qui sache compter longtemps sans s’endormir. Ernestine compte ses chèvres tous les jours. Elle est derrière la porte du village, et c’est Barnabé qui a la clé.",
+    "tampon": "Philibert tamponne chaque matin au même endroit. Le buvard, sous le tampon, est tout creusé.",
+    "buvard": "Le buvard garde un creux de quarante ans, mais encre sur encre, on n’y voit rien. Une poudre très fine et très blanche ferait ressortir les marques.",
+    "sac": "Honorine cache quelque chose au fond d’un sac de farine. En parler avec elle, poliment.",
+    "facture": "M. Grimbert veut des preuves que quarante ans ont passé. J’en ai trois. Les lui montrer, une par une.",
+    "promis": "J’ai promis au maire de ne pas sonner demain, et demain est arrivé. Moi, je ne peux pas. Il faudrait appeler les autres, par la fenêtre.",
+    "morceaux": "Pour refaire la corde, chacun des quatre coupables donne un morceau : le maire, Honorine, Philibert. Pour Barnabé, ce sera le ruban de la statue, il l’a gardée toute sa vie.",
+    "cercles": "Le buvard de la poste a quarante cercles, un par an. Philibert a tamponné chaque matin.",
+    "une_nuit": "M. Grimbert dit qu’il a passé une seule nuit à l’auberge, à un écu la nuit. Le mur de Célestine a peut-être un autre avis.",
+    "bougies": "Honorine a soufflé ses bougies en cachette, une boîte par an. Quarante boîtes."
+  },
+  "intro": {
+    "1": "Le chauffeur a dit « terminus ». Enfin, il l’a crié, en repartant.",
+    "2": "Odilon Passavant, Bureau des Objets Perdus. Je rapporte ce battant de cloche à son village.",
+    "3": "Vous parlez à qui, mon petit monsieur ?",
+    "4": "À vous. Enfin, maintenant.",
+    "5": "Moi, c’est Ernestine. Là-haut, c’est ma chèvre. Le village est derrière, si on vous laisse entrer.",
+    "6": "On me laissera entrer. J’ai un air honnête. C’est même un problème médical."
+  },
+  "village": {
+    "regard": "Sursis-le-Haut. Trente toits, un clocher, aucun bruit de cloche. J’ai le bruit dans ma sacoche.",
+    "aller": "En route. Enfin, en chemin : la route s’arrête ici.",
+    "objet": "C’est à dix minutes. Je vise mal à partir de deux mètres."
+  },
+  "mures": {
+    "regard": "Des mûres si mûres qu’elles tachent rien qu’à les regarder. J’ai déjà un doigt violet.",
+    "prendre": "J’en prends une poignée. Ma manche en prend une aussi.",
+    "assez": "J’en ai assez pour teindre un notaire.",
+    "sandwich": "Le sandwich est au jambon. Il a des principes.",
+    "objet": "Si je le lâche là-dedans, il faudra un autre employé pour le retrouver.",
+    "dans_sac": "Elles ont signé l’intérieur de ma sacoche. À plusieurs endroits.",
+    "manger": "Délicieuses. J’ai maintenant la langue d’un encrier."
+  },
+  "abri": {
+    "regard": "Un abribus en bon état. C’est normal, il n’a jamais servi.",
+    "asseoir": "Si je m’assieds, j’attends le bus. Si j’attends le bus, je suis encore là mercredi. Enfin, si mercredi vient.",
+    "etiquette": "« Abribus. Propriétaire : la patience. » Je la colle sous le banc, par discrétion.",
+    "objet": "Je ne laisse rien dans un abribus. J’ai vu ce que ça devient. J’ai tout un rayon."
+  },
+  "horaires": {
+    "regard": "« Lundi : 9 h. Mardi : jamais. Mercredi : 9 h. » Papier officiel, tampon officiel, mauvaise nouvelle officielle.",
+    "prendre": "Un horaire qui dit « jamais » ne manquera à personne. Je l’emprunte. J’ai rempli le reçu dans ma tête.",
+    "objet": "Je ne corrige pas un document officiel. Je le recopie, puis je corrige la copie."
+  },
+  "poteau": {
+    "regard": "Un poteau creux, bien droit. À Sursis-le-Haut, c’est sans doute le seul employé municipal à son poste.",
+    "main": "Il sonne un peu. Il faudrait plus lourd que mon doigt, et moins douloureux.",
+    "la": "Un la. Un la parfait ! J’ai connu des orchestres moins francs.",
+    "encore": "Toujours un la. C’est rassurant, quelqu’un qui ne change pas d’avis.",
+    "accorde": "Ça, c’est un la. Une corde, deux cordes… un quart de tour… Voilà. J’ai accordé un coupe-œuf. Enfin, une petite harpe à œufs.",
+    "capsule": "Il y a quelque chose qui monte dans le poteau. Un tube pneumatique ! Madame Quittance. Mais comment fait-elle ?",
+    "coupeoeuf": "J’ai les cordes, j’ai le poteau. Il me manque de quoi le faire chanter. Quelque chose de lourd, en bronze, par exemple.",
+    "concert": "La, dit le poteau. La, dit le coupe-œuf. C’est la conversation la plus claire de la journée.",
+    "montre": "Le poteau donne la note, pas l’heure.",
+    "objet": "Ça fait « toc ». Ce n’est pas une note, c’est un avis."
+  },
+  "chevre": {
+    "regard": "Une chèvre sur un abribus. Elle mâche un morceau de papier à en-tête. Je reconnais le tampon.",
+    "regard_bas": "Vue de près, elle a l’air d’un inspecteur. Même regard, mêmes sabots impeccables.",
+    "regard_encre": "Sabot violet, regard neutre. J’ai vu des notaires moins prêts.",
+    "parler": "Madame, au nom du Bureau, je vous demande de descendre.",
+    "beh": "Bêêêh.",
+    "traduction": "Je crois qu’elle demande à voir un document.",
+    "bavarde1": "Elle a dit « bêêêh ». Je le note tel quel, pour ne pas déformer.",
+    "bavarde2": "Même déclaration, mot pour mot. C’est un témoin solide.",
+    "bavarde3": "Elle maintient.",
+    "prendre": "Elle est trop haut. Et je crois qu’elle me prendrait avant.",
+    "prendre_bas": "Une chèvre n’est pas un objet perdu. Celle-ci sait très bien où elle est.",
+    "donner": "Un horaire officiel, tamponné, périmé depuis toujours. Servez-vous.",
+    "mange": "Scrontch. Scrontch. Bêêêh !",
+    "dedain": "Pfff.",
+    "sandwich": "Elle a lu l’étiquette et elle l’a reposé. Il n’est pas assez officiel.",
+    "etiquette": "Elle a mangé « Chèvre ». Il me reste « Divers ».",
+    "mures_haut": "D’en bas, je n’atteins que ma propre casquette. Il faudrait que la chèvre descende.",
+    "objet": "Elle le renifle, le note sur dix et me le rend. C’était quatre.",
+    "tremper": "Permettez… Le sabot droit. Voilà, juste le bout.",
+    "trempe": "Bêêêh ?",
+    "encre": "Sabot violet. C’est joli, mais il me manque quelque chose à signer.",
+    "pret": "Sabot encré, formulaire prêt. Nous sommes à une signature de la légalité.",
+    "deja": "Le sabot est encré. Au-delà, ce serait de la confiture.",
+    "convoite": "Bêêêh !",
+    "formulaire": "Non ! On signe, on ne mange pas. Et pour signer, il lui faudrait de l’encre au bout du sabot.",
+    "attestation": "Non ! C’est votre signature, on ne mange pas sa signature.",
+    "signe": "Bêêêh. (Tamp.)",
+    "signee": "« Lu et approuvé. » Enfin, léché et approuvé. Me voilà accordeur avec papiers.",
+    "coupeoeuf": "Elle a regardé le coupe-œuf, puis Ernestine, puis la poule. Je n’insiste pas.",
+    "concert": "Bêêêh.",
+    "critique": "C’était dans le ton. Elle a l’oreille, et maintenant elle a la mienne."
+  },
+  "ernestine": {
+    "regard": "Une bergère avec un casque sur les oreilles et une poule sur le chapeau. Je ne sais pas par quoi commencer, alors je souris.",
+    "salut": "Vous n’auriez pas vu ma dignité ? La chèvre est montée dessus, et la voilà sur l’abribus.",
+    "salut2": "Tiens, le monsieur qui parle aux chèvres. Elle a dit du bien de vous. Enfin, elle n’a rien dit.",
+    "q_chevre": "C’est votre chèvre, là-haut ?",
+    "r_chevre": "Là-haut, elle est à personne. En bas, elle est à moi.",
+    "r_chevre2": "Elle ne descend que pour du papier officiel. Avec tampon. Les prospectus, elle les recrache.",
+    "q_chevre2": "Comment va la chèvre ?",
+    "r_chevre3": "Elle digère votre horaire. Elle a déjà un quart d’heure de retard.",
+    "q_village": "Que faut-il savoir sur Sursis-le-Haut ?",
+    "r_village": "Qu’ils sont à mardi. Ils y sont bien, remarquez. Moi j’y vends mes œufs, toujours le même jour, c’est pratique.",
+    "q_casque": "Que faites-vous d’un casque ?",
+    "r_casque": "J’écoute le vent. Il passe la même chanson depuis quarante ans, mais il la chante bien.",
+    "q_cloche": "Entend-on la cloche du village, d’ici ?",
+    "r_cloche": "La cloche ? Elle n’a pas sonné depuis… Attendez, quel jour on est ? Voilà. Depuis ça.",
+    "q_cloche2": "J’ai peut-être un début d’explication dans ma sacoche. Il pèse deux kilos.",
+    "q_harpe": "Où trouve-t-on une harpe, par ici ?",
+    "r_harpe": "Une harpe ? C’est jamais que des fils tendus dans un cadre.",
+    "r_harpe_avant": "J’ai bien un petit machin comme ça pour les œufs. Mais tant que ma chèvre est là-haut, j’ai la tête à rien.",
+    "r_harpe_apres": "Comme mon coupe-œuf, tiens. Il sonne même faux, c’est vous dire si c’est un instrument.",
+    "q_temoin": "Accepteriez-vous d’être témoin ?",
+    "r_temoin": "Moi, je ne signe rien, j’ai déjà signé pour la chèvre. Elle, par contre, elle a vu tout ce que vous avez fait. Et avec du jus de mûre au sabot, elle laisse des traces très propres.",
+    "merci": "Vous l’avez fait descendre ! Trois jours qu’elle me regardait de haut.",
+    "cadeau": "Tenez, prenez mon coupe-œuf. La poule fait grève, il ne me sert plus à rien.",
+    "coupeoeuf": "Merci. C’est exactement ce qu’il ne me fallait pas. Enfin, on ne sait jamais.",
+    "signature": "Elle a mis le sabot dans la bonne case ! Moi, je dépasse toujours.",
+    "formulaire": "Ah non, moi les papiers, je les donne à la chèvre.",
+    "formulaire2": "C’est peut-être une excellente idée. Enfin, une idée.",
+    "sandwich": "« Sandwich d’O. Passavant. Ne pas perdre. » Oh, je ne voudrais pas être responsable.",
+    "mures": "Attention, ça tache. J’ai eu une chèvre violette tout un été.",
+    "montre": "Jolie. Mais ici, le temps, on le regarde passer. Au village, ils ne le laissent même pas entrer.",
+    "battant": "Oh, le gros bonbon !",
+    "battant2": "C’est un battant de cloche, madame. Ne sucez pas.",
+    "musique": "C’est beau ! On dirait une omelette qui rêve.",
+    "objet": "Gardez, gardez. Moi, au-delà d’un bâton et d’une poule, je m’encombre."
+  },
+  "chemin": {
+    "regard": "Le chemin redescend vers l’arrêt, Ernestine et la notion de jeudi.",
+    "objet": "Je ne sème pas mes affaires. J’ai lu ce conte, il manque de rigueur."
+  },
+  "abreuvoir": {
+    "regard": "Une eau claire et glacée. Tout ce qui tombe dedans doit s’arrêter net.",
+    "main": "Froide. Je ne sens plus mon index. Il n’a pas l’air de m’en vouloir.",
+    "jeudi": "L’eau l’arrêterait net, et pour toujours. Si je dois la figer, autant que ce ne soit pas un jeudi. Il faudrait d’abord la régler.",
+    "plonge": "Montre, vous avez été exacte toute votre vie. Prenez un peu de repos.",
+    "arretee": "Tic… t… Voilà. Mardi, pour toujours. Elle aussi, maintenant.",
+    "encore": "Elle est déjà arrêtée. Inutile de l’accabler.",
+    "battant": "Il coulerait avec beaucoup de dignité. Et moi avec beaucoup de paperasse.",
+    "sandwich": "Il est sec, mais il est à moi.",
+    "harpe": "Une harpe mouillée joue faux. Un coupe-œuf aussi, j’imagine.",
+    "papier": "L’eau et l’encre se connaissent. Ça finit toujours mal pour l’encre.",
+    "objet": "Non. Les choses qui coulent passent dans un autre service."
+  },
+  "portail": {
+    "regard": "Une grande porte, avec une petite porte dedans. Et devant, un jeune homme avec une très vieille barbe.",
+    "main": "Hé ! On ne touche pas ! Elle est fermée depuis ce matin.",
+    "main2": "Il y a du lierre sur la poignée. Un matin bien pluvieux, alors.",
+    "battant": "On ne frappe pas à la porte ! C’est moi, la porte !",
+    "battant2": "Je n’allais pas frapper. J’allais insister.",
+    "objet": "Rien n’entre sans moi. Et je n’entre pas non plus, d’ailleurs. J’ai perdu la clé des toilettes."
+  },
+  "barnabe": {
+    "regard": "Un oiseau niche dans sa barbe, du lierre grimpe sur sa hallebarde. Il a l’air frais et dispos. Enfin, dispos.",
+    "halte": "Halte ! Quel jour sommes-nous ?",
+    "jeudi": "Jeudi.",
+    "deuxieme": "Mauvaise réponse. Je vous laisse une deuxième chance, parce que je suis jeune et généreux.",
+    "age": "Quel âge avez-vous ?",
+    "vingt": "Vingt ans. Vingt et un mercredi.",
+    "barbe": "Et la barbe ?",
+    "matinee": "Elle a poussé dans la matinée.",
+    "encore1": "Halte ! Ah, c’est vous. Halte quand même.",
+    "encore2": "Rehalte. Vous avez réfléchi ?",
+    "encore3": "Je dis « halte » par principe. Parlez.",
+    "accordeur_faux": "Je suis l’acc… l’acc… l’accablé de fatigue.",
+    "accable": "Il n’y a pas d’accablé sur ma liste.",
+    "accordeur_vrai": "Je suis l’accordeur de harpe.",
+    "retard": "Vous ! Neuf heures, on avait dit ! Vous avez vu l’heure ?",
+    "retard2": "Non mais regardez cette attestation. Au moins, votre témoin a une signature lisible, lui.",
+    "excuse": "Je vous présente mes excuses. J’ignorais que j’étais en retard, jusqu’à tout à l’heure.",
+    "question": "Une dernière formalité. Rien n’entre ici qui date d’après mardi. Quel jour indique votre montre ?",
+    "rdv_faux": "J’ai un rendez-v… un rendez-moi… un rhume.",
+    "rdv_non": "À vos souhaits. Personne ne vous attend.",
+    "rdv_vrai": "J’ai un rendez-vous au village.",
+    "rdv_ok": "Je sais ! Avec moi ! Depuis neuf heures ! Ne remuez pas la hallebarde dans la plaie.",
+    "objetperdu": "Je viens rendre un objet perdu.",
+    "soigneux": "Personne n’a rien perdu ici. Nous sommes très soigneux.",
+    "soigneux2": "Surtout depuis qu’on nous a volé la… Surtout depuis toujours.",
+    "attendez": "Qui attendez-vous, aujourd’hui ?",
+    "confidentiel": "C’est confidentiel. Par contre, je peux me plaindre des retardataires. L’accordeur de harpe devait être là à neuf heures.",
+    "heure": "Et quelle heure est-il ?",
+    "mardi": "Mardi.",
+    "preuve": "Comment reconnaît-on un accordeur ?",
+    "preuve2": "Facile : il a un instrument à cordes qui sonne juste, et un papier signé qui le prouve. Tout le monde peut avoir des cordes. Un papier, c’est sérieux.",
+    "reessai": "Reparlons de ma montre.",
+    "attestation": "Mmh. Le papier est en règle. Mais il ne parle pas à votre place. Qui êtes-vous, déjà ?",
+    "attestation0": "Un papier signé ! J’adore. Et il dit que vous êtes qui, ce papier ? J’aime l’entendre de vive voix.",
+    "formulaire": "Il manque la signature. Moi, je ne signe rien avant mercredi.",
+    "coupeoeuf": "Ça a des cordes, mais ça sonne faux. J’ai une oreille, vous savez. L’autre est sous la barbe.",
+    "harpe": "Oh ! C’est juste ! C’est petit, pour une harpe. Enfin, le bal aussi a rétréci. Vous avez un papier pour ça ?",
+    "montre_jeudi": "Jeudi ? Ça n’existe pas encore ! Remportez-moi ça, vous allez faire peur aux gens.",
+    "montre_tictac": "Mardi, d’accord. Mais elle fait tic-tac ! À ce rythme, elle sera à mercredi avant ce soir. Je n’accepte que les montres raisonnables.",
+    "montre_ok": "Mardi, et plus un bruit. Voilà une montre bien élevée.",
+    "battant": "Je ne connais pas cet objet. Je ne l’ai jamais vu. Il est plus petit que dans mon souvenir.",
+    "battant2": "Je le note. Tout, y compris la sueur.",
+    "sandwich": "Je ne mange pas en service. Et je suis en service depuis… ce matin.",
+    "mures": "Pas de mûres ! La dernière fois, l’oiseau a repeint ma barbe.",
+    "horaire": "« Mardi : jamais. » Vous voyez bien que tout est normal.",
+    "etiquettes": "« Garde, vingt ans. » Merci, ça fait plaisir de le voir écrit.",
+    "objet": "Avez-vous une autorisation pour ça ? Non ? Alors je ne l’ai pas vu, et vous non plus."
+  },
+  "montre": {
+    "regard": "Elle affiche jeudi, neuf heures douze. Elle n’a jamais menti. Moi non plus. Nous sommes assez seuls.",
+    "regler": "Pardon, ma vieille. Je recule de deux jours. Ce n’est pas un mensonge, c’est un réglage.",
+    "reglee": "Mardi. Elle marche toujours. Elle va donc repartir vers mercredi, la pauvre.",
+    "mardi": "Elle affiche mardi, et elle trotte. Dans quelques heures, elle aura une opinion sur mercredi.",
+    "encore": "Elle est à mardi. Si je continue, je vais tomber sur mon dernier contrôle dentaire.",
+    "arretee": "Mardi, sans le moindre tic. Deux fois par jour, elle aura raison. Le reste du temps, ici aussi.",
+    "repos": "Laissons-la. Elle a donné.",
+    "vrai": "Je n’ai rien qui date d’après mardi.",
+    "faux": "Je n’ai rien qui date d’après mar… d’après mar… d’après Marcel.",
+    "refus": "Marcel est très bien. Mais moi, c’est la montre qui m’intéresse. Revenez quand elle sera convenable.",
+    "ouvre": "Rien d’après mardi. Attendu depuis ce matin. Tout est en ordre. C’est très émouvant, je n’avais encore jamais ouvert.",
+    "entrez": "Allez, entrez, monsieur l’accordeur. Et fermez derrière vous, il y a un courant d’année.",
+    "entre": "Je suis entré sans mentir. J’ai seulement dû changer la vérité.",
+    "dit_jeudi": "Jeudi. Neuf heures douze, si vous voulez tout savoir.",
+    "dit_tictac": "Mardi. Tic, tac.",
+    "dit_mardi": "Mardi.",
+    "pourquoi": "Pourquoi cette question ?",
+    "parceque": "Un marchand est entré une fois avec un calendrier de l’année prochaine. On a dû le manger. Le calendrier."
+  },
+  "battant": {
+    "regard": "Battant de cloche, bronze, deux kilos. Trouvé dans un train, sans billet. Il ferait chanter un poteau."
+  },
+  "sandwich": {
+    "regard": "Il est étiqueté : « Sandwich d’O. Passavant. Ne pas perdre. » Jusqu’ici, c’est ma plus belle réussite.",
+    "manger1": "Pas avant midi.",
+    "manger2": "Toujours pas midi. Je commence à comprendre le problème de ce village.",
+    "manger3": "Je le garde pour mercredi. C’est une preuve de confiance."
+  },
+  "etiquettes": {
+    "regard": "Mes étiquettes. J’y écris un nom, une adresse, et l’objet sait où aller. Les gens aussi, parfois.",
+    "usage": "« Étiquettes ». Voilà, elles sont étiquetées. Je dors mieux quand c’est fait."
+  },
+  "horaire": {
+    "regard": "Papier officiel, tampon bien gras. Je connais quelqu’un qui en ferait son déjeuner."
+  },
+  "coupe": {
+    "regard": "Un cadre, des cordes, une poignée. Si on plisse les yeux, c’est une harpe. Si on plisse les oreilles, non.",
+    "jouer": "Aïe. C’est faux. Il me faudrait une note juste pour l’accorder.",
+    "accorde": "Dix cordes, toutes justes. C’est la plus petite harpe du monde, et la seule qui fasse des rondelles.",
+    "concert": "C’était l’intégrale de mon répertoire."
+  },
+  "formulaire": {
+    "signer": "On ne peut pas être son propre témoin. J’ai essayé une fois, je n’étais pas d’accord."
+  },
+  "attestation": {
+    "regard": "« Le témoin certifie que l’agent accorde des instruments. » Signé : deux demi-lunes violettes. C’est vrai, c’est écrit, c’est collant."
+  },
+  "quittance": {
+    "formulaire": "« Formulaire 12-B, Compétence constatée. L’agent Passavant accorde désormais des instruments. À faire signer par un témoin. Espèce non précisée. »",
+    "note": "« Note de bas de page : couvrez-vous, il y a du vent. Ceci n’est pas de l’affection, c’est de la prévention. »"
+  },
+  "combo": {
+    "battant_montre": "Non. Je veux bien l’arrêter, pas l’assassiner.",
+    "battant_coupe": "Trop fort, et toujours faux. C’est au poteau qu’il faut demander la note.",
+    "battant_accorde": "Il est accordé. On ne règle pas un problème résolu à coups de battant.",
+    "battant_sandwich": "J’obtiendrais une crêpe au jambon. Étiquetée, certes.",
+    "coupe_sandwich": "Dix tranches de sandwich, donc dix étiquettes à refaire. Non.",
+    "mures_sandwich": "Le jambon-mûre a été inventé une fois. Nous avons le chapeau de l’inventeur au bureau.",
+    "mures_etiquettes": "« Mûres. » L’étiquette est déjà violette. Je crois que c’est clair.",
+    "mures_formulaire": "J’ai l’encre et le papier. Il me manque quelqu’un pour signer. Un témoin. Avec un bout de quelque chose à tremper.",
+    "etiquettes_sandwich": "Il en a déjà une. Deux, ce serait de l’inquiétude.",
+    "battant": "Le battant a déjà cassé une chose cette semaine. Mon orteil.",
+    "montre": "La montre n’aime pas être mélangée. Elle vient d’une famille de précision.",
+    "sandwich": "Rien ne touche le sandwich. C’est la première règle de la sacoche.",
+    "etiquettes": "Je l’étiquetterai au bureau, au calme, avec la bonne plume.",
+    "mures": "Tout ce que ces mûres touchent devient violet. Restons-en à mes doigts.",
+    "papier": "On ne plie pas, on ne froisse pas, on n’emballe rien avec. C’est écrit au dos, en tout petit.",
+    "coupe": "Ça ferait dix rondelles de quelque chose qui était mieux entier.",
+    "corde_coupe": "Elle est trop longue pour mon coupe-œuf. Elle vient d’un instrument plus grand, avec de plus grandes ambitions.",
+    "battant_corde": "J’obtiendrais une fronde. Je rends des objets, je ne les expédie pas.",
+    "miettes_pain": "Même croûte, même farine. Elles se sont reconnues. C’est touchant, et c’est accablant.",
+    "battant_pain": "Il tiendrait dedans, tout entier. Quelle drôle d’idée. Je l’oublie immédiatement.",
+    "pain_sandwich": "Le sandwich se sent petit. Je les sépare.",
+    "coupe_pain": "Dix cordes contre une croûte pareille ? Je connais le vainqueur.",
+    "corde": "Je préfère ne pas faire de nœud. Une corde de harpe, ça se vexe.",
+    "cle": "Cette clé n’ouvre qu’une chose, et elle est très haute.",
+    "miettes": "Je garde les miettes à part. Une preuve mélangée, ça devient de la chapelure.",
+    "pain": "Le pain est promis à l’aubergiste. Je le lui livre entier, c’est une question de sommeil."
+  },
+  "arrivee": {
+    "1": "L’accordeur ! Enfin ! Neuf heures précises, à quelques années près.",
+    "2": "Monsieur le maire, je rapporte le battant de votre cloche.",
+    "3": "Toute la place a cessé de respirer. Même le pain a cessé de fumer.",
+    "4": "Quelle cloche ?",
+    "5": "Celle qui est au-dessus de votre tête.",
+    "6": "Ah. Celle-là. Nous verrons cela demain.",
+    "7": "En attendant, la harpe est à l’auberge, et le bal est mercredi. C’est vous dire si ça presse."
+  },
+  "boulangerie": {
+    "regard": "Des miches encore chaudes. Si elles sont de ce matin, c’est du pain de quarante ans d’âge. Il se tient bien.",
+    "prendre": "On ne touche pas ! On se présente, on demande, on fait un compliment.",
+    "sandwich": "Du pain d’une autre boulangère ? Rangez ça, il y a des enfants. Enfin, il y en a eu.",
+    "objet": "L’étal est plein, et le règlement interdit de rendre un objet à un pain."
+  },
+  "statue": {
+    "regard": "« À inaugurer mercredi. » Sous le drap, on devine un ventre. Et une promesse.",
+    "drap": "Un coin seulement… Un pied en bronze, très bien ciré. Je ne veux pas gâcher la surprise à quelqu’un, même à la statue.",
+    "etiquette": "« Objet non identifié. » C’est la catégorie la plus remplie de tout le Bureau.",
+    "objet": "Elle a déjà un drap. Je ne vais pas l’habiller davantage."
+  },
+  "horloge": {
+    "regard": "Le cadran n’indique pas l’heure. Il indique « mardi ». Au moins, on est à l’heure toute la journée.",
+    "montre": "Mardi en haut, mardi dans ma poche. Pour une fois, nous sommes tous d’accord.",
+    "objet": "Elle est à six mètres. Mon bras est à la fin de mon épaule."
+  },
+  "pbeffroi": {
+    "regard": "La porte du beffroi. Quelqu’un a graissé la serrure, mais pas les gonds. On ferme plus qu’on n’ouvre.",
+    "ouverte": "Elle est ouverte. Elle a l’air aussi surprise que moi.",
+    "fermee": "Fermée. Et le maire regarde très fort dans l’autre direction.",
+    "cle": "Un tour, deux tours… Elle a grincé un mot que je ne répéterai pas.",
+    "soir": "Il fait nuit là-haut, et je n’ai pas envie de réveiller la vérité à tâtons.",
+    "battant": "Je pourrais frapper avec. Mais annoncer une cloche avec son propre battant, c’est de mauvais goût.",
+    "objet": "Une serrure veut une clé. C’est ce que j’aime chez les serrures."
+  },
+  "pauberge": {
+    "regard": "« Au Lendemain ». C’est un joli nom pour une auberge où il n’arrive jamais.",
+    "objet": "On n’ouvre pas une auberge avec ça. On pousse la porte, et on a l’air fatigué. Je suis prêt."
+  },
+  "rue": {
+    "regard": "La rue descend vers la porte. De loin, on voit une barbe qui monte la garde.",
+    "sortir": "Et si je faisais un petit tour dehors ?",
+    "barnabe": "Halte ! Vous étiez attendu dedans ! Restez attendu !",
+    "objet": "Si je le lance, Barnabé me le rapportera avec une amende."
+  },
+  "maire": {
+    "regard": "Un ventre, une écharpe, et des papiers qui dépassent de partout. Son tampon dit « demain ». Il est très usé.",
+    "salut1": "Cher accordeur ! Tout est en ordre, et si ce n’est pas le cas, ce le sera demain.",
+    "salut2": "Vous encore ! Quel plaisir de vous remettre à plus tard.",
+    "salut3": "Faites vite, je suis débordé depuis ce matin.",
+    "q_cle": "Puis-je avoir la clé du beffroi ?",
+    "r_cle": "La clé ? Pour l’accordeur, une fois la harpe accordée. Un accordeur qui n’accorde pas, c’est un touriste.",
+    "r_cle2": "Et je veux l’assurance que cette cloche restera muette. Muette comme une cloche.",
+    "q_recu": "Pouvez-vous signer mon reçu ? C’est pour la cloche.",
+    "r_recu": "Je ne signe plus rien sans lire. J’ai signé une fois sans lire. Depuis, je ne lis plus non plus.",
+    "q_statue": "Qui est sous le drap ?",
+    "r_statue": "Quelqu’un de très bien. On l’inaugure mercredi. J’ai posé pour les genoux. Et pour le reste.",
+    "q_cloche": "Pourquoi la cloche ne sonne-t-elle plus ?",
+    "r_cloche": "Je n’en sais rien, je regardais ailleurs ! Très loin ! Par là !",
+    "harpe_faux": "J’ai accor… j’ai accor… j’ai à corriger ma phrase.",
+    "harpe_non": "Corrigez, corrigez. Et accordez, surtout.",
+    "harpe_vrai": "J’ai accordé la harpe.",
+    "harpe_ok": "J’ai entendu ça d’ici ! On aurait dit un escalier qui descend au ciel.",
+    "reste_cloche": "Reste cette histoire de cloche. Promettez-moi qu’elle se taira, et la clé est à vous.",
+    "reste_harpe": "Reste la harpe. Accordez-la, et la clé est à vous.",
+    "sonner_faux": "Je ne sonnerai pas la clo… la clo… la clôture.",
+    "sonner_non": "Sonnez les clôtures tant que vous voudrez. Moi, je parle de la cloche.",
+    "demain": "Je ne la sonnerai pas demain.",
+    "merveilleux": "Demain ! Mais c’est merveilleux, demain ! C’est là que je range tout !",
+    "exactement": "J’ai dit exactement ce que j’ai dit.",
+    "politique": "Une harpe juste, et une promesse pour demain. Vous devriez faire de la politique, monsieur. Voici la clé.",
+    "monter": "Montez, admirez, redescendez. Et ne touchez à rien qui résonne.",
+    "battant": "Je ne vois rien. Je regarde ailleurs. J’ai une longue expérience.",
+    "attestation": "Signé par une chèvre ? Très bien. J’ai eu des adjoints moins précis.",
+    "maquette": "Charmant ! C’est la maquette ? La vraie est à l’auberge, en plus grand et en plus faux.",
+    "montre": "Mardi pile ! Voilà un homme ponctuel.",
+    "sandwich": "Non merci, je suis au régime. Je commence demain.",
+    "miettes": "Des miettes ? Dans la corde ? Je n’ai rien dit ! C’est vous qui avez dit « corde » !",
+    "etiquettes": "« Maire. » Merci. Certains matins, ça aide.",
+    "cle": "Gardez-la, vous me la rendrez demain. J’y tiens.",
+    "objet": "Nous étudierons cela demain, en commission."
+  },
+  "philibert": {
+    "regard": "Un facteur tout en longueur. Une araignée a eu le temps de finir sa toile sur sa sacoche, et d’y élever ses enfants.",
+    "salut": "Bonjour. Rien pour vous. Rien pour personne d’autre non plus, enfin rien de nouveau.",
+    "salut_heureux": "Bonjour ! J’ai reçu du courrier ! Vous le saviez ? Moi, je me le répète.",
+    "q_courrier": "Beaucoup de courrier, aujourd’hui ?",
+    "r_courrier": "Le même que tous les mardis. Je le distribue le matin, on me le rend l’après-midi, et on se dit à demain. C’est une façon de parler.",
+    "q_vous": "Et vous, recevez-vous des lettres ?",
+    "r_vous": "Moi ? Non. J’en ai porté onze mille. Jamais une avec mon nom.",
+    "r_vous2": "Ça ne prendrait pas beaucoup de place, pourtant. Un petit papier, avec mon nom et mon adresse. Même une étiquette, je serais content.",
+    "q_ficelle": "Votre paquet a fait un bruit.",
+    "r_ficelle": "C’est la ficelle. Je l’ai trouvée ce matin devant l’auberge. Elle est solide, et elle me tient compagnie.",
+    "q_lettre": "Et celle que vous tenez ?",
+    "r_lettre": "Celle-là ? Elle est… mal affranchie. Il manque le courage.",
+    "q_lettre2": "C’est le timbre le plus cher.",
+    "q_demain": "Quand arrive le courrier de demain ?",
+    "r_demain": "Demain ? On ne m’en a jamais livré. J’ai demandé, pourtant. Ils ont répondu « demain ».",
+    "adresser": "« Monsieur Philibert, facteur, sur la place. » Voilà. Une étiquette avec une adresse, chez nous, c’est une lettre.",
+    "recoit": "C’est… C’est pour moi ? Il y a mon nom. C’est bien moi, Philibert ? Oui. C’est moi !",
+    "recoit2": "Je vais la lire ce soir. Doucement. Une lettre à la fois.",
+    "ficelle": "Tenez, prenez ma ficelle. Je n’ai plus besoin de compagnie, j’ai de la correspondance.",
+    "ding": "Une ficelle qui fait « ding ». Dans un village sans harpe, ce serait étrange.",
+    "deuxieme": "Deux lettres le même jour ? Mon cœur n’y tiendrait pas. Gardez-la pour demain. Enfin, gardez-la.",
+    "sandwich": "« Ne pas perdre. » Quelle pression. Je ne pourrais pas.",
+    "attestation": "Oh, un vrai tampon ! Enfin, un vrai sabot. Je ne vois plus passer de beaux papiers comme ça.",
+    "corde": "Gardez-la, gardez-la. Elle doit manquer à quelqu’un.",
+    "battant": "C’est lourd, hein ? Surtout sur une échelle, la nuit… J’imagine. J’ai beaucoup d’imagination.",
+    "miettes": "Il y en avait déjà quand je suis monté. Monté… me coucher. Bonne nuit. Bonjour.",
+    "objet": "Je veux bien le livrer, mais il n’y a pas d’adresse dessus. Sans adresse, ce n’est qu’un objet. Avec une adresse, c’est une attention."
+  },
+  "honorine": {
+    "regard": "La boulangère. Un couteau à la ceinture, une miche dans les bras, et des bougies d’anniversaire dans le chignon. Allumées.",
+    "salut1": "Bonjour, jeune homme ! Honorine, trente-neuf ans. Je le dis avant qu’on me le demande.",
+    "salut2": "Encore vous ! Trente-neuf ans, toujours. Ça n’a pas bougé.",
+    "soir": "Vous tombez bien, je ferme. Je ferme depuis tout à l’heure, j’aime bien ce moment.",
+    "q_pain": "Il me faudrait un pain.",
+    "r_pain": "Mon pain ne va qu’aux gens honnêtes. C’est un principe, et ça trie.",
+    "quelage": "Alors regardez-moi bien. Quel âge me donnez-vous ?",
+    "q_bougies": "Vous avez des bougies dans les cheveux.",
+    "r_bougies": "C’est mon anniversaire ! Chaque mardi. Je souffle, et je recommence. À force, on a du souffle.",
+    "q_mariage": "Le bal de mercredi, c’est pour quoi ?",
+    "r_mariage": "Pour mon mariage, monsieur ! C’est mercredi. C’est tout près. C’est toujours tout près.",
+    "r_mariage2": "Vous voyez, on n’a pas eu le temps de se poser des questions. Surtout pas moi.",
+    "q_couteau": "Vous coupez beaucoup, avec ce couteau ?",
+    "r_couteau": "Le pain, la croûte, tout ce qui est trop long. Pourquoi, on vous a parlé d’une corde ?",
+    "q_couteau2": "Non. Vous êtes la première.",
+    "miettes": "Ça ne vient pas de chez moi ! Ça vient de quelle corde ?",
+    "miettes2": "Je veux dire : de quel pain ?",
+    "miettes3": "Je n’ai encore posé aucune question. C’est très reposant.",
+    "battant": "Oh ! Le joli rouleau à pâtisserie… Rangez-moi ça. Tout de suite. S’il vous plaît.",
+    "battant2": "Elle est devenue blanche. Il se peut que ce soit la farine.",
+    "pain": "Il est frais du jour. Et le jour, ici, ça se conserve très bien.",
+    "mures": "Pour une tarte ? Mercredi, si j’ai le temps. Et mercredi, je n’aurai pas le temps.",
+    "etiquettes": "« Honorine, trente-neuf… » Vous n’avez pas fini d’écrire. C’est très délicat.",
+    "harpe": "Oh, mon bal ! Un petit bal pour les œufs !",
+    "objet": "C’est gentil, mais si ça ne lève pas au four, je ne sais pas quoi en faire."
+  },
+  "age": {
+    "faux": "Trente-neu… trente neufs… trente œufs.",
+    "oeufs": "Je vends du pain, monsieur, pas des œufs. Regardez mieux.",
+    "vrai": "Soixante-dix-neuf ans. Enfin, soixante-dix-neuf ans et un mardi.",
+    "pardon": "Pardon ?",
+    "vent": "C’est le vent. Il a parlé. Je l’ai laissé faire. Je repasserai.",
+    "bien": "Vous ne faites pas votre âge.",
+    "oh": "Oh ! Oh, celui-là ! Prenez la grosse. Prenez-la, je vous dis !",
+    "mercredi": "Vous me la paierez mercredi. On n’est pas à une nuit près.",
+    "exact": "C’était parfaitement exact. Je n’ai simplement pas précisé dans quel sens."
+  },
+  "cheminee": {
+    "regard": "Un feu superbe, allumé ce matin. Il doit y avoir une forêt derrière.",
+    "papier": "Un document signé ne se brûle pas. Il se classe, puis on le perd, puis je le retrouve.",
+    "sandwich": "Un croque-Passavant ? Non. Il est étiqueté « froid ».",
+    "corde": "Une corde brûlée ne fait plus « ding ». Elle fait « ah ».",
+    "objet": "Je suis payé pour l’inverse."
+  },
+  "encoches": {
+    "regard": "Le mur est couvert d’encoches, par paquets de cinq. Quelqu’un compte quelque chose, avec beaucoup de constance.",
+    "une": "C’est décoratif.",
+    "compter": "Un, deux, trois… mille… J’ai perdu le fil. Il y en a pour des années. Enfin, pour un mardi.",
+    "etiquette": "« Une nuit. » Je colle une étiquette sur la première. Pour les autres, il me faudrait un carton.",
+    "objet": "Je n’ajoute pas de marque sur ce mur. J’aurais peur de fausser le résultat."
+  },
+  "fenetre": {
+    "jour": "On voit les collines, et le soleil qui n’a pas bougé depuis tout à l’heure.",
+    "nuit": "La lune est levée. Elle, au moins, a l’air de savoir quel jour on est.",
+    "objet": "Ce qui passe par une fenêtre finit toujours sur mon bureau, avec un formulaire."
+  },
+  "harpe": {
+    "regard": "La harpe du bal. Il manque une corde au milieu, comme une dent. Elle a gardé le sourire.",
+    "fausse": "Toutes les cordes sont là. Elles ne se parlent pas encore.",
+    "juste": "Accordée. Si je n’étais pas moi, je serais fier. Enfin, je le suis un peu.",
+    "jouer": "Aïe. On dirait un chat qui remplit un formulaire.",
+    "grimbert": "Si c’est une menace, je note l’heure.",
+    "belle": "Oh… Je l’avais oubliée, cette note-là. Elle vient de loin.",
+    "bruit": "Je déduirai ce plaisir de la dette. Enfin, je l’ajouterai.",
+    "poser": "Une boucle en haut, un nœud en bas, un peu de respect au milieu.",
+    "posee": "La ficelle a retrouvé sa famille. Reste à les mettre d’accord. Il me faut une note juste.",
+    "manque": "Le coupe-œuf donne le ton, mais il manque une corde. On n’accorde pas une absence. J’ai essayé avec mon père.",
+    "accorder": "La. Vous entendez, mesdames ? La, comme le coupe-œuf. On suit l’instrument de tête, s’il vous plaît.",
+    "fait": "J’ai accordé une harpe. Une vraie. Il va falloir que je mette à jour ma carte de visite.",
+    "deja": "Elle est déjà juste. Insister, ce serait douter.",
+    "battant": "À la harpe, on pince. On ne frappe pas. C’est la première chose qu’on apprend, ou la dernière.",
+    "sandwich": "Elle couperait très bien le sandwich. Justement.",
+    "etiquette": "« Harpe. » L’étiquette vibre. C’est la première fois que mon écriture chante.",
+    "mures": "Pas de mûres sur la harpe ! La dernière tache date de… de ce matin.",
+    "objet": "Ça ne s’accroche pas, ça ne se pince pas, et ça ne fait pas « ding »."
+  },
+  "sortie": {
+    "regard": "« Départ : demain. » Je comprends mieux que les clients restent.",
+    "objet": "La porte s’ouvre très bien toute seule. Enfin, avec moi."
+  },
+  "celestine": {
+    "regard": "L’aubergiste. Des aiguilles dans le chignon, une bougie à la main, et des cernes qui ont leurs propres cernes.",
+    "salut": "Bienvenue. C’est une nuit, monsieur, une seule. On me l’a promis.",
+    "soir": "Vous voilà avec la nuit. C’est ma plus fidèle cliente.",
+    "corde": "Une corde a sauté ce matin. Elle a filé par la porte. Le facteur ramasse tout ce qui traîne, demandez-lui.",
+    "q_chambre": "Il me faudrait une chambre.",
+    "r_chambre": "Il m’en reste une. C’est un écu. Vous n’avez pas d’écu, ça se voit à vos chaussures.",
+    "r_pain": "Alors apportez-moi un pain. M. Grimbert finit tout, jusqu’aux croûtes, et il met ça sur sa note.",
+    "q_encoches": "Que comptez-vous, sur ce mur ?",
+    "r_encoches": "Une encoche par soir. C’est pour ne pas oublier la nuit de M. Grimbert. Il n’en a pris qu’une. Elle est longue.",
+    "q_harpe": "Qu’est-il arrivé à la harpe ?",
+    "q_grimbert": "Votre client a l’air installé.",
+    "r_grimbert": "Il est là pour une nuit. Il paiera demain, il me l’a juré.",
+    "q_demain": "Et demain, c’est quand ?",
+    "r_demain": "Demain ? Oh, monsieur. Demain n’est jamais arrivé jusqu’ici. La route est mauvaise.",
+    "sandwich": "Il est à votre nom. Ici, on respecte les noms. C’est tout ce qui nous reste d’écrit.",
+    "etiquettes": "« Célestine. Fatiguée. » Vous avez l’œil, monsieur.",
+    "montre": "Mardi, et plus un bruit. Vous me la laisseriez, pour dormir ?",
+    "mures": "Des mûres ? M. Grimbert les mangerait, et il m’en ferait payer les pépins.",
+    "battant": "Cachez ça. Pas ici, pas devant le client. Il a de grandes oreilles sous ce bonnet.",
+    "miettes": "Ah non, je viens de balayer. Ce matin.",
+    "objet": "Je n’ai plus de place pour les affaires des clients. M. Grimbert en a déjà quatorze malles."
+  },
+  "grimbert": {
+    "regard": "Un bonnet de nuit, un nez en forme de reproche, et un contrat qui traîne jusqu’au sol. Il attend. Il fait ça très bien.",
+    "salut1": "Grimbert. Créancier. N’approchez pas du papier, il est à jour.",
+    "salut2": "Encore vous. Le temps, c’est de l’argent. Ici, je fais donc des économies.",
+    "q_attendre": "Vous attendez quelqu’un ?",
+    "r_attendre": "J’attends mercredi. On me doit douze mille écus, « au premier coup de cloche ». Je dors mal, mais je dors sur mes droits.",
+    "q_contrat": "C’est un long papier.",
+    "r_contrat": "C’est un bon papier. Tout y est : la dette, la date, la cloche. Et la signature du maire, tout en bas, très souriante.",
+    "r_contrat2": "Il n’a posé qu’une question, ce jour-là. « Où est-ce que je signe ? »",
+    "q_note": "La chambre est chère, ici ?",
+    "r_note": "Un écu la nuit. C’est honteux. Je refuse de payer avant la fin de la nuit.",
+    "q_note2": "Et la nuit finit quand ? Non, ne répondez pas. Je crois que tout le monde ici évite cette question.",
+    "battant": "Non. On ne montre pas une cloche à l’homme qui attend qu’elle sonne. Je ne mens pas. Je range.",
+    "montre": "Mardi ? Votre montre est complice.",
+    "attestation": "Témoin : une chèvre. J’ai vu des dossiers plus faibles. J’en ai gagné.",
+    "sandwich": "Est-il compris dans la chambre ? Non ? Alors il ne m’intéresse pas.",
+    "pain": "Du pain ! Posez-le là, je le contesterai plus tard.",
+    "pain2": "Il est pour l’aubergiste. Vous pourrez contester l’odeur.",
+    "miettes": "Des miettes. C’est ainsi que commencent les faillites.",
+    "etiquettes": "« À payer. » C’est l’étiquette la plus juste que l’on m’ait jamais collée. Reprenez-la.",
+    "coupe": "Un instrument de musique dans un établissement de sommeil. Je note.",
+    "objet": "Cela a-t-il une valeur ? Alors c’est déjà à moi. Sinon, reprenez-le."
+  },
+  "devise": {
+    "regard": "« Je ne sonne qu’à l’heure. » Voilà une cloche qui a des principes, et un employeur qui en a profité.",
+    "objet": "Je n’atteins pas la poutre. Et elle a déjà quelque chose à dire."
+  },
+  "vue": {
+    "regard": "Tout Sursis-le-Haut d’un coup d’œil. Au loin, l’abribus. Une chèvre me regarde. Elle a raison.",
+    "sandwich": "Un déjeuner avec vue. Mais il n’est toujours pas midi.",
+    "objet": "Lâcher quelque chose d’un beffroi, c’est un délit. Et deux formulaires."
+  },
+  "cloche": {
+    "regard": "Une belle cloche, sans battant. Elle ouvre la bouche depuis quarante ans, et rien ne sort.",
+    "regard2": "Elle attend. Je connais ce regard, c’est celui des objets qu’on vient chercher trop tôt.",
+    "toquer": "Je lui ai fait « toc » du doigt. Tout le village a sursauté. Je les entends sursauter d’ici.",
+    "essai": "Voyons. L’anneau, le crochet… un quart de tour. Doucement, sans la réveiller.",
+    "ajuste": "Il s’ajuste au millimètre. C’est bien lui. C’est bien elle.",
+    "reprendre": "Je le reprends. Je n’ai pas de signature, et j’ai promis pour demain. Enfin, pas pour demain.",
+    "tube": "Quelque chose descend du toit. Il n’y a pas de tuyau. Il n’y a même presque pas de toit.",
+    "formulaire": "« Formulaire 3, Restitution. À faire signer par le propriétaire. Un village n’est pas une personne. Une cloche non plus. Trouvez quelqu’un. »",
+    "note": "« Note de bas de page : ne vous penchez pas. Le Bureau tient à son matériel. Vous êtes compté dedans. »",
+    "encore": "Il s’ajustera aussi bien demain. Enfin, un jour où je n’aurai rien promis.",
+    "mures": "Une cloche violette ? Elle a déjà assez de raisons de se taire.",
+    "coupe": "L’une donne le la à la harpe, l’autre au village. Je ne les présente pas, il y aurait des jalousies.",
+    "objet": "Ce n’est pas un battant. J’ai le battant, je sais à quoi il ressemble."
+  },
+  "corde": {
+    "regard": "La corde s’arrête net, à hauteur d’homme. Elle n’a pas cassé. Elle a été coupée, bien proprement, avec une lame à dents.",
+    "tirer": "Il n’y a plus rien à tirer. Quelqu’un y a pensé avant moi.",
+    "miettes": "Il y a quelque chose dans les fibres. Je gratte… Des miettes.",
+    "pain": "Des miettes de pain, dans un beffroi. Soit la corde déjeunait, soit le couteau avait un autre métier.",
+    "assez": "J’en ai assez pour un soupçon. Pour une tartine, il en faudrait plus.",
+    "etiquette": "« Pièce à conviction n° 1. » J’ai toujours rêvé d’écrire ça.",
+    "objet": "La corde a déjà eu affaire à un objet de trop."
+  },
+  "escalier": {
+    "regard": "Quatre-vingt-douze barreaux. J’en ai compté quatre-vingt-treize, mais le dernier était le sol.",
+    "soir": "Le jour baisse. C’est étrange : ici, les jours ne passent pas, mais ils tombent quand même.",
+    "nuit": "Il fait nuit. J’ai un battant, des miettes, et personne pour signer. Il me faut une chambre.",
+    "objet": "Je descends déjà avec trop de choses. J’irai mieux après, je crois."
+  },
+  "ficelle": {
+    "regard": "Une ficelle dorée, tendue, trop élégante pour du courrier.",
+    "jouer": "Ding. C’est une ficelle qui a fait des études."
+  },
+  "cle": {
+    "regard": "La clé du beffroi. Elle est tiède. Le maire la serrait très fort."
+  },
+  "miettes": {
+    "regard": "Des miettes prises dans une corde coupée. Croûte épaisse, cuisson lente. Je pourrais presque lire la signature.",
+    "gouter": "Non. On ne mange pas une preuve. Même si elle sent très bon."
+  },
+  "pain": {
+    "regard": "Une miche énorme. On pourrait y cacher un chat. Je n’ai pas dit qu’il fallait.",
+    "manger": "Elle n’est pas pour moi, elle est pour ma chambre. C’est la première fois que je tiens un lit sous le bras."
+  },
+  "nuit": {
+    "pain": "Oh, une grosse ! Je vais la cacher sous le matelas. Le mien.",
+    "une": "Voici votre chambre. C’est une nuit, monsieur. Une seule.",
+    "encoche": "Célestine prend son couteau et fait une encoche au mur. Elle ne la regarde pas.",
+    "cloches": "Vous, l’accordeur. Vous vous y connaissez, en cloches ?",
+    "vue": "De vue.",
+    "dormez": "Dormez bien. Mercredi, nous aurons tous beaucoup à entendre.",
+    "oreiller": "Bonne nuit. Je mets ma sacoche sous l’oreiller. On ne vole pas un homme qui ronfle dessus.",
+    "pas": "Des pas dans l’escalier. Quatre pieds. Ou deux fois deux.",
+    "odeur": "Une main sous l’oreiller. Une odeur de pain chaud. Puis plus rien.",
+    "bonjour": "Bonjour. Enfin, rebonjour, puisque nous sommes mardi.",
+    "legere": "Ma sacoche est plus légère. De deux kilos, environ. C’est agréable.",
+    "inquiet": "Non. Ce n’est pas agréable. C’est très inquiétant. Le battant a disparu !",
+    "oreiller2": "Il y a un tube pneumatique dans l’oreiller. J’ai dormi dessus. Voilà donc ce que c’était, ce rêve.",
+    "formulaire": "« Formulaire 1 bis, Perte d’un objet trouvé. Félicitations, agent Passavant, c’est une première au Bureau. »",
+    "note": "« Note de bas de page : dormez-vous assez ? Cette question est réglementaire. J’attends la réponse. »",
+    "dormi": "Bien dormi, monsieur ? C’était une nuit. Une seule.",
+    "fin": "Quelqu’un ici a mon battant. Et quelqu’un ici a mis de la farine sur ma sacoche."
+  },
+  "acte": {
+    "acte2": {
+      "menu": "Acte 2",
+      "titre": "Acte 2 : Un village de coupables",
+      "texte": "La harpe est juste, la promesse est tenue, et le battant a disparu. Tout le village a bien dormi, sauf quelqu’un. Quelqu’un qui sentait le pain chaud."
+    },
+    "acte3": {
+      "menu": "Acte 3",
+      "titre": "Acte 3 : Laisser venir mercredi",
+      "texte": "Le battant est retrouvé. Demain, la cloche sonnera et le village devra douze mille écus. Il reste une nuit pour prouver que quarante ans ont passé."
+    },
+    "acte1": {
+      "menu": "Acte 1"
+    }
+  },
+  "reveil": {
+    "inventaire": "Inventaire. Sacoche : une. Battant : zéro. C’est le genre de colonne que Mme Quittance souligne deux fois.",
+    "mures": "J’ai aussi mangé les mûres au petit déjeuner. Au moins, là, je connais le coupable.",
+    "formulaire": "« Formulaire 2, Aveu spontané. Un battant, un coupable, une ligne. À rapporter signé. »",
+    "note": "« Note de bas de page : ne revenez pas avec plusieurs coupables. Le Bureau n’a pas la place. »",
+    "pas": "Vous avez entendu l’escalier, cette nuit ? Il a craqué quatre fois.",
+    "quatre": "J’ai cru que c’étaient quatre clients. J’étais si contente que je me suis rendormie.",
+    "quatre2": "Quatre fois. Une personne très lourde, donc. Ou très indécise."
+  },
+  "harpe2": {
+    "regard": "Elle est juste, et elle a retrouvé toutes ses cordes. Elle se tient plus droite, je trouve.",
+    "jouer": "Doucement, monsieur. C’est joli, mais ce n’est pas encore un morceau."
+  },
+  "celestine2": {
+    "salut": "Bien dormi ? Mal ? Je note « bien ».",
+    "q_nuit": "Vous n’avez rien vu, cette nuit ?",
+    "r_nuit": "J’ai vu mes paupières. C’était très attendu, je ne pouvais pas les faire patienter.",
+    "q_jouer": "Vous savez jouer de la harpe ?",
+    "r_jouer": "Je devais jouer au bal. Je connais tout le morceau, sauf la première note.",
+    "r_note": "Il me manque la première. Après, elles se tiennent la main.",
+    "q_coupables": "Qui pourrait m’en vouloir ?",
+    "r_coupables": "À vous ? Personne. À ce que vous aviez sous l’oreiller ? Prenez une chaise.",
+    "la": "La première note, ce ne serait pas la mienne ?",
+    "la2": "Oh. Oui. C’est elle. Attendez, ne bougez plus, les autres arrivent.",
+    "joue": "Voilà. Toute la valse. Elle était rangée derrière la vaisselle.",
+    "grimbert": "Cela sera-t-il répété ? J’ai le sommeil contractuel.",
+    "encore": "C’est bon, je la tiens. Ce soir, je joue pour qui voudra.",
+    "aveux": "Avouer quoi ? D’avoir dormi ? Je le signe tout de suite, et en grand."
+  },
+  "grimbert2": {
+    "salut": "Bonjour. Toujours pas mercredi ? Prévenez-moi.",
+    "q_nuit": "Avez-vous entendu quelqu’un, cette nuit ?",
+    "r_nuit": "Quatre personnes, l’une après l’autre. La deuxième sentait le papier. J’ai cru que vous receviez.",
+    "q_payer": "Allez-vous régler votre chambre ?",
+    "r_payer": "Je réglerai demain, comme convenu. Une nuit, un écu. Je n’ai qu’une parole, et je n’en change jamais. Surtout pas de date.",
+    "aveux": "Un aveu ? Je n’en signe pas, j’en collectionne."
+  },
+  "boulangerie2": {
+    "regard": "La boulangère est dans son fournil. L’étal est tout seul, et il se tient bien."
+  },
+  "fleches": {
+    "mairie": "« Mairie ». La flèche hésite un peu vers la gauche, comme le maire.",
+    "poste": "« Poste ». Quelqu’un a ajouté au crayon : « sans se presser ».",
+    "objet": "Le poteau n’a besoin de rien. Il sait où il va, c’est même son métier."
+  },
+  "statue2": {
+    "regard": "« À inaugurer mercredi. » Sous le drap, à hauteur de nez, quelque chose brille.",
+    "drap": "Le ruban est noué. Un ruban d’inauguration, ça ne se dénoue pas. Ça se coupe, avec un discours.",
+    "discours": "Mesdames, messieurs, personne : ceci n’est pas une inauguration. C’est une répétition.",
+    "voila": "Voilà. C’est bien le maire. Le sculpteur a eu le courage de tout garder.",
+    "nez": "Il porte des lunettes. Des vraies. Le bronze, lui, a une vue excellente.",
+    "sans": "Sans ses lunettes, la statue regarde ailleurs. La ressemblance est frappante.",
+    "rien": "Il ne lui reste rien d’amovible. J’ai vérifié, avec tact.",
+    "prendre": "Objet perdu : une paire de lunettes. Lieu : un nez. Je ne pensais pas remplir cette case un jour.",
+    "rendre": "Non, elles sont au modèle, pas à la copie.",
+    "objet": "Il a déjà tout ce qu’il faut pour ne pas bouger."
+  },
+  "barnabe2": {
+    "regard": "Barnabé a quitté sa porte. Il a posé sa hallebarde bien droite, pour que ça se remarque moins.",
+    "salut": "Halte ! Il y a un voleur dedans. Alors je garde dedans.",
+    "salut2": "Halte. Enfin, non. Passez. Je crois que j’ai un peu perdu le goût du « halte ».",
+    "q_dedans": "Vous ne gardez plus la porte ?",
+    "r_dedans": "Si le voleur veut sortir, il tombera sur la porte. S’il veut rester, il tombera sur moi. Je suis très content de mon plan.",
+    "q_cles": "Qui a les clés du village ?",
+    "r_cles": "Moi ! Toutes. Celle de l’auberge aussi. Et personne ne me les a demandées cette nuit. Pourquoi vous me regardez ?",
+    "q_mer": "Que ferez-vous mercredi ?",
+    "r_mer": "Je pars voir la mer ! J’ai écrit au port pour savoir si elle est ouverte. J’attends la réponse.",
+    "r_mer2": "Ça ne fait qu’un jour, hein. La poste, il faut lui laisser le temps.",
+    "carte": "C’est pour vous. Elle s’était perdue. Elle va mieux.",
+    "lit": "« Cher monsieur, la mer est toujours là. Elle vous attend. Prenez un gilet. »",
+    "grande": "Elle a l’air grande. Elle est grande comment, en vrai ? Non. Ne me dites pas.",
+    "ouvert": "C’est moi. Cette nuit-là, on a frappé. J’ai ouvert le beffroi, et je n’ai pas demandé qui.",
+    "garde": "La cloche allait encore très bien, je vous assure. Un garde, ça n’ouvre pas. Moi, j’ai ouvert.",
+    "petite": "Mon sac était prêt. Et j’ai pensé : si elle est toute petite ? Si j’ai attendu toute ma vie une flaque ?",
+    "mer": "Votre vie, à vingt ans, c’est encore court.",
+    "nuit": "Oui. Très court. Et hier soir on a frappé à l’auberge, alors j’ai rouvert. J’ai honte, monsieur. Où est-ce qu’on signe ?",
+    "signe": "C’est signé. J’ai mis mon âge en face. Je l’ai mis au crayon.",
+    "aveux": "Moi, avouer ? Je suis garde ! J’avouerai quand quelqu’un me demandera un mot de passe.",
+    "miettes": "Elles étaient sur la rampe de l’auberge, ce matin. Enfin, j’imagine. Il fait souvent des miettes, ici.",
+    "corde": "Rangez ça ! Une corde coupée, ça peut encore mordre."
+  },
+  "cloche2": {
+    "regard": "Elle a failli parler, hier. Elle ne dit rien, mais elle le dit moins fort.",
+    "objet": "C’est le battant qu’il lui faut, et je l’ai perdu. C’est la première fois que je n’ose pas regarder un objet en face."
+  },
+  "corde2": {
+    "regard": "Coupée net, par une lame à dents. On voit même le rythme : trois grandes, une petite, trois grandes.",
+    "prendre": "J’en prends un bout. Une pièce à conviction, ça tient dans la poche, sinon c’est un meuble.",
+    "comparer": "Il me faudrait maintenant autre chose, coupé par le même couteau.",
+    "assez": "J’en ai déjà pris un bout. Si je continue, je deviens complice.",
+    "sandwich": "Le sandwich, je peux le comparer dans ma sacoche. Avec un bout de corde, ce sera moins haut."
+  },
+  "farine": {
+    "regard": "De la farine. Il y a des empreintes de doigts, et une empreinte de casquette. Quelqu’un a réfléchi, appuyé là.",
+    "prendre": "J’en ai déjà sur la sacoche. Quelqu’un m’en a offert cette nuit.",
+    "objet": "Tout ce que je mets là-dedans ressort plus vieux."
+  },
+  "gateau": {
+    "regard": "Une pièce montée à trois étages. En haut, une mariée en sucre. Toute seule. Elle a de la place.",
+    "marie": "Le marié ? Il est tombé derrière l’étagère. Je le ramasserai mercredi.",
+    "prendre": "On ne touche pas ! Il a quarante… il est frais de ce matin !",
+    "miettes": "Ce ne sont pas les mêmes. Celles-là sont assez dures pour faire du gravier.",
+    "objet": "On ne pose rien sur un gâteau de mariage. À part deux personnes, et il en manque déjà une."
+  },
+  "miche": {
+    "regard": "La plus grosse miche que j’aie vue. Un petit carton dit : « Pour mercredi ». Hier, elle n’était pas là.",
+    "mercredi": "C’est pour mon mariage ! Je l’ai faite cette nuit. Je n’arrivais pas à dormir. Enfin, si. J’ai dormi. J’ai pétri en dormant.",
+    "toquer": "Un bon pain doit sonner creux. Celui-ci fait « dong ».",
+    "creuse": "C’est la croûte ! Je fais une croûte très… musicale. Laissez-la refroidir.",
+    "prendre": "Elle pèse le poids d’un pain. Plus deux kilos, environ.",
+    "miettes": "Même croûte que dans la corde. Tous les chemins mènent à cette table.",
+    "etiquette": "« Pain. » J’ai hésité avant d’écrire. Ma plume aussi.",
+    "ciseaux": "Pas avec ça ! Un pain, ça se coupe au couteau. Et celui-là, ça ne se coupe pas du tout.",
+    "objet": "Pas touche à ma miche ! Elle est émotive."
+  },
+  "four": {
+    "regard": "Le four d’Honorine. Il a tourné toute la nuit. Il est le seul à ne pas s’en cacher.",
+    "papier": "Brûler un aveu avant de l’avoir obtenu, ce serait prendre de l’avance."
+  },
+  "honorine2": {
+    "regard": "Honorine pétrit une boule de pâte qui ne lui a rien fait. Le couteau est à sa ceinture.",
+    "salut": "Entrez, entrez ! Je n’ai rien fait ! Bonjour !",
+    "salut2": "Ah, c’est vous. Asseyez-vous sur un sac. Je suis plus légère, je crois que je vais rater mes brioches.",
+    "q_nuit": "Où étiez-vous, cette nuit ?",
+    "r_nuit": "Dans mon lit ! Je rêvais de levure. C’était un rêve très long, et il a bien gonflé.",
+    "q_nuit2": "Il y a de la farine sur mon oreiller.",
+    "q_couteau": "C’est un beau couteau.",
+    "r_couteau": "C’est mon meilleur ami. Je tranche tout ce qu’on me donne. Le pain, les jambons, les discussions.",
+    "r_couteau2": "Vous avez quelque chose à trancher ? Donnez, ça m’occupera les mains.",
+    "q_marie": "Et le marié ?",
+    "r_marie": "Très bien, je crois. Il attend mercredi, en bas, à la gare. J’espère qu’il s’est assis.",
+    "coupe": "Un sandwich ! Entier ! Donnez-moi ça, on ne mange pas un sandwich entier, on n’est pas des bêtes.",
+    "coupe2": "Attendez, il est étiqu…",
+    "net": "Et voilà. Net. C’est la signature de la maison.",
+    "deux": "« Ne pas perdre. » Je n’en ai perdu que la moitié. Mais regardez cette coupe. Trois grandes dents, une petite.",
+    "corde": "Une corde ? Oh, ça peut être n’importe quel couteau. Il y en a plein. Il y en a au moins un.",
+    "demi": "Belle coupe, hein ? Je la reconnaîtrais entre mille. Enfin, je veux dire que je ne la reconnais pas.",
+    "preuve": "Voici la corde de la cloche. Voici mon déjeuner. Ils ont été coupés par la même personne.",
+    "dents": "Trois grandes, une petite. Il a perdu une dent sur un pain de seigle. Moi, c’était la veille de mes noces.",
+    "coupee": "C’est moi. J’ai coupé la corde. Toute seule.",
+    "envie": "J’avais la robe, la pâte et la liste. J’avais tout, sauf l’envie. Alors je me suis dit : encore un jour. Juste un.",
+    "porte": "La porte du beffroi était déjà ouverte. J’y ai vu un signe. J’aurais dû y voir quelqu’un.",
+    "farine": "Et cette nuit, j’ai eu peur, et je suis montée chez vous. Le reste, je vous le dirai. Pas aujourd’hui. Où est-ce qu’on signe ?",
+    "signe": "J’ai déjà signé. À la farine, mais ça tient.",
+    "aveux": "Un aveu ? Mais je n’ai rien fait ! Et ce que j’ai fait, vous n’en avez pas la preuve !",
+    "miettes": "Des miettes, tout le monde en a. Le maire en a dans la moustache. Il me faudrait plus que des miettes, à moi. Enfin, à vous.",
+    "ciseaux": "Les ciseaux du maire ! Il ne s’en est jamais servi. Il avait trop peur d’ouvrir quelque chose."
+  },
+  "boite": {
+    "regard": "« Prochaine levée : demain. » Elle est pleine jusqu’à la fente. C’est la boîte la plus optimiste du pays.",
+    "main": "J’ai touché une enveloppe, une autre enveloppe, et quelque chose qui a soupiré.",
+    "etiquette": "« Fragile. » On ne sait jamais ce que les gens s’écrivent.",
+    "objet": "Ce n’est pas affranchi. Je connais le règlement, j’en ai rêvé."
+  },
+  "tuyau": {
+    "regard": "Un tuyau pneumatique. Il ne va nulle part. Je crois que Mme Quittance l’a fait poser par politesse.",
+    "objet": "Je ne lui envoie rien sans formulaire. La dernière fois, elle m’a renvoyé mon chapeau. Classé."
+  },
+  "affiche": {
+    "regard": "« La mer. Un jour. » Quelqu’un a usé le papier, juste au bord de l’eau. À force de le toucher.",
+    "objet": "Je ne vais rien accrocher dessus. Il y a déjà un horizon."
+  },
+  "casiers": {
+    "regard": "Chaque habitant a son casier, et le même courrier depuis quarante ans. Tout est parfaitement en ordre.",
+    "carte": "Tiens. Dans le casier « mercredi », il y a une carte postale. « Monsieur Barnabé, garde, à la porte. »",
+    "prendre": "Holà ! On ne prend pas le courrier des gens. Moi, je l’ai toujours su. C’est même mon seul principe.",
+    "etiqueter": "Ces étiquettes sont penchées. Vous permettez ? C’est plus fort que moi.",
+    "parfait": "Par ordre alphabétique, puis par taille, puis par sentiment. C’est impeccable. Plus personne ne va s’y retrouver.",
+    "ou": "Mais… Où est le casier « mercredi » ? Où est la carte de Barnabé ?",
+    "perdue": "Je l’ai perdue ! Onze mille lettres, et j’en ai perdu une ! Je ne sais plus du tout où elle est !",
+    "ranges": "Tout est étiqueté, et tout est introuvable. J’ai fait du très bon travail.",
+    "objet": "Non, non, ça n’a pas d’adresse. Je serais obligé de m’y attacher."
+  },
+  "philibert2": {
+    "regard": "Philibert trie. Il a une étiquette épinglée sur le cœur. C’est la mienne.",
+    "salut": "Bienvenue à la poste ! J’ai relu ma lettre ce matin. Elle tient toujours.",
+    "salut2": "Bonjour. J’ai avoué, et j’ai reçu un accusé de réception. C’est une journée très complète.",
+    "q_carte": "Pourquoi ne pas livrer la carte de Barnabé ?",
+    "r_carte": "Elle est datée de mercredi. Je ne peux pas livrer demain aujourd’hui. Le règlement est formel, et moi, je suis timide.",
+    "r_carte2": "Si elle était perdue, ce serait votre affaire. Mais ici, monsieur, rien ne se perd. J’ai des étiquettes.",
+    "perdue": "Cette carte est un objet perdu.",
+    "metier": "Oh oui ! Très perdu ! Et vous, vous êtes du métier ! Cherchez, cherchez !",
+    "trouvee": "Casier « Sentiment, grand format ». La voilà. Je la prends en charge, au nom du Bureau.",
+    "perdue_non": "Cette carte est un objet per… un objet permanent.",
+    "la": "Permanent, oui. Dans le casier « mercredi ». Je sais exactement où elle est. C’est ma fierté.",
+    "q_peur": "Vous avez l’air inquiet.",
+    "r_peur": "J’ai posté quelque chose, une fois. À la mairie. Personne n’a jamais répondu. C’est affreux, monsieur, et c’est très reposant.",
+    "fermee": "Je connais cette enveloppe. Elle n’est pas ouverte. Tant qu’elle n’est pas ouverte, elle n’est pas arrivée. C’est la règle.",
+    "arrivee": "Vous l’avez ouverte. Elle est arrivée ! Il lui a fallu… Elle a mis le temps.",
+    "revient": "J’en ai porté onze mille, et c’est la première qui me revient avec quelqu’un derrière.",
+    "decroche": "C’est moi. J’ai décroché le battant. La corde était déjà par terre quand je suis monté. Il faisait noir. J’ai cru que c’était le destin, et je lui ai tenu l’échelle.",
+    "lendemain": "J’avais une lettre à remettre, le lendemain. J’ai préféré qu’il n’y ait pas de lendemain.",
+    "quelle": "C’est celle que vous avez à la main ?",
+    "sacoche": "Je ne vois pas de lettre. Et cette nuit, je suis entré dans votre chambre, votre sacoche était ouverte et vide. Je l’ai refermée. Ça me paraissait plus correct. Où est-ce qu’on signe ?",
+    "signe": "C’est signé, en deux exemplaires. J’ai gardé le double. Ça me fait du courrier.",
+    "aveux": "Je ne peux pas dire ces choses-là. Je peux seulement les écrire. Et je les ai déjà écrites. Enfin, non. Bonjour.",
+    "carte": "Vous l’avez retrouvée ! Portez-la-lui, vous. Moi, je n’ai pas le droit avant mercredi."
+  },
+  "invite": {
+    "q_reunir": "Comment réunir quatre personnes qui s’évitent ?",
+    "r_reunir": "On ne peut pas. Elles ne sortiraient que pour le bal. Et le bal, c’est mercredi.",
+    "r_reunir2": "À moins que ce soit la répétition. La répétition, c’est toujours la veille. Mais il faudrait de la musique.",
+    "vrai": "Il y a une répétition du bal, ce soir.",
+    "ecrit": "Une répétition ! Avec la harpe ! Alors il faut des invitations. Par écrit. Une par personne, avec le nom dessus.",
+    "faux": "Il y a une répéti… une répéti… une répartie qui me manque.",
+    "musique": "Ça arrive. Une répétition, il faudrait déjà de la musique.",
+    "ecrire": "« Honorine. » « Barnabé. » « Monsieur le maire. » Et vous, Philibert : « Philibert ». C’étaient mes dernières étiquettes.",
+    "neuf": "Du courrier neuf ! Avec la date d’aujourd’hui ! Reculez, monsieur, je vais courir.",
+    "porte": "Et j’en ai une pour moi ! Je vais me la livrer en dernier, pour l’attendre un peu.",
+    "nuit": "On entendit un facteur courir dans tout le village. Personne ne se rappelait que cela faisait ce bruit."
+  },
+  "courrier": {
+    "regard": "Le courrier que le maire lira demain. Sur le dessus, une vieille enveloppe : « À qui de droit ».",
+    "prendre": "Je suis qui de droit, c’est signé. Donc cette lettre est pour moi. C’est la première fois que mon métier m’écrit.",
+    "qui": "« À qui de droit. » Je n’ouvre pas le courrier des autres, et je ne sais pas qui est qui de droit.",
+    "jamais": "Moi non plus ! Je l’attends depuis ce matin. Il faudrait qu’il se présente, avec un papier signé.",
+    "etiquette": "L’enveloppe a déjà son adresse. C’est à moi qu’il en manque une.",
+    "objet": "Je n’ajoute rien. Le maire a déjà un mardi très chargé."
+  },
+  "portrait": {
+    "regard": "Le maire, par un peintre qui l’aimait bien. Il plisse les yeux, comme s’il cherchait le peintre.",
+    "lunettes": "Le portrait non plus n’y voit rien, mais lui, il ne signe pas.",
+    "objet": "Le portrait est déjà accroché. C’est plus que n’en dit son conseil municipal."
+  },
+  "calendrier": {
+    "regard": "Une éphéméride. « Mardi. » On voit bien que la page du dessous existe. On voit bien que personne n’y touche.",
+    "arracher": "Je tire un tout petit coin… Tout le bâtiment a retenu son souffle. Je repousse le petit coin.",
+    "objet": "Elle ne veut rien sur elle. Surtout pas demain."
+  },
+  "bureau": {
+    "regard": "Un encrier sec, trois piles de papiers et un dossier « Urgent » avec un oiseau empaillé dessus. Non. Il dort.",
+    "ranger": "Ne rangez pas ! Je sais exactement où rien ne se trouve.",
+    "etiquette": "« Bureau. » Elle est sur la pile. La pile l’a mangée.",
+    "objet": "Si je le pose là, il sera signé."
+  },
+  "classeurs": {
+    "regard": "Trois tiroirs : « À lire », « À relire », « À avoir lu ». Tout déborde du premier."
+  },
+  "maire2": {
+    "regard": "Le maire signe des papiers en les tenant à bout de bras. Puis à bout de bras de quelqu’un d’autre.",
+    "salut": "Cher ami ! Entrez, qui que vous soyez !",
+    "salut2": "Oh ! C’est vous ! Je vous reconnais, maintenant. C’est très pratique.",
+    "q_lire": "Vous avez lu tout ça ?",
+    "r_lire": "Lire ? J’ai perdu mes lunettes mardi. Juste avant de signer l’emprunt. J’ai signé là où c’était flou.",
+    "r_lire2": "Le sculpteur me les avait prises, pour la ressemblance. Il a dit : « Je vous les rends mercredi. »",
+    "q_signer": "Vous signez beaucoup ?",
+    "r_signer": "Tout ce qu’on me tend ! Une fois, j’ai signé un canard. Il est conseiller municipal.",
+    "q_statue": "Peut-on découvrir la statue ?",
+    "r_statue": "Impossible avant mercredi. Je répète le discours tous les jours, mais inaugurer, non.",
+    "q_statue2": "Répéter, c’est permis ?",
+    "r_statue2": "Bien sûr ! Une répétition, ça ne compte pas. C’est tout le charme.",
+    "q_repeter": "Et si l’on répétait l’inauguration ?",
+    "r_repeter": "Répéter… l’inauguration ? Mais c’est parfait ! On coupe tout, et rien n’arrive ! Prenez les ciseaux.",
+    "r_ruban": "Coupez le ruban bien droit. Et si c’est raté, ce n’est pas grave, ça n’a pas lieu.",
+    "droit": "Je suis qui de droit.",
+    "servez": "C’est donc vous ! Enfin ! Vous avez une lettre, dans le panier. Elle vous attend depuis ce matin.",
+    "droit_non": "Je suis qui de dr… qui de drôle.",
+    "papier": "Drôle, je ne dis pas. Mais pour être qui de droit, il faut un papier signé. Tendez, je signe.",
+    "ecrire": "« Odilon Passavant, qui de droit. » Pourriez-vous signer cette étiquette ?",
+    "signe_sans": "Avec plaisir ! Et félicitations pour votre canard.",
+    "lit_signe": "Voyons… « qui de droit ». C’est écrit, donc c’est vrai. C’est merveilleux, de savoir ce qu’on signe.",
+    "officiel": "C’est officiel. Je suis qui de droit. Je me sens comme avant, mais avec un tampon.",
+    "deja": "Vous êtes déjà qui de droit. Ne soyez pas gourmand.",
+    "perdues": "Monsieur le maire, vous avez perdu ceci. Un mardi.",
+    "met": "Mes lunettes ! Oh. Oh ! Il y a des bords aux choses !",
+    "vous": "Et vous avez une moustache ! Et là, c’est… c’est l’emprunt. Douze mille écus. J’ai signé ça ? Avec un petit soleil ?",
+    "lit": "Je pensais que c’était pour un banc.",
+    "avoue": "C’est moi, le coupable. Cette nuit-là, le beffroi était ouvert, et il y avait de la lumière en haut. J’étais le maire. Il fallait monter.",
+    "tchac": "J’ai regardé ailleurs. Et d’ailleurs, j’ai entendu « tchac ».",
+    "ailleurs": "Regarder ailleurs, ce n’est pas un crime.",
+    "nuit": "Quarante ans, monsieur, c’est long, pour un ailleurs. Et hier, dans le couloir de l’auberge, j’ai recommencé. Où est-ce qu’on signe ? Je vais lire d’abord.",
+    "signe": "J’ai signé après avoir lu. J’en tremble encore. C’est donc ça, écrire.",
+    "aveux": "Donnez, je signe ! Ah, il faut avouer quelque chose avant ? Alors, demain.",
+    "lettre": "Elle est pour qui de droit. Ne me dites pas ce qu’il y a dedans. Je dormais très bien.",
+    "corde": "Je ne vois pas ce que c’est. Vraiment pas. Je ne vois rien, monsieur, à moins de deux mètres. Et au-delà non plus.",
+    "harpe": "La jolie petite harpe ! J’ai reconnu le son. Je reconnais encore les sons.",
+    "q_contrat": "Avez-vous relu l’emprunt ?",
+    "r_contrat": "« Toute dette est due mercredi, au premier coup de cloche. » Toute dette ! C’est d’une tristesse. Il n’a rien oublié, cet homme.",
+    "vierge": "Une étiquette vierge ? Je signe n’importe quoi, monsieur, mais pas rien. Il faut un mot dessus."
+  },
+  "bal": {
+    "joue": "Je commence par la première. Après, elles se débrouillent.",
+    "discours": "Mes chers amis, ceci est une répétition ! Rien de ce qui se passe ce soir n’a lieu !",
+    "annonce": "Merci d’être venus. Le Bureau demande qui a volé le battant. Il y a une ligne.",
+    "moi_h": "C’est moi.",
+    "moi_p": "Non, c’est moi.",
+    "moi_b": "Pardon, j’étais là avant !",
+    "moi_m": "Un peu d’ordre ! Le coupable, c’est votre maire, comme pour tout le reste !",
+    "ligne": "Le formulaire n’a qu’une ligne. Il va falloir écrire petit. Et dans l’ordre."
+  },
+  "ordre": {
+    "barnabe": "Barnabé, à vous.",
+    "ouvert": "On a frappé. J’ai ouvert la porte du beffroi. Tout allait encore bien, là-haut. C’est après que je me suis assis.",
+    "maire": "Monsieur le maire, à vous.",
+    "lumiere": "J’ai vu la porte ouverte, et une lumière qui montait. J’ai regardé ailleurs. J’étais très bien placé pour ça.",
+    "porte": "J’ai vu la porte du beffroi ouverte. Mais qui donc l’avait ouverte ? Je ne peux pas être le premier, je ne suis jamais le premier !",
+    "honorine": "Honorine, à vous.",
+    "tchac": "Je suis montée avec ma bougie. J’ai coupé la corde. Tchac. Puis j’ai soufflé la bougie, parce que j’avais honte devant elle.",
+    "entendu": "Permettez ! Ce « tchac », je l’ai entendu. Donc je regardais déjà ailleurs. Je tiens à ma place.",
+    "philibert": "Philibert, à vous.",
+    "corde": "Ah non, pas encore. La corde était déjà par terre. J’ai même marché dessus. J’ai dit pardon.",
+    "noir": "Je suis monté dans le noir. La corde était par terre. J’ai décroché le battant, je l’ai emporté loin, et je l’ai laissé dans un bus.",
+    "silence": "Ils se regardèrent. C’était la première fois depuis longtemps que quelqu’un regardait quelqu’un.",
+    "seule": "Alors on était quatre. J’ai cru que j’étais toute seule à avoir fait ça.",
+    "seul": "Moi aussi, j’étais tout seul.",
+    "quatre": "On a été tout seuls à quatre ? Mais on aurait pu manger ensemble !",
+    "commission": "C’est même une majorité. J’aurais dû le mettre au vote.",
+    "hier": "Et cette nuit, à l’auberge ? L’escalier a craqué quatre fois.",
+    "auberge": "On a frappé, j’ai ouvert. J’ai un vrai problème avec les portes.",
+    "couloir": "J’étais dans le couloir. J’ai regardé ailleurs. Je progresse, c’était un couloir étroit.",
+    "politesse": "Moi, je suis arrivé après. La sacoche était vide. Je l’ai refermée.",
+    "pain": "Et moi, j’étais passée avant lui. J’ai pris le battant. Je ne savais pas où le mettre, alors je l’ai mis au chaud.",
+    "couteau": "Il est dans la miche de mon mariage. Prenez mon couteau, monsieur. Coupez-la, vous. Moi, j’ai déjà assez coupé."
+  },
+  "miche2": {
+    "regard": "La miche du mariage. Elle trône au milieu de la fête, comme un marié qui aurait gonflé.",
+    "toquer": "« Dong. » Un pain qui donne l’heure. Il n’y a plus de doute, seulement de la croûte.",
+    "couper": "Trois grandes dents, une petite. À la santé des mariés. Enfin, de la mariée.",
+    "voila": "Le voilà. Doré, croustillant, et parfaitement intact. Bonsoir, vous.",
+    "cuit": "Quarante minutes à four chaud. Je n’ai jamais rien raté, même ça.",
+    "objet": "Pas avec ça ! On ne coupe pas un secret avec n’importe quoi."
+  },
+  "lampions": {
+    "regard": "Les lampions du bal. Ils étaient prêts depuis longtemps. Ils éclairent comme s’ils s’excusaient du retard.",
+    "objet": "Trop haut. Et la lumière n’a rien demandé."
+  },
+  "honorine3": {
+    "regard": "Elle a soufflé une bougie de son chignon, pour l’ambiance. Il en reste beaucoup.",
+    "avant": "C’est moi, je vous dis ! Demandez-moi quand vous voudrez !",
+    "apres": "Coupez, coupez. J’ai hâte et je ferme les yeux.",
+    "objet": "Plus tard. Ce soir, je suis coupable, ça m’occupe."
+  },
+  "maire3": {
+    "regard": "Le maire regarde sa statue, avec ses lunettes. Il a l’air de chercher qui c’est.",
+    "avant": "Procédons par ordre ! Il y a sûrement un ordre !",
+    "apres": "La miche, monsieur. Je regarde. Vous voyez ? Je regarde !"
+  },
+  "philibert3": {
+    "regard": "Il a couru dans tout le village, et il a rougi en livrant l’invitation d’Honorine.",
+    "avant": "Je peux tout répéter, mais dans l’ordre du courrier.",
+    "apres": "Allez-y. J’ai encore du mal à croire que nous étions plusieurs.",
+    "objet": "Pas de livraison ce soir. Je suis invité ! C’est écrit dessus."
+  },
+  "barnabe3": {
+    "regard": "Il a mis une fleur à sa hallebarde. Sa carte postale dépasse de sa barbe.",
+    "avant": "C’est moi le premier, monsieur. J’étais à la porte. C’est toujours par là que ça commence.",
+    "apres": "Je garde la miche. Personne ne l’ouvre. Sauf vous. Je vous ouvre."
+  },
+  "celestine3": {
+    "regard": "Célestine joue, les yeux fermés. Je ne sais pas si elle joue ou si elle dort. C’est très beau dans les deux cas.",
+    "parle": "Ne me parlez pas, monsieur, je tiens la note par la main.",
+    "objet": "J’ai les mains prises, et pour une fois, ce n’est pas par un plateau."
+  },
+  "grimbert3": {
+    "regard": "M. Grimbert est descendu en bonnet, avec son contrat. C’est la première fois que je le vois debout exprès."
+  },
+  "question": {
+    "bonsoir": "Bonsoir. J’ai entendu « dong ». J’attends ce bruit depuis très longtemps.",
+    "battant": "Monsieur Passavant, je vais être direct. Avez-vous le battant ?",
+    "non": "N… n… nous avons une très belle soirée.",
+    "repose": "Splendide. Je repose la question. Avez-vous le battant ?",
+    "quel": "Quel battant ?",
+    "celui": "Celui qui est dans votre main. Vous avez de la mie jusqu’au coude.",
+    "pourquoi": "Pourquoi cette question ?",
+    "parce": "Parce qu’on m’a dit que vous étiez honnête. C’est rare. J’en profite.",
+    "encore": "J’attends votre réponse. Je sais attendre, j’ai fait de bonnes études. Avez-vous le battant ?",
+    "montrer": "Vous parlez de ceci ?",
+    "voir": "Je le vois. Je veux vous l’entendre dire.",
+    "pasca": "Ce n’est pas une réponse, c’est un objet. Avez-vous le battant ?",
+    "oui": "Oui.",
+    "silence": "La harpe s’arrêta. Un lampion s’éteignit, par discrétion.",
+    "demain": "Alors demain matin, vous sonnerez. Et demain matin, on me paiera.",
+    "debout": "Cette nuit, je ne dormirai pas. Demain viendra, monsieur. Je l’attends debout.",
+    "monsieur": "Vous n’auriez pas pu dire autre chose ?",
+    "desole": "J’ai essayé. J’ai vraiment essayé.",
+    "tube": "« Quatre signatures sur une ligne. C’est illisible, c’est irrégulier, et c’est accepté. »",
+    "note": "« Note de bas de page : dire la vérité est parfois un accident du travail. Il existe un formulaire. Je vous le garde. »"
+  },
+  "quatre": {
+    "un": "« Quatre aveux reçus. Quatre coupables, chacun tout seul. Le Bureau avait demandé un seul coupable. Mettez-les d’accord. »",
+    "note": "« Note de bas de page : je n’ai jamais vu autant de gens honnêtes au même endroit. Restez prudent. »",
+    "accord": "Les mettre d’accord. Il faudrait déjà les mettre au même endroit."
+  },
+  "aveux": {
+    "regard": "Il n’y a qu’une ligne pour signer. Le Bureau croit beaucoup aux gens seuls.",
+    "signer": "Je n’ai rien fait. Enfin, j’ai dormi. Ce n’est pas prévu dans les cases."
+  },
+  "bout_corde": {
+    "regard": "Un bout de la corde de la cloche. Trois grandes dents, une petite, et on recommence."
+  },
+  "demi_sandwich": {
+    "regard": "Une moitié de sandwich, avec toute son étiquette. La coupe est très nette, et elle a un rythme.",
+    "manger": "Ce n’est plus un déjeuner, c’est une pièce à conviction. Au jambon."
+  },
+  "preuve": {
+    "regard": "« Preuve n° 1 : la corde. Preuve n° 1 bis : le jambon. » Trois grandes dents, une petite, des deux côtés."
+  },
+  "carte": {
+    "regard": "Un petit bateau sur une mer très bleue. Elle est à l’adresse de Barnabé.",
+    "verso": "Je ne lis pas le verso. Je l’ai retourné par accident, et j’ai refermé les yeux exprès."
+  },
+  "ciseaux": {
+    "regard": "Les ciseaux d’inauguration, avec leur petit ruban. Ils n’ont jamais rien coupé, et ça se voit : ils sont impatients."
+  },
+  "lunettes": {
+    "regard": "Des lunettes rondes, avec un peu de bronze sur le nez.",
+    "essayer": "Je vois un maire. Un tout petit maire, partout. Ce n’est pas ma correction."
+  },
+  "lettre": {
+    "regard": "« À qui de droit. » L’écriture est très appliquée. Celle de quelqu’un qui lit beaucoup d’enveloppes.",
+    "ouvrir": "C’est pour moi, c’est officiel. J’ouvre. Pardon, l’enveloppe.",
+    "lire": "« C’est moi. J’ai décroché le battant. Je ne sais pas à qui le dire, alors je vous le dis à vous, qui que vous soyez. »",
+    "signature": "« Bien à vous, Philibert. P.-S. : ne vous pressez pas pour répondre. »"
+  },
+  "couteau": {
+    "regard": "Le couteau d’Honorine. Il lui manque une dent, et il en est très fier."
+  },
+  "combo2": {
+    "compare": "Voyons. La corde : trois grandes, une petite. Le sandwich : trois grandes, une petite.",
+    "memes": "C’est le même couteau. J’étiquette le tout : « Preuve ». Adieu, déjeuner. Tu auras servi la justice.",
+    "corde_sandwich": "D’un côté une corde coupée, de l’autre un sandwich entier. Je n’ai rien à comparer. Pas encore.",
+    "corde_miettes": "Les miettes viennent de la corde. Je les ai présentées, elles se connaissaient.",
+    "carte_etiquettes": "Elle a déjà une adresse. C’est même tout ce qu’elle a.",
+    "aveux_etiquettes": "« Aveu, vide. » C’est la première fois que j’étiquette un silence.",
+    "lettre_etiquettes": "L’enveloppe porte déjà la plus belle adresse du monde. Elle va à n’importe qui.",
+    "ciseaux": "Couper une étiquette en deux ? On ne saurait plus à qui appartient quoi. C’est comme ça que commencent les guerres.",
+    "corde": "La corde a déjà été mêlée à une affaire. N’aggravons pas son dossier.",
+    "demi": "Il a déjà perdu la moitié de lui-même. Je le laisse tranquille.",
+    "preuve": "On ne mélange pas une preuve. On la montre à quelqu’un, et on regarde ses oreilles.",
+    "carte": "La carte craint l’humidité. C’est un comble.",
+    "ciseaux_rien": "Ces ciseaux ne coupent que des rubans. Ils ont signé quelque chose.",
+    "lunettes": "Je préfère ne rien rayer. Le maire a déjà attendu assez longtemps pour voir net.",
+    "couteau": "Ce couteau a déjà coupé une corde, un mariage et mon sandwich. Un seul pain de plus, et il se repose."
+  },
+  "veille": {
+    "assis": "Je ne m’assieds pas. Quand mercredi viendra, je veux être le premier à le voir.",
+    "faire": "Monsieur Passavant, qu’est-ce qu’on fait ? Demain, il réclame douze mille écus. On n’en a que trois cents, et un bouton.",
+    "contrat": "On fait ce que personne n’a fait depuis mardi. On lit le contrat. Et on compte les nuits.",
+    "etiquettes": "« Réassort nocturne : cent cinquante étiquettes. N’en faites pas une habitude. »",
+    "note": "« Note de bas de page : la vérité a payé hier. Le service comptable demande si elle peut recommencer. »"
+  },
+  "nuit3": {
+    "lumiere": "Il y a de la lumière au fournil. Honorine ne dort pas. Demain, elle se marie.",
+    "mairie": "La mairie est éclairée. Le maire doit relire son discours de demain. Il ne l’avait jamais fini, par sécurité.",
+    "poste": "La poste veille. Le courrier de demain risque d’arriver demain. C’est une première.",
+    "beffroi": "La tour attend son battant. Moi, j’attends d’avoir une bonne raison de le lui rendre.",
+    "pasencore": "Si je remets la cloche ce soir, le village est ruiné au premier coup. D’abord les preuves, ensuite le bruit.",
+    "monter": "Il se pose là-haut, pas dans la serrure."
+  },
+  "statue3": {
+    "regard": "La statue du maire sourit. Le ruban de la répétition traîne encore à ses pieds.",
+    "plus": "Je lui ai déjà pris son ruban. Je lui laisse sa dignité, il en reste un peu.",
+    "ruban": "Un ruban qu’on a coupé pour de faux. Il va servir à relier pour de vrai.",
+    "laisser": "Un ruban d’inauguration ne se ramasse pas sans raison. Je n’en ai pas encore."
+  },
+  "contrat": {
+    "regard": "Le contrat dépasse de la poche de M. Grimbert et traîne par terre. La première ligne est immense. La dernière demande des lunettes.",
+    "public": "Lisez, lisez. Je n’ai rien à cacher. C’est écrit très petit, voilà tout.",
+    "prendre": "On lit avec les yeux, monsieur Passavant.",
+    "deja": "« Toute dette. » Je l’ai lu trois fois. C’est toujours aussi beau.",
+    "lunettes": "Avec les lunettes du maire, les petites lettres deviennent moyennes. C’est tout ce qu’on leur demande.",
+    "lire": "« Toute dette contractée à Sursis-le-Haut sera payée mercredi, au premier coup de cloche. »",
+    "exact": "C’est exact. J’ai choisi chaque mot moi-même.",
+    "toute": "Toute dette. Pas « la dette du village ». Toute. Une chambre d’auberge non payée, par exemple, c’est une dette.",
+    "etiquette": "N’étiquetez pas mon contrat. Il sait très bien à qui il est.",
+    "objet": "Ne posez rien dessus. Il est déjà assez lourd."
+  },
+  "temoins": {
+    "1": "La clause, les encoches, le tampon, les bougies. Sur le papier, quarante ans ont passé.",
+    "2": "Mais le papier ne suffit pas. Il faut que quelqu’un ose le dire. Et je sais qui a soufflé les bougies."
+  },
+  "grimbert4": {
+    "regard": "Il tient debout par principe. Le bonnet, lui, s’est déjà endormi.",
+    "salut": "Chut. J’écoute demain.",
+    "battant": "Gardez-le encore un peu. J’ai attendu ce coup-là toute la nuit. Je ne veux pas le gâcher.",
+    "troptot": "Pas encore. On présente une facture le jour où elle tombe. Et nous sommes toujours mardi.",
+    "q_nuits": "Combien de nuits avez-vous passées à l’auberge ?",
+    "r_nuits": "Une. Elle n’est pas finie. Je paierai quand elle le sera, un écu la nuit, c’est le tarif.",
+    "q_argent": "Qu’allez-vous faire de douze mille écus ?",
+    "r_argent": "Je n’y ai jamais réfléchi. J’étais très occupé à les attendre.",
+    "q_dormir": "Vous ne voulez pas vous asseoir ?",
+    "r_dormir": "Si je m’assieds, je m’endors. Si je m’endors, on me volera encore mon mercredi."
+  },
+  "barnabe4": {
+    "regard": "Barnabé garde la rue de la porte. La rue n’a jamais essayé de s’enfuir.",
+    "salut": "Personne n’est passé. Enfin, si, une heure.",
+    "battant": "Il est plus propre que quand je l’ai volé. Pardon. Emprunté.",
+    "q_ernestine": "Ernestine n’est pas au village ?",
+    "r_ernestine": "Elle est derrière la porte, avec la chèvre. Elle compte. Elle habitait la maison bleue, avant mardi.",
+    "q_ouvrir": "Et si vous lui ouvriez ?",
+    "r_ouvrir": "C’est moi qui ai la clé, c’est vrai. Personne ne me l’avait demandé !",
+    "entre": "Quarante ans que je passe devant. J’aurais pu frapper.",
+    "chevre": "Bêêêh.",
+    "sortie": "Elle dit que ça sent le pain. Moi, je vais près de la boulangerie. Pour l’odeur.",
+    "q_age": "Quel âge avez-vous, Barnabé ?",
+    "r_age": "Vingt ans ! Depuis très longtemps.",
+    "r_age2": "Soixante ! C’est beaucoup, d’un coup. Je ne savais pas que ma barbe était à moi.",
+    "q_sac": "Que feriez-vous d’un mercredi ?",
+    "r_sac": "Le mercredi, il y a un bus. J’ai une carte postale à vérifier."
+  },
+  "ernestine4": {
+    "regard": "Ernestine est au village. Elle regarde les maisons comme des cousins qui ont grossi.",
+    "parle": "C’est plus petit que dans mon souvenir. Ou alors c’est moi. Vous n’avez rien à compter ? Ça me détend.",
+    "compter": "Madame, vous comptez des chèvres toute la journée. Sauriez-vous compter ceci sans vous endormir ?",
+    "chevres": "Cent, plus cent, plus cent. C’est comme un troupeau, mais ça ne monte sur rien.",
+    "somme": "Cent quarante-six fois cent, et dix qui traînent derrière. Il y en a toujours dix qui traînent.",
+    "chevre": "Bêêêh.",
+    "total": "Quatorze mille six cent dix. Vérifié par la chèvre. À une nuit par encoche, cela fait quarante ans."
+  },
+  "chevre4": {
+    "regard": "Elle regarde le toit de l’auberge. Je connais ce regard.",
+    "parle": "Bêêêh.",
+    "papier": "Non. Pas celui-là. Celui-là vaut plus de quatorze mille écus.",
+    "objet": "Ce n’est pas du papier officiel. Elle ne le verra même pas."
+  },
+  "honorine4": {
+    "regard": "Honorine a soixante-dix-neuf ans depuis cinq minutes. Cela lui va très bien.",
+    "demande": "Il me faudrait un morceau de corde. Vous avez coupé l’autre.",
+    "tablier": "Prenez mon tablier. Il a tenu quarante ans de farine, il tiendra bien une cloche.",
+    "fait": "Je n’ai plus de tablier et je vends toujours du pain. Tout change, monsieur Passavant.",
+    "objet": "Gardez vos mains libres. Vous avez une corde à faire."
+  },
+  "maire4": {
+    "regard": "Le maire a l’air plus petit sans ses excuses.",
+    "demande": "Monsieur le maire, il manque de la corde.",
+    "echarpe": "Mon écharpe ? Elle est solennelle, elle est longue, elle ne sert à rien. Prenez, prenez !",
+    "fait": "Sans écharpe, je ne suis plus qu’un homme avec un très grand chapeau.",
+    "lunettes": "Gardez-les encore. Je ne suis pas pressé de voir demain nettement.",
+    "objet": "Ce n’est pas à moi qu’il faut le donner. Pour une fois, je le dis sincèrement."
+  },
+  "philibert4": {
+    "regard": "Philibert tient une lettre cachetée contre lui. Elle n’est pas timbrée. Lui non plus.",
+    "demande": "Il vous reste de la ficelle ?",
+    "ficelle": "Toute ma pelote. Je gardais ça pour un gros colis. Celui-ci pèse un jour entier.",
+    "fait": "J’ai donné ma ficelle, monsieur. Il me reste une lettre, mais elle n’est pas pour la cloche.",
+    "objet": "Sans adresse, je ne peux rien distribuer."
+  },
+  "harpe3": {
+    "regard": "La harpe se repose. Le coupe-œuf a joué toute la soirée, il a droit à une pause."
+  },
+  "encoches3": {
+    "regard": "Des encoches du sol au plafond, groupées par cinq. Une par soir. Pour une seule nuit, c’est minutieux.",
+    "compter": "Un, deux, trois… trois cents… Je viens de compter deux fois la même. Il faudrait marquer chaque centaine.",
+    "cent": "Une étiquette toutes les cent encoches. C’est mon métier. J’avais juste oublié de m’en servir.",
+    "nuit": "Il étiqueta un mur entier. Au trois millième trait, il fredonnait. Au dix millième, il parlait au mur. Au dernier, le mur répondait.",
+    "total": "Cent quarante-six étiquettes, et dix encoches qui dépassent.",
+    "addition": "Maintenant, il faut faire la somme. À cette heure-ci, les zéros me regardent. Il me faudrait quelqu’un qui a l’habitude des troupeaux.",
+    "deja": "Le mur est entièrement étiqueté. C’est la première fois qu’il est à jour."
+  },
+  "celestine4": {
+    "regard": "Célestine tient le comptoir. Le comptoir le lui rend bien.",
+    "salut": "Il veille, il n’a pas défait son lit. C’est la première fois que je n’ai pas à le border.",
+    "centaines": "Cent… deux cents… trois c… Zzz. Pardon. Où en étions-nous ? À un ?",
+    "total": "Quatorze mille six cent dix ? C’est joli, comme nombre. On dirait une adresse.",
+    "etiquettes": "Pas sur moi, monsieur. Mettez-les au mur, il aime la compagnie.",
+    "q_encoches": "Combien d’encoches y a-t-il sur ce mur ?",
+    "r_encoches": "Une par soir. J’ai voulu les compter. Une, deux, trois…",
+    "r_dors": "Zzz… Pardon. Je n’ai jamais dépassé trois. C’est mieux que les moutons.",
+    "q_note": "M. Grimbert vous a-t-il payé sa chambre ?",
+    "r_note": "Pas encore. Une nuit, un écu, il paiera quand elle sera finie. Il est très correct.",
+    "q_compter": "Feriez-vous l’addition de ces centaines ?",
+    "r_compter": "Oh non, je dors rien que d’y penser. Demandez à Ernestine, elle compte des chèvres sans bâiller. Barnabé doit savoir où elle est."
+  },
+  "casiers3": {
+    "regard": "Le courrier de demain est trié. Philibert l’a rangé par ordre d’inquiétude."
+  },
+  "tampon": {
+    "regard": "Le tampon de la poste, posé sur son buvard. Il dit « Demain ». Le buvard est creusé en son milieu, comme une vieille marche.",
+    "pris": "Le buvard est dans ma sacoche. Le tampon dort sur le bois, un peu vexé.",
+    "prendre": "Puis-je vous emprunter ce buvard ? C’est pour une date.",
+    "buvard": "Prenez, monsieur. J’y essaie mon tampon tous les matins. Un seul coup, au même endroit. Je suis très régulier.",
+    "objet": "Je ne tamponne pas mes propres affaires. C’est la première chose qu’on nous apprend."
+  },
+  "philibert5": {
+    "regard": "Philibert repasse sa casquette avec la main. Demain, il distribue.",
+    "salut": "Je n’ai pas sommeil, monsieur. Et si demain il y avait du courrier ?",
+    "vide": "On n’y voit rien, monsieur. Une tache sur une tache. Il faudrait que les creux ressortent.",
+    "marque": "Quarante cercles… C’est moi, tout ça ? Je croyais que c’était le même matin.",
+    "battant": "Je l’avais posté sans affranchir. J’y pense encore.",
+    "q_tampon": "Vous tamponnez depuis longtemps ?",
+    "r_tampon": "Depuis ce matin, monsieur. Un coup d’essai sur le buvard, à sept heures. Toujours au même endroit.",
+    "q_lettre": "À qui est cette lettre, dans votre poche ?",
+    "r_lettre": "À personne. Enfin, à quelqu’un. Elle est pour demain. J’avais compté là-dessus pour ne jamais la donner.",
+    "q_encre": "On ne distingue rien, sur ce buvard.",
+    "r_encre": "Encre sur encre, forcément. Un jour, j’y ai posé mon pain. Avec la farine, on voyait tous les creux."
+  },
+  "four3": {
+    "regard": "Le four est tiède. Il a cuit une cloche, il a besoin de souffler."
+  },
+  "gateau3": {
+    "regard": "La mariée en sucre est seule en haut du gâteau. Elle n’a pas l’air pressée d’avoir de la compagnie."
+  },
+  "farine3": {
+    "regard": "Un sac de farine avec des traces de doigts. On y plonge le bras souvent, et pas pour la farine.",
+    "assez": "J’ai déjà pris ce qu’il me fallait de farine. Au-delà, c’est un métier.",
+    "prendre": "Un petit sachet de farine, la plus fine. Cela se glisse partout. J’en ai déjà dans la montre.",
+    "vide": "Il ne reste que de la farine. Et un peu moins de secret.",
+    "fouiller": "Il y a des boîtes, au fond. Des boîtes de bougies. J’en compte quarante.",
+    "levure": "C’est de la levure.",
+    "sachet": "De la farine très fine. Elle s’installe dans le moindre creux et n’en sort plus. C’est une locataire du village."
+  },
+  "honorine5": {
+    "regard": "Honorine fait du pain pour demain. Elle a l’air surprise du mot.",
+    "salut": "Il est tard. Ou tôt. Je n’ai jamais eu à choisir.",
+    "bougies": "Rangez ça ! Enfin… non. Gardez. Montrez-les, s’il le faut.",
+    "farine": "Prenez, prenez. De la farine, il en repousse toutes les nuits.",
+    "battant": "Vous l’avez bien nettoyé. Il sent encore un peu la croûte. Tant mieux.",
+    "q_sac": "Ce sac de farine est bien profond.",
+    "r_sac": "Vous avez fouillé dans mon sac ?",
+    "q_demain": "Vous vous mariez demain, alors ?",
+    "r_demain": "C’est ce qui est écrit sur le gâteau. Personne ne m’a redemandé depuis.",
+    "q_temoin": "Il faut que quelqu’un dise combien de temps a passé.",
+    "r_temoin": "Devant tout le monde ? Et vous me donnez quel âge, vous ?"
+  },
+  "bureau3": {
+    "regard": "Un discours : « Mes chers amis, en ce merc… » L’encre s’arrête là, depuis quarante ans."
+  },
+  "maire5": {
+    "regard": "Le maire répète devant le portrait. Le portrait est le plus convaincant des deux.",
+    "salut": "Je travaille à mon discours. J’en suis au mot « mercredi ». Il me résiste.",
+    "gardez": "Gardez-les ! Je préfère mon discours un peu flou.",
+    "battant": "Ne le balancez pas ! J’ai le cœur près des oreilles.",
+    "etiquette": "« Maire. » Merci. Il m’arrive d’hésiter.",
+    "montre": "Elle s’est arrêtée mardi ? Voilà une montre qui a le sens de l’État.",
+    "q_lunettes": "Puis-je emprunter vos lunettes ? C’est pour lire tout petit.",
+    "r_lunettes": "Mes lunettes ? La dernière fois, elles ont passé quarante ans sur une statue.",
+    "promesse": "Je vous signe un reçu. Et je leur mets une étiquette.",
+    "parole": "Je vous signe un reçu. Je n’ai jamais perdu un reçu.",
+    "donne": "Un reçu ! Quel homme. Tenez, prenez-les. Je connais mon discours par cœur, il s’arrête tout de suite.",
+    "q_contrat": "Qu’avez-vous signé, au juste, avec M. Grimbert ?",
+    "r_contrat": "Un emprunt pour la statue. C’est lui qui a le contrat. Il y a de grandes lettres au début, j’ai signé pour elles.",
+    "q_peur": "Vous avez peur de demain ?",
+    "r_peur": "Moi ? Un maire n’a pas peur. Il reporte."
+  },
+  "vue3": {
+    "aube": "Le ciel est rose au bord. En bas, ils sont tous sortis, et ils regardent la corde. Il suffirait de les appeler.",
+    "nuit": "Tout le village a de la lumière. Personne ne dort la veille d’un lendemain.",
+    "appel": "Mesdames, messieurs ! J’ai promis de ne pas sonner demain. Mais moi seul ai promis !",
+    "montent": "On entendit l’échelle grincer. Une fois, puis deux, puis tout un village.",
+    "nous": "Pas nous.",
+    "ensemble": "On a volé à quatre. On peut bien rendre à quatre.",
+    "vingt": "J’ai le bras jeune, moi. Il n’a que soixante ans.",
+    "regarde": "Et cette fois, je regarde !",
+    "sonne": "La cloche sonna. Une fois pour hier. Une fois pour aujourd’hui.",
+    "tot": "Il est trop tôt pour réveiller quelqu’un. Et trop tard, aussi. Il faut d’abord une cloche entière et une corde."
+  },
+  "mercredi": {
+    "horloge": "L’aiguille hésita. Elle regarda en arrière, puis elle se décida. Mercredi.",
+    "dette": "Mercredi ! Au premier coup de cloche. Douze mille écus, s’il vous plaît.",
+    "note": "Monsieur Grimbert, il est mercredi. Voici votre note. C’était une nuit, une seule, quatorze mille six cent dix fois.",
+    "une": "Une nuit, madame. Vous l’avez toujours dit. Prouvez-moi qu’il y en a eu d’autres.",
+    "preuve": "Monsieur Passavant a des papiers. Il en a toujours."
+  },
+  "cloche3": {
+    "complete": "La cloche a retrouvé sa langue. Elle la tient encore, par politesse.",
+    "vide": "Une cloche sans battant. J’ai justement un battant sans cloche.",
+    "doucement": "Je l’ai touchée du doigt. Elle a retenu son souffle. Moi aussi.",
+    "poser": "Voilà. À droite, encore un peu. Clic.",
+    "retour": "Objet rendu à son propriétaire. J’ai fait ce geste mille fois. D’habitude, le propriétaire est moins grand.",
+    "objet": "Une cloche ne demande qu’une chose, et ce n’est pas celle-là."
+  },
+  "aube": {
+    "ciel": "Au-dessus des toits, le noir devint gris, et le gris se mit à rosir. Quelqu’un, en bas, éteignit un lampion.",
+    "sonnez": "Sonnez, monsieur Passavant !",
+    "promis": "J’ai promis que non. Pas demain. Et demain, c’est maintenant."
+  },
+  "corde3": {
+    "solide": "Écharpe, ruban, ficelle, tablier. C’est la corde la plus laide que j’aie vue, et la plus solide.",
+    "regard": "Il reste un bout là-haut. Il manque la moitié d’une corde. Quatre personnes me la doivent.",
+    "promis": "J’ai promis de ne pas sonner demain. Et ce matin, c’est demain. Mais je n’ai pas promis pour les autres.",
+    "pastirer": "Tirer là-dessus maintenant ne ferait que du vent. J’attends d’avoir une cloche et une corde entières.",
+    "nouer": "Le nœud du facteur, le nœud du tablier, le nœud du bal, le nœud d’État.",
+    "quatre": "Ils l’ont coupée à quatre. Ils l’ont refaite à quatre. Le registre va être content.",
+    "court": "C’est encore trop court. Il me faut quatre morceaux. Autant que de coupables."
+  },
+  "escalier3": {
+    "rester": "Je ne redescends pas. Ils sont tous en bas, et la corde est ici. Il suffit de les appeler par la fenêtre."
+  },
+  "horloge5": {
+    "regard": "« Mercredi. » La peinture est encore fraîche. Personne ne l’a peinte."
+  },
+  "village5": {
+    "regard": "Ils plissent tous les yeux. Le soleil de mercredi a l’air neuf.",
+    "parle": "C’est donc ça, mercredi. Il fait un peu plus chaud.",
+    "objet": "Pas à nous, monsieur Passavant. C’est lui qui demande."
+  },
+  "maire6": {
+    "regard": "Le maire cherche quelque chose à inaugurer. Il a l’embarras du choix.",
+    "parle": "Je suis maire d’un mercredi ! Vous croyez que ça s’administre pareil ?",
+    "objet": "Ne me donnez rien, je signerais."
+  },
+  "grimbert5": {
+    "regard": "Il a relevé son bonnet pour mieux voir le jour. Il a l’air d’avoir quarante ans de sommeil en retard.",
+    "parle": "Une nuit, un écu. Prouvez-moi les autres.",
+    "objet": "Ce n’est pas une preuve, c’est un encombrement."
+  },
+  "preuves": {
+    "total": "Quatorze mille six cent dix encoches. Une par soir, comptées par une bergère et relues par une chèvre.",
+    "total_non": "Des rayures ! Un mur, ça se raye.",
+    "total_oui": "Je les ai faites une par une, monsieur. En vous souhaitant bonne nuit, à chaque fois.",
+    "buvard_marque": "Un coup de tampon chaque matin, sur le même buvard. Quarante cercles, comme un arbre.",
+    "buvard_marque_non": "Un buvard ! Cela boit n’importe quoi.",
+    "buvard_marque_oui": "Je n’ai jamais manqué un matin, monsieur. Je croyais que c’était le même.",
+    "bougies": "Quarante boîtes de bougies. Une par anniversaire.",
+    "bougies_non": "Des bougies ! Et on les a soufflées dans quel ordre ?",
+    "bougies_oui": "Dans l’ordre. Toute seule, et sans faire de bruit. J’ai soixante-dix-neuf ans. Vous voulez que je le redise plus fort ?",
+    "reste": "Hum. C’est troublant. Ce n’est pas suffisant. Avez-vous autre chose ?"
+  },
+  "finale": {
+    "compte": "Quatorze mille six cent dix nuits. À un écu la nuit. Moins douze mille.",
+    "dois": "Je… je vous dois deux mille six cent dix écus.",
+    "demain": "Rien ne presse, voyons ! Vous paierez dem… Non. Aujourd’hui. Tiens, ça se dit tout seul.",
+    "dormir": "J’ai attendu debout toute la nuit. Puis-je dormir, maintenant ?",
+    "avance": "La chambre est prête. Cette fois, c’est payable d’avance.",
+    "rire": "M. Grimbert rit. Le bruit surprit tout le monde, et lui le premier.",
+    "recu": "Un battant, rendu. Une signature ici, s’il vous plaît. Non, pas tous en même temps.",
+    "tube": "« Reçu signé par un village entier. C’est illisible, c’est irrégulier, c’est encadré au mur. »",
+    "lettre": "Honorine… J’ai une lettre pour vous. Je l’ai écrite hier. Enfin, il y a quarante ans.",
+    "date": "Elle est datée de mardi.",
+    "lit": "« Ne l’épousez pas demain. » Eh bien, c’est fait. Je veux dire, je ne l’ai pas fait.",
+    "brioche": "Je garde la miche, je ne garde pas le mari. Philibert, vous mangez du pain ?",
+    "statue": "Je déclare cette statue inaugurée ! Pour de bon ! Elle est moins bien que dans mon souvenir.",
+    "raison": "Mercredi ? Alors je vais enfin vendre des œufs frais.",
+    "samedi": "Dehors, il doit être jeudi. Je ne leur dirai que s’ils demandent. Un jour à la fois.",
+    "montre": "Dans la sacoche, une montre arrêtée fit « tic ». Puis elle réfléchit, et fit « tac »."
+  },
+  "epilogue": {
+    "bus": "Il est là ! Mercredi, neuf heures. C’est écrit, et il est venu quand même !",
+    "jour": "Le panneau disait « un jour ». C’est celui-ci.",
+    "gilet": "J’ai ma carte postale. « La mer. Un jour. » Je vais vérifier que c’est ressemblant.",
+    "halte": "Dites, monsieur Passavant. À la mer, il faut dire « halte » aux vagues ?",
+    "chevre": "Bêêêh.",
+    "dossier": "« Dossier de Sursis-le-Haut : clos. Objet rendu : un battant. Objet rendu en supplément : un mercredi. »",
+    "boite": "« Pour votre information, la boîte n° 0 a changé d’étagère cette nuit. Personne n’y a touché. Elle a choisi celle des retours. »",
+    "zero": "Je n’ai pas posé de question. Je note que je n’ai pas posé de question.",
+    "note": "« Note de bas de page : rentrez. J’ai laissé la lumière. Ceci n’est pas de l’attente, c’est de l’éclairage. »",
+    "fin": "J’arrive. J’ai de la farine dans la montre et la chèvre est remontée. Mais ça, c’est pour elle."
+  },
+  "celestine5": {
+    "regard": "Célestine tient sa note à deux mains. Elle est plus longue qu’elle.",
+    "parle": "J’ai très bien dormi, et je ne dors plus. C’est tout neuf.",
+    "objet": "Montrez-le plutôt à mon client. C’est lui qui doute."
+  },
+  "barnabe5": {
+    "regard": "Barnabé a fait sa valise. Elle contient un sifflet et une carte postale.",
+    "parle": "Monsieur, s’il est mercredi, il y a un bus ! Le papier le disait !",
+    "objet": "Gardez-le. Je voyage léger."
+  },
+  "centaines": {
+    "regard": "Cent quarante-six étiquettes, et dix encoches en vrac. J’ai rangé une vie d’aubergiste dans un élastique."
+  },
+  "total": {
+    "regard": "« 14 610 », de la main d’Ernestine. En dessous, une trace de sabot vaut signature."
+  },
+  "buvard": {
+    "regard": "Une tache sur une tache sur une tache. Le creux est bien là, mais il se cache.",
+    "marque": "La farine est entrée dans les creux. Quarante cercles, un par an, comme un arbre qui aurait travaillé à la poste."
+  },
+  "bougies": {
+    "regard": "Une boîte de bougies par an, et une étiquette pour les quarante. Elle n’en a jamais jeté une.",
+    "souffler": "Je ne souffle pas les bougies des autres. Ça vole les vœux.",
+    "faux": "N… n… nettement, oui.",
+    "faux_r": "J’aime mieux ça.",
+    "quarante": "Quarante boîtes de levure en forme de bougies ?",
+    "quarante_r": "Elle lève beaucoup. Baissez la voix.",
+    "fete": "Vous les avez fêtés toute seule. Tous.",
+    "fete_r": "Une boîte par an. Tard, quand le four était froid. On ne pouvait pas le dire, vous comprenez. On était mardi.",
+    "fete_r2": "Prenez-les. Quarante, c’est lourd à cacher. Et j’avais fini par manquer de farine."
+  },
+  "morceaux": {
+    "echarpe": "L’écharpe du maire. Trois couleurs, deux mètres, aucun usage connu jusqu’ici.",
+    "ruban": "Le ruban de la répétition. Il est coupé bien droit, le maire serait fier.",
+    "ficelle": "La pelote de Philibert. Celle-ci fait « flop », c’est une ficelle ordinaire.",
+    "tablier": "Le tablier d’Honorine. Il tient debout tout seul."
+  },
+  "combo3": {
+    "saupoudrer": "Une pincée de farine sur le buvard. On souffle doucement.",
+    "cercles": "Des cercles ! Un par an, serrés comme sur une souche. J’en compte quarante.",
+    "ensemble": "Les nœuds, je les ferai là-haut, autour de ce qui reste de la corde.",
+    "centaines": "Je ne mélange pas mes centaines. Il m’a fallu la moitié de la nuit pour les ranger.",
+    "total": "Le compte est bon. Je n’y ajoute rien, pas même une virgule.",
+    "farine": "La farine se met partout toute seule. Inutile de l’aider.",
+    "buvard": "Le buvard a déjà bu tout ce qu’il pouvait. Il lui faudrait plutôt du sec.",
+    "preuve": "On ne touche plus à une preuve qui parle.",
+    "bougies": "Les bougies restent dans leur boîte. Elles sont témoins.",
+    "morceau": "Cela ne se noue pas avec ça. J’ai essayé en pensée."
+  },
+  "age3": {
+    "oeufs": "Toujours pas d’œufs, monsieur. Cherchez autre chose que mon âge.",
+    "pasage": "Lequel ? Vous voyez, personne ne sait. Il faudrait que quelqu’un commence.",
+    "premiere": "Si vous le dites la première, les autres oseront.",
+    "silence": "…",
+    "dit": "J’ai eu trente-neuf ans. C’était il y a quarante ans. Voilà. J’en ai soixante-dix-neuf.",
+    "leger": "Tiens. Ça pèse moins lourd dehors que dedans. Venez, je vais le crier sur la place.",
+    "crie": "Elle le cria. Des fenêtres s’ouvrirent. Et chacun, l’un après l’autre, se mit à compter.",
+    "philibert": "Soixante-huit ! Pardon. C’est sorti tout seul.",
+    "barnabe": "Soixante ! J’ai une barbe, regardez !",
+    "maire": "Quatre-vingt-un ans ! Et je les porte devant vous, solennellement !",
+    "grimbert": "Félicitations. Cela ne me rend pas mes douze mille écus. Alors, cette cloche ?",
+    "corde": "Elle arrive. J’ai le battant. Il me faut une corde, et vous êtes quatre à me la devoir."
+  },
+  "but": {
+    "aveux": {
+      "titre": "Aveux à obtenir",
+      "corde": {
+        "nom": "Qui a coupé la corde ?",
+        "fait": "Honorine a coupé la corde.",
+        "montrer": "J’ai la preuve étiquetée. La boulangère reconnaîtra son couteau.",
+        "comparer": "J’ai deux coupes dans la sacoche. Il suffit de les poser l’une contre l’autre.",
+        "corde": "Mon demi-sandwich a gardé la trace des dents. Il faut un bout de la corde du beffroi pour comparer.",
+        "couper": "C’est une lame à dents. Il me faudrait autre chose, coupé par le même couteau. J’ai un sandwich entier, et la boulangère aime trancher.",
+        "monter": "Regarder l’entaille de près, en haut du beffroi."
+      },
+      "porte": {
+        "nom": "Qui a ouvert la porte ?",
+        "fait": "Barnabé a ouvert la porte.",
+        "donner": "J’ai la carte postale. Elle est à Barnabé, il l’attend.",
+        "perdue": "Philibert ne retrouve plus la carte. Un objet perdu, c’est mon métier. Le lui dire.",
+        "ranger": "Philibert sait trop bien où est la carte. Si ses casiers étaient étiquetés par moi, il ne saurait plus.",
+        "poste": "Barnabé attend une réponse du port. Si elle est arrivée, elle dort dans les casiers de la poste."
+      },
+      "lumiere": {
+        "nom": "Qui a vu de la lumière ?",
+        "fait": "Le maire a regardé ailleurs.",
+        "rendre": "J’ai les lunettes du maire. S’il voyait clair, il verrait l’emprunt.",
+        "prendre": "La statue porte de vraies lunettes. Elle n’en a pas besoin.",
+        "ruban": "J’ai les ciseaux d’inauguration. Il y a un ruban, et une statue sous un drap.",
+        "repeter": "Une répétition ne compte pas, dit le maire. Lui proposer de répéter l’inauguration.",
+        "statue": "Quelque chose brille sous le drap de la statue. Demander au maire si on peut la découvrir."
+      },
+      "lettre": {
+        "nom": "Qui a posté un secret ?",
+        "fait": "Philibert a décroché le battant.",
+        "montrer": "J’ai lu la lettre. Il est temps qu’elle retourne à son facteur.",
+        "ouvrir": "La lettre est à moi, c’est signé. Je peux l’ouvrir.",
+        "prendre": "Je suis qui de droit. Une enveloppe m’attend à la mairie, dans le panier.",
+        "signer": "La lettre attend « qui de droit ». Le maire signe tout ce qu’on lui tend, même une étiquette.",
+        "mairie": "Philibert a l’air inquiet du courrier de la mairie. Regarder dans le panier."
+      }
+    },
+    "preuves": {
+      "titre": "Preuves à réunir",
+      "contrat": {
+        "nom": "Le contrat",
+        "fait": "Le contrat dit « toute dette ».",
+        "lire": "J’ai les lunettes du maire. Les utiliser sur le contrat.",
+        "lunettes": "C’est écrit trop petit pour moi. Le maire a des lunettes, maintenant.",
+        "sol": "Le contrat de M. Grimbert traîne par terre, sur la place."
+      },
+      "encoches": {
+        "nom": "Les nuits",
+        "fait": "14 610 encoches, comptées par Ernestine.",
+        "donner": "Ernestine est sur la place. Lui confier les centaines.",
+        "ouvrir": "Il faut quelqu’un qui compte des chèvres. Ernestine est derrière la porte, et Barnabé a la clé.",
+        "cent": "Le mur de l’auberge compte les soirs. Mes étiquettes pourraient marquer chaque centaine."
+      },
+      "tampon": {
+        "nom": "Les matins",
+        "fait": "Quarante cercles sur le buvard.",
+        "poudrer": "Le buvard et la farine sont dans la sacoche. Les mettre ensemble.",
+        "poudre": "Le creux du buvard ne se voit pas. Une poudre très fine le montrerait, et le fournil en est plein.",
+        "poste": "Philibert essaie son tampon chaque matin, au même endroit. Regarder dessous."
+      },
+      "bougies": {
+        "nom": "Les anniversaires",
+        "fait": "Quarante boîtes de bougies.",
+        "parler": "J’ai vu les boîtes, au fond du sac. En parler à Honorine, gentiment.",
+        "sac": "Au fournil, un sac de farine a des traces de doigts. Y plonger la main."
+      }
+    },
+    "cloche": {
+      "titre": "Pour la cloche",
+      "echarpe": {
+        "nom": "L’écharpe",
+        "fait": "L’écharpe du maire.",
+        "ou": "Le maire la porte. La lui demander."
+      },
+      "tablier": {
+        "nom": "Le tablier",
+        "fait": "Le tablier d’Honorine.",
+        "ou": "Honorine le porte. Le lui demander."
+      },
+      "ficelle": {
+        "nom": "La ficelle",
+        "fait": "La ficelle de Philibert.",
+        "ou": "Un facteur a toujours de la ficelle."
+      },
+      "ruban": {
+        "nom": "Le ruban",
+        "fait": "Le ruban de la répétition.",
+        "ou": "Il est resté au pied de la statue."
+      },
+      "noeud": {
+        "nom": "Refaire la corde",
+        "fait": "La corde est refaite.",
+        "ou": "Nouer les quatre morceaux à ce qui reste de la corde, au beffroi."
+      },
+      "battant": {
+        "nom": "Remettre le battant",
+        "fait": "Le battant est à sa place.",
+        "ou": "Le rendre à la cloche, au beffroi."
+      }
+    }
+  }
+}

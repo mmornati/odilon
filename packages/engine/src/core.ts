@@ -1,0 +1,302 @@
+/**
+ * Le cœur du jeu : règles pures, sans écran ni navigateur.
+ * Le jeu affiché et le testeur automatique utilisent exactement ce code.
+ */
+
+/** Conditions : « a & !b & has:montre », ou « a & b | c ». Vide = toujours vrai. */
+export type Cond = string;
+
+/** Un pas de script. Une chaîne « qui:clé » est une réplique ; la clé renvoie au fichier de langue. */
+export type Step =
+  | string
+  | { set: string }
+  | { give: string }
+  | { lose: string }
+  | { note: string }
+  | { lie: string }
+  | { go: string }
+  | { walk: [number, number] }
+  | { anim: string; actor: string }
+  | { mood: string }
+  | { sfx: string }
+  /** Écran noir : une nuit passe. Les bulles restent visibles. */
+  | { dark: boolean }
+  | { talk: string | null }
+  | { end: true }
+  /** Passe à un autre acte : carton de titre, puis la partie repart de ce chapitre. Le carnet est gardé. */
+  | { act: string }
+  | { if: Cond; then: Step[]; else?: Step[] }
+  /** Une liste différente à chaque passage, puis la dernière en boucle. Jamais de changement d'état dedans. */
+  | { turn: string; of: Step[][] };
+
+export type Verb = 'look' | 'take' | 'talk' | 'use';
+export const VERBS: Verb[] = ['look', 'talk', 'take', 'use'];
+
+export interface Hotspot {
+  id: string;
+  /** Zone cliquable : x, y, largeur, hauteur, en unités de scène. */
+  rect: [number, number, number, number];
+  /** Où Odilon se place pour agir. */
+  stand: [number, number];
+  when?: Cond;
+  verbs: Partial<Record<Verb, Step[]>>;
+  /** Objet utilisé sur la cible. « _ » : réponse à tous les autres objets. */
+  items: Record<string, Step[]> & { _: Step[] };
+}
+export interface ActorSpec {
+  rig: string;
+  at: [number, number];
+  scale: number;
+  when?: Cond;
+  /** Hauteur de la bulle au-dessus des pieds, en unités de scène. */
+  head: number;
+  /** Détails visibles selon l'histoire : pièce cachée ou teintée. */
+  dress?: { piece: string; when?: Cond; hide?: boolean; tint?: number }[];
+}
+/** « top » : par-dessus tout, même la nuit (une lumière). */
+export interface PropSpec { image: string; when?: Cond; top?: boolean; }
+export interface LabelSpec {
+  key: string;
+  at: [number, number];
+  size: number;
+  /** Largeur de la planche : un texte plus long, dans une autre langue, se réduit pour y tenir. */
+  width?: number;
+  angle?: number;
+  /** Bosse du texte au milieu, pour suivre une planche courbe. */
+  arc?: number;
+  color?: string;
+  /** Écrit à la main plutôt que peint. */
+  hand?: boolean;
+  /** Usure de la peinture, de 0 à 1. */
+  wear?: number;
+  when?: Cond;
+}
+export interface SceneSpec {
+  /** Décor et nom d'un autre lieu, quand le même endroit revient dans un acte suivant. */
+  art?: string;
+  /** Sol praticable : x min, y min, x max, y max. */
+  walk: [number, number, number, number];
+  /** Taille d'Odilon en haut et en bas du sol. */
+  depth: [number, number];
+  /** Taille d'Odilon quand un script l'emmène au-delà du sol (une porte au loin). */
+  far?: number;
+  /** Quand montrer le plan « nuit » du lieu. */
+  night?: Cond;
+  /** Force de la nuit, de 0 à 1 (1 par défaut) : moins sombre quand la nuit est une fête. */
+  dusk?: number;
+  /** Point d'arrivée selon le lieu d'où l'on vient. */
+  enter: Record<string, [number, number]>;
+  actors: Record<string, ActorSpec>;
+  props: PropSpec[];
+  labels: LabelSpec[];
+  hotspots: Hotspot[];
+  music: string;
+}
+export interface ItemSpec {
+  use?: Step[];
+  look: Step[];
+}
+export interface Choice { id: string; when?: Cond; lie?: string; steps: Step[]; }
+export interface Dialogue { with: string; choices: Choice[]; }
+/** Un mensonge connu devient vrai dès que sa condition est remplie. */
+export interface LieSpec { truth: Cond; }
+/** Un point de départ : le début de l'épisode, ou un chapitre qu'on veut essayer directement. */
+export interface StartSpec { scene: string; items: string[]; script: Step[]; from?: string; flags?: string[]; lies?: string[]; notes?: string[]; said?: string[]; }
+export interface SpeakerSpec { actors: string[]; color: string; style?: 'pneumatique' | 'recit'; }
+export interface Episode {
+  id: string;
+  /** Une lettre par personnage, celle des répliques « qui:clé ». */
+  speakers: Record<string, SpeakerSpec>;
+  start: StartSpec;
+  /** Départs directs, pour essayer une partie sans rejouer le début : « ?chapitre=nom » dans l'adresse. */
+  chapters?: Record<string, StartSpec>;
+  /** Les actes, dans l'ordre, pour l'écran titre : chacun est un chapitre, sauf le premier (« debut »). */
+  acts?: string[];
+  scenes: Record<string, SceneSpec>;
+  items: Record<string, ItemSpec>;
+  /** Combinaisons dans la sacoche, clés « a+b » triées ; « a+_ » : réponse par défaut d'un objet. */
+  combos: Record<string, Step[]>;
+  dialogues: Record<string, Dialogue>;
+  lies: Record<string, LieSpec>;
+  /** Ce qui reste à trouver, en tête du carnet. Textes : « but.<liste>.titre », puis « but.<liste>.<but>.{nom,fait,<piste>} ». */
+  goals?: GoalList[];
+}
+/** Une liste de buts, affichée tant que `when` est vrai. La première piste dont la condition est remplie est la bonne ; la dernière n'en a pas. */
+export interface GoalList { id: string; act: string; when?: Cond; goals: { id: string; done: Cond; hints: [name: string, when?: Cond][]; }[]; }
+
+export interface State {
+  v: 1;
+  scene: string;
+  from: string;
+  /** L'acte en cours ; absent au premier. */
+  act?: string;
+  flags: string[];
+  items: string[];
+  lies: string[];
+  notes: string[];
+  talk: string | null;
+  done: boolean;
+  /** Choix déjà dits et compteurs de répliques : confort d'affichage, sans effet sur l'histoire. */
+  said: string[];
+  turns: Record<string, number>;
+}
+
+export type Action =
+  | { t: 'verb'; on: string; verb: Verb }
+  | { t: 'item'; item: string; on: string }
+  | { t: 'look'; item: string }
+  | { t: 'use'; item: string }
+  | { t: 'combine'; a: string; b: string }
+  | { t: 'say'; choice: string }
+  | { t: 'leave' };
+
+/** Ce que l'écran doit jouer, dans l'ordre. */
+export type Event =
+  | { e: 'say'; who: string; key: string }
+  | { e: 'state'; state: State }
+  | { e: 'scene'; scene: string; from: string }
+  | { e: 'walk'; to: [number, number] }
+  | { e: 'anim'; actor: string; name: string }
+  | { e: 'mood'; name: string }
+  | { e: 'sfx'; name: string }
+  | { e: 'dark'; on: boolean }
+  | { e: 'act'; act: string }
+  | { e: 'toast'; kind: 'item' | 'lie' | 'truth' | 'note'; id: string };
+
+/** Les buts à afficher maintenant, chacun avec sa piste du moment, ou `null` s'il est atteint. */
+export const goals = (ep: Episode, s: State) => (ep.goals ?? []).filter((l) => l.act === s.act && check(s, l.when)).map((l) => ({
+  id: l.id, goals: l.goals.map((g) => ({ id: g.id, hint: check(s, g.done) ? null : g.hints.find(([, when]) => check(s, when))![0] })),
+}));
+
+const copy = (s: State): State => ({ ...s, flags: [...s.flags], items: [...s.items], lies: [...s.lies], notes: [...s.notes], said: [...s.said], turns: { ...s.turns } });
+
+export function check(state: State, cond: Cond | undefined): boolean {
+  if (!cond) return true;
+  return cond.split('|').some((side) => side.split('&').every((raw) => {
+    const term = raw.trim();
+    const no = term.startsWith('!');
+    const name = no ? term.slice(1).trim() : term;
+    const [kind, id] = name.includes(':') ? name.split(':') : ['flag', name];
+    const list = kind === 'has' ? state.items : kind === 'lie' ? state.lies : state.flags;
+    return list.includes(id!) !== no;
+  }));
+}
+
+export const isTrue = (ep: Episode, state: State, lie: string) => check(state, ep.lies[lie]!.truth);
+export const comboKey = (a: string, b: string) => [a, b].sort().join('+');
+
+export function newGame(ep: Episode, chapter?: string | null): { state: State; events: Event[] } {
+  const at = ep.chapters?.[chapter ?? ''] ?? ep.start;
+  const state: State = {
+    v: 1, scene: at.scene, from: at.from ?? 'start', ...(ep.acts?.includes(chapter ?? '') && chapter !== ep.acts[0] ? { act: chapter! } : {}), flags: [...(at.flags ?? [])], items: [...at.items], lies: [...(at.lies ?? [])],
+    notes: [...(at.notes ?? [])], talk: null, done: false, said: [...(at.said ?? [])], turns: {},
+  };
+  return run(ep, state, at.script);
+}
+
+export const hotspots = (ep: Episode, state: State) => ep.scenes[state.scene]!.hotspots.filter((h) => check(state, h.when));
+export const choices = (ep: Episode, state: State) =>
+  state.talk ? ep.dialogues[state.talk]!.choices.filter((c) => check(state, c.when)) : [];
+
+/** Tout ce que le joueur peut tenter maintenant. */
+export function actions(ep: Episode, state: State): Action[] {
+  if (state.done) return [];
+  if (state.talk) return [...choices(ep, state).map((c): Action => ({ t: 'say', choice: c.id })), { t: 'leave' }];
+  const out: Action[] = [];
+  for (const h of hotspots(ep, state)) {
+    for (const verb of VERBS) if (h.verbs[verb]) out.push({ t: 'verb', on: h.id, verb });
+    for (const item of state.items) out.push({ t: 'item', item, on: h.id });
+  }
+  for (const item of state.items) {
+    out.push({ t: 'look', item });
+    if (ep.items[item]!.use) out.push({ t: 'use', item });
+    for (const b of state.items) if (b !== item) out.push({ t: 'combine', a: item, b });
+  }
+  return out;
+}
+
+/** Le script déclenché par une action. */
+export function scriptFor(ep: Episode, state: State, a: Action): Step[] {
+  if (a.t === 'leave') return [{ talk: null }];
+  if (a.t === 'look') return ep.items[a.item]!.look;
+  if (a.t === 'use') return ep.items[a.item]!.use ?? [];
+  if (a.t === 'combine') return ep.combos[comboKey(a.a, a.b)] ?? ep.combos[`${a.a}+_`] ?? [];
+  if (a.t === 'say') {
+    const c = choices(ep, state).find((x) => x.id === a.choice);
+    if (!c) throw new Error(`Choix indisponible : ${a.choice}`);
+    return c.steps;
+  }
+  const h = hotspots(ep, state).find((x) => x.id === a.on);
+  if (!h) throw new Error(`Cible absente : ${a.on}`);
+  return a.t === 'verb' ? h.verbs[a.verb] ?? [] : h.items[a.item] ?? h.items._;
+}
+
+export function perform(ep: Episode, before: State, a: Action): { state: State; events: Event[] } {
+  const state = copy(before);
+  if (a.t === 'say') {
+    const id = `${state.talk}/${a.choice}`;
+    if (!state.said.includes(id)) state.said.push(id);
+  }
+  return run(ep, state, scriptFor(ep, state, a));
+}
+
+function run(ep: Episode, state: State, script: Step[]): { state: State; events: Event[] } {
+  const events: Event[] = [];
+  const add = (list: string[], id: string) => !list.includes(id) && list.push(id);
+  const truths = () => state.lies.filter((l) => isTrue(ep, state, l));
+  let known = truths();
+  const changed = () => {
+    const now = truths();
+    events.push({ e: 'state', state: copy(state) });
+    for (const l of now) if (!known.includes(l)) events.push({ e: 'toast', kind: 'truth', id: l });
+    known = now;
+  };
+  const play = (steps: Step[]) => {
+    for (const s of steps) {
+      if (typeof s === 'string') {
+        const i = s.indexOf(':');
+        events.push({ e: 'say', who: s.slice(0, i), key: s.slice(i + 1) });
+      } else if ('set' in s) { add(state.flags, s.set); changed(); }
+      else if ('give' in s) { if (add(state.items, s.give)) events.push({ e: 'toast', kind: 'item', id: s.give }); changed(); }
+      else if ('lose' in s) { state.items = state.items.filter((i) => i !== s.lose); changed(); }
+      else if ('note' in s) { if (add(state.notes, s.note)) events.push({ e: 'toast', kind: 'note', id: s.note }); changed(); }
+      else if ('lie' in s) {
+        if (add(state.lies, s.lie)) events.push({ e: 'toast', kind: isTrue(ep, state, s.lie) ? 'truth' : 'lie', id: s.lie });
+        known = truths();
+        changed();
+      } else if ('go' in s) { state.from = state.scene; state.scene = s.go; state.talk = null; events.push({ e: 'scene', scene: s.go, from: state.from }); changed(); }
+      else if ('walk' in s) events.push({ e: 'walk', to: s.walk });
+      else if ('anim' in s) events.push({ e: 'anim', actor: s.actor, name: s.anim });
+      else if ('mood' in s) events.push({ e: 'mood', name: s.mood });
+      else if ('sfx' in s) events.push({ e: 'sfx', name: s.sfx });
+      else if ('dark' in s) events.push({ e: 'dark', on: s.dark });
+      else if ('talk' in s) { state.talk = s.talk; changed(); }
+      else if ('act' in s) {
+        const at = ep.chapters![s.act]!;
+        Object.assign(state, { act: s.act, scene: at.scene, from: at.from ?? 'start', flags: [...(at.flags ?? [])], items: [...at.items], talk: null, said: [], turns: {} });
+        known = truths();
+        events.push({ e: 'act', act: s.act }, { e: 'scene', scene: state.scene, from: state.from });
+        changed();
+        play(at.script);
+      }
+      else if ('end' in s) { state.done = true; state.talk = null; changed(); }
+      else if ('if' in s) play(check(state, s.if) ? s.then : s.else ?? []);
+      else if ('turn' in s) {
+        const n = state.turns[s.turn] ?? 0;
+        state.turns[s.turn] = n + 1;
+        play(s.of[Math.min(n, s.of.length - 1)]!);
+      }
+    }
+  };
+  play(script);
+  events.push({ e: 'state', state: copy(state) });
+  return { state, events };
+}
+
+/** Une sauvegarde n'est reprise que si elle correspond encore au contenu de l'épisode. */
+export function validState(ep: Episode, s: unknown): s is State {
+  const x = s as State;
+  return !!x && x.v === 1 && !!ep.scenes[x.scene] && Array.isArray(x.flags) && Array.isArray(x.items) && x.items.every((i) => ep.items[i])
+    && Array.isArray(x.lies) && x.lies.every((l) => ep.lies[l]) && Array.isArray(x.notes) && Array.isArray(x.said)
+    && !!x.turns && (x.talk === null || !!ep.dialogues[x.talk]);
+}

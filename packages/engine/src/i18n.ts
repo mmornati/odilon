@@ -1,0 +1,29 @@
+/** Un fichier par langue. La première langue de la liste sert de secours si une phrase manque. */
+export type Texts = { [key: string]: string | Texts };
+export type Locales = Record<string, Texts>;
+
+export function flatten(t: Texts, prefix = ''): Record<string, string> {
+  return Object.entries(t).reduce<Record<string, string>>((out, [k, v]) => {
+    if (typeof v === 'string') out[prefix + k] = v;
+    else Object.assign(out, flatten(v, `${prefix}${k}.`));
+    return out;
+  }, {});
+}
+
+export class I18n {
+  readonly langs: string[];
+  lang: string;
+  private tables: Record<string, Record<string, string>>;
+  constructor(locales: Locales, readonly fallback: string, wanted: readonly string[] = []) {
+    this.tables = Object.fromEntries(Object.entries(locales).map(([l, t]) => [l, flatten(t)]));
+    this.langs = [fallback, ...Object.keys(locales).filter((l) => l !== fallback).sort()];
+    // Un navigateur dans une langue inconnue du jeu : l’anglais a plus de chances d’être compris.
+    this.lang = wanted.map((w) => w.slice(0, 2).toLowerCase()).find((w) => w in this.tables) ?? (wanted.length && 'en' in this.tables ? 'en' : fallback);
+  }
+  has(key: string): boolean { return key in this.tables[this.fallback]!; }
+  t(key: string, vars: Record<string, string> = {}): string {
+    const s = this.tables[this.lang]![key] ?? this.tables[this.fallback]![key] ?? `[${key}]`;
+    // Un guillemet ou un « ? » ne part jamais seul à la ligne.
+    return s.replace(/\{(\w+)\}/g, (_, k: string) => vars[k] ?? '').replace(/« /g, '«\u00a0').replace(/ ([»?!:;])/g, '\u00a0$1');
+  }
+}

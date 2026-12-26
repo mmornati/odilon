@@ -1,0 +1,52 @@
+# The Lost Property Office
+
+*[Version française](README.md)*
+
+[![Site](https://github.com/mmornati/odilon/actions/workflows/site.yml/badge.svg)](https://github.com/mmornati/odilon/actions/workflows/site.yml)
+
+[![Title screen: Odilon at the gate of Sursis-le-Haut](docs/title-en.jpg)](https://odilon.mornati.net/)
+
+**[▶ Play episode 1, "The Endless Tuesday"](https://odilon.mornati.net/)**: free, in the browser, nothing to install. In English and French.
+
+Odilon Passavant works for the Lost Property Office. He has come to return a bell clapper to Sursis-le-Haut, a village where it is Tuesday. It has been for forty years. Nobody seems keen to hear the bell ring, and Odilon has an awkward flaw for an investigator: he cannot lie. When a lie would help, he first has to make it true.
+
+It is a point and click adventure in the spirit of the 90s classics: ink drawings, exaggerated characters, puzzles that are absurd but logical. You cannot die or get stuck, and every bad idea gets its own reply.
+
+| | |
+| --- | --- |
+| ![The village square](docs/square-en.jpg) | ![The guard at the gate](docs/gate-en.jpg) |
+| ![Honorine's bakehouse](docs/bakehouse-en.jpg) | ![Odilon's notebook](docs/notebook-en.jpg) |
+
+## How to play
+
+- Click a thing or a person to open a small menu: look, take, talk, use an item.
+- The satchel holds your items and the notebook holds your clues. It gives a hint when you ask for one.
+- The "?" button shows everything that can be clicked.
+- The game saves itself in the browser. The settings let you keep a copy in a file, to move to another device.
+- On a phone, play sideways.
+
+## Run it locally
+
+Requires [Node.js](https://nodejs.org) 22.18 or later.
+
+```sh
+npm install
+npm start        # play locally
+npm test         # tries every action from every state: the game can always be finished
+npm run build    # static site in apps/web/dist
+```
+
+## What is in the repository
+
+- `packages/engine`: the engine shared by all episodes (rules, PixiJS stage, sound, interface, automatic solver)
+- `episodes/ep01`: episode 1 (story, texts, generated images)
+- `apps/web`: the web page
+- `art`: vector drawings and the script that turns them into images
+
+To add a language, copy the two `fr.json` files (`episodes/ep01/locales`, `packages/engine/locales`) to `<language>.json` and translate the values. The language then shows up in the settings, and the tests report missing sentences. No text lives in code or images.
+
+Every push to `main` runs [`site.yml`](.github/workflows/site.yml): types, tests, build, then all three acts played from start to finish in Chromium, Firefox and WebKit. If everything passes, the site is published to GitHub Pages.
+
+## Rights
+
+No licence has been chosen yet. Until then, all rights reserved on the code, story, texts and drawings. The Galindo, Shantell Sans, Caveat and Atkinson Hyperlegible fonts keep their own licence, the SIL Open Font License.

@@ -1,0 +1,72 @@
+name: Site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verifier:
+    name: Vérifier et construire
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: apps/web/dist
+
+  # Joue chaque acte en entier, avec les clics d'un joueur, dans les trois familles de navigateurs.
+  jouer:
+    name: ${{ matrix.acte }} dans ${{ matrix.navigateur }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        acte: [acte1, acte2, acte3]
+        navigateur: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps ${{ matrix.navigateur }}
+      - run: npm run build
+      - run: npm run play -- --acte=${{ matrix.acte }} --browser=${{ matrix.navigateur }} --shots=captures
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: captures-${{ matrix.acte }}-${{ matrix.navigateur }}
+          path: captures
+
+  publier:
+    name: Publier sur GitHub Pages
+    needs: [verifier, jouer]
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@v5

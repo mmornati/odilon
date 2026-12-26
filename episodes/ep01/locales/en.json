@@ -1,0 +1,2205 @@
+{
+  "titre": {
+    "serie": "The Lost Property Office",
+    "episode": "Episode 1",
+    "nom": "The Endless Tuesday",
+    "partie": "In three acts"
+  },
+  "fin": {
+    "titre": "The end of the Endless Tuesday",
+    "texte": "The clapper has been returned, the rope is mended, and Sursis-le-Haut has reached Wednesday. Thursday is not far off, but nobody wants to rush it.",
+    "bilan": "Lies made true: {n}"
+  },
+  "qui": {
+    "o": "Odilon",
+    "b": "Barnabé",
+    "e": "Ernestine",
+    "c": "The goat",
+    "q": "Mrs Quittance, by pneumatic post",
+    "m": "The Mayor",
+    "h": "Honorine",
+    "p": "Philibert",
+    "l": "Célestine",
+    "g": "Mr Grimbert",
+    "n": "Narrator"
+  },
+  "lieu": {
+    "sursis": "Sursis-le-Haut",
+    "arret": "The bus stop",
+    "porte": "The village gate",
+    "place": "The square",
+    "auberge": "The inn",
+    "beffroi": "The belfry",
+    "fournil": "The bakehouse",
+    "poste": "The post office",
+    "mairie": "The town hall"
+  },
+  "panneau": {
+    "bus": "BUS",
+    "unjour": "one day",
+    "horaires": "Timetable",
+    "horaires_detail": "Monday: 9 am\nTuesday: never\nWednesday: 9 am",
+    "noussommes": "Today is",
+    "mardi": "TUESDAY",
+    "regard": "“Today is Tuesday.” The first two words have been repainted. The third, never.",
+    "retourner": "On the back, it says: “Still Tuesday.”",
+    "etiquette": "“Sign, emphatic.” There. Now it is emphatic and labelled.",
+    "objet": "The sign won’t change its mind. It is screwed on too well.",
+    "boulangerie": "Bakery",
+    "mardi_horloge": "Tuesday",
+    "auberge": "The Morning\nAfter",
+    "depart": "Check-out:\ntomorrow",
+    "devise": "I RING ONLY ON THE HOUR",
+    "mairie": "Town hall",
+    "poste": "Post",
+    "pour_mercredi": "For\nWednesday",
+    "restante": "Poste restante",
+    "levee": "Next\ncollection:\ntomorrow",
+    "mer": "The sea.\nOne day.",
+    "mercredi_horloge": "Wednesday",
+    "vers_mer": "The sea",
+    "aujourdhui": "today"
+  },
+  "cible": {
+    "village": "Sursis-le-Haut",
+    "mures": "Bramble bush",
+    "abri": "Bus shelter",
+    "horaires": "Timetable",
+    "poteau": "Bus stop pole",
+    "perchee": "Goat on high",
+    "chevre": "Goat",
+    "ernestine": "Ernestine",
+    "chemin": "Path to the bus stop",
+    "abreuvoir": "Trough",
+    "panneau": "Sign",
+    "portail": "Village gate",
+    "barnabe": "Guard",
+    "boulangerie": "Bread stall",
+    "statue": "Veiled statue",
+    "horloge": "Clock",
+    "porte_beffroi": "Belfry door",
+    "porte_auberge": "Inn",
+    "rue": "Gate Street",
+    "honorine": "Honorine",
+    "maire": "The Mayor",
+    "philibert": "Postman",
+    "cheminee": "Fireplace",
+    "encoches": "Notches",
+    "fenetre": "Window",
+    "harpe": "Harp",
+    "sortie": "To the square",
+    "celestine": "Célestine",
+    "grimbert": "Guest in a nightcap",
+    "devise": "Motto",
+    "vue": "View of the village",
+    "cloche": "Bell",
+    "corde_cloche": "Bell rope",
+    "escalier": "Ladder",
+    "harpe2": "Harp",
+    "sortie2": "To the square",
+    "celestine2": "Célestine",
+    "grimbert2": "Mr Grimbert",
+    "boulangerie2": "Bakery",
+    "fleche_mairie": "To the town hall",
+    "fleche_poste": "To the post office",
+    "porte_beffroi2": "Belfry door",
+    "porte_auberge2": "Inn",
+    "statue2": "Veiled statue",
+    "statue_nue": "Statue of the Mayor",
+    "barnabe2": "Barnabé",
+    "cloche2": "Bell",
+    "corde2": "Cut rope",
+    "escalier2": "Ladder",
+    "sortie_fournil": "To the square",
+    "farine": "Flour sacks",
+    "gateau": "Wedding cake",
+    "miche": "Wedding loaf",
+    "four": "Oven",
+    "honorine2": "Honorine",
+    "sortie_poste": "To the square",
+    "boite": "Letterbox",
+    "tuyau": "Pipe",
+    "affiche": "Poster",
+    "casiers": "Pigeonholes",
+    "philibert2": "Philibert",
+    "sortie_mairie": "To the square",
+    "portrait": "Portrait",
+    "calendrier": "Tear-off calendar",
+    "bureau": "The Mayor’s desk",
+    "classeurs": "Filing drawers",
+    "courrier": "Overdue mail",
+    "maire2": "The Mayor",
+    "lampions": "Lanterns",
+    "miche2": "Wedding loaf",
+    "honorine3": "Honorine",
+    "maire3": "The Mayor",
+    "philibert3": "Philibert",
+    "barnabe3": "Barnabé",
+    "celestine3": "Célestine",
+    "grimbert3": "Mr Grimbert",
+    "fournil_nuit": "Bakehouse",
+    "mairie_nuit": "To the town hall",
+    "poste_nuit": "To the post office",
+    "auberge_nuit": "Inn",
+    "beffroi_nuit": "Belfry door",
+    "statue3": "Statue of the Mayor",
+    "contrat": "Trailing contract",
+    "grimbert4": "Mr Grimbert",
+    "barnabe4": "Barnabé",
+    "ernestine4": "Ernestine",
+    "chevre4": "Goat",
+    "honorine4": "Honorine",
+    "maire4": "The Mayor",
+    "philibert4": "Philibert",
+    "sortie_auberge3": "To the square",
+    "harpe3": "Harp",
+    "encoches3": "Notches",
+    "celestine3b": "Célestine",
+    "sortie_poste3": "To the square",
+    "casiers3": "Pigeonholes",
+    "tampon": "Stamp and blotter",
+    "philibert5": "Philibert",
+    "sortie_fournil3": "To the square",
+    "four3": "Oven",
+    "gateau3": "Wedding cake",
+    "farine3": "Flour sack",
+    "honorine5": "Honorine",
+    "sortie_mairie3": "To the square",
+    "bureau3": "The Mayor’s desk",
+    "maire5": "The Mayor",
+    "vue3": "View of the village",
+    "cloche3": "Bell",
+    "corde3": "Rope",
+    "escalier3": "Ladder",
+    "horloge5": "Clock",
+    "village5": "The villagers",
+    "maire6": "The Mayor",
+    "grimbert5": "Mr Grimbert",
+    "celestine5": "Célestine",
+    "barnabe5": "Barnabé"
+  },
+  "verbe": {
+    "village": {
+      "use": "Go there"
+    },
+    "chemin": {
+      "use": "Go back"
+    },
+    "abri": {
+      "use": "Sit down"
+    },
+    "poteau": {
+      "use": "Tap it"
+    },
+    "abreuvoir": {
+      "use": "Dip a hand in"
+    },
+    "panneau": {
+      "use": "Turn over"
+    },
+    "portail": {
+      "use": "Push"
+    },
+    "chevre": {
+      "take": "Carry"
+    },
+    "perchee": {
+      "take": "Catch"
+    },
+    "mures": {
+      "take": "Pick some"
+    },
+    "statue": {
+      "use": "Lift the sheet"
+    },
+    "porte_beffroi": {
+      "use": "Go in"
+    },
+    "porte_auberge": {
+      "use": "Go in"
+    },
+    "rue": {
+      "use": "Leave the village"
+    },
+    "encoches": {
+      "use": "Count"
+    },
+    "harpe": {
+      "use": "Play"
+    },
+    "sortie": {
+      "use": "Leave"
+    },
+    "cloche": {
+      "use": "Tap it"
+    },
+    "corde_cloche": {
+      "use": "Pull",
+      "take": "Scratch the fibres"
+    },
+    "escalier": {
+      "use": "Go down"
+    },
+    "boulangerie2": {
+      "use": "Go in"
+    },
+    "porte_beffroi2": {
+      "use": "Go in"
+    },
+    "porte_auberge2": {
+      "use": "Go in"
+    },
+    "sortie2": {
+      "use": "Leave"
+    },
+    "sortie_fournil": {
+      "use": "Leave"
+    },
+    "sortie_poste": {
+      "use": "Leave"
+    },
+    "sortie_mairie": {
+      "use": "Leave"
+    },
+    "fleche_mairie": {
+      "use": "Go there"
+    },
+    "fleche_poste": {
+      "use": "Go there"
+    },
+    "harpe2": {
+      "use": "Play"
+    },
+    "statue2": {
+      "use": "Lift the sheet"
+    },
+    "statue_nue": {
+      "take": "Take the spectacles"
+    },
+    "cloche2": {
+      "use": "Tap it"
+    },
+    "corde2": {
+      "take": "Take a piece"
+    },
+    "escalier2": {
+      "use": "Go down"
+    },
+    "miche": {
+      "use": "Tap it"
+    },
+    "miche2": {
+      "use": "Tap it"
+    },
+    "boite": {
+      "use": "Slip a hand in"
+    },
+    "casiers": {
+      "take": "Help yourself"
+    },
+    "calendrier": {
+      "take": "Tear off the page"
+    },
+    "bureau": {
+      "use": "Tidy up a bit"
+    },
+    "courrier": {
+      "take": "Help yourself"
+    },
+    "fournil_nuit": {
+      "use": "Go in"
+    },
+    "mairie_nuit": {
+      "use": "Go there"
+    },
+    "poste_nuit": {
+      "use": "Go there"
+    },
+    "auberge_nuit": {
+      "use": "Go in"
+    },
+    "beffroi_nuit": {
+      "use": "Go in"
+    },
+    "statue3": {
+      "take": "Take the ribbon"
+    },
+    "sortie_auberge3": {
+      "use": "Leave"
+    },
+    "sortie_poste3": {
+      "use": "Leave"
+    },
+    "sortie_fournil3": {
+      "use": "Leave"
+    },
+    "sortie_mairie3": {
+      "use": "Leave"
+    },
+    "encoches3": {
+      "use": "Count"
+    },
+    "tampon": {
+      "take": "Take the blotter"
+    },
+    "farine3": {
+      "take": "Take some flour",
+      "use": "Rummage"
+    },
+    "gateau3": {
+      "take": "Take"
+    },
+    "vue3": {
+      "use": "Call out"
+    },
+    "cloche3": {
+      "use": "Touch"
+    },
+    "corde3": {
+      "use": "Pull"
+    },
+    "escalier3": {
+      "use": "Go down"
+    }
+  },
+  "objet": {
+    "battant": "Bell clapper",
+    "montre": "Watch (Thursday)",
+    "montre_mardi": "Watch (Tuesday)",
+    "montre_arretee": "Stopped watch (Tuesday)",
+    "sandwich": "Labelled sandwich",
+    "etiquettes": "Labels",
+    "horaire": "Bus timetable",
+    "mures": "Very ripe blackberries",
+    "coupe_oeuf": "Egg slicer",
+    "coupe_oeuf_accorde": "Tuned egg slicer",
+    "formulaire": "Form 12-B",
+    "attestation": "Signed certificate",
+    "corde": "String that goes ding",
+    "cle": "Belfry key",
+    "miettes": "Suspicious crumbs",
+    "pain": "Big loaf",
+    "aveux": "Confession form",
+    "bout_corde": "Piece of rope",
+    "demi_sandwich": "Half a sandwich",
+    "preuve": "Labelled evidence",
+    "carte": "Postcard",
+    "ciseaux": "Unveiling scissors",
+    "lunettes": "The Mayor’s spectacles",
+    "lettre": "“To whom it may concern” letter",
+    "lettre_ouverte": "Open letter",
+    "couteau": "Bread knife",
+    "centaines": "Notches, by the hundred",
+    "total": "Ernestine’s sum",
+    "farine": "Bag of flour",
+    "buvard": "Post office blotter",
+    "buvard_marque": "Blotter with forty rings",
+    "bougies": "Forty boxes of candles",
+    "echarpe": "The Mayor’s sash",
+    "ruban": "Unveiling ribbon",
+    "ficelle": "Ball of string",
+    "tablier": "Honorine’s apron"
+  },
+  "usage": {
+    "montre": "Set",
+    "montre_mardi": "Set",
+    "montre_arretee": "Wind up",
+    "sandwich": "Eat",
+    "etiquettes": "Label",
+    "mures": "Taste",
+    "coupe_oeuf": "Play",
+    "coupe_oeuf_accorde": "Play",
+    "formulaire": "Sign",
+    "corde": "Pluck",
+    "miettes": "Taste",
+    "pain": "Eat",
+    "aveux": "Sign",
+    "demi_sandwich": "Eat",
+    "lunettes": "Try on",
+    "lettre": "Open",
+    "bougies": "Blow out"
+  },
+  "choix": {
+    "ernestine": {
+      "chevre": "“Is that your goat, up there?”",
+      "chevre2": "“How is the goat?”",
+      "village": "“What should I know about Sursis-le-Haut?”",
+      "casque": "“What are the headphones for?”",
+      "cloche": "“Can you hear the village bell from here?”",
+      "harpe": "“Where would one find a harp, around here?”",
+      "temoin": "“Would you agree to be a witness?”"
+    },
+    "barnabe": {
+      "accordeur": "“I am the harp tuner.”",
+      "rendezvous": "“I have an appointment in the village.”",
+      "objet": "“I have come to return some lost property.”",
+      "attendez": "“Who are you expecting today?”",
+      "preuve": "“How does one recognise a tuner?”",
+      "montre": "“About my watch.”"
+    },
+    "montre": {
+      "apresmardi": "“I have nothing dated after Tuesday.”",
+      "quel": "Show the watch.",
+      "pourquoi": "“Why do you ask?”"
+    },
+    "maire": {
+      "harpe": "“I have tuned the harp.”",
+      "sonner": "“I will not ring the bell.”",
+      "demain": "“I will not ring it tomorrow.”",
+      "cle": "“May I have the key to the belfry?”",
+      "recu": "“Can you sign my receipt?”",
+      "statue": "“Who is under the sheet?”",
+      "cloche": "“Why doesn’t the bell ring any more?”"
+    },
+    "philibert": {
+      "courrier": "“A lot of post today?”",
+      "vous": "“And what about you, do you get letters?”",
+      "ficelle": "“Your parcel made a noise.”",
+      "lettre": "“And the one you are holding?”",
+      "demain": "“When does tomorrow’s post arrive?”"
+    },
+    "honorine": {
+      "pain": "“I would like a loaf.”",
+      "bougies": "“You have candles in your hair.”",
+      "mariage": "“What is Wednesday’s ball for?”",
+      "couteau": "“Do you cut a lot, with that knife?”"
+    },
+    "age": {
+      "trenteneuf": "“Thirty-nine.”",
+      "vrai": "“Seventy-nine.”",
+      "pasvotreage": "“You don’t look your age.”"
+    },
+    "celestine": {
+      "chambre": "“I need a room.”",
+      "encoches": "“What are you counting, on this wall?”",
+      "harpe": "“What happened to the harp?”",
+      "grimbert": "“Your guest looks settled.”"
+    },
+    "grimbert": {
+      "attendre": "“Are you waiting for somebody?”",
+      "contrat": "“That is a long piece of paper.”",
+      "note": "“Is the room expensive here?”"
+    },
+    "celestine2": {
+      "nuit": "“You didn’t see anything last night?”",
+      "jouer": "“Can you play the harp?”",
+      "coupables": "“Who might have something against me?”"
+    },
+    "grimbert2": {
+      "nuit": "“Did you hear anybody last night?”",
+      "payer": "“Are you going to pay for your room?”"
+    },
+    "barnabe2": {
+      "dedans": "“You are not guarding the gate any more?”",
+      "cles": "“Who has the keys to the village?”",
+      "mer": "“What will you do on Wednesday?”"
+    },
+    "honorine2": {
+      "nuit": "“Where were you last night?”",
+      "couteau": "“That is a fine knife.”",
+      "marie": "“And the groom?”"
+    },
+    "philibert2": {
+      "carte": "“Why not deliver Barnabé’s postcard?”",
+      "perdue": "“This postcard is lost property.”",
+      "peur": "“You look worried.”",
+      "repetition": "“There is a rehearsal for the ball tonight.”",
+      "reunir": "“How do you bring together four people who avoid each other?”"
+    },
+    "maire2": {
+      "lire": "“Have you read all this?”",
+      "signer": "“Do you sign a lot?”",
+      "statue": "“Could we uncover the statue?”",
+      "repeter": "“What if we rehearsed the unveiling?”",
+      "droit": "“I am whom it may concern.”",
+      "contrat": "“Have you read the loan again?”"
+    },
+    "ordre": {
+      "barnabe": "“Barnabé, your turn.”",
+      "maire": "“Mr Mayor, your turn.”",
+      "honorine": "“Honorine, your turn.”",
+      "philibert": "“Philibert, your turn.”"
+    },
+    "question": {
+      "non": "“No.”",
+      "quel": "“What clapper?”",
+      "pourquoi": "“Why do you ask?”",
+      "oui": "“Yes.”"
+    },
+    "grimbert4": {
+      "nuits": "“How many nights at the inn?”",
+      "argent": "“What will you do with the money?”",
+      "dormir": "“Do sit down.”"
+    },
+    "barnabe4": {
+      "ernestine": "“Where is Ernestine?”",
+      "age": "“How old are you?”",
+      "sac": "“What would you do with a Wednesday?”"
+    },
+    "celestine4": {
+      "encoches": "“How many notches?”",
+      "note": "“Has Mr Grimbert paid?”",
+      "compter": "“Would you do the sum?”"
+    },
+    "philibert5": {
+      "tampon": "“Have you been stamping for long?”",
+      "lettre": "“Who is that letter for?”",
+      "encre": "“You can’t see a thing on this blotter.”"
+    },
+    "maire5": {
+      "lunettes": "“May I borrow your spectacles?”",
+      "contrat": "“What did you sign?”",
+      "peur": "“Are you afraid of tomorrow?”"
+    },
+    "honorine5": {
+      "sac": "“That flour sack is very deep.”",
+      "demain": "“Are you getting married tomorrow?”",
+      "temoin": "“Somebody has to say how much time has gone by.”"
+    },
+    "bougies": {
+      "levure": "“No.”",
+      "quarante": "“Forty boxes of yeast?”",
+      "fete": "“You celebrated them on your own.”"
+    },
+    "age3": {
+      "trenteneuf": "“Thirty-nine.”",
+      "pasage": "“You don’t look your age.”",
+      "premiere": "“Say it first.”"
+    }
+  },
+  "mensonge": {
+    "accordeur": {
+      "dit": "“I am the harp tuner.”",
+      "faux": "I would need a harp. Or something with strings. And somebody to vouch for it.",
+      "vrai": "Now true. To be told to the guard, without blushing."
+    },
+    "rendezvous": {
+      "dit": "“I have an appointment in the village.”",
+      "faux": "Somebody would have to be expecting me there. Even crossly.",
+      "vrai": "Barnabé was expecting me. He told me so, crossly."
+    },
+    "apresmardi": {
+      "dit": "“I have nothing dated after Tuesday.”",
+      "faux": "My watch says Thursday. It has always been frank, and it runs fast.",
+      "vrai": "My watch is on Tuesday for good. Peace to its cogs."
+    },
+    "harpe": {
+      "dit": "“I have tuned the harp.”",
+      "faux": "It would have to be mended, then tuned. The Mayor has an ear for it, or at any rate he has two.",
+      "vrai": "Now true. All the strings are there, and they all agree."
+    },
+    "sonner": {
+      "dit": "“I will not ring the bell.”",
+      "faux": "I fully intend to return it, and so to have it rung. I must pick a day when this is true.",
+      "vrai": "Not tomorrow, anyway. And here, tomorrow never comes."
+    },
+    "age": {
+      "dit": "“You are thirty-nine.”",
+      "faux": "She was, once. We must wait until she is willing to say so herself.",
+      "vrai": "She said it herself."
+    },
+    "perdue": {
+      "dit": "“This postcard is lost property.”",
+      "faux": "Everybody knows where it is. For it to be lost, the postman would have to stop finding it.",
+      "vrai": "Now true. The pigeonholes are so well labelled that nobody can find a thing."
+    },
+    "droit": {
+      "dit": "“I am whom it may concern.”",
+      "faux": "I would need a signed paper that says so.",
+      "vrai": "Now true. It is in writing, and signed by the town hall."
+    },
+    "repetition": {
+      "dit": "“There is a rehearsal for the ball tonight.”",
+      "faux": "Without music, it is not a rehearsal. It is a gathering.",
+      "vrai": "Now true. Célestine found her first note, and the others followed."
+    },
+    "non": {
+      "dit": "“No.”",
+      "faux": "It is in my hand.",
+      "vrai": "That is not going to happen."
+    }
+  },
+  "note": {
+    "mission": "Mission: return a bell clapper to Sursis-le-Haut. Signature required.",
+    "horaires": "The bus comes on Mondays and Wednesdays. On Tuesdays, never. It says so on official paper.",
+    "poteau": "The bus stop pole gives a perfect A. It is the only punctual thing around here.",
+    "chevre": "The goat eats nothing but official paper. She turned down my rough draft, then swallowed the stamp.",
+    "mardi": "The sign says Tuesday. So does the guard. My watch says Thursday. We are two against two, if I count the bus.",
+    "barbe": "The guard is twenty. His beard is older than that.",
+    "volee": "“Ever since somebody stole our…” Our what?",
+    "accordeur": "The guard has been expecting a harp tuner since nine o’clock. Nine o’clock in which year?",
+    "preuve": "Same teeth, same knife. To be shown to Honorine.",
+    "formulaire": "Form 12-B: I need a witness’s signature. Species not specified.",
+    "encre": "Possible witness: four hooves, no ink. Blackberry juice stains everything, I am told.",
+    "apresmardi": "Nothing dated after Tuesday may enter the village. This is aimed at my watch.",
+    "tictac": "A watch that runs always gets to Wednesday in the end. It would have to stop running.",
+    "montre": "Watch’s time of death: Tuesday. Cause: diligence.",
+    "attendu": "I am forty years late for an appointment I did not have this morning.",
+    "bal": "The ballroom harp is at the inn. The Mayor expects a tuner’s work from me. Quite right, I am one.",
+    "beffroi": "The belfry is locked. The key hangs round the Mayor’s neck, under his sash.",
+    "conditions": "For the key, the Mayor wants two things: a harp in tune, and a bell that keeps quiet.",
+    "silence": "The Mayor wants my word that the bell will be silent. He did not say when.",
+    "ailleurs": "The Mayor says he was “looking the other way”. Nobody had asked him which way he was looking.",
+    "harpe": "The harp is missing a string. It snapped “this morning”, and the postman picked up the end.",
+    "ficelle": "The postman’s string goes “ding”. Ordinary string goes “flop”.",
+    "philibert": "The postman has never had a letter. He ought to have one. With an address, however short.",
+    "corde": "I have the harp string. The postman has his first letter. It seems a fair exchange.",
+    "harpe_ok": "The harp is in tune. Tell the Mayor, while it is true.",
+    "demain": "Here, tomorrow has never been delivered. So one can promise anything for tomorrow.",
+    "cle": "I have the belfry key. I made a promise for tomorrow, and only for tomorrow.",
+    "encoches": "The innkeeper cuts a notch every evening. For a single night, that makes a lot of evenings.",
+    "dette": "Mr Grimbert is waiting for twelve thousand crowns, “on Wednesday, at the first stroke of the bell”. So that is why nobody likes the bell.",
+    "proprietaire": "The clapper fits this bell. I need the owner’s signature, and everybody denies it.",
+    "coupee": "The bell rope was cut clean through. There are crumbs in the fibres.",
+    "dormir": "Night is falling. The inn first, questions later.",
+    "pain": "The room costs a loaf. The baker is still at her stall.",
+    "miettes": "Honorine recognised the crumbs before I showed them to her.",
+    "couteau": "Honorine’s knife cuts “anything that is too long”. A rope is long.",
+    "memes": "The crumbs from the rope and Honorine’s loaf belong to the same family.",
+    "aveu": "The Office wants a confession. One culprit, one line.",
+    "brille": "Something is shining under the statue’s sheet, at nose height.",
+    "nez": "The Mayor’s statue is wearing real spectacles.",
+    "dents": "The rope was cut by a toothed blade. I should compare it with another cut from the same knife.",
+    "miche": "The wedding loaf is heavy, and it goes “dong”. I am no baker, but still.",
+    "carte": "A postcard is waiting for Barnabé at the post office. It is dated Wednesday, so it has not arrived yet.",
+    "perdre": "Philibert knows where the postcard is. If he mislaid it, it would fall to me.",
+    "egaree": "The postcard is lost. It is my fault, and it is my job.",
+    "portrait": "In his portrait, the Mayor is wearing… no, he isn’t. He is squinting.",
+    "droit": "In the town hall’s mail, there is a letter addressed “To whom it may concern”. Nobody knows who that is.",
+    "signer": "The Mayor signs whatever is put in front of him, without reading. Even a label, no doubt.",
+    "officiel": "I am officially “whom it may concern”. It has made no difference to my walk.",
+    "lunettes": "The Mayor lost his spectacles on Tuesday, just before signing the loan. The sculptor had borrowed them.",
+    "repeter": "Nothing can be unveiled before Wednesday. But one may rehearse: a rehearsal doesn’t count.",
+    "contrat": "The contract says “all debts” fall due on Wednesday. The Mayor finds that sad. I find the word “all” interesting.",
+    "premiere": "Célestine can play, but she has forgotten the first note. I have something in my satchel that is in tune.",
+    "musique": "Célestine is playing again. There is music in the village.",
+    "mer": "Barnabé wants to see the sea. He even wrote to the harbour.",
+    "trancher": "Honorine slices anything she is given. I need something to slice.",
+    "mairie": "Philibert put something in the town hall’s mail, a long time ago.",
+    "lettre": "The letter says: “It was me.” It is signed Philibert.",
+    "aveu_h": "Honorine’s confession: she cut the rope. The belfry door was already open.",
+    "aveu_b": "Barnabé’s confession: he opened the belfry door. The bell was still in perfect health.",
+    "aveu_m": "The Mayor’s confession: he saw a light through the open door, he looked the other way, and he heard a “thwack”.",
+    "aveu_p": "Philibert’s confession: he unhooked the clapper, in the dark. The rope was already on the floor.",
+    "reunir": "Four confessions for one line. They must be brought together, and they only ever speak to say “see you tomorrow”.",
+    "bal_idee": "They would only all come out for the ball, or at least for its rehearsal.",
+    "inviter": "We need invitations. I have labels, and Philibert has legs.",
+    "ordre": "Each of them did one thing. Put in the right order, it ought to make a night.",
+    "pain_battant": "The clapper is inside the wedding loaf. I have the knife, and permission.",
+    "question": "Mr Grimbert is asking a direct question. I can’t abide those.",
+    "veille": "Before dawn, I must prove that forty years have gone by. Look for things that happen every day: at the inn, at the post office, in the bakehouse. And read Mr Grimbert’s contract.",
+    "contrat3": "Mr Grimbert’s contract trails along the ground, but the end is written too small for me. I need good eyes, or the Mayor’s.",
+    "clause": "“All debts” will be paid on Wednesday. Mr Grimbert owes for his room. It remains to be proved how many nights he has spent in it.",
+    "temoins": "I have all the evidence. Now somebody must say out loud that forty years have gone by. Honorine, in the bakehouse.",
+    "total": "Fourteen thousand six hundred and ten notches, so fourteen thousand six hundred and ten nights. Forty years exactly, leap years included.",
+    "encoches3": "The wall of the inn counts the evenings, but I keep losing my place. Every hundred ought to be marked.",
+    "addition": "The notches are sorted by the hundred. I need someone who can count for a long time without nodding off. Ernestine counts her goats every day. She is outside the village gate, and Barnabé has the key.",
+    "tampon": "Philibert stamps the same spot every morning. The blotter under the stamp is quite hollow.",
+    "buvard": "The blotter holds a forty-year-old dent, but it is ink upon ink and nothing shows. A very fine, very white powder would bring out the marks.",
+    "sac": "Honorine is hiding something at the bottom of a flour sack. Mention it to her, politely.",
+    "facture": "Mr Grimbert wants proof that forty years have gone by. I have three pieces of it. Show them to him, one by one.",
+    "promis": "I promised the Mayor I would not ring tomorrow, and tomorrow has arrived. I can’t do it. I should call the others, from the window.",
+    "morceaux": "To remake the rope, each of the four culprits gives a piece: the Mayor, Honorine, Philibert. For Barnabé, it will be the ribbon from the statue. He has guarded it all his life.",
+    "cercles": "The post office blotter has forty rings, one a year. Philibert stamped it every morning.",
+    "une_nuit": "Mr Grimbert says he has spent a single night at the inn, at one crown a night. Célestine’s wall may take a different view.",
+    "bougies": "Honorine blew out her candles in secret, one box a year. Forty boxes."
+  },
+  "intro": {
+    "1": "The driver said “end of the line”. Well, he shouted it, driving off.",
+    "2": "Odilon Passavant, Lost Property Office. I am returning this bell clapper to its village.",
+    "3": "Who are you talking to, my little man?",
+    "4": "To you. Well, now I am.",
+    "5": "I’m Ernestine. That’s my goat up there. The village is over yonder, if they let you in.",
+    "6": "They will let me in. I have an honest face. It is actually a medical problem."
+  },
+  "village": {
+    "regard": "Sursis-le-Haut. Thirty roofs, one bell tower, no sound of a bell. I have the sound in my satchel.",
+    "aller": "Off we go, by the road. Well, by the path: the road gives up here.",
+    "objet": "It is ten minutes away. My aim fails after six feet."
+  },
+  "mures": {
+    "regard": "Blackberries so ripe they stain you just for looking. I already have one purple finger.",
+    "prendre": "I take a handful. So does my sleeve.",
+    "assez": "I have enough to dye a solicitor.",
+    "sandwich": "The sandwich is ham. It has principles.",
+    "objet": "If I drop it in there, it will take another employee to find it.",
+    "dans_sac": "They have signed the inside of my satchel. In several places.",
+    "manger": "Delicious. I now have the tongue of an inkwell."
+  },
+  "abri": {
+    "regard": "A bus shelter in good condition. Naturally: it has never been used.",
+    "asseoir": "If I sit down, I am waiting for the bus. If I wait for the bus, I am still here on Wednesday. That is, if Wednesday comes.",
+    "etiquette": "“Bus shelter. Owner: patience.” I stick it under the bench, out of discretion.",
+    "objet": "I never leave anything in a bus shelter. I have seen what becomes of it. I have a whole aisle."
+  },
+  "horaires": {
+    "regard": "“Monday: 9 am. Tuesday: never. Wednesday: 9 am.” Official paper, official stamp, official bad news.",
+    "prendre": "Nobody will miss a timetable that says “never”. I am borrowing it. I have filled in the receipt in my head.",
+    "objet": "I do not correct an official document. I copy it out, then I correct the copy."
+  },
+  "poteau": {
+    "regard": "A hollow pole, perfectly upright. In Sursis-le-Haut, that is probably the only council employee still at his post.",
+    "main": "It rings a little. It needs something heavier than my finger, and less painful.",
+    "la": "An A. A perfect A! I have known orchestras that were less frank.",
+    "encore": "Still an A. It is reassuring, somebody who doesn’t change their mind.",
+    "accorde": "That is an A. One string, two strings… a quarter turn… There. I have tuned an egg slicer. Well, a small egg harp.",
+    "capsule": "Something is coming up the pole. A pneumatic tube! Mrs Quittance. But how does she do it?",
+    "coupeoeuf": "I have the strings, I have the pole. I need something to make it sing. Something heavy, in bronze, for instance.",
+    "concert": "A, says the pole. A, says the egg slicer. It is the clearest conversation I have had all day.",
+    "montre": "The pole gives the note, not the time.",
+    "objet": "It goes “tock”. That is not a note, it is an opinion."
+  },
+  "chevre": {
+    "regard": "A goat on a bus shelter. She is chewing a piece of headed paper. I recognise the stamp.",
+    "regard_bas": "Seen up close, she looks like an inspector. The same stare, the same spotless hooves.",
+    "regard_encre": "Purple hoof, neutral expression. I have seen solicitors less prepared.",
+    "parler": "Madam, in the name of the Office, I am asking you to come down.",
+    "beh": "Meeeh.",
+    "traduction": "I believe she is asking to see a document.",
+    "bavarde1": "She said “meeeh”. I am writing it down as it stands, so as not to misquote her.",
+    "bavarde2": "Same statement, word for word. She is a solid witness.",
+    "bavarde3": "She stands by it.",
+    "prendre": "She is too high up. And I think she would pick me up first.",
+    "prendre_bas": "A goat is not lost property. This one knows exactly where she is.",
+    "donner": "An official timetable, stamped, out of date since for ever. Do help yourself.",
+    "mange": "Scrunch. Scrunch. Meeeh!",
+    "dedain": "Pfff.",
+    "sandwich": "She read the label and put it back. It is not official enough.",
+    "etiquette": "She ate “Goat”. I still have “Miscellaneous”.",
+    "mures_haut": "From down here, I can only reach my own cap. The goat would have to come down.",
+    "objet": "She sniffs it, marks it out of ten and gives it back. It was a four.",
+    "tremper": "If I may… The right hoof. There, just the tip.",
+    "trempe": "Meeeh?",
+    "encre": "Purple hoof. Very pretty, but I have nothing for it to sign.",
+    "pret": "Hoof inked, form ready. We are one signature away from legality.",
+    "deja": "The hoof is inked. Any more and it would be jam.",
+    "convoite": "Meeeh!",
+    "formulaire": "No! We sign it, we don’t eat it. And to sign it, she would need some ink on that hoof.",
+    "attestation": "No! That is your signature. One does not eat one’s signature.",
+    "signe": "Meeeh. (Stamp.)",
+    "signee": "“Read and approved.” Well, licked and approved. I am now a tuner with papers.",
+    "coupeoeuf": "She looked at the egg slicer, then at Ernestine, then at the hen. I won’t press the point.",
+    "concert": "Meeeh.",
+    "critique": "That was in key. She has an ear, and now she has mine."
+  },
+  "ernestine": {
+    "regard": "A shepherdess with headphones on her ears and a hen on her hat. I don’t know where to begin, so I smile.",
+    "salut": "You haven’t seen my dignity, have you? The goat climbed on it, and now she’s on the bus shelter.",
+    "salut2": "Well, if it isn’t the gentleman who talks to goats. She spoke highly of you. I mean, she said nothing.",
+    "q_chevre": "Is that your goat, up there?",
+    "r_chevre": "Up there, she’s nobody’s. Down here, she’s mine.",
+    "r_chevre2": "She only comes down for official paper. With a stamp on. She spits out the leaflets.",
+    "q_chevre2": "How is the goat?",
+    "r_chevre3": "She’s digesting your timetable. She’s running a quarter of an hour late already.",
+    "q_village": "What should I know about Sursis-le-Haut?",
+    "r_village": "That they’re on Tuesday. They’re happy there, mind you. I sell my eggs there, always on the same day, it’s handy.",
+    "q_casque": "What are the headphones for?",
+    "r_casque": "I’m listening to the wind. It’s been playing the same song for forty years, but it sings it nicely.",
+    "q_cloche": "Can you hear the village bell from here?",
+    "r_cloche": "The bell? It hasn’t rung since… Hang on, what day is it? There you are. Since that.",
+    "q_cloche2": "I may have the beginnings of an explanation in my satchel. It weighs four pounds.",
+    "q_harpe": "Where would one find a harp, around here?",
+    "r_harpe": "A harp? That’s only wires stretched across a frame.",
+    "r_harpe_avant": "I do have a little thing like that for eggs. But as long as my goat’s up there, I can’t think straight.",
+    "r_harpe_apres": "Like my egg slicer, look. It even sounds out of tune, so it must be an instrument.",
+    "q_temoin": "Would you agree to be a witness?",
+    "r_temoin": "I’m not signing anything, I already signed for the goat. She saw everything you did, though. And with blackberry juice on her hoof, she leaves a lovely clean mark.",
+    "merci": "You got her down! She’s been looking down on me for three days.",
+    "cadeau": "Here, have my egg slicer. The hen’s on strike, I’ve no use for it.",
+    "coupeoeuf": "Thank you. It is exactly what I didn’t need. Then again, you never know.",
+    "signature": "She put her hoof in the right box! I always go over the edges.",
+    "formulaire": "Oh no, any papers I get go to the goat.",
+    "formulaire2": "That may be an excellent idea. Well, an idea.",
+    "sandwich": "“Sandwich, property of O. Passavant. Do not lose.” Ooh, I wouldn’t want the responsibility.",
+    "mures": "Careful, it stains. I had a purple goat for a whole summer once.",
+    "montre": "Pretty. But out here we watch time go by. In the village, they won’t even let it in.",
+    "battant": "Ooh, what a big lollipop!",
+    "battant2": "It is a bell clapper, madam. Please don’t lick it.",
+    "musique": "That’s beautiful! It sounds like an omelette having a dream.",
+    "objet": "You keep it. Anything more than a stick and a hen and I feel cluttered."
+  },
+  "chemin": {
+    "regard": "The path leads back down to the bus stop, to Ernestine and to the notion of Thursday.",
+    "objet": "I don’t scatter my belongings. I have read that fairy tale, and it lacks rigour."
+  },
+  "abreuvoir": {
+    "regard": "Clear, icy water. Anything that falls in there must stop dead.",
+    "main": "Cold. I can’t feel my index finger. It doesn’t seem to hold it against me.",
+    "jeudi": "The water would stop it dead, and for ever. If I must freeze it, better not on a Thursday. It would have to be set first.",
+    "plonge": "Watch, you have been accurate all your life. Take a little rest.",
+    "arretee": "Tick… t… There. Tuesday, for ever. That makes two of them.",
+    "encore": "It has already stopped. No need to be cruel.",
+    "battant": "It would sink with great dignity. And I with a great deal of paperwork.",
+    "sandwich": "It is dry, but it is mine.",
+    "harpe": "A wet harp plays out of tune. So does an egg slicer, I imagine.",
+    "papier": "Water and ink have met before. It always ends badly for the ink.",
+    "objet": "No. Things that sink are handled by another department."
+  },
+  "portail": {
+    "regard": "A big gate, with a small door in it. And in front, a young man with a very old beard.",
+    "main": "Hey! No touching! It’s been closed since this morning.",
+    "main2": "There is ivy on the handle. It must have been a very rainy morning.",
+    "battant": "You don’t knock at the gate! I’m the gate!",
+    "battant2": "I wasn’t going to knock. I was going to insist.",
+    "objet": "Nothing gets in without me. I don’t get in either, as it happens. I’ve lost the key to the toilet."
+  },
+  "barnabe": {
+    "regard": "There is a bird nesting in his beard and ivy climbing up his halberd. He looks fresh and alert. Well, alert.",
+    "halte": "Halt! What day is it?",
+    "jeudi": "Thursday.",
+    "deuxieme": "Wrong answer. I’ll give you a second chance, because I’m young and generous.",
+    "age": "How old are you?",
+    "vingt": "Twenty. Twenty-one on Wednesday.",
+    "barbe": "And the beard?",
+    "matinee": "It grew during the morning.",
+    "encore1": "Halt! Oh, it’s you. Halt all the same.",
+    "encore2": "Re-halt. Have you had a think?",
+    "encore3": "I say “halt” on principle. Speak.",
+    "accordeur_faux": "I am the harp tu… the harp tu… the harsh truth.",
+    "accable": "There’s no harsh truth on my list.",
+    "accordeur_vrai": "I am the harp tuner.",
+    "retard": "You! We said nine o’clock! Do you know what time it is?",
+    "retard2": "And just look at this certificate. At least your witness has a legible signature.",
+    "excuse": "Please accept my apologies. I had no idea I was late, until a moment ago.",
+    "question": "One last formality. Nothing dated after Tuesday gets in here. What day does your watch say?",
+    "rdv_faux": "I have an appoint… an appoint… an ointment.",
+    "rdv_non": "Get well soon. Nobody’s expecting you.",
+    "rdv_vrai": "I have an appointment in the village.",
+    "rdv_ok": "I know! With me! Since nine o’clock! Don’t twist the halberd in the wound.",
+    "objetperdu": "I have come to return some lost property.",
+    "soigneux": "Nobody’s lost anything here. We’re very careful.",
+    "soigneux2": "Especially since somebody stole our… Especially since always.",
+    "attendez": "Who are you expecting today?",
+    "confidentiel": "That’s confidential. I am allowed to complain about latecomers, though. The harp tuner was due at nine o’clock.",
+    "heure": "And what time is it now?",
+    "mardi": "Tuesday.",
+    "preuve": "How does one recognise a tuner?",
+    "preuve2": "Easy: he’s got a stringed instrument that plays in tune, and a signed paper that proves it. Anyone can have strings. A paper, now that’s serious.",
+    "reessai": "About my watch.",
+    "attestation": "Mmm. The paper’s in order. But it can’t speak for you. Who are you, again?",
+    "attestation0": "A signed paper! I love those. And who does it say you are, this paper? I like to hear it out loud.",
+    "formulaire": "There’s no signature. Me, I’m not signing anything before Wednesday.",
+    "coupeoeuf": "It’s got strings, but it’s out of tune. I’ve got an ear, you know. The other one’s under the beard.",
+    "harpe": "Oh! It’s in tune! It’s small, for a harp. Then again, the ball has shrunk too. Have you got a paper for that?",
+    "montre_jeudi": "Thursday? That doesn’t exist yet! Take it away, you’ll frighten people.",
+    "montre_tictac": "Tuesday, all right. But it’s ticking! At that rate, it’ll be on Wednesday before tonight. I only accept sensible watches.",
+    "montre_ok": "Tuesday, and not a sound. Now that’s a well-brought-up watch.",
+    "battant": "I don’t know that object. I’ve never seen it. It’s smaller than I remember.",
+    "battant2": "I am noting that down. All of it, including the sweat.",
+    "sandwich": "I don’t eat on duty. And I’ve been on duty since… this morning.",
+    "mures": "No blackberries! Last time, the bird redecorated my beard.",
+    "horaire": "“Tuesday: never.” You see, everything’s perfectly normal.",
+    "etiquettes": "“Guard, aged twenty.” Thank you, it’s nice to see it in writing.",
+    "objet": "Have you got a permit for that? No? Then I haven’t seen it, and neither have you."
+  },
+  "montre": {
+    "regard": "It says Thursday, twelve minutes past nine. It has never lied. Nor have I. We are rather lonely.",
+    "regler": "Sorry, old girl. I am going back two days. It is not a lie, it is an adjustment.",
+    "reglee": "Tuesday. It is still running. So it will set off for Wednesday again, poor thing.",
+    "mardi": "It says Tuesday, and it is trotting along. In a few hours it will have views on Wednesday.",
+    "encore": "It is on Tuesday. If I go on, I shall land on my last dental appointment.",
+    "arretee": "Tuesday, without a single tick. Twice a day it will be right. The rest of the time, too, around here.",
+    "repos": "Let it be. It has done its bit.",
+    "vrai": "I have nothing dated after Tuesday.",
+    "faux": "I have nothing dated after Tues… after Tues… after toothpaste.",
+    "refus": "Toothpaste is fine. It’s the watch I’m interested in. Come back when it’s presentable.",
+    "ouvre": "Nothing after Tuesday. Expected since this morning. All in order. This is very moving, I’d never opened it before.",
+    "entrez": "Go on in, Mr Tuner. And shut it behind you, there’s a terrible draught of years.",
+    "entre": "I got in without lying. I merely had to change the truth.",
+    "dit_jeudi": "Thursday. Twelve minutes past nine, if you must know.",
+    "dit_tictac": "Tuesday. Tick, tock.",
+    "dit_mardi": "Tuesday.",
+    "pourquoi": "Why do you ask?",
+    "parceque": "A salesman got in once with next year’s calendar. We had to eat it. The calendar."
+  },
+  "battant": {
+    "regard": "Bell clapper, bronze, four pounds. Found on a train, without a ticket. It could make a pole sing."
+  },
+  "sandwich": {
+    "regard": "It is labelled: “Sandwich, property of O. Passavant. Do not lose.” So far, it is my finest achievement.",
+    "manger1": "Not before noon.",
+    "manger2": "Still not noon. I am beginning to see what is wrong with this village.",
+    "manger3": "I am keeping it for Wednesday. Call it a vote of confidence."
+  },
+  "etiquettes": {
+    "regard": "My labels. I write a name and an address on them, and the object knows where to go. So do people, sometimes.",
+    "usage": "“Labels.” There, they are labelled. I sleep better when that is done."
+  },
+  "horaire": {
+    "regard": "Official paper, a nice fat stamp. I know someone who would have it for lunch."
+  },
+  "coupe": {
+    "regard": "A frame, some strings, a handle. If you squint, it is a harp. If your ears squint, it isn’t.",
+    "jouer": "Ouch. Out of tune. I need a true note to tune it by.",
+    "accorde": "Ten strings, all in tune. It is the smallest harp in the world, and the only one that makes slices.",
+    "concert": "You have just heard my complete repertoire."
+  },
+  "formulaire": {
+    "signer": "One cannot be one’s own witness. I tried it once, and we disagreed."
+  },
+  "attestation": {
+    "regard": "“The witness certifies that the agent tunes instruments.” Signed: two purple half-moons. It is true, it is in writing, it is sticky."
+  },
+  "quittance": {
+    "formulaire": "“Form 12-B, Certified Skill. Agent Passavant now tunes instruments. To be signed by a witness. Species not specified.”",
+    "note": "“Footnote: wrap up warm, it is windy. This is not affection, it is prevention.”"
+  },
+  "combo": {
+    "battant_montre": "No. I am willing to stop it, not to murder it.",
+    "battant_coupe": "Too loud, and still out of tune. The pole is the one to ask for a note.",
+    "battant_accorde": "It is in tune. One does not settle a solved problem with a clapper.",
+    "battant_sandwich": "I would get a ham pancake. Labelled, admittedly.",
+    "coupe_sandwich": "Ten slices of sandwich, so ten labels to redo. No.",
+    "mures_sandwich": "Ham and blackberry was invented once. We have the inventor’s hat at the Office.",
+    "mures_etiquettes": "“Blackberries.” The label is already purple. I think that is clear.",
+    "mures_formulaire": "I have the ink and the paper. I need somebody to sign. A witness. With a bit of something to dip.",
+    "etiquettes_sandwich": "It already has one. Two would be anxiety.",
+    "battant": "The clapper has already broken one thing this week. My toe.",
+    "montre": "The watch doesn’t like to mix. It comes from a family of precision.",
+    "sandwich": "Nothing touches the sandwich. That is the first rule of the satchel.",
+    "etiquettes": "I shall label it at the office, in peace, with the proper pen.",
+    "mures": "Everything these blackberries touch turns purple. Let us stop at my fingers.",
+    "papier": "Do not fold, do not crease, do not wrap anything in it. It says so on the back, in tiny print.",
+    "coupe": "That would make ten slices of something that was better whole.",
+    "corde_coupe": "It is too long for my egg slicer. It comes from a bigger instrument, with bigger ambitions.",
+    "battant_corde": "That would make a sling. I return objects, I don’t launch them.",
+    "miettes_pain": "Same crust, same flour. They recognised each other. It is touching, and it is damning.",
+    "battant_pain": "It would fit inside, all of it. What a peculiar idea. I am forgetting it at once.",
+    "pain_sandwich": "The sandwich feels small. I am separating them.",
+    "coupe_pain": "Ten strings against a crust like that? I know who wins.",
+    "corde": "I would rather not tie knots in it. A harp string is easily offended.",
+    "cle": "This key opens only one thing, and it is very tall.",
+    "miettes": "I keep the crumbs separate. Mixed evidence is just breadcrumbs.",
+    "pain": "The loaf is promised to the innkeeper. I am delivering it whole, it is a matter of sleep."
+  },
+  "arrivee": {
+    "1": "The tuner! At last! Nine o’clock sharp, give or take a few years.",
+    "2": "Mr Mayor, I am returning the clapper of your bell.",
+    "3": "The whole square stopped breathing. Even the bread stopped steaming.",
+    "4": "What bell?",
+    "5": "The one above your head.",
+    "6": "Ah. That one. We’ll look into it tomorrow.",
+    "7": "In the meantime, the harp is at the inn, and the ball is on Wednesday. So you see how urgent it is."
+  },
+  "boulangerie": {
+    "regard": "Loaves still warm. If they are from this morning, this bread is forty years old. It carries itself well.",
+    "prendre": "No touching! You introduce yourself, you ask, you pay a compliment.",
+    "sandwich": "Bread from another baker? Put that away, there are children about. Well, there used to be.",
+    "objet": "The stall is full, and regulations forbid returning an object to a loaf."
+  },
+  "statue": {
+    "regard": "“To be unveiled on Wednesday.” Under the sheet, one can make out a belly. And a promise.",
+    "drap": "Just a corner… A bronze foot, beautifully polished. I don’t want to spoil the surprise for anybody, not even the statue.",
+    "etiquette": "“Unidentified object.” It is the fullest category in the whole Office.",
+    "objet": "It already has a sheet. I am not going to dress it any further."
+  },
+  "horloge": {
+    "regard": "The dial doesn’t show the time. It shows “Tuesday”. At least one is on time all day long.",
+    "montre": "Tuesday up there, Tuesday in my pocket. For once, we all agree.",
+    "objet": "It is twenty feet up. My arm is at the end of my shoulder."
+  },
+  "pbeffroi": {
+    "regard": "The belfry door. Somebody has oiled the lock, but not the hinges. It gets closed more than it gets opened.",
+    "ouverte": "It is open. It looks as surprised as I am.",
+    "fermee": "Locked. And the Mayor is looking very hard in the other direction.",
+    "cle": "One turn, two turns… It creaked a word I shall not repeat.",
+    "soir": "It is dark up there, and I have no wish to wake the truth by groping for it.",
+    "battant": "I could knock with it. But announcing a bell with its own clapper is in poor taste.",
+    "objet": "A lock wants a key. That is what I like about locks."
+  },
+  "pauberge": {
+    "regard": "“The Morning After.” A pretty name for an inn where it never comes.",
+    "objet": "You don’t open an inn with that. You push the door and look tired. I am ready."
+  },
+  "rue": {
+    "regard": "The street runs down to the gate. From afar, one can see a beard standing guard.",
+    "sortir": "What if I took a little stroll outside?",
+    "barnabe": "Halt! You were expected inside! Stay expected!",
+    "objet": "If I throw it, Barnabé will bring it back with a fine."
+  },
+  "maire": {
+    "regard": "A belly, a sash, and papers sticking out all over. His stamp says “tomorrow”. It is very worn.",
+    "salut1": "My dear tuner! Everything is in order, and if it isn’t, it will be tomorrow.",
+    "salut2": "You again! What a pleasure to put you off till later.",
+    "salut3": "Make it quick, I’ve been swamped since this morning.",
+    "q_cle": "May I have the key to the belfry?",
+    "r_cle": "The key? For the tuner, once the harp is in tune. A tuner who doesn’t tune is a tourist.",
+    "r_cle2": "And I want your word that this bell will stay silent. As silent as a bell.",
+    "q_recu": "Can you sign my receipt? It is for the bell.",
+    "r_recu": "I no longer sign anything without reading it. I signed once without reading. Since then, I don’t read either.",
+    "q_statue": "Who is under the sheet?",
+    "r_statue": "Somebody very distinguished. He’s being unveiled on Wednesday. I posed for the knees. And for the rest.",
+    "q_cloche": "Why doesn’t the bell ring any more?",
+    "r_cloche": "I have no idea, I was looking the other way! Very far away! Over there!",
+    "harpe_faux": "I have tun… I have tun… I have tunnel vision.",
+    "harpe_non": "Then widen it, widen it. And do some tuning, above all.",
+    "harpe_vrai": "I have tuned the harp.",
+    "harpe_ok": "I heard it from here! It was like a staircase coming down from heaven.",
+    "reste_cloche": "That leaves this bell business. Promise me it will keep quiet, and the key is yours.",
+    "reste_harpe": "That leaves the harp. Tune it, and the key is yours.",
+    "sonner_faux": "I will not ring the be… the be… the beetroot.",
+    "sonner_non": "Ring all the beetroots you like. I’m talking about the bell.",
+    "demain": "I will not ring it tomorrow.",
+    "merveilleux": "Tomorrow! But that’s wonderful, tomorrow! It’s where I keep everything!",
+    "exactement": "I said exactly what I said.",
+    "politique": "A harp in tune, and a promise for tomorrow. You should go into politics, sir. Here is the key.",
+    "monter": "Go up, admire, come down. And don’t touch anything that resonates.",
+    "battant": "I see nothing. I am looking the other way. I have long experience.",
+    "attestation": "Signed by a goat? Very good. I’ve had deputies who were less precise.",
+    "maquette": "Charming! Is it the scale model? The real one is at the inn, bigger and more out of tune.",
+    "montre": "Tuesday on the dot! Now there’s a punctual man.",
+    "sandwich": "No thank you, I’m on a diet. I start tomorrow.",
+    "miettes": "Crumbs? In the rope? I said nothing! You’re the one who said “rope”!",
+    "etiquettes": "“Mayor.” Thank you. Some mornings, it helps.",
+    "cle": "Keep it, you can give it back tomorrow. I insist.",
+    "objet": "We shall look into it tomorrow, in committee."
+  },
+  "philibert": {
+    "regard": "A postman who goes on for ever. A spider has had time to finish a web on his bag, and to raise its children there.",
+    "salut": "Good morning. Nothing for you. Nothing for anybody else either, well, nothing new.",
+    "salut_heureux": "Good morning! I got some post! Did you know? I keep telling myself.",
+    "q_courrier": "A lot of post today?",
+    "r_courrier": "The same as every Tuesday. I deliver it in the morning, they give it back in the afternoon, and we say see you tomorrow. It’s a figure of speech.",
+    "q_vous": "And what about you, do you get letters?",
+    "r_vous": "Me? No. I’ve carried eleven thousand. Never one with my name on.",
+    "r_vous2": "It wouldn’t take up much room, though. A little piece of paper, with my name and address. Even a label, I’d be happy.",
+    "q_ficelle": "Your parcel made a noise.",
+    "r_ficelle": "It’s the string. I found it this morning outside the inn. It’s strong, and it keeps me company.",
+    "q_lettre": "And the one you are holding?",
+    "r_lettre": "This one? It’s… insufficiently stamped. It’s short of courage.",
+    "q_lettre2": "That is the dearest stamp of all.",
+    "q_demain": "When does tomorrow’s post arrive?",
+    "r_demain": "Tomorrow? I’ve never had one delivered. I did ask, though. They said “tomorrow”.",
+    "adresser": "“Mr Philibert, Postman, on the square.” There. Where I come from, a label with an address on it is a letter.",
+    "recoit": "Is it… Is it for me? It’s got my name on. That is me, Philibert? Yes. That’s me!",
+    "recoit2": "I’ll read it tonight. Slowly. One letter at a time.",
+    "ficelle": "Here, take my string. I don’t need company any more, I have correspondence.",
+    "ding": "String that goes “ding”. In a village without a harp, that would be odd.",
+    "deuxieme": "Two letters in one day? My heart couldn’t take it. Keep it for tomorrow. Well, keep it.",
+    "sandwich": "“Do not lose.” The pressure. I couldn’t.",
+    "attestation": "Oh, a real stamp! Well, a real hoof. You don’t see lovely paperwork like that any more.",
+    "corde": "You keep it, you keep it. Somebody must be missing it.",
+    "battant": "Heavy, isn’t it? Especially on a ladder, at night… I imagine. I have a lot of imagination.",
+    "miettes": "There were some there already when I went up. Up… to bed. Good night. Good morning.",
+    "objet": "I’d gladly deliver it, but there’s no address on it. Without an address, it’s only an object. With an address, it’s a kind thought."
+  },
+  "honorine": {
+    "regard": "The baker. A knife at her belt, a loaf in her arms, and birthday candles in her bun. Lit.",
+    "salut1": "Good morning, young man! Honorine, thirty-nine. I say it before anybody asks.",
+    "salut2": "You again! Thirty-nine, still. It hasn’t budged.",
+    "soir": "Good timing, I’m closing. I’ve been closing for a while now, I do like this moment.",
+    "q_pain": "I would like a loaf.",
+    "r_pain": "My bread only goes to honest people. It’s a principle, and it thins the queue.",
+    "quelage": "So take a good look at me. How old would you say I am?",
+    "q_bougies": "You have candles in your hair.",
+    "r_bougies": "It’s my birthday! Every Tuesday. I blow them out, and I start again. It does wonders for the lungs.",
+    "q_mariage": "What is Wednesday’s ball for?",
+    "r_mariage": "For my wedding, sir! It’s on Wednesday. It’s very soon. It’s always very soon.",
+    "r_mariage2": "You see, there was no time for anybody to ask questions. Least of all me.",
+    "q_couteau": "Do you cut a lot, with that knife?",
+    "r_couteau": "Bread, crusts, anything that’s too long. Why, has somebody mentioned a rope?",
+    "q_couteau2": "No. You are the first.",
+    "miettes": "Those aren’t from my place! What rope are they from?",
+    "miettes2": "I mean: what bread?",
+    "miettes3": "I haven’t asked a single question yet. It is very restful.",
+    "battant": "Oh! What a pretty rolling pin… Put that away. Right now. Please.",
+    "battant2": "She has gone white. It may be the flour.",
+    "pain": "It’s today’s bread. And around here, today keeps very well.",
+    "mures": "For a tart? On Wednesday, if I have time. And on Wednesday, I won’t have time.",
+    "etiquettes": "“Honorine, thirty-nine…” You didn’t finish writing. How very tactful.",
+    "harpe": "Oh, my ball! A tiny ball for eggs!",
+    "objet": "That’s kind, but if it doesn’t rise in the oven, I don’t know what to do with it."
+  },
+  "age": {
+    "faux": "Thirty-ni… thirty knee… thirty knees.",
+    "oeufs": "I sell bread, sir, not knees. Look again.",
+    "vrai": "Seventy-nine. Well, seventy-nine and a Tuesday.",
+    "pardon": "I beg your pardon?",
+    "vent": "That was the wind. It spoke. I let it. I shall come back later.",
+    "bien": "You don’t look your age.",
+    "oh": "Oh! Oh, you charmer! Take the big one. Take it, I tell you!",
+    "mercredi": "You can pay me on Wednesday. What’s one night more or less?",
+    "exact": "That was perfectly accurate. I simply didn’t say in which direction."
+  },
+  "cheminee": {
+    "regard": "A splendid fire, lit this morning. There must be a forest behind it.",
+    "papier": "A signed document does not get burnt. It gets filed, then lost, then I find it.",
+    "sandwich": "A toasted Passavant? No. It is labelled “cold”.",
+    "corde": "A burnt string no longer goes “ding”. It goes “ah”.",
+    "objet": "I am paid to do the opposite."
+  },
+  "encoches": {
+    "regard": "The wall is covered in notches, in bundles of five. Somebody is counting something, very steadily.",
+    "une": "They’re decorative.",
+    "compter": "One, two, three… a thousand… I have lost my place. There are years of them. Well, a Tuesday’s worth.",
+    "etiquette": "“One night.” I stick a label on the first. For the others, I would need a boxful.",
+    "objet": "I won’t add a mark to this wall. I would be afraid of spoiling the result."
+  },
+  "fenetre": {
+    "jour": "One can see the hills, and the sun, which hasn’t moved in a while.",
+    "nuit": "The moon is up. She, at least, seems to know what day it is.",
+    "objet": "Whatever goes out of a window always ends up on my desk, with a form."
+  },
+  "harpe": {
+    "regard": "The ballroom harp. It has a string missing in the middle, like a tooth. It has kept its smile.",
+    "fausse": "All the strings are there. They are not on speaking terms yet.",
+    "juste": "In tune. If I weren’t me, I would be proud. Well, I am, a little.",
+    "jouer": "Ouch. It sounds like a cat filling in a form.",
+    "grimbert": "If that is a threat, I am noting the time.",
+    "belle": "Oh… I’d forgotten that one, that note. It’s come a long way.",
+    "bruit": "I shall deduct that pleasure from the debt. That is, I shall add it.",
+    "poser": "A loop at the top, a knot at the bottom, a little respect in the middle.",
+    "posee": "The string is back with its family. Now to make them agree. I need a true note.",
+    "manque": "The egg slicer gives the note, but there is a string missing. One can’t tune an absence. I tried with my father.",
+    "accorder": "A. Do you hear, ladies? A, like the egg slicer. Follow the leader of the orchestra, please.",
+    "fait": "I have tuned a harp. A real one. I shall have to update my business card.",
+    "deja": "It is already in tune. Going on would be doubting.",
+    "battant": "With a harp, one plucks. One does not strike. It is the first thing you are taught, or the last.",
+    "sandwich": "It would cut the sandwich beautifully. That is the trouble.",
+    "etiquette": "“Harp.” The label is vibrating. It is the first time my handwriting has sung.",
+    "mures": "No blackberries on the harp! The last stain dates back to… to this morning.",
+    "objet": "It can’t be hooked on, it can’t be plucked, and it doesn’t go “ding”."
+  },
+  "sortie": {
+    "regard": "“Check-out: tomorrow.” I begin to see why the guests stay.",
+    "objet": "The door opens very well on its own. Well, with me."
+  },
+  "celestine": {
+    "regard": "The innkeeper. Knitting needles in her bun, a candle in her hand, and bags under her eyes that have bags of their own.",
+    "salut": "Welcome. It’s for one night, sir, just the one. I was promised.",
+    "soir": "There you are, and the night with you. She’s my most loyal customer.",
+    "corde": "A string snapped this morning. It shot out of the door. The postman picks up anything lying about, ask him.",
+    "q_chambre": "I need a room.",
+    "r_chambre": "I have one left. It’s one crown. You haven’t got a crown, I can tell by your shoes.",
+    "r_pain": "Then bring me a loaf. Mr Grimbert finishes everything, down to the crusts, and puts it on his bill.",
+    "q_encoches": "What are you counting, on this wall?",
+    "r_encoches": "One notch an evening. It’s so I don’t forget Mr Grimbert’s night. He only booked the one. It’s a long one.",
+    "q_harpe": "What happened to the harp?",
+    "q_grimbert": "Your guest looks settled.",
+    "r_grimbert": "He’s here for one night. He’ll pay tomorrow, he swore he would.",
+    "q_demain": "And when is tomorrow?",
+    "r_demain": "Tomorrow? Oh, sir. Tomorrow has never made it this far. The road is bad.",
+    "sandwich": "It has your name on. We respect names here. They’re the only writing we have left.",
+    "etiquettes": "“Célestine. Tired.” You have a good eye, sir.",
+    "montre": "Tuesday, and not a sound. Would you leave it with me, to sleep by?",
+    "mures": "Blackberries? Mr Grimbert would eat them, and charge me for the pips.",
+    "battant": "Hide that. Not here, not in front of the guest. He has big ears under that nightcap.",
+    "miettes": "Oh no, I’ve just swept. This morning.",
+    "objet": "I’ve no room left for guests’ things. Mr Grimbert already has fourteen trunks."
+  },
+  "grimbert": {
+    "regard": "A nightcap, a nose shaped like a complaint, and a contract that trails along the floor. He is waiting. He does it very well.",
+    "salut1": "Grimbert. Creditor. Do not go near the paper, it is up to date.",
+    "salut2": "You again. Time is money. Here, therefore, I am saving.",
+    "q_attendre": "Are you waiting for somebody?",
+    "r_attendre": "I am waiting for Wednesday. I am owed twelve thousand crowns, “at the first stroke of the bell”. I sleep badly, but I sleep on my rights.",
+    "q_contrat": "That is a long piece of paper.",
+    "r_contrat": "It is a good piece of paper. It is all there: the debt, the date, the bell. And the Mayor’s signature, at the very bottom, all smiles.",
+    "r_contrat2": "He asked only one question that day. “Where do I sign?”",
+    "q_note": "Is the room expensive here?",
+    "r_note": "One crown a night. It is disgraceful. I refuse to pay before the night is over.",
+    "q_note2": "And when does the night end? No, don’t answer. I think everybody here avoids that question.",
+    "battant": "No. One does not show a bell to the man who is waiting for it to ring. I am not lying. I am tidying.",
+    "montre": "Tuesday? Your watch is an accomplice.",
+    "attestation": "Witness: a goat. I have seen weaker cases. I have won some.",
+    "sandwich": "Is it included with the room? No? Then it does not interest me.",
+    "pain": "Bread! Put it down there, I shall dispute it later.",
+    "pain2": "It is for the innkeeper. You may dispute the smell.",
+    "miettes": "Crumbs. That is how bankruptcies begin.",
+    "etiquettes": "“Payable.” It is the most accurate label anyone has ever stuck on me. Take it back.",
+    "coupe": "A musical instrument in an establishment of sleep. I am making a note.",
+    "objet": "Has it any value? Then it is already mine. If not, take it back."
+  },
+  "devise": {
+    "regard": "“I ring only on the hour.” There is a bell with principles, and an employer who took advantage of them.",
+    "objet": "I can’t reach the beam. And it already has something to say."
+  },
+  "vue": {
+    "regard": "All of Sursis-le-Haut at a glance. In the distance, the bus shelter. A goat is looking at me. She is right.",
+    "sandwich": "Lunch with a view. But it still isn’t noon.",
+    "objet": "Dropping something from a belfry is an offence. And two forms."
+  },
+  "cloche": {
+    "regard": "A fine bell, with no clapper. It has been opening its mouth for forty years, and nothing comes out.",
+    "regard2": "It is waiting. I know that look. It is the look of things people come to collect too soon.",
+    "toquer": "I gave it a “tock” with my finger. The whole village jumped. I can hear them jumping from here.",
+    "essai": "Let’s see. The ring, the hook… a quarter turn. Gently, without waking it.",
+    "ajuste": "It fits to the millimetre. It is him, all right. It is her, all right.",
+    "reprendre": "I am taking it back. I have no signature, and I made a promise for tomorrow. Well, for not tomorrow.",
+    "tube": "Something is coming down from the roof. There is no pipe. There is hardly any roof.",
+    "formulaire": "“Form 3, Restitution. To be signed by the owner. A village is not a person. Nor is a bell. Find someone.”",
+    "note": "“Footnote: do not lean out. The Office is fond of its equipment. That includes you.”",
+    "encore": "It will fit just as well tomorrow. Well, some day when I haven’t promised anything.",
+    "mures": "A purple bell? It has enough reasons to keep quiet.",
+    "coupe": "One gives the note to the harp, the other to the village. I won’t introduce them, there would be jealousy.",
+    "objet": "That is not a clapper. I have the clapper, I know what it looks like."
+  },
+  "corde": {
+    "regard": "The rope stops dead, at head height. It didn’t break. It was cut, very cleanly, with a toothed blade.",
+    "tirer": "There is nothing left to pull. Somebody thought of that before me.",
+    "miettes": "There is something in the fibres. I scratch… Crumbs.",
+    "pain": "Breadcrumbs, in a belfry. Either the rope was having lunch, or the knife had another job.",
+    "assez": "I have enough for a suspicion. For toast, I would need more.",
+    "etiquette": "“Exhibit no. 1.” I have always dreamt of writing that.",
+    "objet": "The rope has already met one object too many."
+  },
+  "escalier": {
+    "regard": "Ninety-two rungs. I counted ninety-three, but the last one was the floor.",
+    "soir": "The light is fading. How odd: here the days never pass, but they fall all the same.",
+    "nuit": "It is dark. I have a clapper, some crumbs, and nobody to sign. I need a room.",
+    "objet": "I am already going down with too many things. I shall feel lighter afterwards, I think."
+  },
+  "ficelle": {
+    "regard": "A golden string, taut, far too elegant for the post.",
+    "jouer": "Ding. This string has been to university."
+  },
+  "cle": {
+    "regard": "The key to the belfry. It is warm. The Mayor was holding it very tight."
+  },
+  "miettes": {
+    "regard": "Crumbs caught in a cut rope. Thick crust, slow baking. I could almost read the signature.",
+    "gouter": "No. One does not eat evidence. Even if it smells very good."
+  },
+  "pain": {
+    "regard": "An enormous loaf. One could hide a cat in it. I am not saying one should.",
+    "manger": "It isn’t for me, it is for my room. This is the first time I have carried a bed under my arm."
+  },
+  "nuit": {
+    "pain": "Oh, a big one! I’ll hide it under the mattress. Mine.",
+    "une": "Here is your room. It’s for one night, sir. Just the one.",
+    "encoche": "Célestine takes her knife and cuts a notch in the wall. She doesn’t look at it.",
+    "cloches": "You, the tuner. Do you know anything about bells?",
+    "vue": "Only by sight.",
+    "dormez": "Sleep well. On Wednesday, we shall all have a great deal to hear.",
+    "oreiller": "Good night. I am putting my satchel under the pillow. Nobody robs a man who is snoring on it.",
+    "pas": "Footsteps on the stairs. Four feet. Or twice two.",
+    "odeur": "A hand under the pillow. A smell of warm bread. Then nothing.",
+    "bonjour": "Good morning. Well, good morning again, since it is Tuesday.",
+    "legere": "My satchel is lighter. By about four pounds. How pleasant.",
+    "inquiet": "No. It is not pleasant. It is very worrying. The clapper has gone!",
+    "oreiller2": "There is a pneumatic tube in the pillow. I slept on it. So that is what that dream was.",
+    "formulaire": "“Form 1 bis, Loss of a Found Object. Congratulations, Agent Passavant, this is a first for the Office.”",
+    "note": "“Footnote: are you getting enough sleep? This question is required by regulations. I await your answer.”",
+    "dormi": "Sleep well, sir? That was one night. Just the one.",
+    "fin": "Somebody here has my clapper. And somebody here has left flour on my satchel."
+  },
+  "acte": {
+    "acte2": {
+      "menu": "Act 2",
+      "titre": "Act 2: A Village of Culprits",
+      "texte": "The harp is in tune, the promise is kept, and the clapper has vanished. The whole village slept well, except for somebody. Somebody who smelt of warm bread."
+    },
+    "acte3": {
+      "menu": "Act 3",
+      "titre": "Act 3: Let Wednesday Come",
+      "texte": "The clapper has been found. Tomorrow the bell will ring, and the village will owe twelve thousand crowns. There is one night left to prove that forty years have gone by."
+    },
+    "acte1": {
+      "menu": "Act 1"
+    }
+  },
+  "reveil": {
+    "inventaire": "Inventory. Satchels: one. Clappers: nil. It is the kind of column Mrs Quittance underlines twice.",
+    "mures": "I also ate the blackberries for breakfast. There, at least, I know the culprit.",
+    "formulaire": "“Form 2, Voluntary Confession. One clapper, one culprit, one line. To be returned signed.”",
+    "note": "“Footnote: do not come back with several culprits. The Office does not have the space.”",
+    "pas": "Did you hear the stairs last night? They creaked four times.",
+    "quatre": "I thought it was four guests. I was so pleased that I went back to sleep.",
+    "quatre2": "Four times. One very heavy person, then. Or a very indecisive one."
+  },
+  "harpe2": {
+    "regard": "It is in tune, and it has all its strings back. It is standing up straighter, I find.",
+    "jouer": "Gently, sir. It’s pretty, but it isn’t a tune yet."
+  },
+  "celestine2": {
+    "salut": "Sleep well? Badly? I’ll put “well”.",
+    "q_nuit": "You didn’t see anything last night?",
+    "r_nuit": "I saw my eyelids. They’d been booked for a while, I couldn’t keep them waiting.",
+    "q_jouer": "Can you play the harp?",
+    "r_jouer": "I was going to play at the ball. I know the whole piece, except for the first note.",
+    "r_note": "It’s the first one I’m missing. After that, they hold hands.",
+    "q_coupables": "Who might have something against me?",
+    "r_coupables": "Against you? Nobody. Against what you had under your pillow? Take a seat.",
+    "la": "The first note. It wouldn’t be mine, would it?",
+    "la2": "Oh. Yes. That’s the one. Wait, don’t move, the others are coming.",
+    "joue": "There. The whole waltz. It was put away behind the crockery.",
+    "grimbert": "Is this going to be repeated? My sleep is contractual.",
+    "encore": "It’s all right, I’ve got hold of it. Tonight, I’ll play for anyone who likes.",
+    "aveux": "Confess to what? To sleeping? I’ll sign that right away, in big letters."
+  },
+  "grimbert2": {
+    "salut": "Good morning. Still not Wednesday? Let me know.",
+    "q_nuit": "Did you hear anybody last night?",
+    "r_nuit": "Four people, one after the other. The second smelt of paper. I assumed you were entertaining.",
+    "q_payer": "Are you going to pay for your room?",
+    "r_payer": "I shall pay tomorrow, as agreed. One night, one crown. I have only one word, and I never change it. Particularly not the date.",
+    "aveux": "A confession? I don’t sign them, I collect them."
+  },
+  "boulangerie2": {
+    "regard": "The baker is in her bakehouse. The stall is all alone, and behaving itself."
+  },
+  "fleches": {
+    "mairie": "“Town hall.” The arrow wavers a little to the left, like the Mayor.",
+    "poste": "“Post office.” Somebody has added in pencil: “no hurry”.",
+    "objet": "The post needs nothing. It knows where it is going, that is its whole job."
+  },
+  "statue2": {
+    "regard": "“To be unveiled on Wednesday.” Under the sheet, at nose height, something is shining.",
+    "drap": "The ribbon is tied. An unveiling ribbon doesn’t get untied. It gets cut, with a speech.",
+    "discours": "Ladies, gentlemen, nobody: this is not an unveiling. This is a rehearsal.",
+    "voila": "There. It is the Mayor, all right. The sculptor had the courage to keep everything.",
+    "nez": "He is wearing spectacles. Real ones. The bronze itself has excellent eyesight.",
+    "sans": "Without his spectacles, the statue is looking the other way. The likeness is striking.",
+    "rien": "There is nothing removable left on him. I checked, tactfully.",
+    "prendre": "Lost property: one pair of spectacles. Location: a nose. I never thought I would get to fill in that box.",
+    "rendre": "No, they belong to the model, not the copy.",
+    "objet": "He already has everything he needs in order not to move."
+  },
+  "barnabe2": {
+    "regard": "Barnabé has left his gate. He propped his halberd up very straight, so that it would show less.",
+    "salut": "Halt! There’s a thief inside. So I’m guarding inside.",
+    "salut2": "Halt. Well, no. Go ahead. I think I’ve rather lost my taste for “halt”.",
+    "q_dedans": "You are not guarding the gate any more?",
+    "r_dedans": "If the thief wants to get out, he’ll run into the gate. If he wants to stay, he’ll run into me. I’m very pleased with my plan.",
+    "q_cles": "Who has the keys to the village?",
+    "r_cles": "Me! All of them. The one to the inn, too. And nobody asked me for them last night. Why are you looking at me?",
+    "q_mer": "What will you do on Wednesday?",
+    "r_mer": "I’m off to see the sea! I wrote to the harbour to find out if it’s open. I’m waiting for the answer.",
+    "r_mer2": "It’s only been a day, mind. You’ve got to give the post time.",
+    "carte": "This is for you. It got lost. It is feeling better now.",
+    "lit": "“Dear Sir, the sea is still here. It is waiting for you. Bring a cardigan.”",
+    "grande": "It looks big. How big is it, really? No. Don’t tell me.",
+    "ouvert": "It was me. That night, somebody knocked. I opened the belfry, and I didn’t ask who it was.",
+    "garde": "The bell was still in perfect health, I assure you. A guard doesn’t open things. And I opened.",
+    "petite": "My bag was packed. And I thought: what if it’s tiny? What if I’ve waited my whole life for a puddle?",
+    "mer": "Your whole life, at twenty, is still short.",
+    "nuit": "Yes. Very short. And last night somebody knocked at the inn, so I opened up again. I’m ashamed, sir. Where do I sign?",
+    "signe": "It’s signed. I put my age next to it. I put it in pencil.",
+    "aveux": "Me, confess? I’m a guard! I’ll confess when somebody asks me for a password.",
+    "miettes": "They were on the banister at the inn, this morning. Well, I imagine. It’s often crumby around here.",
+    "corde": "Put that away! A cut rope can still bite."
+  },
+  "cloche2": {
+    "regard": "It nearly spoke, yesterday. It isn’t saying anything, but it is saying it less loudly.",
+    "objet": "What it needs is the clapper, and I have lost it. This is the first time I haven’t dared look an object in the eye."
+  },
+  "corde2": {
+    "regard": "Cut clean through, by a toothed blade. You can even see the rhythm: three big ones, one small one, three big ones.",
+    "prendre": "I am taking a piece. An exhibit should fit in a pocket, otherwise it is furniture.",
+    "comparer": "Now I need something else, cut by the same knife.",
+    "assez": "I have already taken a piece. If I go on, I become an accomplice.",
+    "sandwich": "I can compare the sandwich in my satchel. With a piece of rope, it would be less of a climb."
+  },
+  "farine": {
+    "regard": "Flour. There are fingerprints, and the print of a cap. Somebody did some thinking, leaning here.",
+    "prendre": "I already have some on my satchel. Somebody gave it to me last night.",
+    "objet": "Everything I put in there comes out older."
+  },
+  "gateau": {
+    "regard": "A three-tier wedding cake. On top, a sugar bride. All alone. She has plenty of room.",
+    "marie": "The groom? He fell behind the shelf. I’ll pick him up on Wednesday.",
+    "prendre": "No touching! It’s forty… it’s fresh from this morning!",
+    "miettes": "They are not the same. Those are hard enough to make gravel.",
+    "objet": "You don’t put anything on a wedding cake. Except two people, and one of them is already missing."
+  },
+  "miche": {
+    "regard": "The biggest loaf I have ever seen. A little card says: “For Wednesday”. Yesterday, it wasn’t here.",
+    "mercredi": "It’s for my wedding! I made it last night. I couldn’t sleep. Well, I could. I slept. I kneaded in my sleep.",
+    "toquer": "A good loaf should sound hollow. This one goes “dong”.",
+    "creuse": "It’s the crust! I make a very… musical crust. Let it cool.",
+    "prendre": "It weighs as much as a loaf. Plus about four pounds.",
+    "miettes": "Same crust as in the rope. All roads lead to this table.",
+    "etiquette": "“Bread.” I hesitated before writing it. So did my pen.",
+    "ciseaux": "Not with those! Bread gets cut with a knife. And that one doesn’t get cut at all.",
+    "objet": "Hands off my loaf! It’s sensitive."
+  },
+  "four": {
+    "regard": "Honorine’s oven. It was on all night. It is the only one not hiding the fact.",
+    "papier": "Burning a confession before getting it would be running ahead of schedule."
+  },
+  "honorine2": {
+    "regard": "Honorine is kneading a ball of dough that has done nothing to her. The knife is at her belt.",
+    "salut": "Come in, come in! I haven’t done anything! Good morning!",
+    "salut2": "Ah, it’s you. Have a seat on a sack. I feel lighter, I think I’m going to ruin my brioches.",
+    "q_nuit": "Where were you last night?",
+    "r_nuit": "In my bed! I was dreaming about yeast. It was a very long dream, and it rose beautifully.",
+    "q_nuit2": "There is flour on my pillow.",
+    "q_couteau": "That is a fine knife.",
+    "r_couteau": "It’s my best friend. I slice anything I’m given. Bread, hams, arguments.",
+    "r_couteau2": "Have you got anything to slice? Give it here, it’ll keep my hands busy.",
+    "q_marie": "And the groom?",
+    "r_marie": "Very well, I think. He’s waiting for Wednesday, down at the station. I hope he’s found a seat.",
+    "coupe": "A sandwich! A whole one! Give me that, nobody eats a sandwich whole, we’re not animals.",
+    "coupe2": "Wait, it is labell…",
+    "net": "And there we are. Clean as a whistle. That’s the signature of the house.",
+    "deux": "“Do not lose.” I have only lost half of it. But look at that cut. Three big teeth, one small one.",
+    "corde": "A rope? Oh, that could be any knife. There are plenty of them. There’s at least one.",
+    "demi": "Lovely cut, isn’t it? I’d know it anywhere. Well, I mean I don’t know it.",
+    "preuve": "Here is the bell rope. Here is my lunch. They were cut by the same person.",
+    "dents": "Three big ones, one small one. It lost a tooth on a rye loaf. As for me, it was the day before my wedding.",
+    "coupee": "It was me. I cut the rope. All by myself.",
+    "envie": "I had the dress, the dough and the list. I had everything except the wish. So I told myself: one more day. Just the one.",
+    "porte": "The belfry door was already open. I took it for a sign. I should have taken it for a somebody.",
+    "farine": "And last night, I got scared, and I went up to your room. The rest, I’ll tell you. Not today. Where do I sign?",
+    "signe": "I’ve already signed. In flour, but it holds.",
+    "aveux": "A confession? But I haven’t done anything! And whatever I did do, you’ve got no proof!",
+    "miettes": "Everybody has crumbs. The Mayor has them in his moustache. It would take more than crumbs to get me. Well, for you to get me.",
+    "ciseaux": "The Mayor’s scissors! He’s never used them. He was too afraid of opening something."
+  },
+  "boite": {
+    "regard": "“Next collection: tomorrow.” It is full to the slot. It is the most optimistic letterbox in the country.",
+    "main": "I touched an envelope, another envelope, and something that sighed.",
+    "etiquette": "“Fragile.” You never know what people write to each other.",
+    "objet": "It hasn’t got a stamp. I know the regulations, I have dreamt about them."
+  },
+  "tuyau": {
+    "regard": "A pneumatic pipe. It leads nowhere. I think Mrs Quittance had it installed out of courtesy.",
+    "objet": "I never send her anything without a form. Last time, she sent me back my hat. Filed."
+  },
+  "affiche": {
+    "regard": "“The sea. One day.” Somebody has worn the paper away, right at the water’s edge. From touching it.",
+    "objet": "I am not going to hang anything on it. It already has a horizon."
+  },
+  "casiers": {
+    "regard": "Every villager has a pigeonhole, and the same post they have had for forty years. Everything is in perfect order.",
+    "carte": "Well, well. In the “Wednesday” pigeonhole, there is a postcard. “Mr Barnabé, Guard, at the gate.”",
+    "prendre": "Whoa there! You don’t take people’s post. I’ve always known that. It’s my only principle, in fact.",
+    "etiqueter": "These labels are crooked. Do you mind? I can’t help myself.",
+    "parfait": "In alphabetical order, then by size, then by sentiment. Impeccable. Nobody will ever find anything again.",
+    "ou": "But… Where’s the “Wednesday” pigeonhole? Where’s Barnabé’s postcard?",
+    "perdue": "I’ve lost it! Eleven thousand letters, and I’ve lost one! I have no idea where it is any more!",
+    "ranges": "Everything is labelled, and nothing can be found. I have done a very good job.",
+    "objet": "No, no, it hasn’t got an address. I’d be obliged to get attached to it."
+  },
+  "philibert2": {
+    "regard": "Philibert is sorting. He has a label pinned over his heart. It is mine.",
+    "salut": "Welcome to the post office! I read my letter again this morning. It still holds up.",
+    "salut2": "Good morning. I confessed, and I got an acknowledgement of receipt. It’s been a very full day.",
+    "q_carte": "Why not deliver Barnabé’s postcard?",
+    "r_carte": "It’s dated Wednesday. I can’t deliver tomorrow today. The regulations are strict, and I’m shy.",
+    "r_carte2": "If it were lost, it’d be your business. But here, sir, nothing gets lost. I have labels.",
+    "perdue": "This postcard is lost property.",
+    "metier": "Oh yes! Very lost! And you’re in the trade! Look for it, look for it!",
+    "trouvee": "Pigeonhole “Sentiment, large format”. There it is. I am taking charge of it, in the name of the Office.",
+    "perdue_non": "This postcard is lost prop… lost… lofty property.",
+    "la": "Lofty, yes. Top row, in the “Wednesday” pigeonhole. I know exactly where it is. It’s my pride and joy.",
+    "q_peur": "You look worried.",
+    "r_peur": "I posted something, once. To the town hall. Nobody ever answered. It’s dreadful, sir, and it’s very restful.",
+    "fermee": "I know that envelope. It hasn’t been opened. As long as it hasn’t been opened, it hasn’t arrived. That’s the rule.",
+    "arrivee": "You’ve opened it. It’s arrived! It only took… It took its time.",
+    "revient": "I’ve carried eleven thousand of them, and it’s the first one to come back with somebody behind it.",
+    "decroche": "It was me. I unhooked the clapper. The rope was already on the floor when I got up there. It was dark. I thought it was destiny, and I held the ladder for it.",
+    "lendemain": "I had a letter to hand over, the next day. I preferred there not to be a next day.",
+    "quelle": "Is it the one in your hand?",
+    "sacoche": "I don’t see any letter. And last night, I went into your room, your satchel was open and empty. I closed it. It seemed more proper. Where do I sign?",
+    "signe": "It’s signed, in duplicate. I kept the copy. It gives me some post.",
+    "aveux": "I can’t say that sort of thing. I can only write it. And I’ve already written it. I mean, no. Good morning.",
+    "carte": "You found it! You take it to him. I’m not allowed to before Wednesday."
+  },
+  "invite": {
+    "q_reunir": "How do you bring together four people who avoid each other?",
+    "r_reunir": "You can’t. They’d only come out for the ball. And the ball is on Wednesday.",
+    "r_reunir2": "Unless it’s the rehearsal. The rehearsal is always the day before. But we’d need some music.",
+    "vrai": "There is a rehearsal for the ball tonight.",
+    "ecrit": "A rehearsal! With the harp! Then we need invitations. In writing. One each, with the name on.",
+    "faux": "There is a rehear… a rehear… a rare smell of varnish.",
+    "musique": "It comes and goes. For a rehearsal, you’d need some music first.",
+    "ecrire": "“Honorine.” “Barnabé.” “Mr Mayor.” And you, Philibert: “Philibert”. Those were my last labels.",
+    "neuf": "New post! With today’s date on! Stand back, sir, I’m going to run.",
+    "porte": "And there’s one for me! I’ll deliver mine last, so I can look forward to it.",
+    "nuit": "A postman was heard running all over the village. Nobody remembered that this was the sound it made."
+  },
+  "courrier": {
+    "regard": "The mail the Mayor will read tomorrow. On top, an old envelope: “To whom it may concern”.",
+    "prendre": "I am whom it may concern, it has been signed. So this letter is for me. It is the first time my job has written to me.",
+    "qui": "“To whom it may concern.” I don’t open other people’s post, and I don’t know whom it may concern.",
+    "jamais": "Neither do I! I’ve been waiting for him since this morning. He’d have to come forward, with a signed paper.",
+    "etiquette": "The envelope already has its address. I am the one who is missing one.",
+    "objet": "I won’t add anything. The Mayor already has a very busy Tuesday."
+  },
+  "portrait": {
+    "regard": "The Mayor, by a painter who was fond of him. He is squinting, as if he were looking for the painter.",
+    "lunettes": "The portrait can’t see a thing either, but at least it doesn’t sign.",
+    "objet": "The portrait is already well hung. His council has expressed the same wish."
+  },
+  "calendrier": {
+    "regard": "A tear-off calendar. “Tuesday.” You can clearly see that there is a page underneath. You can clearly see that nobody touches it.",
+    "arracher": "I pull at one tiny corner… The whole building held its breath. I push the tiny corner back.",
+    "objet": "It doesn’t want anything on it. Least of all tomorrow."
+  },
+  "bureau": {
+    "regard": "A dry inkwell, three piles of paper and an “Urgent” file with a stuffed bird on top. No. It is asleep.",
+    "ranger": "Don’t tidy up! I know exactly where nothing is.",
+    "etiquette": "“Desk.” It is on the pile. The pile has eaten it.",
+    "objet": "If I put it down there, it will get signed."
+  },
+  "classeurs": {
+    "regard": "Three drawers: “To read”, “To reread”, “To have read”. Everything is overflowing from the first."
+  },
+  "maire2": {
+    "regard": "The Mayor is signing papers at arm’s length. Then at somebody else’s arm’s length.",
+    "salut": "My dear friend! Come in, whoever you are!",
+    "salut2": "Oh! It’s you! I recognise you now. It’s very convenient.",
+    "q_lire": "Have you read all this?",
+    "r_lire": "Read it? I lost my spectacles on Tuesday. Just before signing the loan. I signed where it was blurry.",
+    "r_lire2": "The sculptor had taken them, for the likeness. He said: “You’ll have them back on Wednesday.”",
+    "q_signer": "Do you sign a lot?",
+    "r_signer": "Whatever I’m handed! Once, I signed a duck. It’s on the council.",
+    "q_statue": "Could we uncover the statue?",
+    "r_statue": "Impossible before Wednesday. I rehearse the speech every day, but as for unveiling, no.",
+    "q_statue2": "Rehearsing is allowed?",
+    "r_statue2": "Of course! A rehearsal doesn’t count. That’s the beauty of it.",
+    "q_repeter": "What if we rehearsed the unveiling?",
+    "r_repeter": "Rehearse… the unveiling? But that’s perfect! We cut everything, and nothing happens! Take the scissors.",
+    "r_ruban": "Cut the ribbon nice and straight. And if it goes wrong, never mind, it isn’t happening.",
+    "droit": "I am whom it may concern.",
+    "servez": "So it’s you! At last! You have a letter, in the basket. It’s been waiting for you since this morning.",
+    "droit_non": "I am whom it may con… whom it may confuse.",
+    "papier": "Confuse, I don’t doubt. But to be whom it may concern, you need a signed paper. Hand me one, I’ll sign it.",
+    "ecrire": "“Odilon Passavant, whom it may concern.” Could you sign this label?",
+    "signe_sans": "With pleasure! And congratulations on your duck.",
+    "lit_signe": "Let’s see… “whom it may concern”. It’s in writing, so it’s true. How marvellous, to know what one is signing.",
+    "officiel": "It is official. I am whom it may concern. I feel the same as before, but stamped.",
+    "deja": "You already are whom it may concern. Don’t be greedy.",
+    "perdues": "Mr Mayor, you lost these. On a Tuesday.",
+    "met": "My spectacles! Oh. Oh! Things have edges!",
+    "vous": "And you have a moustache! And this is… this is the loan. Twelve thousand crowns. I signed that? With a little sun?",
+    "lit": "I thought it was for a bench.",
+    "avoue": "It was me, I’m the culprit. That night, the belfry was open, and there was a light at the top. I was the Mayor. I should have gone up.",
+    "tchac": "I looked the other way. And from the other way, I heard a “thwack”.",
+    "ailleurs": "Looking the other way is not a crime.",
+    "nuit": "Forty years, sir, is a long way to look. And last night, in the corridor at the inn, I did it again. Where do I sign? I’ll read it first.",
+    "signe": "I signed after reading it. I’m still trembling. So that’s what writing is.",
+    "aveux": "Give it here, I’ll sign! Oh, one has to confess something first? Tomorrow, then.",
+    "lettre": "It’s for whom it may concern. Don’t tell me what’s in it. I was sleeping so well.",
+    "corde": "I can’t see what that is. I really can’t. I can’t see a thing, sir, within six feet. Or beyond it.",
+    "harpe": "The pretty little harp! I knew the sound. I still recognise sounds.",
+    "q_contrat": "Have you read the loan again?",
+    "r_contrat": "“All debts fall due on Wednesday, at the first stroke of the bell.” All debts! How sad it is. He didn’t forget a thing, that man.",
+    "vierge": "A blank label? I’ll sign anything, sir, but not nothing. It needs a word on it."
+  },
+  "bal": {
+    "joue": "I start with the first one. After that, they manage by themselves.",
+    "discours": "My dear friends, this is a rehearsal! Nothing that happens tonight is taking place!",
+    "annonce": "Thank you for coming. The Office would like to know who stole the clapper. There is one line.",
+    "moi_h": "It was me.",
+    "moi_p": "No, it was me.",
+    "moi_b": "Excuse me, I was there first!",
+    "moi_m": "Order, order! The culprit is your Mayor, as he is for everything else!",
+    "ligne": "The form has only one line. We shall have to write small. And in the right order."
+  },
+  "ordre": {
+    "barnabe": "Barnabé, your turn.",
+    "ouvert": "Somebody knocked. I opened the belfry door. Everything was still fine up there. It was afterwards that I sat down.",
+    "maire": "Mr Mayor, your turn.",
+    "lumiere": "I saw the open door, and a light going up. I looked the other way. I was very well placed for it.",
+    "porte": "I saw the belfry door standing open. But who had opened it? I can’t have been the first, I’m never the first!",
+    "honorine": "Honorine, your turn.",
+    "tchac": "I went up with my candle. I cut the rope. Thwack. Then I blew out the candle, because I was ashamed in front of it.",
+    "entendu": "If I may! That “thwack”, I heard it. So I was already looking the other way. I insist on my place.",
+    "philibert": "Philibert, your turn.",
+    "corde": "Oh no, not yet. The rope was already on the floor. I even stepped on it. I said sorry.",
+    "noir": "I went up in the dark. The rope was on the floor. I unhooked the clapper, I took it far away, and I left it on a bus.",
+    "silence": "They looked at one another. It was the first time in ages that anybody had looked at anybody.",
+    "seule": "So there were four of us. I thought I was all alone in having done it.",
+    "seul": "So did I. I was all alone too.",
+    "quatre": "We were all alone, all four of us? But we could have had dinner together!",
+    "commission": "It’s a majority, in fact. I should have put it to the vote.",
+    "hier": "And last night, at the inn? The stairs creaked four times.",
+    "auberge": "Somebody knocked, I opened. I’ve got a real problem with doors.",
+    "couloir": "I was in the corridor. I looked the other way. I’m improving, it was a narrow corridor.",
+    "politesse": "I came afterwards. The satchel was empty. I closed it.",
+    "pain": "And I’d been in before him. I took the clapper. I didn’t know where to put it, so I put it somewhere warm.",
+    "couteau": "It’s in my wedding loaf. Take my knife, sir. You cut it. I’ve done enough cutting."
+  },
+  "miche2": {
+    "regard": "The wedding loaf. It sits in the middle of the party, like a groom who has risen.",
+    "toquer": "“Dong.” A loaf that tells the time. There is no doubt left, only crust.",
+    "couper": "Three big teeth, one small one. To the bride and groom. Well, to the bride.",
+    "voila": "There it is. Golden, crusty, and perfectly intact. Good evening, you.",
+    "cuit": "Forty minutes in a hot oven. I’ve never ruined anything, not even that.",
+    "objet": "Not with that! You don’t cut a secret with any old thing."
+  },
+  "lampions": {
+    "regard": "The lanterns for the ball. They had been ready for a long time. They glow as if apologising for the delay.",
+    "objet": "Too high. And the light never asked for anything."
+  },
+  "honorine3": {
+    "regard": "She has blown out one of the candles in her bun, for atmosphere. There are plenty left.",
+    "avant": "It was me, I tell you! Ask me whenever you like!",
+    "apres": "Cut it, cut it. I can’t wait, and I’m closing my eyes.",
+    "objet": "Later. Tonight I’m guilty, it keeps me busy."
+  },
+  "maire3": {
+    "regard": "The Mayor is looking at his statue, through his spectacles. He seems to be trying to place him.",
+    "avant": "Let us proceed in order! There must be an order!",
+    "apres": "The loaf, sir. I’m looking. You see? I’m looking!"
+  },
+  "philibert3": {
+    "regard": "He ran all over the village, and he blushed when he delivered Honorine’s invitation.",
+    "avant": "I can say it all again, but in the order of the round.",
+    "apres": "Go ahead. I still can’t quite believe there were several of us.",
+    "objet": "No deliveries tonight. I’m invited! It says so."
+  },
+  "barnabe3": {
+    "regard": "He has put a flower on his halberd. His postcard is sticking out of his beard.",
+    "avant": "I’m first, sir. I was at the door. That’s always where it starts.",
+    "apres": "I’m guarding the loaf. Nobody opens it. Except you. I’m opening for you."
+  },
+  "celestine3": {
+    "regard": "Célestine is playing with her eyes closed. I can’t tell if she is playing or sleeping. It is very beautiful either way.",
+    "parle": "Don’t talk to me, sir, I’m holding the note by the hand.",
+    "objet": "My hands are full, and for once it isn’t a tray."
+  },
+  "grimbert3": {
+    "regard": "Mr Grimbert has come down in his nightcap, with his contract. It is the first time I have seen him up on purpose."
+  },
+  "question": {
+    "bonsoir": "Good evening. I heard a “dong”. I have been waiting for that sound for a very long time.",
+    "battant": "Mr Passavant, I shall be direct. Do you have the clapper?",
+    "non": "N… n… nice evening we are having.",
+    "repose": "Splendid. I repeat the question. Do you have the clapper?",
+    "quel": "What clapper?",
+    "celui": "The one in your hand. You have breadcrumbs up to your elbow.",
+    "pourquoi": "Why do you ask?",
+    "parce": "Because I was told that you are honest. It is rare. I am making the most of it.",
+    "encore": "I am waiting for your answer. I know how to wait, I was well educated. Do you have the clapper?",
+    "montrer": "Do you mean this?",
+    "voir": "I can see it. I want to hear you say it.",
+    "pasca": "That is not an answer, it is an object. Do you have the clapper?",
+    "oui": "Yes.",
+    "silence": "The harp stopped. A lantern went out, to be discreet.",
+    "demain": "Then tomorrow morning, you will ring it. And tomorrow morning, I shall be paid.",
+    "debout": "Tonight, I shall not sleep. Tomorrow will come, sir. I shall wait for it on my feet.",
+    "monsieur": "Couldn’t you have said something else?",
+    "desole": "I tried. I really did try.",
+    "tube": "“Four signatures on one line. It is illegible, it is irregular, and it is accepted.”",
+    "note": "“Footnote: telling the truth is sometimes an industrial accident. There is a form. I am keeping one for you.”"
+  },
+  "quatre": {
+    "un": "“Four confessions received. Four culprits, each one all alone. The Office asked for a single culprit. Get them to agree.”",
+    "note": "“Footnote: I have never seen so many honest people in one place. Be careful.”",
+    "accord": "Get them to agree. First we would have to get them in the same place."
+  },
+  "aveux": {
+    "regard": "There is only one line to sign on. The Office is a great believer in people on their own.",
+    "signer": "I haven’t done anything. Well, I slept. There is no box for that."
+  },
+  "bout_corde": {
+    "regard": "A piece of the bell rope. Three big teeth, one small one, and round again."
+  },
+  "demi_sandwich": {
+    "regard": "Half a sandwich, with all of its label. The cut is very clean, and it has rhythm.",
+    "manger": "This is no longer lunch, it is an exhibit. A ham one."
+  },
+  "preuve": {
+    "regard": "“Exhibit no. 1: the rope. Exhibit no. 1 bis: the ham.” Three big teeth, one small one, on both sides."
+  },
+  "carte": {
+    "regard": "A little boat on a very blue sea. It is addressed to Barnabé.",
+    "verso": "I don’t read the back. I turned it over by accident, and closed my eyes on purpose."
+  },
+  "ciseaux": {
+    "regard": "The unveiling scissors, with their little ribbon. They have never cut a thing, and it shows: they are impatient."
+  },
+  "lunettes": {
+    "regard": "Round spectacles, with a little bronze on the nose.",
+    "essayer": "I see a mayor. A tiny little mayor, everywhere. Not my prescription."
+  },
+  "lettre": {
+    "regard": "“To whom it may concern.” The handwriting is very careful. The hand of somebody who reads a lot of envelopes.",
+    "ouvrir": "It is for me, it is official. I am opening up. The envelope, I mean.",
+    "lire": "“It was me. I unhooked the clapper. I don’t know who to tell, so I am telling you, whoever you are.”",
+    "signature": "“Yours truly, Philibert. PS: no hurry to reply.”"
+  },
+  "couteau": {
+    "regard": "Honorine’s knife. It has a tooth missing, and is very proud of it."
+  },
+  "combo2": {
+    "compare": "Let’s see. The rope: three big ones, one small one. The sandwich: three big ones, one small one.",
+    "memes": "It is the same knife. I am labelling the lot: “Evidence”. Farewell, lunch. You will have served justice.",
+    "corde_sandwich": "On one side a cut rope, on the other a whole sandwich. I have nothing to compare. Not yet.",
+    "corde_miettes": "The crumbs come from the rope. I introduced them, they had already met.",
+    "carte_etiquettes": "It already has an address. That is really all it has.",
+    "aveux_etiquettes": "“Confession, empty.” It is the first time I have labelled a silence.",
+    "lettre_etiquettes": "The envelope already bears the finest address in the world. It goes to anybody.",
+    "ciseaux": "Cut a label in two? Nobody would know what belongs to whom. That is how wars start.",
+    "corde": "The rope has already been mixed up in one affair. Let’s not make its record any worse.",
+    "demi": "It has already lost half of itself. I am leaving it in peace.",
+    "preuve": "One doesn’t mix evidence. One shows it to somebody, and watches their ears.",
+    "carte": "The postcard can’t stand the damp. Which is rich, coming from the sea.",
+    "ciseaux_rien": "These scissors only cut ribbons. They signed something.",
+    "lunettes": "I would rather not scratch anything. The Mayor has waited long enough to see clearly.",
+    "couteau": "This knife has already cut a rope, a wedding and my sandwich. One more loaf, and it can rest."
+  },
+  "veille": {
+    "assis": "I am not sitting down. When Wednesday comes, I mean to be the first to see it.",
+    "faire": "Mr Passavant, what do we do? Tomorrow, he’ll want his twelve thousand crowns. We’ve only got three hundred, and a button.",
+    "contrat": "We do what nobody has done since Tuesday. We read the contract. And we count the nights.",
+    "etiquettes": "“Night-time restocking: one hundred and fifty labels. Do not make a habit of it.”",
+    "note": "“Footnote: the truth paid off yesterday. Accounts would like to know if it can do it again.”"
+  },
+  "nuit3": {
+    "lumiere": "There is a light on in the bakehouse. Honorine isn’t asleep. Tomorrow, she is getting married.",
+    "mairie": "The town hall is lit up. The Mayor must be going over tomorrow’s speech. He never finished it, to be on the safe side.",
+    "poste": "The post office is up late. Tomorrow’s post may well arrive tomorrow. That would be a first.",
+    "beffroi": "The tower is waiting for its clapper. And I am waiting for a good reason to give it back.",
+    "pasencore": "If I put the bell back together tonight, the village is ruined at the first stroke. Evidence first, noise later.",
+    "monter": "It goes at the top, not in the lock."
+  },
+  "statue3": {
+    "regard": "The Mayor’s statue is smiling. The ribbon from the rehearsal is still lying at its feet.",
+    "plus": "I have already taken its ribbon. I am leaving it its dignity, there is a little left.",
+    "ruban": "A ribbon that was cut for pretend. It is going to tie something for real.",
+    "laisser": "One doesn’t pick up an unveiling ribbon without a reason. I don’t have one yet."
+  },
+  "contrat": {
+    "regard": "The contract hangs out of Mr Grimbert’s pocket and trails along the ground. The first line is huge. The last calls for spectacles.",
+    "public": "Read it, read it. I have nothing to hide. It is merely written very small.",
+    "prendre": "Reading is done with the eyes, Mr Passavant.",
+    "deja": "“All debts.” I have read it three times. It never gets old.",
+    "lunettes": "With the Mayor’s spectacles, the small letters become medium. That is all we ask of them.",
+    "lire": "“All debts incurred in Sursis-le-Haut shall be paid on Wednesday, at the first stroke of the bell.”",
+    "exact": "Correct. I chose every word myself.",
+    "toute": "All debts. Not “the village’s debt”. All. An unpaid room at an inn, for instance, is a debt.",
+    "etiquette": "Do not label my contract. It knows perfectly well whose it is.",
+    "objet": "Do not put anything on it. It is heavy enough as it is."
+  },
+  "temoins": {
+    "1": "The clause, the notches, the stamp, the candles. On paper, forty years have gone by.",
+    "2": "But paper isn’t enough. Somebody has to dare to say it. And I know who blew out the candles."
+  },
+  "grimbert4": {
+    "regard": "He is standing on principle. The nightcap has already fallen asleep.",
+    "salut": "Hush. I am listening for tomorrow.",
+    "battant": "Keep it a little longer. I have waited all night for that stroke. I do not want to spoil it.",
+    "troptot": "Not yet. A bill is presented on the day it falls due. And it is still Tuesday.",
+    "q_nuits": "How many nights have you spent at the inn?",
+    "r_nuits": "One. It is not over yet. I shall pay when it is, one crown a night, that is the rate.",
+    "q_argent": "What will you do with twelve thousand crowns?",
+    "r_argent": "I have never thought about it. I was very busy waiting for them.",
+    "q_dormir": "Wouldn’t you like to sit down?",
+    "r_dormir": "If I sit down, I fall asleep. If I fall asleep, somebody will steal my Wednesday again."
+  },
+  "barnabe4": {
+    "regard": "Barnabé is guarding Gate Street. The street has never tried to escape.",
+    "salut": "Nobody’s passed by. Well, one hour did.",
+    "battant": "It’s cleaner than when I stole it. Sorry. Borrowed it.",
+    "q_ernestine": "Isn’t Ernestine in the village?",
+    "r_ernestine": "She’s outside the gate, with the goat. She’s counting. She used to live in the blue house, before Tuesday.",
+    "q_ouvrir": "And what if you let her in?",
+    "r_ouvrir": "It’s true, I do have the key. Nobody ever asked me!",
+    "entre": "Forty years I’ve been walking past. I could have knocked.",
+    "chevre": "Meeeh.",
+    "sortie": "She says it smells of bread. I’ll go over by the bakery. For the smell.",
+    "q_age": "How old are you, Barnabé?",
+    "r_age": "Twenty! I have been for ages.",
+    "r_age2": "Sixty! That’s a lot, all at once. I didn’t know my beard was mine.",
+    "q_sac": "What would you do with a Wednesday?",
+    "r_sac": "On Wednesdays, there’s a bus. I have a postcard to check."
+  },
+  "ernestine4": {
+    "regard": "Ernestine is in the village. She is looking at the houses as if they were cousins who had put on weight.",
+    "parle": "It’s smaller than I remember. Or else it’s me. Haven’t you got anything to count? It relaxes me.",
+    "compter": "Madam, you count goats all day long. Could you count this without falling asleep?",
+    "chevres": "A hundred, and a hundred, and a hundred. It’s like a herd, only it doesn’t climb on things.",
+    "somme": "A hundred and forty-six times a hundred, and ten straggling behind. There are always ten stragglers.",
+    "chevre": "Meeeh.",
+    "total": "Fourteen thousand six hundred and ten. Checked by the goat. At one night a notch, that makes forty years."
+  },
+  "chevre4": {
+    "regard": "She is looking at the roof of the inn. I know that look.",
+    "parle": "Meeeh.",
+    "papier": "No. Not that one. That one is worth more than fourteen thousand crowns.",
+    "objet": "It isn’t official paper. She won’t even see it."
+  },
+  "honorine4": {
+    "regard": "Honorine has been seventy-nine for five minutes. It suits her very well.",
+    "demande": "I need a length of rope. You cut the other one.",
+    "tablier": "Have my apron. It’s held up through forty years of flour, it can hold up a bell.",
+    "fait": "I’ve no apron, and I still sell bread. Everything changes, Mr Passavant.",
+    "objet": "Keep your hands free. You’ve got a rope to make."
+  },
+  "maire4": {
+    "regard": "The Mayor looks smaller without his excuses.",
+    "demande": "Mr Mayor, we are short of rope.",
+    "echarpe": "My sash? It’s solemn, it’s long, it’s no use whatsoever. Take it, take it!",
+    "fait": "Without my sash, I’m just a man with a very tall hat.",
+    "lunettes": "Keep them a while. I’m in no hurry to see tomorrow clearly.",
+    "objet": "I’m not the one you should give it to. For once, I say so sincerely."
+  },
+  "philibert4": {
+    "regard": "Philibert is clutching a sealed letter to his chest. It is short of a stamp. He is short of nerve.",
+    "demande": "Do you have any string left?",
+    "ficelle": "My whole ball. I was saving it for a big parcel. This one weighs an entire day.",
+    "fait": "I’ve given you my string, sir. I’ve one letter left, but it isn’t for the bell.",
+    "objet": "Without an address, I can’t deliver anything."
+  },
+  "harpe3": {
+    "regard": "The harp is resting. The egg slicer has been giving the note all evening, everybody has earned a break."
+  },
+  "encoches3": {
+    "regard": "Notches from floor to ceiling, in bundles of five. One an evening. For a single night, that is thorough.",
+    "compter": "One, two, three… three hundred… I have just counted the same one twice. Every hundred ought to be marked.",
+    "cent": "One label every hundred notches. It is my job. I had simply forgotten to do it.",
+    "nuit": "He labelled an entire wall. By the three thousandth mark, he was humming. By the ten thousandth, he was talking to the wall. By the last, the wall was answering.",
+    "total": "One hundred and forty-six labels, and ten notches left over.",
+    "addition": "Now for the sum. At this hour, the zeros are staring at me. I need somebody who is used to herds.",
+    "deja": "The wall is fully labelled. It has never been so up to date."
+  },
+  "celestine4": {
+    "regard": "Célestine is holding up the counter. The counter is returning the favour.",
+    "salut": "He’s staying up, he hasn’t slept in his bed. It’s the first time I haven’t had to tuck him in.",
+    "centaines": "One hundred… two hundred… three h… Zzz. Sorry. Where were we? At one?",
+    "total": "Fourteen thousand six hundred and ten? That’s a pretty number. It sounds like an address.",
+    "etiquettes": "Not on me, sir. Put them on the wall, it likes company.",
+    "q_encoches": "How many notches are there on this wall?",
+    "r_encoches": "One an evening. I did try to count them. One, two, three…",
+    "r_dors": "Zzz… Sorry. I’ve never got past three. It works better than sheep.",
+    "q_note": "Has Mr Grimbert paid you for his room?",
+    "r_note": "Not yet. One night, one crown, he’ll pay when it’s over. He’s very correct.",
+    "q_compter": "Would you add up these hundreds?",
+    "r_compter": "Oh no, just thinking about it sends me to sleep. Ask Ernestine, she counts goats without a yawn. Barnabé must know where she is."
+  },
+  "casiers3": {
+    "regard": "Tomorrow’s post is sorted. Philibert has arranged it in order of worry."
+  },
+  "tampon": {
+    "regard": "The post office stamp, sitting on its blotter. It says “Tomorrow”. The blotter is worn hollow in the middle, like an old doorstep.",
+    "pris": "The blotter is in my satchel. The stamp is sleeping on bare wood, slightly offended.",
+    "prendre": "May I borrow this blotter? It is about a date.",
+    "buvard": "Go ahead, sir. I try out my stamp on it every morning. Just once, always in the same place. I’m very regular.",
+    "objet": "I don’t stamp my own belongings. It is the first thing they teach us."
+  },
+  "philibert5": {
+    "regard": "Philibert is ironing his cap with his hand. Tomorrow, he delivers.",
+    "salut": "I’m not sleepy, sir. What if there were some post tomorrow?",
+    "vide": "You can’t see a thing, sir. A stain on a stain. The dents would need bringing out.",
+    "marque": "Forty rings… All that was me? I thought it was the same morning.",
+    "battant": "I’d posted it without a stamp. I still think about it.",
+    "q_tampon": "Have you been stamping for long?",
+    "r_tampon": "Since this morning, sir. One test stamp on the blotter, at seven o’clock. Always in the same place.",
+    "q_lettre": "Who is that letter for, in your pocket?",
+    "r_lettre": "Nobody. Well, somebody. It’s for tomorrow. I’d been counting on that so as never to hand it over.",
+    "q_encre": "You can’t make out a thing on this blotter.",
+    "r_encre": "Ink on ink, well, naturally. One day, I put my bread down on it. With the flour, you could see every dent."
+  },
+  "four3": {
+    "regard": "The oven is lukewarm. It has baked a bell, it needs to catch its breath."
+  },
+  "gateau3": {
+    "regard": "The sugar bride is alone at the top of the cake. She doesn’t seem in a hurry for company."
+  },
+  "farine3": {
+    "regard": "A flour sack with finger marks on it. Somebody often plunges an arm in there, and not for the flour.",
+    "assez": "I have already taken all the flour I need. Beyond that, it is a trade.",
+    "prendre": "A little bag of flour, the finest kind. It gets in everywhere. I already have some in my watch.",
+    "vide": "There is only flour left. And slightly less of a secret.",
+    "fouiller": "There are boxes, at the bottom. Boxes of candles. I make it forty.",
+    "levure": "That’s yeast.",
+    "sachet": "Very fine flour. It settles into the smallest dent and never leaves. Quite the local."
+  },
+  "honorine5": {
+    "regard": "Honorine is making bread for tomorrow. She looks surprised by the word.",
+    "salut": "It’s late. Or early. I’ve never had to choose.",
+    "bougies": "Put that away! Well… no. Keep them. Show them, if you must.",
+    "farine": "Take it, take it. The flour grows back every night.",
+    "battant": "You’ve cleaned it nicely. It still smells a bit of crust. Good.",
+    "q_sac": "That flour sack is very deep.",
+    "r_sac": "Have you been rummaging in my sack?",
+    "q_demain": "So you are getting married tomorrow?",
+    "r_demain": "That’s what it says on the cake. Nobody’s asked me again since.",
+    "q_temoin": "Somebody has to say how much time has gone by.",
+    "r_temoin": "In front of everybody? And how old would you say I am, then?"
+  },
+  "bureau3": {
+    "regard": "A speech: “My dear friends, on this Wed…” The ink stops there, and has done for forty years."
+  },
+  "maire5": {
+    "regard": "The Mayor is rehearsing in front of the portrait. The portrait is the more convincing of the two.",
+    "salut": "I’m working on my speech. I’ve got as far as the word “Wednesday”. It’s putting up a fight.",
+    "gardez": "Keep them! I prefer my speech a little blurry.",
+    "battant": "Don’t swing it! My heart is very near my ears.",
+    "etiquette": "“Mayor.” Thank you. I do sometimes wonder.",
+    "montre": "It stopped on Tuesday? Now there’s a watch with a sense of public service.",
+    "q_lunettes": "May I borrow your spectacles? It is for reading something very small.",
+    "r_lunettes": "My spectacles? Last time, they spent forty years on a statue.",
+    "promesse": "I shall sign you a receipt. And I shall put a label on them.",
+    "parole": "I shall sign you a receipt. I have never lost a receipt.",
+    "donne": "A receipt! What a man. Here, take them. I know my speech by heart, it stops straight away.",
+    "q_contrat": "What exactly did you sign with Mr Grimbert?",
+    "r_contrat": "A loan for the statue. He’s the one with the contract. There are big letters at the beginning, I signed for those.",
+    "q_peur": "Are you afraid of tomorrow?",
+    "r_peur": "Me? A mayor is never afraid. He postpones."
+  },
+  "vue3": {
+    "aube": "The sky is pink at the edges. Down below, they have all come out, and they are looking at the rope. I only need to call them.",
+    "nuit": "There is a light on in every house. Nobody sleeps the night before a tomorrow.",
+    "appel": "Ladies and gentlemen! I promised not to ring tomorrow. But I am the only one who promised!",
+    "montent": "The ladder was heard to creak. Once, then twice, then a whole village.",
+    "nous": "We didn’t.",
+    "ensemble": "It took four of us to steal it. Four of us can give it back.",
+    "vingt": "I’ve got a young arm. It’s only sixty.",
+    "regarde": "And this time, I’m looking!",
+    "sonne": "The bell rang. Once for yesterday. Once for today.",
+    "tot": "It is too early to wake anybody. And too late, as well. First I need a complete bell and a rope."
+  },
+  "mercredi": {
+    "horloge": "The hand hesitated. It looked back, then it made up its mind. Wednesday.",
+    "dette": "Wednesday! At the first stroke of the bell. Twelve thousand crowns, if you please.",
+    "note": "Mr Grimbert, it’s Wednesday. Here is your bill. It was one night, just the one, fourteen thousand six hundred and ten times.",
+    "une": "One night, madam. You have always said so. Prove to me that there were others.",
+    "preuve": "Mr Passavant has papers. He always does."
+  },
+  "cloche3": {
+    "complete": "The bell has found its tongue. It is still holding it, out of politeness.",
+    "vide": "A bell without a clapper. I happen to have a clapper without a bell.",
+    "doucement": "I touched it with a fingertip. It held its breath. So did I.",
+    "poser": "There. To the right, a little more. Click.",
+    "retour": "Object returned to its owner. I have done this a thousand times. The owner is not usually this tall.",
+    "objet": "A bell asks for only one thing, and it isn’t that."
+  },
+  "aube": {
+    "ciel": "Above the rooftops, the black turned grey, and the grey began to blush. Down below, somebody put out a lantern.",
+    "sonnez": "Ring it, Mr Passavant!",
+    "promis": "I promised I wouldn’t. Not tomorrow. And tomorrow is now."
+  },
+  "corde3": {
+    "solide": "Sash, ribbon, string, apron. It is the ugliest rope I have ever seen, and the strongest.",
+    "regard": "There is a piece left up there. Half a rope is missing. Four people owe it to me.",
+    "promis": "I promised not to ring tomorrow. And this morning, it is tomorrow. But I made no promise for the others.",
+    "pastirer": "Pulling on that now would only make a breeze. I am waiting for a complete bell and a complete rope.",
+    "nouer": "The postman’s knot, the apron knot, the ballroom knot, the knot of State.",
+    "quatre": "It took four of them to cut it. It took four of them to mend it. The register will be pleased.",
+    "court": "It is still too short. I need four pieces. One for each culprit."
+  },
+  "escalier3": {
+    "rester": "I am not going down again. They are all below, and the rope is up here. I only need to call them from the window."
+  },
+  "horloge5": {
+    "regard": "“Wednesday.” The paint is still wet. Nobody painted it."
+  },
+  "village5": {
+    "regard": "They are all squinting. The Wednesday sun looks brand new.",
+    "parle": "So this is Wednesday. It’s a little warmer.",
+    "objet": "Not us, Mr Passavant. He’s the one asking."
+  },
+  "maire6": {
+    "regard": "The Mayor is looking for something to unveil. He is spoilt for choice.",
+    "parle": "I’m Mayor of a Wednesday! Do you suppose it’s administered the same way?",
+    "objet": "Don’t give me anything, I’d sign it."
+  },
+  "grimbert5": {
+    "regard": "He has pushed up his nightcap to get a better look at the day. He seems to be forty years behind on his sleep.",
+    "parle": "One night, one crown. Prove the others to me.",
+    "objet": "That is not evidence, it is clutter."
+  },
+  "preuves": {
+    "total": "Fourteen thousand six hundred and ten notches. One an evening, counted by a shepherdess and proofread by a goat.",
+    "total_non": "Scratches! Walls get scratched.",
+    "total_oui": "I made them one by one, sir. Wishing you good night, every time.",
+    "buvard_marque": "One stamp every morning, on the same blotter. Forty rings, like a tree.",
+    "buvard_marque_non": "A blotter! It will soak up anything.",
+    "buvard_marque_oui": "I never missed a morning, sir. I thought it was the same one.",
+    "bougies": "Forty boxes of candles. One for each birthday.",
+    "bougies_non": "Candles! And in what order were they blown out?",
+    "bougies_oui": "In order. On my own, and without a sound. I’m seventy-nine. Shall I say it again, louder?",
+    "reste": "Hmm. That is troubling. It is not sufficient. Have you anything else?"
+  },
+  "finale": {
+    "compte": "Fourteen thousand six hundred and ten nights. At one crown a night. Less twelve thousand.",
+    "dois": "I… I owe you two thousand six hundred and ten crowns.",
+    "demain": "There’s no hurry at all! You can pay tomor… No. Today. Well, well, it just comes out by itself.",
+    "dormir": "I waited on my feet all night. May I sleep now?",
+    "avance": "The room is ready. This time, it’s payable in advance.",
+    "rire": "Mr Grimbert laughed. The noise surprised everybody, starting with himself.",
+    "recu": "One clapper, returned. A signature here, please. No, not all at once.",
+    "tube": "“Receipt signed by an entire village. It is illegible, it is irregular, it is framed on the wall.”",
+    "lettre": "Honorine… I have a letter for you. I wrote it yesterday. Well, forty years ago.",
+    "date": "It’s dated Tuesday.",
+    "lit": "“Don’t marry him tomorrow.” Well, that’s done. I mean, I didn’t do it.",
+    "brioche": "I’m keeping the loaf, I’m not keeping the husband. Philibert, do you eat bread?",
+    "statue": "I declare this statue unveiled! For good! It isn’t as fine as I remember.",
+    "raison": "Wednesday? Then I can finally sell some fresh eggs.",
+    "samedi": "Outside, it must be Thursday. I shall only tell them if they ask. One day at a time.",
+    "montre": "In the satchel, a stopped watch went “tick”. Then it thought it over, and went “tock”."
+  },
+  "epilogue": {
+    "bus": "It’s here! Wednesday, nine o’clock. It was in writing, and it came anyway!",
+    "jour": "The sign used to say “one day”. This is the one.",
+    "gilet": "I’ve got my postcard. “The sea. One day.” I’m going to check it’s a good likeness.",
+    "halte": "Tell me, Mr Passavant. At the seaside, do I have to say “halt” to the waves?",
+    "chevre": "Meeeh.",
+    "dossier": "“File Sursis-le-Haut: closed. Object returned: one clapper. Additional object returned: one Wednesday.”",
+    "boite": "“For your information, box no. 0 changed shelves last night. Nobody touched it. It chose the one for returns.”",
+    "zero": "I did not ask a question. I am noting that I did not ask a question.",
+    "note": "“Footnote: come home. I have left the light on. This is not waiting up, it is lighting.”",
+    "fin": "On my way. I have flour in my watch, and the goat is back on the roof. But that one is her business."
+  },
+  "celestine5": {
+    "regard": "Célestine is holding her bill with both hands. It is longer than she is.",
+    "parle": "I slept very well, and I’m not asleep any more. It’s all quite new.",
+    "objet": "Show it to my guest instead. He’s the one with doubts."
+  },
+  "barnabe5": {
+    "regard": "Barnabé has packed his suitcase. It contains a whistle and a postcard.",
+    "parle": "Sir, if it’s Wednesday, there’s a bus! The paper said so!",
+    "objet": "You keep it. I travel light."
+  },
+  "centaines": {
+    "regard": "One hundred and forty-six labels, and ten loose notches. I have put an innkeeper’s whole life in a rubber band."
+  },
+  "total": {
+    "regard": "“14,610”, in Ernestine’s hand. Underneath, a hoofprint serves as a signature."
+  },
+  "buvard": {
+    "regard": "A stain on a stain on a stain. The dent is there all right, but it is hiding.",
+    "marque": "The flour has got into the dents. Forty rings, one a year, like a tree that had worked at the post office."
+  },
+  "bougies": {
+    "regard": "One box of candles a year, and one label for all forty. She never threw one away.",
+    "souffler": "I don’t blow out other people’s candles. It steals the wishes.",
+    "faux": "N… n… naturally, yes.",
+    "faux_r": "That’s more like it.",
+    "quarante": "Forty boxes of candle-shaped yeast?",
+    "quarante_r": "It rises a lot. Keep your voice down.",
+    "fete": "You celebrated them on your own. All of them.",
+    "fete_r": "One box a year. Late, when the oven was cold. I couldn’t tell anyone, you see. It was Tuesday.",
+    "fete_r2": "Take them. Forty is a lot to hide. And I was running out of flour."
+  },
+  "morceaux": {
+    "echarpe": "The Mayor’s sash. Three colours, six feet, no known use until now.",
+    "ruban": "The ribbon from the rehearsal. It is cut perfectly straight, the Mayor would be proud.",
+    "ficelle": "Philibert’s ball of string. This one goes “flop”, it is ordinary string.",
+    "tablier": "Honorine’s apron. It stands up all by itself."
+  },
+  "combo3": {
+    "saupoudrer": "A pinch of flour on the blotter. Now blow gently.",
+    "cercles": "Rings! One a year, packed tight as on a tree stump. I count forty.",
+    "ensemble": "I shall tie the knots up there, around what is left of the rope.",
+    "centaines": "I am not mixing up my hundreds. It took me half the night to sort them.",
+    "total": "The sum is right. I am adding nothing, not even a comma.",
+    "farine": "Flour gets everywhere on its own. No need to help it.",
+    "buvard": "The blotter has already drunk all it can. It could do with something dry.",
+    "preuve": "One doesn’t touch evidence once it has started talking.",
+    "bougies": "The candles are staying in their boxes. They are witnesses.",
+    "morceau": "That doesn’t tie to this. I tried it in my head."
+  },
+  "age3": {
+    "oeufs": "Still no knees, sir. Try something other than my age.",
+    "pasage": "Which one? You see, nobody knows. Somebody would have to go first.",
+    "premiere": "If you say it first, the others will dare.",
+    "silence": "…",
+    "dit": "I was thirty-nine once. That was forty years ago. There. I’m seventy-nine.",
+    "leger": "Well, now. It weighs less outside than in. Come on, I’m going to shout it in the square.",
+    "crie": "She shouted it. Windows opened. And everybody, one after another, began to count.",
+    "philibert": "Sixty-eight! Sorry. It just came out.",
+    "barnabe": "Sixty! I’ve got a beard, look!",
+    "maire": "Eighty-one! And I bear every year before you, solemnly!",
+    "grimbert": "Congratulations. That does not give me back my twelve thousand crowns. Well, what about this bell?",
+    "corde": "It is on its way. I have the clapper. I need a rope, and four of you owe me one."
+  },
+  "but": {
+    "aveux": {
+      "titre": "Confessions to obtain",
+      "corde": {
+        "nom": "Who cut the rope?",
+        "fait": "Honorine cut the rope.",
+        "montrer": "I have the labelled evidence. The baker will recognise her knife.",
+        "comparer": "I have two cuts in my satchel. I only need to put them side by side.",
+        "corde": "My half sandwich still bears the tooth marks. I need a piece of the belfry rope to compare.",
+        "couper": "It was a toothed blade. I need something else, cut by the same knife. I have a whole sandwich, and the baker loves to slice.",
+        "monter": "Take a close look at the cut, at the top of the belfry."
+      },
+      "porte": {
+        "nom": "Who opened the door?",
+        "fait": "Barnabé opened the door.",
+        "donner": "I have the postcard. It is Barnabé’s, and he is waiting for it.",
+        "perdue": "Philibert can’t find the postcard any more. Lost property is my job. Tell him so.",
+        "ranger": "Philibert knows all too well where the postcard is. If I labelled his pigeonholes, he wouldn’t.",
+        "poste": "Barnabé is waiting for an answer from the harbour. If it has come, it is asleep in the post office pigeonholes."
+      },
+      "lumiere": {
+        "nom": "Who saw a light?",
+        "fait": "The Mayor looked the other way.",
+        "rendre": "I have the Mayor’s spectacles. If he could see clearly, he would see the loan.",
+        "prendre": "The statue is wearing real spectacles. It doesn’t need them.",
+        "ruban": "I have the unveiling scissors. There is a ribbon, and a statue under a sheet.",
+        "repeter": "A rehearsal doesn’t count, says the Mayor. Suggest rehearsing the unveiling.",
+        "statue": "Something is shining under the statue’s sheet. Ask the Mayor if it can be uncovered."
+      },
+      "lettre": {
+        "nom": "Who posted a secret?",
+        "fait": "Philibert unhooked the clapper.",
+        "montrer": "I have read the letter. It is time it went back to its postman.",
+        "ouvrir": "The letter is mine, it has been signed. I may open it.",
+        "prendre": "I am whom it may concern. An envelope is waiting for me at the town hall, in the basket.",
+        "signer": "The letter is waiting for “whom it may concern”. The Mayor signs anything he is handed, even a label.",
+        "mairie": "Philibert seems worried about the town hall’s mail. Look in the basket."
+      }
+    },
+    "preuves": {
+      "titre": "Evidence to gather",
+      "contrat": {
+        "nom": "The contract",
+        "fait": "The contract says “all debts”.",
+        "lire": "I have the Mayor’s spectacles. Use them on the contract.",
+        "lunettes": "It is written too small for me. The Mayor has spectacles now.",
+        "sol": "Mr Grimbert’s contract is trailing along the ground, in the square."
+      },
+      "encoches": {
+        "nom": "The nights",
+        "fait": "14,610 notches, counted by Ernestine.",
+        "donner": "Ernestine is in the square. Give her the hundreds.",
+        "ouvrir": "I need somebody who counts goats. Ernestine is outside the gate, and Barnabé has the key.",
+        "cent": "The wall of the inn counts the evenings. My labels could mark every hundred."
+      },
+      "tampon": {
+        "nom": "The mornings",
+        "fait": "Forty rings on the blotter.",
+        "poudrer": "The blotter and the flour are in my satchel. Put them together.",
+        "poudre": "The dent in the blotter doesn’t show. A very fine powder would bring it out, and the bakehouse is full of it.",
+        "poste": "Philibert tries out his stamp every morning, in the same place. Look underneath."
+      },
+      "bougies": {
+        "nom": "The birthdays",
+        "fait": "Forty boxes of candles.",
+        "parler": "I have seen the boxes, at the bottom of the sack. Mention them to Honorine, gently.",
+        "sac": "In the bakehouse, a flour sack has finger marks on it. Reach inside."
+      }
+    },
+    "cloche": {
+      "titre": "For the bell",
+      "echarpe": {
+        "nom": "The sash",
+        "fait": "The Mayor’s sash.",
+        "ou": "The Mayor is wearing it. Ask him for it."
+      },
+      "tablier": {
+        "nom": "The apron",
+        "fait": "Honorine’s apron.",
+        "ou": "Honorine is wearing it. Ask her for it."
+      },
+      "ficelle": {
+        "nom": "The string",
+        "fait": "Philibert’s string.",
+        "ou": "A postman always has string."
+      },
+      "ruban": {
+        "nom": "The ribbon",
+        "fait": "The ribbon from the rehearsal.",
+        "ou": "It is still at the foot of the statue."
+      },
+      "noeud": {
+        "nom": "Remake the rope",
+        "fait": "The rope is whole again.",
+        "ou": "Tie the four pieces to what is left of the rope, in the belfry."
+      },
+      "battant": {
+        "nom": "Put the clapper back",
+        "fait": "The clapper is in its place.",
+        "ou": "Return it to the bell, in the belfry."
+      }
+    }
+  }
+}
