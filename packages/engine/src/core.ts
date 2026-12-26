@@ -51,8 +51,11 @@ export interface ActorSpec {
   /** Hauteur de la bulle au-dessus des pieds, en unités de scène. */
   head: number;
   /** Détails visibles selon l'histoire : pièce cachée ou teintée. */
-  dress?: { piece: string; when?: Cond; hide?: boolean; tint?: number }[];
+  dress?: Dress[];
+  /** Demi-largeur de l'ombre au sol, si la valeur par défaut ne convient pas ; 0 pour aucune. */
+  shadow?: number;
 }
+export interface Dress { piece: string; when?: Cond; hide?: boolean; tint?: number; }
 /** « top » : par-dessus tout, même la nuit (une lumière). */
 export interface PropSpec { image: string; when?: Cond; top?: boolean; }
 export interface LabelSpec {
@@ -107,6 +110,8 @@ export interface Episode {
   id: string;
   /** Une lettre par personnage, celle des répliques « qui:clé ». */
   speakers: Record<string, SpeakerSpec>;
+  /** Ce qui change sur Odilon selon l'histoire, dans tous les lieux. */
+  hero?: Dress[];
   start: StartSpec;
   /** Départs directs, pour essayer une partie sans rejouer le début : « ?chapitre=nom » dans l'adresse. */
   chapters?: Record<string, StartSpec>;
@@ -121,8 +126,8 @@ export interface Episode {
   /** Ce qui reste à trouver, en tête du carnet. Textes : « but.<liste>.titre », puis « but.<liste>.<but>.{nom,fait,<piste>} ». */
   goals?: GoalList[];
 }
-/** Une liste de buts, affichée tant que `when` est vrai. La première piste dont la condition est remplie est la bonne ; la dernière n'en a pas. */
-export interface GoalList { id: string; act: string; when?: Cond; goals: { id: string; done: Cond; hints: [name: string, when?: Cond][]; }[]; }
+/** Une liste de buts, affichée tant que `when` est vrai ; sans `act`, c'est celle du premier acte. La première piste dont la condition est remplie est la bonne ; la dernière n'en a pas. */
+export interface GoalList { id: string; act?: string; when?: Cond; goals: { id: string; done: Cond; hints: [name: string, when?: Cond][]; }[]; }
 
 export interface State {
   v: 1;

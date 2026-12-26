@@ -6,23 +6,31 @@ import { chromium } from 'playwright';
 import sharp from 'sharp';
 
 const here = dirname(fileURLToPath(import.meta.url));
-const out = join(here, '../episodes/ep01/assets');
-const RIGS = ['odilon', 'barnabe', 'ernestine', 'chevre', 'maire', 'honorine', 'philibert', 'celestine', 'grimbert'];
-// « npm run art -- rigs » ne refait que les personnages ; sans argument, tout est refait.
+// « npm run art -- ep02 rigs » ne refait que les personnages de l'épisode 2 ; sans autre argument, tout l'épisode est refait.
 const args = process.argv.slice(2);
+/** Dessins et personnages de chaque épisode. Le second part des mêmes outils et des mêmes personnages communs. */
+const EPISODES = {
+  ep01: { files: ['jeu', 'village', 'acte2', 'acte3'], rigs: ['odilon', 'barnabe', 'ernestine', 'chevre', 'maire', 'honorine', 'philibert', 'celestine', 'grimbert'] },
+  ep02: { files: ['jeu', 'village', 'acte2', 'acte3', 'ep02/cast', 'ep02/decors'], rigs: ['odilon', 'barnabe', 'rose', 'gaetan', 'solange', 'loic', 'nounou', 'tampon', 'rivet', 'borne'] },
+};
+const episode = args[0] in EPISODES ? args.shift() : 'ep01';
+const { files, rigs: RIGS } = EPISODES[episode];
+const out = join(here, '../episodes', episode, 'assets');
 const want = (part) => !args.length || args.includes(part);
 /** « npm run art -- scenes place » : seulement ce lieu. */
 const only = (names) => { const pick = names.filter((n) => args.includes(n)); return pick.length ? pick : names; };
 const W = 2560, H = 1440, PAD = 1200;
+/** Fenêtre de découpe des personnages : plus haute que l'écran, pour ce qu'ils tiennent au-dessus de leur tête. */
+const HAUT = 1440, HR = 1700;
 
 for (const d of ['scenes/hd', 'scenes/sd', 'props', 'items', 'rigs']) mkdirSync(join(out, d), { recursive: true });
 const font = (name, file, weight) =>
   `@font-face{font-family:'${name}';font-weight:${weight};src:url(data:font/ttf;base64,${readFileSync(join(here, 'fonts', file), 'base64')})}`;
 const css = font('Caprasimo', 'cap.ttf', 400) + font('Atkinson Hyperlegible', 'atk.ttf', 400) + font('Atkinson Hyperlegible', 'atkb.ttf', 700);
-const code = ['kit', 'cast', 'cast1', 'scenes', 'decors', 'jeu', 'village', 'acte2', 'acte3'].map((f) => readFileSync(join(here, f + '.js'), 'utf8')).join('\n');
+const code = ['kit', 'cast', 'cast1', 'scenes', 'decors', ...files].map((f) => readFileSync(join(here, f + '.js'), 'utf8')).join('\n');
 
 const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH, args: ['--no-sandbox'] });
-const page = await browser.newPage({ viewport: { width: W, height: H } });
+const page = await browser.newPage({ viewport: { width: W, height: HR } });
 await page.setContent(`<style>${css}*{margin:0}html{background:transparent}svg{display:block}[data-texte]{display:none}</style><div id="r"></div>`);
 await page.addScriptTag({ content: code + ';window.A={JEU,ACC,OBJ,C}' });
 await page.evaluate(() => Promise.all([...document.fonts].map((f) => f.load())));
@@ -109,9 +117,9 @@ if (want('rigs')) for (const name of only(RIGS)) {
   }, [name, PAD]);
   const pieces = [];
   for (const [i, svg] of tree.frags.entries()) {
-    const png = await shoot(svg, W, H, `${-PAD} ${-PAD} ${W} ${H}`);
+    const png = await shoot(svg, W, HR, `${-PAD} ${-HAUT} ${W} ${HR}`);
     const { data, info } = await sharp(png).trim({ background: '#00000000', threshold: 1 }).png().toBuffer({ resolveWithObject: true });
-    pieces.push({ i, data, w: info.width, h: info.height, x: -info.trimOffsetLeft - PAD, y: -info.trimOffsetTop - PAD });
+    pieces.push({ i, data, w: info.width, h: info.height, x: -info.trimOffsetLeft - PAD, y: -info.trimOffsetTop - HAUT });
   }
   // rangement en étagères
   const frames = []; let x = 2, y = 2, row = 0, width = 0;

@@ -27,14 +27,15 @@ jobs:
         with:
           path: apps/web/dist
 
-  # Joue chaque acte en entier, avec les clics d'un joueur, dans les trois familles de navigateurs.
+  # Joue chaque acte de chaque épisode en entier, avec les clics d'un joueur, dans les trois familles de navigateurs.
   jouer:
-    name: ${{ matrix.acte }} dans ${{ matrix.navigateur }}
+    name: ${{ matrix.episode }} ${{ matrix.acte }} dans ${{ matrix.navigateur }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     strategy:
       fail-fast: false
       matrix:
+        episode: [ep01, ep02]
         acte: [acte1, acte2, acte3]
         navigateur: [chromium, firefox, webkit]
     steps:
@@ -46,11 +47,11 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps ${{ matrix.navigateur }}
       - run: npm run build
-      - run: npm run play -- --acte=${{ matrix.acte }} --browser=${{ matrix.navigateur }} --shots=captures
+      - run: npm run play -- --episode=${{ matrix.episode }} --acte=${{ matrix.acte }} --browser=${{ matrix.navigateur }} --shots=captures
       - uses: actions/upload-artifact@v7
         if: failure()
         with:
-          name: captures-${{ matrix.acte }}-${{ matrix.navigateur }}
+          name: captures-${{ matrix.episode }}-${{ matrix.acte }}-${{ matrix.navigateur }}
           path: captures
 
   publier:

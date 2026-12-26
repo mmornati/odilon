@@ -6,9 +6,12 @@
 
 [![Écran titre : Odilon devant la porte de Sursis-le-Haut](docs/titre-fr.jpg)](https://odilon.mornati.net/)
 
-**[▶ Jouer à l'épisode 1, « Le Mardi sans fin »](https://odilon.mornati.net/)** : gratuit, dans le navigateur, sans rien installer. En français et en anglais.
+**[▶ Jouer](https://odilon.mornati.net/)** : gratuit, dans le navigateur, sans rien installer. En français et en anglais.
 
-Odilon Passavant travaille au Bureau des Objets Perdus. Il vient rendre un battant de cloche à Sursis-le-Haut, un village où l'on est mardi. Depuis quarante ans. Personne n'a l'air pressé d'entendre sonner la cloche, et Odilon a un défaut gênant pour enquêter : il est incapable de mentir. Quand un mensonge l'arrangerait, il doit d'abord le rendre vrai.
+- **[Épisode 1, « Le Mardi sans fin »](https://odilon.mornati.net/?episode=ep01)** : un village où il est mardi depuis quarante ans.
+- **[Épisode 2, « La mer est fermée »](https://odilon.mornati.net/?episode=ep02)** : une station balnéaire dont la mer a disparu. On peut y jouer sans connaître le premier.
+
+Odilon Passavant travaille au Bureau des Objets Perdus. Il voyage pour rendre ce que les gens ont perdu : un battant de cloche à un village où l'on est mardi, une bonde de baignoire à une plage sans mer. Personne n'a l'air pressé de récupérer ses affaires, et Odilon a un défaut gênant pour enquêter : il est incapable de mentir. Quand un mensonge l'arrangerait, il doit d'abord le rendre vrai.
 
 C'est une aventure point and click dans l'esprit des classiques des années 90 : des dessins à l'encre, des personnages exagérés, des énigmes absurdes mais logiques. On ne peut ni mourir ni se bloquer, et chaque mauvaise idée a droit à sa réponse.
 
@@ -22,7 +25,7 @@ C'est une aventure point and click dans l'esprit des classiques des années 90 :
 - Un clic sur une chose ou une personne ouvre un petit menu : regarder, prendre, parler, utiliser un objet.
 - La sacoche garde les objets, et le carnet garde les indices. Il donne une piste quand on la demande.
 - Le bouton « ? » montre tout ce qui se clique.
-- La partie s'enregistre toute seule dans le navigateur. Les réglages permettent d'en garder une copie dans un fichier, pour changer d'appareil.
+- La partie s'enregistre toute seule dans le navigateur, une par épisode. Les réglages permettent d'en garder une copie dans un fichier, pour changer d'appareil.
 - Sur téléphone, on joue à l'horizontale.
 
 ## Lancer le jeu chez soi
@@ -41,11 +44,11 @@ npm start
 | Dossier | Rôle |
 | --- | --- |
 | `packages/engine` | L'engine, commun à tous les épisodes : règles (`core.ts`), écran PixiJS, sons, interface, testeur automatique |
-| `episodes/ep01` | L'épisode 1 : histoire (`src/episode.ts`), textes (`locales/`), images fabriquées (`assets/`) |
-| `apps/web` | La page web qui réunit l'engine et l'épisode |
+| `episodes/ep01`, `episodes/ep02` | Les épisodes : histoire (`src/episode.ts`), textes (`locales/`), images fabriquées (`assets/`) |
+| `apps/web` | La page web qui réunit l'engine et les épisodes ; elle ne charge que celui que l'on joue |
 | `art` | Les dessins vectoriels et le script qui en tire les images |
 
-L'engine ne connaît rien de l'histoire, et l'épisode ne contient aucune phrase dans son code.
+L'engine ne connaît rien de l'histoire, et un épisode ne contient aucune phrase dans son code. Pour en ajouter un, créer son dossier dans `episodes`, puis une ligne dans le catalogue de `apps/web/src/main.ts`.
 
 ## Vérifier
 
@@ -53,21 +56,21 @@ L'engine ne connaît rien de l'histoire, et l'épisode ne contient aucune phrase
 npm test            # essaie toutes les actions depuis tous les états : la partie se termine, sans impasse
 npm run typecheck
 npx playwright install chromium   # une seule fois, pour les deux commandes suivantes
-npm run build && npm run play     # joue la partie entière dans un vrai navigateur (--acte=acte2 ou acte3, --mobile, --canvas, --browser=firefox)
-npm run art         # refait les images après un changement de dessin
+npm run build && npm run play     # joue la partie entière dans un vrai navigateur (--episode=ep02, --acte=acte2 ou acte3, --mobile, --canvas, --browser=firefox)
+npm run art         # refait les images de l'épisode 1 après un changement de dessin (npm run art -- ep02 pour le 2)
 ```
 
 `CHROME_PATH=/chemin/vers/chrome` permet d'utiliser un Chrome déjà installé.
 
-Pour essayer une partie sans rejouer le début, ajouter `?chapitre=village` à l'adresse du jeu (les chapitres sont dans `chapters`, côté épisode).
+Pour essayer une partie sans rejouer le début, ajouter `?episode=ep01&chapitre=village` à l'adresse du jeu (les chapitres sont dans `chapters`, côté épisode).
 
 ## Publication
 
-Chaque envoi sur `main` passe par [`site.yml`](.github/workflows/site.yml) : types, tests, construction, puis les trois actes joués en entier dans Chromium, Firefox et WebKit. Si tout passe, le site est publié sur GitHub Pages. Une pull request fait les mêmes vérifications sans publier.
+Chaque envoi sur `main` passe par [`site.yml`](.github/workflows/site.yml) : types, tests, construction, puis les trois actes de chaque épisode joués en entier dans Chromium, Firefox et WebKit. Si tout passe, le site est publié sur GitHub Pages. Une pull request fait les mêmes vérifications sans publier.
 
 ## Ajouter une langue
 
-Le jeu existe en français et en anglais ; il suit la langue du navigateur, et passe à l'anglais pour les autres langues. Pour en ajouter une, copier `episodes/ep01/locales/fr.json` et `packages/engine/locales/fr.json` sous le code de la langue (`de.json`), puis traduire les valeurs. La langue apparaît toute seule dans les réglages, panneaux du décor compris. Les tests signalent les phrases oubliées.
+Le jeu existe en français et en anglais ; il suit la langue du navigateur, et passe à l'anglais pour les autres langues. Pour en ajouter une, copier `locales/fr.json` de chaque épisode et `packages/engine/locales/fr.json` sous le code de la langue (`de.json`), puis traduire les valeurs. La langue apparaît toute seule dans les réglages, panneaux du décor compris. Les tests signalent les phrases oubliées.
 
 ## Écriture et panneaux
 
@@ -77,7 +80,7 @@ Le jeu existe en français et en anglais ; il suit la langue du navigateur, et p
 
 ## Écrire une scène
 
-Tout se passe dans `episodes/ep01/src/episode.ts` (l'arrêt et la porte) et `village.ts` (la place, l'auberge, le beffroi), puis `acte2.ts` et `acte3.ts`. Une cible a une zone, une place où Odilon s'arrête, des verbes et des réponses aux objets. Une réplique s'écrit `'o:mures.regard'` : la lettre dit qui parle, la suite est la clé du texte. Chaque cible doit répondre à tous les objets (`_`), et un mensonge devient vrai quand sa condition `truth` est remplie. Une réplique qui parle d'une chose à découvrir porte un `when`, levé par la découverte ; le test « ne propose une réplique qu'une fois son sujet découvert » en garde des exemples.
+Tout se passe dans le dossier `src` de l'épisode. Dans le premier : `episode.ts` (l'arrêt et la porte) et `village.ts` (la place, l'auberge, le beffroi), puis `acte2.ts` et `acte3.ts`. Dans le second, un fichier par acte, et les pistes du carnet dans `carnet.ts`. Une cible a une zone, une place où Odilon s'arrête, des verbes et des réponses aux objets. Une réplique s'écrit `'o:mures.regard'` : la lettre dit qui parle, la suite est la clé du texte. Chaque cible doit répondre à tous les objets (`_`), et un mensonge devient vrai quand sa condition `truth` est remplie. Une réplique qui parle d'une chose à découvrir porte un `when`, levé par la découverte ; le test « ne propose une réplique qu'une fois son sujet découvert » en garde des exemples.
 
 ## Fait avec
 

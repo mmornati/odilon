@@ -79,8 +79,7 @@ export class Stage {
   /** Les autres lieux se chargent pendant que l'on joue. */
   preload() { void Assets.backgroundLoad([]); for (const s of Object.keys(this.ep.scenes)) void this.load(s).catch(() => {}); }
 
-  private rig(kind: string) {
-    const shadow = { odilon: 170, barnabe: 260, maire: 230, grimbert: 210 }[kind] ?? 170;
+  private rig(kind: string, shadow = { odilon: 170, barnabe: 260, maire: 230, grimbert: 210 }[kind] ?? 170) {
     return new Rig(kind, this.assets.rigs[kind]!, Assets.get<Texture>(`rigs/${kind}`), shadow);
   }
 
@@ -122,7 +121,7 @@ export class Stage {
     });
     this.actors.clear();
     for (const [name, a] of Object.entries(this.spec.actors)) {
-      const r = this.rig(a.rig);
+      const r = this.rig(a.rig, a.shadow);
       r.position.set(...a.at);
       r.size = a.scale;
       r.zIndex = a.at[1];
@@ -146,6 +145,7 @@ export class Stage {
     this.dusk = this.spec.night && check(state, this.spec.night) ? this.spec.dusk ?? 1 : 0;
     for (const p of this.props) p.sprite.visible = check(state, p.when);
     for (const l of this.labels) l.text.visible = check(state, l.when);
+    for (const d of this.ep.hero ?? []) this.hero.dress(d.piece, check(state, d.when), d);
     for (const [name, a] of Object.entries(this.spec.actors)) {
       const r = this.actors.get(name)!;
       r.visible = check(state, a.when);

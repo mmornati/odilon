@@ -6,9 +6,12 @@
 
 [![Title screen: Odilon at the gate of Sursis-le-Haut](docs/title-en.jpg)](https://odilon.mornati.net/)
 
-**[▶ Play episode 1, "The Endless Tuesday"](https://odilon.mornati.net/)**: free, in the browser, nothing to install. In English and French.
+**[▶ Play](https://odilon.mornati.net/)**: free, in the browser, nothing to install. In English and French.
 
-Odilon Passavant works for the Lost Property Office. He has come to return a bell clapper to Sursis-le-Haut, a village where it is Tuesday. It has been for forty years. Nobody seems keen to hear the bell ring, and Odilon has an awkward flaw for an investigator: he cannot lie. When a lie would help, he first has to make it true.
+- **[Episode 1, "The Endless Tuesday"](https://odilon.mornati.net/?episode=ep01)**: a village where it has been Tuesday for forty years.
+- **[Episode 2, "The Sea Is Closed"](https://odilon.mornati.net/?episode=ep02)**: a seaside resort whose sea has gone. It can be played without knowing the first one.
+
+Odilon Passavant works for the Lost Property Office. He travels to return what people have lost: a bell clapper to a village where it is Tuesday, a bath plug to a beach with no sea. Nobody seems keen to get their things back, and Odilon has an awkward flaw for an investigator: he cannot lie. When a lie would help, he first has to make it true.
 
 It is a point and click adventure in the spirit of the 90s classics: ink drawings, exaggerated characters, puzzles that are absurd but logical. You cannot die or get stuck, and every bad idea gets its own reply.
 
@@ -22,7 +25,7 @@ It is a point and click adventure in the spirit of the 90s classics: ink drawing
 - Click a thing or a person to open a small menu: look, take, talk, use an item.
 - The satchel holds your items and the notebook holds your clues. It gives a hint when you ask for one.
 - The "?" button shows everything that can be clicked.
-- The game saves itself in the browser. The settings let you keep a copy in a file, to move to another device.
+- The game saves itself in the browser, once per episode. The settings let you keep a copy in a file, to move to another device.
 - On a phone, play sideways.
 
 ## Run it locally
@@ -39,13 +42,13 @@ npm run build    # static site in apps/web/dist
 ## What is in the repository
 
 - `packages/engine`: the engine shared by all episodes (rules, PixiJS stage, sound, interface, automatic solver)
-- `episodes/ep01`: episode 1 (story, texts, generated images)
-- `apps/web`: the web page
+- `episodes/ep01`, `episodes/ep02`: the episodes (story, texts, generated images)
+- `apps/web`: the web page, which only loads the episode being played
 - `art`: vector drawings and the script that turns them into images
 
-To add a language, copy the two `fr.json` files (`episodes/ep01/locales`, `packages/engine/locales`) to `<language>.json` and translate the values. The language then shows up in the settings, and the tests report missing sentences. No text lives in code or images.
+To add a language, copy the `fr.json` files (`locales` in each episode, `packages/engine/locales`) to `<language>.json` and translate the values. The language then shows up in the settings, and the tests report missing sentences. No text lives in code or images.
 
-Every push to `main` runs [`site.yml`](.github/workflows/site.yml): types, tests, build, then all three acts played from start to finish in Chromium, Firefox and WebKit. If everything passes, the site is published to GitHub Pages.
+Every push to `main` runs [`site.yml`](.github/workflows/site.yml): types, tests, build, then the three acts of each episode played from start to finish in Chromium, Firefox and WebKit. If everything passes, the site is published to GitHub Pages.
 
 ## Licence
 

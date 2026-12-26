@@ -31,6 +31,9 @@ const store = {
   set(key: string, v: unknown): boolean { try { localStorage.setItem(key, JSON.stringify(v)); return true; } catch { return false; } },
 };
 
+/** Les épisodes disponibles, dans l'ordre, et comment passer de l'un à l'autre. */
+export interface Library { episodes: { id: string; name: Record<string, string> }[]; open(id: string): void; }
+
 /** Relie l'histoire, l'écran et les mains du joueur. */
 export class Game {
   private state!: State;
@@ -56,7 +59,7 @@ export class Game {
   private pop: HTMLElement | null = null;
   private sheet: HTMLElement | null = null;
 
-  constructor(private root: HTMLElement, private ep: Episode, private assets: EpisodeAssets, private i18n: I18n) {
+  constructor(private root: HTMLElement, private ep: Episode, private assets: EpisodeAssets, private i18n: I18n, private library?: Library) {
     this.prefs = { music: true, fx: true, auto: true, plain: false, ...store.get<Prefs>('odilon.prefs') };
     if (this.prefs.lang && i18n.langs.includes(this.prefs.lang)) i18n.lang = this.prefs.lang;
     this.namePage();
@@ -136,8 +139,21 @@ export class Game {
         list.querySelector('button')!.focus();
       }, this.t('ui.actes')),
       btn('', () => this.settings(true), this.t('ui.reglages')));
-    this.show(el('section', 'od-title', {}, this.picture('titre-image'), lettering(el('span', 'od-gate'), this.t('lieu.sursis'), 0.6),
+    const episodes = this.library?.episodes ?? [];
+    if (episodes.length > 1) menu.append(btn('', () => {
+      const list = el('div', 'od-ask', { role: 'dialog', 'aria-label': this.t('ui.episodes') }, el('p', '', {}, this.t('ui.episodes')),
+        ...episodes.map((e) => btn('', () => (e.id === this.ep.id ? list.remove() : this.library!.open(e.id)), this.episodeName(e.id), { 'data-episode': e.id, ...(e.id === this.ep.id ? { 'aria-current': 'true' } : {}) })),
+        btn('od-main', () => list.remove(), this.t('ui.fermer'), { 'data-close': '1' }));
+      menu.append(ink('papier', list));
+      list.querySelector('button')!.focus();
+    }, this.t('ui.episodes'), { 'data-episodes': '1' }));
+    this.show(el('section', 'od-title', {}, this.picture('titre-image'), this.i18n.has('titre.panneau') && lettering(el('span', 'od-gate'), this.t('titre.panneau'), 0.6),
       el('div', 'od-titletext', {}, el('p', 'od-over', {}, this.t('titre.serie')), lettering(el('h1'), this.t('titre.nom')), el('p', 'od-part', {}, `${this.t('titre.episode')} · ${this.t('titre.partie')}`), menu)));
+  }
+
+  private episodeName(id: string) {
+    const { name } = this.library!.episodes.find((e) => e.id === id)!;
+    return name[this.i18n.lang] ?? name.en ?? Object.values(name)[0]!;
   }
 
   private show(screen: HTMLElement | null) {
@@ -205,8 +221,11 @@ export class Game {
 
   private endScreen() {
     const n = this.ep.lies ? this.state.lies.filter((l) => isTrue(this.ep, this.state, l)).length : 0;
+    const all = this.library?.episodes ?? [];
+    const next = all[all.findIndex((e) => e.id === this.ep.id) + 1];
     this.show(el('section', 'od-end', {}, el('h1', '', {}, this.t('fin.titre')), el('p', '', {}, this.t('fin.texte')), n > 0 && el('p', 'od-count', {}, this.t('fin.bilan', { n: String(n) })),
-      btn('od-main', () => this.titleScreen(), this.t('ui.titre'))));
+      next && btn('od-main', () => this.library!.open(next.id), this.t('ui.suivant', { nom: this.episodeName(next.id) }), { 'data-next': next.id }),
+      btn(next ? '' : 'od-main', () => this.titleScreen(), this.t('ui.titre'))));
     this.sheet!.querySelector('button')!.focus();
   }
 
