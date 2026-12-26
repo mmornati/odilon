@@ -72,6 +72,16 @@ Pour essayer une partie sans rejouer le début, ajouter `?episode=ep01&chapitre=
 
 Chaque envoi sur `main` passe par [`site.yml`](.github/workflows/site.yml) : types, tests, construction, puis les trois actes de chaque épisode joués en entier dans Chromium, Firefox et WebKit. Si tout passe, le site est publié sur GitHub Pages. Une pull request fait les mêmes vérifications sans publier.
 
+## Mesure des visites
+
+Pour savoir si l'on joue et où l'on se bloque, le site utilise la mesure RUM d'[OpenObserve](https://openobserve.ai), sur le serveur de l'auteur, `rum.mornati.net` ([`measure.ts`](apps/web/src/measure.ts)).
+
+- **Ce qui est envoyé** : la page ouverte, les erreurs (le type et l'endroit dans le code, pas le message), et quelques étapes : jeu prêt ou en panne, partie commencée, reprise ou finie, acte, lieu, but ou mensonge atteint, piste lue, langue changée. Elles ne portent que des noms et des nombres (épisode, langue, temps, nombre d'essais).
+- **Ce qui ne l'est pas** : les clics, l'écran, la sauvegarde. Aucun cookie, aucun identifiant durable.
+- **Au choix du joueur** : une case des réglages la coupe. Elle ne démarre jamais pour un robot, ni avec Do Not Track ou Global Privacy Control, ni sans jeton : une copie locale ou un fork ne mesure rien.
+
+Le jeton public vient de la variable de dépôt `RUM_TOKEN`, et le serveur doit autoriser l'origine du site. Un nouvel épisode n'a rien à faire : les étapes viennent de ses actes, de ses lieux, de ses mensonges et de ses buts (`packages/engine/src/progress.ts`).
+
 ## Ajouter une langue
 
 Le jeu existe en français et en anglais ; il suit la langue du navigateur, et passe à l'anglais pour les autres langues. Pour en ajouter une, copier `locales/fr.json` de chaque épisode et `packages/engine/locales/fr.json` sous le code de la langue (`de.json`), puis traduire les valeurs. La langue apparaît toute seule dans les réglages, panneaux du décor compris. Les tests signalent les phrases oubliées.

@@ -45,6 +45,8 @@
     "importe": "Partie retrouvée. Fermez, puis continuez.",
     "importe_non": "Ce fichier n’est pas une copie de cette partie.",
     "sans_sauvegarde": "Ce navigateur refuse d’enregistrer la partie.",
+    "mesure": "Mesurer les visites",
+    "mesure_note": "Épisodes joués, étapes atteintes et pistes lues, envoyés au serveur de l’auteur. Ni cookie, ni nom.",
     "oui": "Oui, recommencer",
     "non": "Non, continuer",
     "erreur": "L’image du jeu n’a pas pu s’afficher dans ce navigateur.",

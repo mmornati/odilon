@@ -5,6 +5,10 @@ import '@fontsource/atkinson-hyperlegible/latin-400.css';
 import '@fontsource/atkinson-hyperlegible/latin-700.css';
 import '@odilon/engine/style.css';
 import { type Episode, type EpisodeAssets, Game, I18n, type Library, type Locales, type Texts } from '@odilon/engine';
+import { startMeasure } from './measure.ts';
+
+// D'abord la mesure : une page qui n'arrive pas à charger son épisode compte aussi.
+const measure = startMeasure();
 
 /** Les épisodes, dans l'ordre. Seul celui que l'on joue est chargé. */
 const catalogue: (Library['episodes'][number] & { load(): Promise<{ assets: EpisodeAssets; episode: Episode; locales: Locales }> })[] = [
@@ -22,9 +26,10 @@ const last = (() => { try { return localStorage.getItem(KEY); } catch { return n
 const chosen = catalogue.find((e) => e.id === asked) ?? catalogue.find((e) => e.id === last) ?? catalogue[0]!;
 try { localStorage.setItem(KEY, chosen.id); } catch { /* On joue alors sans mémoire. */ }
 
-const { assets, episode, locales } = await chosen.load();
+measure.about({ episode: chosen.id, mode: 'solo' });
+const { assets, episode, locales } = await chosen.load().catch((e: unknown) => { measure.track('game_failed'); throw e; });
 const ui = import.meta.glob<Texts>('../../../packages/engine/locales/*.json', { import: 'default', eager: true });
 const all: Locales = Object.fromEntries(Object.entries(locales).map(([lang, texts]) => [lang, { ...ui[`../../../packages/engine/locales/${lang}.json`], ...texts }]));
 const i18n = new I18n(all, 'fr', navigator.languages);
 const library: Library = { episodes: catalogue, open: (id) => { location.search = `?episode=${id}`; } };
-void new Game(document.getElementById('jeu')!, episode, assets, i18n, library).start();
+void new Game(document.getElementById('jeu')!, episode, assets, i18n, library, measure).start();

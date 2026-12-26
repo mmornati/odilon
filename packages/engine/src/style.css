@@ -135,7 +135,8 @@ html, body { margin: 0; height: 100%; background: var(--ink); overscroll-behavio
 .od-settings, .od-end { display: grid; place-content: center; justify-items: center; background: rgb(33 26 38 / .62); }
 .od-settings > div { display: grid; gap: .5em; padding: 1.3em 2.1em 1.5em 1.9em; }
 .od-settings h2 { margin: 0; color: var(--red); } .od-settings label { display: flex; align-items: center; gap: .6em; min-height: 2em; }
-.od-settings input { width: 1.3em; height: 1.3em; accent-color: var(--red); }
+.od-settings input { flex: none; width: 1.3em; height: 1.3em; accent-color: var(--red); }
+.od-settings small { display: block; max-width: 30em; font-size: .8em; line-height: 1.2; }
 .od-copy { display: flex; flex-wrap: wrap; gap: .5em; align-items: center; } .od-copy p { margin: 0; flex-basis: 100%; max-width: 26em; font-weight: 700; }
 .od-end { background: var(--ink); color: var(--paper); text-align: center; }
 .od-end h1 { margin: 0; font-size: 2.6em; color: var(--gold); } .od-end p { max-width: 36em; font-size: 1.15em; } .od-count { font-weight: 700; }
@@ -160,6 +161,9 @@ html, body { margin: 0; height: 100%; background: var(--ink); overscroll-behavio
   .od-talk button { font-size: 1em; padding: .35em .8em .5em; }
   .od-grid { padding: .35em .8em .6em; gap: .2em .6em; } .od-lefts, .od-rights { gap: .2em; } .od-grid button { font-size: .95em; padding: .18em .7em .32em; } .od-gridtitle { font-size: 1em; }
   .od-page { font-size: 1.25em; }
+  /* Les réglages sur deux colonnes : en une seule, le haut sortirait de l'écran d'un téléphone. */
+  .od-settings > div { grid-template-columns: 1fr 1fr; gap: .3em 1.2em; align-items: center; width: min(46em, 96cqw); padding: .8em 1.5em 1em 1.3em; }
+  .od-settings h2, .od-settings .od-main { grid-column: 1 / -1; }
   .od-titletext .od-part { margin: .4em 0 .6em; }
   .od-titlemenu, .od-ask { grid-template-columns: auto auto; width: max-content; }
   .od-ask { inset: auto auto 0 0; padding: .7em 1em .9em; } .od-ask p { grid-column: 1 / -1; }
