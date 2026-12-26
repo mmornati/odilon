@@ -53,6 +53,10 @@ To add a language, copy the `fr.json` files (`locales` in each episode, `package
 
 Every push to `main` runs [`site.yml`](.github/workflows/site.yml): types, tests, build, then the three acts of each episode played from start to finish in Chromium, Firefox and WebKit. If everything passes, the site is published to GitHub Pages.
 
+## Measuring visits
+
+To know whether people play and where they get stuck, the site uses [OpenObserve](https://openobserve.ai) RUM on the author's own server, `rum.mornati.net`. It sends the page opened, errors (type and position in the code, not the message), and a few named steps: game ready or failed, started, resumed or finished, act, place, goal or lie reached, hint read, language changed. They carry names and numbers only. No clicks, no screen recording, no cookie, no lasting identifier. A box in the settings switches it off, and it never starts for robots, with Do Not Track or Global Privacy Control, or in a local copy or fork.
+
 ## Licence
 
 The code is under the [MIT licence](LICENSE). The story, characters, texts and drawings remain the property of their author: [all rights reserved](LICENSE-CONTENT.md). The Galindo, Shantell Sans, Caveat and Atkinson Hyperlegible fonts keep their own licence, the SIL Open Font License.
