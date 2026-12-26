@@ -47,6 +47,6 @@ To add a language, copy the two `fr.json` files (`episodes/ep01/locales`, `packa
 
 Every push to `main` runs [`site.yml`](.github/workflows/site.yml): types, tests, build, then all three acts played from start to finish in Chromium, Firefox and WebKit. If everything passes, the site is published to GitHub Pages.
 
-## Rights
+## Licence
 
-No licence has been chosen yet. Until then, all rights reserved on the code, story, texts and drawings. The Galindo, Shantell Sans, Caveat and Atkinson Hyperlegible fonts keep their own licence, the SIL Open Font License.
+The code is under the [MIT licence](LICENSE). The story, characters, texts and drawings remain the property of their author: [all rights reserved](LICENSE-CONTENT.md). The Galindo, Shantell Sans, Caveat and Atkinson Hyperlegible fonts keep their own licence, the SIL Open Font License.

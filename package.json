@@ -2,6 +2,7 @@
   "name": "odilon",
   "version": "0.1.0",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Le Bureau des Objets Perdus : une série d'aventures point and click dans le navigateur.",
   "type": "module",
   "workspaces": [

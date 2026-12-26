@@ -83,6 +83,6 @@ Tout se passe dans `episodes/ep01/src/episode.ts` (l'arrêt et la porte) et `vil
 
 [PixiJS](https://pixijs.com), [TypeScript](https://www.typescriptlang.org), [Vite](https://vite.dev), [Vitest](https://vitest.dev) et [Playwright](https://playwright.dev). La musique et les sons sont fabriqués par le navigateur, sans fichier audio.
 
-## Droits
+## Licence
 
-La licence n'est pas encore choisie. En attendant, tous droits réservés sur le code, l'histoire, les textes et les dessins. Les polices Galindo, Shantell Sans, Caveat et Atkinson Hyperlegible restent sous leur propre licence, la SIL Open Font License.
+Le code est sous [licence MIT](LICENSE). L'histoire, les personnages, les textes et les dessins restent la propriété de leur auteur : [tous droits réservés](LICENSE-CONTENT.md). Les polices Galindo, Shantell Sans, Caveat et Atkinson Hyperlegible restent sous leur propre licence, la SIL Open Font License.
