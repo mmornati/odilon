@@ -1,0 +1,1640 @@
+{
+  "titre": {
+    "serie": "Le Bureau des Objets Perdus",
+    "episode": "Épisode 5",
+    "nom": "La planète oubliée",
+    "partie": "En trois actes"
+  },
+  "fin": {
+    "titre": "Fin de La planète oubliée",
+    "texte": "La planète est rendue, son créateur aussi. Et quelqu’un vient d’inscrire Odilon au Championnat du monde du mensonge.",
+    "bilan": "Mensonges rendus vrais : {n}"
+  },
+  "acte": {
+    "acte1": {
+      "menu": "Acte 1"
+    },
+    "acte2": {
+      "menu": "Acte 2",
+      "titre": "Acte 2 : Le Grand Distrait",
+      "texte": "Brouillon sera gommée demain à midi précis. Théodule a une nuit pour corriger ses erreurs. Encore faut-il que ce soient des erreurs."
+    },
+    "acte3": {
+      "menu": "Acte 3",
+      "titre": "Acte 3 : Presque",
+      "texte": "Midi. La gomme de Mme Parangon descend sur Rature. Théodule est resté en bas, avec les siens. Odilon fait l’aller-retour."
+    }
+  },
+  "qui": {
+    "o": "Odilon",
+    "t": "Théodule Ébauche",
+    "m": "Mme Parangon",
+    "v": "Maurice Vrac",
+    "p": "Paulette Rature",
+    "g": "Germaine",
+    "f": "Frère Virgule",
+    "h": "Une habitante",
+    "k": "Le gardien du bord",
+    "c": "Un pêcheur de coin",
+    "a": "Les Patients",
+    "b": "Les Coursiers",
+    "z": "Tout Rature, presque ensemble",
+    "j": "La boîte à chapeau",
+    "q": "Mme Quittance, par pneumatique",
+    "y": "Un voyageur du bus",
+    "n": "Narration"
+  },
+  "lieu": {
+    "cour": "La cour de la Manufacture",
+    "magasin": "Le magasin de Vrac",
+    "atelier": "L’atelier de Théodule",
+    "planete": "Brouillon, vue d’en haut",
+    "rature": "Rature, capitale de Brouillon",
+    "bord": "Le bord du monde",
+    "girafes": "Les prés des girafes",
+    "port": "Le port de la mer carrée",
+    "observatoire": "L’observatoire du mont Jambon-Beurre",
+    "jury": "Le bureau de Mme Parangon",
+    "fleuve": "Le fleuve Signature"
+  },
+  "panneau": {
+    "redresser": "Se redresser",
+    "manufacture": "MANUFACTURE DES MONDES",
+    "reserve": "RÉSERVE",
+    "rond": "Un monde est rond,",
+    "regle": "réglé et vide. Merci.",
+    "fragile": "FRAGILE",
+    "habite": "et habité",
+    "oceans": "Océans au mètre.",
+    "nuages": "Nuages au poids.",
+    "bulletin": "Bulletin",
+    "presque": "Presque.",
+    "reclamations": "RÉCLAMATIONS",
+    "arrete": "ICI S’ARRÊTE LE MONDE",
+    "carton": "Ensuite, c’est du carton.",
+    "zero": "n° 0",
+    "devise": "ROND. RÉGLÉ. VIDE.",
+    "objet": "Il est déjà bien accroché."
+  },
+  "mensonge": {
+    "geant": {
+      "dit": "Je suis un géant.",
+      "faux": "Il faudrait que quelqu’un de très petit m’ait vu de très près.",
+      "vrai": "Tout Rature m’a vu l’œil. J’avais un clocher dedans."
+    },
+    "oublies": {
+      "dit": "Il ne vous a pas oubliés.",
+      "faux": "Il l’a laissée six ans dans un bus. Il me faudrait une preuve.",
+      "vrai": "Il cache une girafe à l’envers derrière chaque montagne parfaite."
+    },
+    "termine": {
+      "dit": "Ce monde est terminé.",
+      "faux": "Un monde est terminé quand son auteur le signe. Il manque l’auteur.",
+      "vrai": "Signé, dans le désert, à l’encre bleue. Sans « presque »."
+    },
+    "regarde": {
+      "dit": "Cela ne me regarde pas.",
+      "faux": "Cela me regarde. Fixement.",
+      "vrai": "Cela ne me regarde plus."
+    }
+  },
+  "cible": {
+    "boite": "La boîte à chapeau",
+    "brouillon": "La planète Brouillon",
+    "reglement": "Le rouleau contre le mur",
+    "ecriteau": "L’écriteau",
+    "fil": "Le fil à linge",
+    "etiq_fil": "L’étiquette qui pend",
+    "cheminee": "La cheminée",
+    "porte_atelier": "L’atelier",
+    "porte_reserve": "La réserve",
+    "sortie_cour": "Vers la cour",
+    "montagnes": "Les montagnes",
+    "oceans": "Les océans",
+    "nuages": "Les nuages",
+    "parfaits": "Les mondes en rayon",
+    "lorgnette_cale": "La lorgnette sous l’étagère",
+    "reglement_cale": "Le règlement sous l’étagère",
+    "bache": "La bâche",
+    "arrosoir": "L’arrosoir",
+    "vrac": "Maurice Vrac",
+    "bulletin": "Le papier épinglé",
+    "suspendus": "Les mondes suspendus",
+    "gommes": "Les gommes",
+    "tasse": "La tasse",
+    "theodule": "Théodule Ébauche",
+    "z_ville": "Rature, la capitale",
+    "z_mont": "Le mont Jambon-Beurre",
+    "z_desert": "Le désert",
+    "z_mer": "La mer carrée",
+    "z_vallee": "La Vallée du Pouce",
+    "z_pres": "Les prés, à côté de la ville",
+    "z_bord": "Le bord de la boîte",
+    "redresser": "La table",
+    "guichet": "Le guichet",
+    "affiches": "L’affiche",
+    "menu": "L’ardoise du menu",
+    "barrieres": "Les barrières",
+    "grand_place": "La grand-place",
+    "mont": "Le mont Jambon-Beurre",
+    "habitants": "Les habitants",
+    "paulette": "Paulette Rature",
+    "chemin_bord": "Le chemin du bord",
+    "vallee_loin": "La Vallée du Pouce",
+    "pancarte": "La pancarte",
+    "ficelle": "La ficelle",
+    "gardien": "Le gardien du bord",
+    "chemin_rature": "Le chemin de Rature",
+    "sortie_reserve": "Vers la réserve",
+    "sortie_atelier": "Vers l’atelier",
+    "mondes_caches": "Les mondes sous la bâche",
+    "chemin_pres": "Le chemin des prés",
+    "nuage": "Le nuage",
+    "germaine": "Germaine",
+    "poireaux": "Le potager",
+    "lac": "Le lac",
+    "chemin_port": "Le chemin du port",
+    "registre_port": "Le registre",
+    "mer": "La mer carrée",
+    "bateau": "Le bateau de Paulette",
+    "tableau_port": "Le tableau de service",
+    "soleil": "Le soleil",
+    "interrupteur": "L’interrupteur",
+    "pecheur": "Le pêcheur de coin",
+    "theodule_port": "Monsieur Personne",
+    "dessin0": "Le dessin en haut, à gauche",
+    "dessin1": "Le dessin en bas, au milieu",
+    "dessin2": "Le dessin en bas, à gauche",
+    "dessin3": "Le dessin en haut, au milieu",
+    "dessin4": "Le dessin tout à droite",
+    "boite_voisine": "La boîte d’à côté",
+    "volumes": "Les neuf volumes",
+    "files": "Les deux files",
+    "virgule": "Frère Virgule",
+    "theodule_obs": "Théodule, sous la casquette",
+    "descendre": "Le sentier",
+    "gomme_ciel": "Le ciel",
+    "parangon": "Mme Parangon",
+    "parangon_assise": "Mme Parangon",
+    "portraits": "Les portraits",
+    "cale": "La cale de porte",
+    "porte_jury": "La porte",
+    "monocle": "Le monocle",
+    "sortie_jury": "Vers le bureau"
+  },
+  "verbe": {
+    "boite": {
+      "take": "Tirer la ficelle",
+      "use": "Secouer"
+    },
+    "brouillon": {
+      "talk": "Tendre l’oreille",
+      "use": "Se pencher dessus"
+    },
+    "porte_atelier": {
+      "use": "Entrer"
+    },
+    "porte_reserve": {
+      "use": "Entrer"
+    },
+    "sortie_cour": {
+      "use": "Sortir"
+    },
+    "z_ville": {
+      "use": "Y entrer",
+      "talk": "Approcher l’œil et cligner"
+    },
+    "z_mont": {
+      "use": "Y entrer"
+    },
+    "z_desert": {
+      "use": "Y entrer"
+    },
+    "z_mer": {
+      "use": "Y entrer"
+    },
+    "z_vallee": {
+      "use": "Y entrer"
+    },
+    "z_pres": {
+      "use": "Y entrer"
+    },
+    "z_bord": {
+      "use": "Y entrer"
+    },
+    "redresser": {
+      "use": "Se redresser"
+    },
+    "guichet": {
+      "use": "Prendre un ticket"
+    },
+    "grand_place": {
+      "use": "Se pencher sur le trou"
+    },
+    "mont": {
+      "use": "Y monter"
+    },
+    "chemin_bord": {
+      "use": "Y aller"
+    },
+    "chemin_rature": {
+      "use": "Y aller"
+    },
+    "sortie_reserve": {
+      "use": "Y aller"
+    },
+    "sortie_atelier": {
+      "use": "Y aller"
+    },
+    "bache": {
+      "take": "Soulever"
+    },
+    "chemin_pres": {
+      "use": "Y aller"
+    },
+    "chemin_port": {
+      "use": "Y aller"
+    },
+    "poireaux": {
+      "take": "Cueillir"
+    },
+    "mer": {
+      "use": "Se baigner"
+    },
+    "bateau": {
+      "take": "Décrocher la voile"
+    },
+    "interrupteur": {
+      "use": "Appuyer"
+    },
+    "descendre": {
+      "use": "Descendre"
+    },
+    "dessin0": {
+      "take": "Le poser sur la tringle"
+    },
+    "dessin1": {
+      "take": "Le poser sur la tringle"
+    },
+    "dessin2": {
+      "take": "Le poser sur la tringle"
+    },
+    "dessin3": {
+      "take": "Le poser sur la tringle"
+    },
+    "dessin4": {
+      "take": "Le poser sur la tringle"
+    },
+    "cale": {
+      "take": "Retirer"
+    },
+    "porte_jury": {
+      "use": "Pousser"
+    },
+    "sortie_jury": {
+      "use": "Y aller"
+    }
+  },
+  "objet": {
+    "tampon": "Tampon « REÇU »",
+    "sandwich": "Sandwich étiqueté",
+    "reglement": "Règlement roulé",
+    "etiquette": "Étiquette vierge",
+    "etiquette_recu": "Étiquette tamponnée",
+    "carte": "Carte de la vallée",
+    "lorgnette": "Lorgnette",
+    "goutte": "Goutte d’eau",
+    "registre": "Registre des coins",
+    "tableau": "Tableau de service",
+    "page": "Dernière page",
+    "portevoix": "Porte-voix",
+    "cornet": "Cornet à copeaux",
+    "cale": "Cale de porte"
+  },
+  "vue": {
+    "tampon": "« Reçu. » Il ne sait dire que cela, mais il le dit bien.",
+    "sandwich": "Jambon-beurre. Étiqueté à mon nom, pour qu’il ne se perde pas. Il a six jours de service.",
+    "sandwich_manger": "Pas pendant le service. Et pas pendant le sien non plus.",
+    "reglement": "« Article premier : un monde est rond, réglé et vide. » Suivent quarante articles. Le dernier : « Un monde est terminé quand son auteur le signe. »",
+    "etiquette": "Une étiquette de planète. « Habitants : » et c’est déjà barré d’avance.",
+    "etiquette_recu": "« Reçu : votre plainte. Le Bureau. » En lettres hautes comme des maisons, pour qui habite en bas.",
+    "carte": "Onze plis en rond et une petite cicatrice. Curieuse vallée. Je devrais aller la voir de loin.",
+    "carte2": "Onze plis et une cicatrice. Ce n’est pas une vallée, c’est un pouce. Reste à trouver le reste du monsieur.",
+    "lorgnette": "« Petit bout, petites choses. » Le petit pour entrer, le gros pour revenir. Il vaut mieux ne pas se tromper.",
+    "goutte": "Une goutte. Quelque part, c’est un lac qui attend.",
+    "registre": "Quatre cent douze coins, quatre cent douze noms. « Personne ne tourne en rond. »",
+    "tableau": "« Allumer le soleil. » 2 192 matins, un nom par matin. Aucune absence.",
+    "page": "La dernière page de la plainte. Elle a pris le vent. Je ne la lirai pas sans sa propriétaire.",
+    "portevoix": "Le porte-voix de Paulette. Il est encore tiède.",
+    "cornet": "Un cornet à copeaux. Avec le petit bout vers le bas et une oreille au-dessus, ce n’en est plus un.",
+    "cale": "Un petit monde cabossé, signé P. L’écriture d’un enfant qui s’applique."
+  },
+  "sortie": {
+    "objet": "C’est un passage, pas un guichet."
+  },
+  "intro": {
+    "mission": "Odilon. Une boîte à chapeau, trouvée dans une valise, trouvée dans un train. Elle proteste. Rendez-la à la Manufacture des mondes, où l’on jure qu’on n’a rien perdu. Prenez un sandwich.",
+    "muret": "Terminus. Odilon pose la boîte à chapeau sur le muret. La boîte s’éclaircit la gorge.",
+    "plainte": "Nous souhaitons porter plainte.",
+    "qui": "Contre qui ?",
+    "vous": "Nous commençons par vous. C’est plus pratique, vous êtes là.",
+    "motif": "Pour quel motif ?",
+    "train": "Le train. Les virages. Une valise qui parlait en dormant."
+  },
+  "boite": {
+    "regard": "« Fragile et habité. » Le nœud est très bien fait. Il est fait de l’intérieur.",
+    "tirer": "Annexe 12 : tentative d’effraction.",
+    "dedans": "La ficelle a tiré dans l’autre sens. Elle est nouée de l’intérieur.",
+    "secouer": "On m’a demandé de ne pas le faire. On ne me demande pas souvent quelque chose d’aussi simple.",
+    "tampon": "Ne tamponnez rien. Nous avons des toits.",
+    "sandwich": "Qu’est-ce qui sent le jambon ? Répondez, c’est le seul point qui nous intéresse.",
+    "objet": "Posez cela par terre, doucement, et reculez.",
+    "qui": "La planète Brouillon. Rature, capitale. Quatre cent douze habitants, une mer, un désert, des girafes.",
+    "combien": "Dans une boîte à chapeau.",
+    "combien2": "Nous n’avons pas choisi l’emballage.",
+    "virages": "Trente et un virages, monsieur. À chaque virage, la mer change de coin.",
+    "valise": "La valise n’y est pour rien. Elle rêvait.",
+    "valise2": "Elle rêvait de violettes. C’est l’annexe 7.",
+    "ordre": "On nous a déjà dit cela. On nous l’a dit pendant six ans, dans un bus. Nous sommes restés fermés."
+  },
+  "ouvrir": {
+    "silence": "Un silence. Puis de tout petits pas, très nombreux.",
+    "glisse": "La ficelle glisse toute seule. Le couvercle se soulève. Dessous, il y a un horizon.",
+    "premier": "En six ans, vous êtes le premier à demander.",
+    "planete": "Je m’attendais à un chapeau."
+  },
+  "choix": {
+    "boite": {
+      "qui": "Qui êtes-vous, au juste ?",
+      "virages": "Parlez-moi de ces virages.",
+      "ordre": "Ouvrez, s’il vous plaît. C’est réglementaire.",
+      "ouvrir": "Voudriez-vous ouvrir ?",
+      "partir": "Vous laisser réfléchir."
+    },
+    "vrac": {
+      "metier": "Que vendez-vous, exactement ?",
+      "planete": "Auriez-vous perdu une planète ?",
+      "fabrique": "Qui fabrique les mondes, ici ?",
+      "petit": "Vous n’avez rien de petit ?"
+    },
+    "theodule": {
+      "planete": "Auriez-vous perdu une planète ?",
+      "mondes": "C’est vous qui faites tous ces mondes ?",
+      "presque": "« Presque », c’était pour quel monde ?",
+      "vallee": "J’en ai une à vous rendre."
+    },
+    "guichet": {
+      "plainte": "Je viens au sujet de la plainte.",
+      "geant": "Je suis un géant.",
+      "matin": "Je l’ai été ce matin.",
+      "chaise": "Cela dépend de la chaise.",
+      "dernier": "Vous en avez déjà vu, des géants ?",
+      "yeux": "J’en ai deux, vous savez.",
+      "recu": "Quel genre de reçu voulez-vous ?",
+      "manger": "Vous avez faim ?",
+      "createur": "Et Celui qui vous a faits ?",
+      "partir": "Je reviens. Vraiment."
+    },
+    "theodule2": {
+      "liste": "Que dit la liste ?",
+      "reste": "Et si on ne corrigeait rien ?",
+      "girafes": "Les girafes font pleuvoir.",
+      "cachee": "J’ai regardé derrière une montagne.",
+      "venir": "Venez avec moi à Rature.",
+      "invite": "Paulette vous invite.",
+      "casquette": "Lui prêter sa casquette"
+    },
+    "vrac2": {
+      "monde": "Vous l’avez vu faire la planète ?",
+      "goutte": "Auriez-vous une goutte d’eau ?",
+      "baches": "Qu’y a-t-il sous la bâche ?",
+      "directrice": "Et la directrice ?"
+    },
+    "paulette2": {
+      "conclusion": "Comment finit votre plainte ?",
+      "nuit": "Que s’est-il passé avec le soleil ?",
+      "tour": "Laissez-moi votre tour de soleil.",
+      "lui": "Et s’il revenait ?",
+      "oublies": "Il ne vous a pas oubliés."
+    },
+    "germaine": {
+      "endroit": "Vous ne voulez pas être à l’endroit ?",
+      "arbres": "N’avez-vous jamais eu envie de brouter les arbres ?",
+      "poireaux": "Vos poireaux ont soif.",
+      "boire": "Je vous ai apporté un lac.",
+      "createur": "Vous vous souvenez de lui ?",
+      "partir": "Au revoir, madame."
+    },
+    "pecheur": {
+      "coin": "Combien de coins a votre mer ?",
+      "ronde": "Et si on l’arrondissait ?",
+      "registre": "Puis-je emporter une copie du registre ?",
+      "partir": "Je vous rends votre coin."
+    },
+    "suite": {
+      "sauver": "« … sauver un autre monde. »",
+      "recueillir": "« … me recueillir. »",
+      "rien": "« … rien du tout. »",
+      "monsieur": "Demandez à monsieur, sous la casquette.",
+      "partir": "Je vais méditer la suite."
+    },
+    "theodule3": {
+      "chercher": "Qu’alliez-vous faire, ce jour-là ?",
+      "volumes": "Vous avez lu les neuf volumes ?",
+      "tenir": "Vous tenez le coup ?",
+      "partir": "Je vous laisse respirer."
+    },
+    "voisine": {
+      "nom": "Y avait-il un nom, dessus ?",
+      "regarde": "Cela ne me regarde pas.",
+      "taire": "Se taire"
+    },
+    "paulette4": {
+      "attendre": "Que voulez-vous lui dire ?",
+      "page": "Qu’avez-vous fait de la dernière page ?",
+      "sourde": "Là-haut, elle n’entend rien."
+    },
+    "parangon": {
+      "arreter": "Il y a des gens, dans cette planète.",
+      "entrer": "Allez donc voir vous-même.",
+      "monocle": "Vous essuyez souvent ce monocle.",
+      "ecouter": "Écoutez.",
+      "partir": "Je me redresse, madame."
+    },
+    "vrac3": {
+      "gommer": "Elle va vraiment le faire ?",
+      "cornet": "Auriez-vous un petit cornet ?",
+      "porte": "Et la porte de son bureau ?"
+    },
+    "temoins": {
+      "titre": "Trois fautes, trois témoins",
+      "debuts": "La faute…",
+      "fins": "… et son témoin",
+      "coller": "Présenter",
+      "girafes": "Les girafes à l’envers",
+      "coins": "Les coins de la mer",
+      "soleil": "Le soleil à interrupteur",
+      "germaine": "Germaine",
+      "registre": "Le registre des coins",
+      "tableau": "Le tableau de service",
+      "partir": "Un instant, madame."
+    },
+    "signer": {
+      "termine": "Ce monde est terminé.",
+      "fleuve": "Ils ont un fleuve à baptiser.",
+      "plume": "Lui prendre la plume",
+      "gomme": "Lui prendre la gomme",
+      "partir": "Prenez votre temps. Mais pas six ans."
+    },
+    "recu": {
+      "titre": "Rectifier le reçu",
+      "debuts": "Objet perdu :",
+      "fins": "Propriétaire :",
+      "coller": "Signer",
+      "planete": "la planète Brouillon",
+      "createur": "un créateur",
+      "gomme": "une gomme",
+      "bus": "la compagnie des bus",
+      "partir": "Je relis."
+    }
+  },
+  "brouillon": {
+    "regard": "Une planète entière, avec une mer à angles droits. D’ici, on dirait que ça remue.",
+    "parler": "On entend un murmure, puis un bruit de porte, puis quelqu’un qui dit « Suivant ».",
+    "loin": "Ils sont trop loin. Ou je suis trop grand, cela revient au même.",
+    "objet": "Il faut choisir l’endroit. On ne pose pas quelque chose « sur une planète ».",
+    "regard2": "Il fait jour dans la boîte et nuit dans l’atelier. On n’a pas pensé à les accorder.",
+    "nuit": "Il fait nuit, là-dedans. Une nuit de carton, avec des petites fenêtres allumées.",
+    "midi": "Brouillon, sur le bureau, bien au milieu, bien droite. On l’a mesurée.",
+    "signe": "Brouillon, signée. Elle penche un peu. Personne ne la redresse.",
+    "cornet": "… rien… changez… rien…"
+  },
+  "reglement": {
+    "regard": "Le règlement de la Manufacture. Un mètre de long, sans compter les exceptions.",
+    "prendre": "Je l’emprunte. Personne ne l’avait déroulé, l’élastique est d’origine.",
+    "objet": "Le règlement ne prévoit pas cela. J’ai vérifié l’épaisseur."
+  },
+  "ecriteau": {
+    "regard": "« Un monde est rond, réglé et vide. Merci. » C’est le « merci » qui m’inquiète."
+  },
+  "fil": {
+    "regard": "Des planètes à sécher. Celle à anneau goutte un peu.",
+    "prendre": "Elles sont encore humides. Et je n’ai pas de corbeille à planètes.",
+    "objet": "Il faudrait une pince à linge plus sérieuse."
+  },
+  "etiq_fil": {
+    "regard": "Une étiquette vierge. La planète n’a pas encore de nom, elle a une date de séchage.",
+    "prendre": "Vierge, et de la bonne taille pour une planète. On n’a jamais assez d’étiquettes.",
+    "tampon": "Je ne vais pas accuser réception d’une planète qui sèche."
+  },
+  "cheminee": {
+    "regard": "Une planète s’est prise dans la cheminée. Personne n’a l’air pressé."
+  },
+  "porte_atelier": {
+    "regard": "L’atelier. On y entend quelqu’un gommer."
+  },
+  "porte_reserve": {
+    "regard": "La réserve. Ça sent la montagne fraîche."
+  },
+  "sortie_cour": {
+    "regard": "La cour, le fil à linge, l’air libre."
+  },
+  "montagnes": {
+    "regard": "Trois montagnes, avec leurs neiges éternelles. Garanties deux ans.",
+    "prendre": "Une montagne, ça se soulève avec les genoux. Vous n’avez pas les genoux."
+  },
+  "oceans": {
+    "regard": "Des océans en rouleaux. Le bout qui dépasse est encore mouillé.",
+    "prendre": "Combien de mètres ? En dessous de mille, je ne coupe pas."
+  },
+  "nuages": {
+    "regard": "Des nuages en vrac, et quelques couchers de soleil en bocaux.",
+    "prendre": "Si vous en prenez un, prenez-les tous. Tout seul, il pleure."
+  },
+  "parfaits": {
+    "regard": "Des mondes ronds, réglés et vides. On dirait des boules de bowling qui ont fait des études.",
+    "prendre": "Vendus par douze. Personne n’en veut, mais par douze."
+  },
+  "rayon": {
+    "objet": "On ne range rien d’ouvert dans mes rayons."
+  },
+  "lorgnette_cale": {
+    "regard": "Une lorgnette. Elle tient l’étagère à elle seule. Un petit bout, un gros bout, et deux océans par-dessus.",
+    "non": "Touchez pas ! Sans elle, j’ai deux océans sur les pieds. Il me faudrait quelque chose d’aussi long, et d’aussi inutile.",
+    "sandwich": "Un sandwich ? Sous deux océans ? Il va prendre l’eau.",
+    "objet": "Trop court. Il me faut de la longueur."
+  },
+  "echange": {
+    "soutient": "Pile la bonne longueur. C’est la première fois que le règlement soutient quelque chose.",
+    "bouts": "Une lorgnette. Il y a une inscription : « Petit bout, petites choses. »"
+  },
+  "reglement_cale": {
+    "regard": "Le règlement tient deux océans. Il n’a jamais été aussi respecté.",
+    "non": "Ah non. Cette fois, on l’applique.",
+    "objet": "Laissez, ça tient. Ne regardez même pas trop fort.",
+    "article": "Le bout du rouleau dépasse. Dernier article : « Un monde est terminé quand son auteur le signe. » Personne n’était jamais allé jusque-là."
+  },
+  "bache": {
+    "regard": "Une bâche, avec des choses rondes dessous. Le sol est mouillé tout autour.",
+    "non": "Ça, c’est personnel. Des… des patates.",
+    "regard2": "La bâche. Il y a une flaque autour. Les patates, d’habitude, ne demandent pas tant d’eau.",
+    "leve": "Vous m’avez demandé une goutte. À vous, je peux montrer. (il soulève la bâche)",
+    "jolis": "Ce ne sont pas des patates.",
+    "arrose": "Les mondes du petit. Refusés. Ils sont parfaits, il n’y pousse rien. J’arrose quand même, on ne sait jamais."
+  },
+  "arrosoir": {
+    "regard": "Un arrosoir bien usé, dans un magasin sans une seule plante.",
+    "non": "Laissez l’arrosoir. C’est pour… la poussière.",
+    "regard2": "L’arrosoir. Il est encore plein. Une goutte, là-dedans, ne manquerait à personne.",
+    "demander": "Demandez-moi. On ne se sert pas, ici, on demande."
+  },
+  "vrac": {
+    "regard": "Une barbe de copeaux, et une montagne sous le bras, comme d’autres un journal.",
+    "salut": "Attention à la montagne. Vous venez pour du gros, j’espère ?",
+    "salut2": "Toujours pas de volcan ? J’en ai un qui s’impatiente.",
+    "sandwich": "Merci, j’ai déjà mangé une colline.",
+    "lorgnette": "Gardez-la. Moi, le petit, ça ne me connaît pas.",
+    "objet": "C’est au mètre ou au poids ? Alors ce n’est pas pour moi.",
+    "metier": "Les océans, c’est au mètre. Les nuages, c’est au poids. Et le poids, c’est lourd.",
+    "nuage": "Un nuage, c’est lourd ?",
+    "lourd": "Un nuage qui a des soucis, oui.",
+    "planete": "Une planète habitée ? Ce n’est pas sorti d’ici. On ne vend que du vide. Et je ne passe pas dans la boîte.",
+    "volcan": "J’ai essayé avec un volcan.",
+    "fabrique": "Le petit Ébauche, à l’atelier. Vingt-quatre ans, trente gommes. Il fait des mondes parfaits. Il a l’air de s’excuser à chaque fois.",
+    "petit": "Du petit ? Personne ne demande du petit, ici.",
+    "petit2": "Cela vous manque ?",
+    "petit3": "Je n’ai pas dit ça. (il range une montagne, deux fois)",
+    "regard2": "Il tient l’arrosoir derrière son dos. Il dépasse des deux côtés.",
+    "soir": "Je n’arrosais pas. Je comptais les gouttes. Pour l’inventaire.",
+    "goutte": "Ne me la rendez pas. Une goutte donnée, c’est donné.",
+    "registre": "C’est écrit tout petit. (il se penche) C’est joli, le tout petit.",
+    "monde": "Il a fait celui de la boîte en trois nuits. Il riait tout seul. Depuis, il fait des mondes en dix minutes et il ne rit plus.",
+    "bache_oui": "Soulevez, soulevez. Avec les genoux.",
+    "bache_non": "Des patates, je vous dis. Rondes. Bleues.",
+    "directrice": "Mme Parangon ? Elle range droit. Un jour, elle a redressé un volcan. Il ne s’en est jamais remis.",
+    "regard3": "Il a posé toutes ses montagnes. Il se ronge les copeaux.",
+    "midi": "Midi. J’ai arrosé deux fois. Je ne savais pas quoi faire d’autre.",
+    "cale": "Tiens. Je me demandais où il était passé. C’est moi qui lui ai vendu la peinture, à la petite.",
+    "portevoix": "C’est minuscule ! (il le tient entre deux ongles) On doit s’entendre penser, là-dedans.",
+    "gommer": "Elle en a gommé onze, des mondes. Aucun n’avait rien demandé. Celui-là, c’est le premier qui répond.",
+    "porte": "Elle ne ferme pas. Elle est de travers. Elle la cale avec un vieux truc à elle, elle ne dit pas quoi. Retirez-le, la porte claque, et plus personne ne sort."
+  },
+  "bulletin": {
+    "regard": "Un bulletin, signé P. Un seul mot, à l’encre rouge : « Presque. » L’épingle a été plantée très fort.",
+    "prendre": "Laissez-le. Je le relis. (il gomme l’air) Je ne le relis pas.",
+    "tampon": "Il a déjà été bien assez reçu."
+  },
+  "suspendus": {
+    "regard": "Des mondes parfaits, pendus au plafond. Aucun ne fait d’ombre, ce serait un défaut."
+  },
+  "gommes": {
+    "regard": "Trente gommes. Pas un seul crayon.",
+    "prendre": "Pas celle-là ! C’est celle des regrets. L’autre, c’est celle des petits regrets.",
+    "objet": "Ne posez rien ici, je pourrais l’effacer sans le vouloir.",
+    "regard2": "Trente gommes. C’est beaucoup, pour quelqu’un qui n’a fait qu’un monde de travers.",
+    "seul": "Il ne s’en sert plus. Je les laisse se reposer.",
+    "objet2": "Les gommes ont assez à faire comme ça."
+  },
+  "tasse": {
+    "regard": "Une tasse pleine de peinture. Il y a une empreinte dessus, en bleu. Un pouce.",
+    "prendre": "C’est ma tasse. Elle est ratée aussi, l’anse est du mauvais côté.",
+    "deja": "Onze plis, une cicatrice. C’est déjà vérifié, avec les doigts.",
+    "plis": "Odilon pose la carte à côté de la tasse. Onze plis. Onze plis. Une petite cicatrice. Une petite cicatrice.",
+    "trouve": "Ce monsieur a posé le pouce sur un monde. Il faut lui demander lequel.",
+    "rapport": "Une carte et une tasse. Je ne vois pas encore le rapport. Il me faudrait voir cette vallée en vrai, de loin.",
+    "sandwich": "Pas dans la tasse, elle a déjà mangé.",
+    "objet": "Doucement, l’anse tient par politesse."
+  },
+  "theodule": {
+    "regard": "Des cheveux en papier froissé et trente gommes dans le tablier. Il efface l’air après avoir parlé.",
+    "salut": "Bonjour. Enfin, bonj… Non. (il gomme l’air) Bonjour.",
+    "salut2": "Encore vous. C’est très b… C’est assez… Oui.",
+    "carte": "Une vallée ? Jamais vue. (il met les mains dans ses poches)",
+    "carte2": "Il a déjà caché son pouce. Autant lui en parler franchement.",
+    "sandwich": "Je mange quand un monde est réussi. J’ai une bonne ligne.",
+    "etiquette": "Il y a une ligne « Habitants » ? Barrez-la. Barrez-la bien.",
+    "objet": "C’est à corriger ? Non ? Alors je ne sais pas quoi en faire.",
+    "jamais": "Je n’ai jamais fait de planète. (il gomme l’air) Ou alors une petite. (il gomme) Ou alors c’est quelqu’un d’autre.",
+    "gomme": "Trois phrases. Il m’en a laissé une.",
+    "mondes": "Ronds. Réglés. Vides. Mme Parangon les trouve conformes. Elle ne dit jamais « joli ».",
+    "vides": "Et vous, vous les trouvez comment ?",
+    "vides2": "Vides.",
+    "presque": "C’était pour un autre monde. Un vieux. Je l’ai égaré. J’étais dans un bus. Je revenais, je descendais juste…",
+    "presque2": "Il gomme l’air si fort que le bulletin s’envole un peu.",
+    "regard2": "Il a déjà gommé la moitié de sa liste. C’était la moitié où il disait bonsoir.",
+    "soir": "Vous avez demandé ? Qu’est-ce qu’ils ont dit ? Non, ne me dites pas. Si.",
+    "soir2": "Il est quelle heure ? Ne me dites pas. Dites-le à la gomme.",
+    "goutte": "De l’eau ? Vous voulez que je fasse une aquarelle ? Maintenant ?",
+    "liste": "Un : retourner les girafes. Deux : arrondir la mer. Trois : régler le soleil. Quatre : (c’est gommé).",
+    "demande": "Et si je vous rapportais la preuve que ces fautes servent à quelqu’un ?",
+    "demande2": "Une faute qui sert ? Ça n’existe pas. (un temps) Il me faudrait un papier.",
+    "cachee": "Il y a une girafe à l’envers derrière chaque montagne.",
+    "cachee2": "Vous avez regardé derrière.",
+    "cachee3": "J’en mettais une à chaque fois. Toute petite. C’était pour ne pas perdre la main. (il ne gomme pas)",
+    "casquette": "Théodule, sous ma casquette. On dirait que la casquette l’a trouvé au bord de la route.",
+    "port": "Ils se disent bonjour. Vous avez entendu ? Tous. (il ne gomme rien)",
+    "page": "Ce n’est pas à moi de la lire. C’est à elle.",
+    "apres": "Trente gommes. Et maintenant ils vont en parler dans un volume dix.",
+    "salue": "On m’a dit « bonsoir, chapeau » trois fois. Je crois que ça marche.",
+    "midi": "Il compte ses habitants. À chaque fois, il en trouve un de plus. C’est lui.",
+    "midi2": "Je leur ai dit que je restais. Ils m’ont donné un coin. Le 413. Il est très bien.",
+    "midi3": "Dites-lui que… Non. Dites-lui que non.",
+    "signer": "Théodule, avec une plume dans une main et une gomme dans l’autre. Les deux tremblent, pas pareil.",
+    "signe2": "C’est de travers. (il regarde longtemps) Je n’y touche pas."
+  },
+  "aveu": {
+    "vallee": "Elle a une vallée. Avec onze plis et une petite cicatrice.",
+    "pouce": "Théodule regarde son pouce, puis le met dans sa poche. Il en sort une gomme. Il met la gomme dans sa bouche.",
+    "ratee": "Elle est ratée. La mer a des coins.",
+    "annexe": "Ils ont remarqué. C’est l’annexe 3.",
+    "ils": "… Qui, « ils » ?",
+    "porte": "La porte s’ouvre toute seule, parce qu’elle a peur de Mme Parangon.",
+    "habite": "Un monde habité ? Ici ? Non conforme.",
+    "madame": "Madame, il y a quatre cent… (il gomme l’air) Il y a des gens.",
+    "midi": "Il sera gommé demain, à midi précis. Pas « vers » midi, monsieur Ébauche.",
+    "fin": "Elle redresse la planète d’un doigt et sort. Dans la boîte, quatre cent douze personnes se demandent pourquoi tout penche."
+  },
+  "petit": {
+    "trop_grand": "Je suis trop grand. J’y mettrais un pied, et ce serait une annexe à lui tout seul."
+  },
+  "z_vallee": {
+    "entrer": "Trop de plis. J’arriverais chiffonné.",
+    "regard": "Une vallée toute en rond. Onze plis, bien réguliers.",
+    "etiquette": "Elle glisserait dans les plis, et on la retrouverait en Annexe quelque chose.",
+    "sandwich": "Le beurre fondrait dans les plis. C’est indigne d’une vallée.",
+    "regard2": "Onze plis. Il s’est appuyé là une seconde, et il y a déjà une auberge.",
+    "goutte": "Elle ferait onze petites rivières. On me demanderait de les nommer."
+  },
+  "z_ville": {
+    "regard": "Une ville grande comme une boîte d’allumettes. Aux fenêtres, il y a des gens. Ils ferment les volets.",
+    "regard2": "Rature. On me fait signe. Ou alors on secoue un tapis.",
+    "etiquette": "Le règlement interdit d’accuser réception d’une ville en l’aplatissant.",
+    "sandwich": "Annexe 41 : ombre de sandwich, sans préavis !",
+    "sandwich2": "Pas dessus, donc. À côté.",
+    "tampon": "Rangez cet immeuble immédiatement !",
+    "goutte": "Annexe 43 : déluge ! Reprenez cela !",
+    "regard3": "Rature, sous l’ombre d’une gomme. Ils agitent des drapeaux. Je crois que ce sont des mouchoirs.",
+    "cornet": "Trop près, il ferait un volcan. Il faut le suspendre au-dessus de la boîte."
+  },
+  "z_mont": {
+    "regard": "Mon sandwich. Il a déjà de la neige au sommet, et un sentier.",
+    "etiquette": "Il est déjà étiqueté. C’est même un modèle du genre.",
+    "entrer": "Le sentier est neuf, l’encre de la carte est encore fraîche. On me dirait que c’est interdit.",
+    "goutte": "Du pain mouillé. Je ne me le pardonnerais pas.",
+    "regard2": "Le mont Jambon-Beurre. Toute la ville grimpe vers l’observatoire."
+  },
+  "z_desert": {
+    "regard": "Un désert. Au milieu, quatre barrières, autour de rien.",
+    "regard2": "Mon étiquette. On y a déjà installé des bancs.",
+    "sandwich": "Dans le sable ? Ce serait un manque de respect. Pour le sandwich.",
+    "goutte": "Pas sur la grand-place, c’est du carton ! On vient de la balayer !",
+    "regard3": "« Théodule », à l’encre bleue. Il y a déjà des barques."
+  },
+  "z_mer": {
+    "regard": "Une mer carrée. Les vagues tournent à angle droit, en faisant attention.",
+    "etiquette": "L’encre coulerait. Ils liraient « çuer », et ce serait encore une annexe.",
+    "sandwich": "Hé ! On pêche, ici ! Pas de tartine !",
+    "goutte": "On en a déjà, merci. Elle est même numérotée.",
+    "regard2": "La mer carrée. Tout le monde est dans son coin, et tout le monde se tient la main. C’est très étiré.",
+    "entrer": "Tous les coins sont pris, et on y retient son souffle. Je ferais des vagues."
+  },
+  "z_pres": {
+    "regard": "Des prés, et deux girafes à l’envers. Elles se tiennent sur le menton. Elles ont l’air très bien.",
+    "etiquette": "N’y pensez pas, chevilles. On broute, là.",
+    "regard2": "Deux girafes au bord d’un lac. Elles boivent la tête en bas. C’est leur sens à elles.",
+    "regard3": "Les girafes regardent la gomme. De leur point de vue, elle monte.",
+    "entrer": "Germaine est partie en ville. Elle a dit qu’elle avait deux mots à dire à des chevilles."
+  },
+  "z_bord": {
+    "regard": "Le bord de la boîte. Du carton rose, puis la table, puis tout le reste.",
+    "etiquette": "Au bord, elle tomberait. Un reçu perdu, au Bureau, on ne s’en remet pas.",
+    "sandwich": "Personne n’habite ici, sauf moi. Et je suis au régime.",
+    "goutte": "Le carton gondolerait. Le monde aurait des vagues sur les murs.",
+    "entrer": "Le gardien dort. Il a mis un écriteau : « Le bord est fermé, ne tombez pas. »"
+  },
+  "poser": {
+    "non": "Pas sur des gens. C’est une règle que je viens d’inventer, elle me plaît.",
+    "vierge": "Elle est vierge. Un reçu, cela se tamponne d’abord.",
+    "faim": "Je ne vais pas poser un sandwich sur des gens sans savoir s’ils ont faim.",
+    "table": "La table n’a rien demandé.",
+    "papier": "Les papiers, c’est pour Théodule. Ici, ils savent déjà tout ce qui est écrit dedans.",
+    "cale": "Un monde sur un monde ? Ils auraient des histoires de voisinage.",
+    "portevoix": "Il vient d’en bas. Je ne vais pas le jeter dessus.",
+    "cornet": "Pas dessus. Au-dessus."
+  },
+  "redresser": {
+    "regard": "La table, à perte de vue. Vu d’en bas, ce doit être l’univers."
+  },
+  "place": {
+    "posee": "L’étiquette descend sur le désert, exactement entre les barrières. Un grand « flap » soulève un peu de sable.",
+    "balais": "La grand-place ! Elle est livrée ! Elle a même un trou !",
+    "annexe": "Reçu à l’échelle du préjudice. L’annexe 1 est close. Attention, il en reste."
+  },
+  "mont": {
+    "pose": "Le sandwich se pose à côté de la ville, avec une douceur de montgolfière. La terre tremble quand même.",
+    "crie": "Une montagne ! Elle sent le beurre !",
+    "annexe": "Annexe 41, retirée. Remplacée par une fête nationale.",
+    "merci": "Bien visé, chevilles.",
+    "regard": "Le mont Jambon-Beurre, trois mille mètres de pain. On voit mon nom sur l’étiquette, au sommet.",
+    "interdit": "Le sentier ouvre ce soir ! Frère Virgule y monte son observatoire !",
+    "objet": "Il a déjà tout ce qu’il faut. Du beurre et du jambon.",
+    "regard2": "Le mont Jambon-Beurre. Au sommet, un petit dôme de paille : l’observatoire de Frère Virgule."
+  },
+  "arrivee": {
+    "ville": "Il est tombé du ciel ! Avec un chapeau ! Comme tout le monde !",
+    "desert": "Odilon atterrit dans le sable, entre les barrières, et se laisse raccompagner en ville.",
+    "desert2": "Pas ici, monsieur, c’est réservé. On ne sait pas encore à quoi.",
+    "mer": "Odilon tombe dans la mer, tout près d’un angle. Quelqu’un tousse.",
+    "coin": "Vous êtes dans mon coin, monsieur.",
+    "pardon": "Pardon. Je cherchais le milieu.",
+    "mer2": "Même vague, même toux. On le dépose à Rature, essoré.",
+    "girafe": "Odilon atterrit sur quelque chose de tiède, avec quatre sabots tournés vers le ciel.",
+    "chevilles": "Bonjour, chevilles.",
+    "girafe2": "La girafe le dépose en ville, sans se retourner. Elle est déjà retournée.",
+    "chevilles2": "Encore vous, chevilles. La ville, c’est par là. Non, l’autre là.",
+    "bord": "Halte ! Un pas de plus et vous êtes dans l’emballage.",
+    "port": "Cette fois, Odilon vise à côté de l’eau. Il fait nuit. Sur la mer, chacun attend dans son coin.",
+    "pres": "L’herbe, vue d’en bas, est une forêt bien élevée. Quelque chose de très grand respire, tout près du sol."
+  },
+  "oeil": {
+    "pourquoi": "Leur montrer mon œil ? Sans raison, ce serait impoli. À cette taille, surtout.",
+    "assez": "Ils m’ont assez vu l’œil. Il y a déjà des cartes postales.",
+    "regarde": "Le ciel… Le ciel nous regarde.",
+    "silence": "Que personne ne bouge. Qui a pris un ticket ?",
+    "cligne": "L’œil cligne. Il fait nuit, puis jour. Trois personnes se souhaitent bonne nuit, puis bonjour.",
+    "fenetres": "Fermez les fenêtres ! (un temps) Rouvrez les fenêtres. C’est un usager.",
+    "fait": "Voilà. Je crois qu’on m’a vu."
+  },
+  "guichet": {
+    "regard": "Le guichet des réclamations. La file est d’une personne. C’est la présidente.",
+    "ticket": "Vous avez le numéro 1. Moi aussi. Je passe d’abord.",
+    "traverse": "Son tour arrive. Paulette fait le tour du guichet, s’accueille, se remercie, et revient.",
+    "ouvert": "Pour les géants, c’est sans ticket. Vous ne passeriez pas dans la file.",
+    "objet": "Pas sur le comptoir. Le comptoir est en instance.",
+    "geants": "Les réclamations ne sont transmises qu’aux géants. Êtes-vous un géant ?",
+    "ferme": "« Fermé. La présidente est au port. Prenez un ticket, on ne sait jamais. »",
+    "nuit": "Le guichet de nuit. C’est le même, avec quelqu’un qui bâille.",
+    "objet2": "Le comptoir dort. Je n’appuie sur rien."
+  },
+  "affiches": {
+    "regard": "« Avez-vous vu ce géant ? » Il n’y a qu’un œil, dessiné de mémoire. C’est tout ce qu’on a vu de lui."
+  },
+  "menu": {
+    "regard": "« Lundi : miette. Mardi : miette froide. Mercredi : fond de miette. »",
+    "dimanche": "Le dimanche, on regarde lundi.",
+    "sandwich": "Je lis d’abord le menu. C’est la moindre des politesses.",
+    "sandwich2": "Ici, mon sandwich est aussi petit que moi. Il ferait une miette de plus. D’en haut, en revanche…",
+    "regard2": "« Lundi : jambon. Mardi : beurre. Mercredi : les deux. » Ils ont barré « miette » avec un soin terrible."
+  },
+  "barrieres": {
+    "regard": "« Emplacement réservé à la grand-place. » Il y a des barrières, une date d’inauguration, et pas de place.",
+    "etiquette": "Ici, elle est grande comme un ticket. Il faudrait la poser d’en haut.",
+    "objet": "Il y a une bonne place pour cela, mais pas celle-ci."
+  },
+  "grand_place": {
+    "regard": "La grand-place. En pur carton, avec mon tampon au milieu. On la balaie dans le sens des lettres.",
+    "trou": "Le trou de la ficelle. Il en sort un courant d’air, et une vague odeur de pneumatique."
+  },
+  "habitants": {
+    "regard": "Des habitants. Ils ont des chapeaux très différents et exactement la même inquiétude.",
+    "matin": "Bonjour ! C’est bien le matin ? Quelqu’un l’a allumé, je crois.",
+    "girafes": "Ne dites rien aux girafes. Elles croient que c’est nous.",
+    "deborder": "Six ans dans un bus, monsieur. On connaît toutes les correspondances.",
+    "objet": "C’est gentil, mais où voulez-vous que je le range ? J’ai un placard, il a trois mots de large.",
+    "jour": "Il fait jour ! Qui était de service ? Vous ? On va vous mettre sur les timbres !",
+    "nuit": "Le soleil s’est éteint d’un coup. On ne s’est même pas dit bonsoir.",
+    "nuit2": "Quelqu’un ira l’allumer. Quelqu’un y va toujours.",
+    "midi": "On nous a dit midi précis. On s’est habillés.",
+    "midi2": "Si on se tient tous la main, c’est plus dur à gommer ?"
+  },
+  "paulette": {
+    "regard": "Présidente, guichetière et plaignante. Haute comme une allumette, porte-voix compris.",
+    "salut": "Asseyez-vous. Il y a des annexes.",
+    "salut2": "Vous étiez assis, je crois.",
+    "sandwich": "(elle renifle, très dignement) À cette taille, c’est une tentative de corruption. Plus grand, ce serait une politique.",
+    "etiquette": "Vierge. Je signe beaucoup de choses, mais pas du vide.",
+    "recu": "C’est un reçu de poche. Nos ennuis ne sont pas de poche.",
+    "tampon": "Joli tampon. Nous avions le même, mais il a servi de mairie.",
+    "objet": "Est-ce une pièce du dossier ? Non ? Alors c’est une annexe.",
+    "regard2": "Elle tient sa plainte et ses yeux ouverts. Les deux sont longs.",
+    "soir": "Le bureau est ouvert la nuit. Les ennuis aussi.",
+    "registre": "Le registre des coins. Mon coin à moi est le 1. C’est celui où l’on se plaint le mieux.",
+    "tableau": "Aucune absence en 2 192 matins. C’est la seule chose dont je ne me plaigne pas.",
+    "goutte": "Pas en intérieur, je vous prie.",
+    "conclusion": "Il n’y en a pas. La dernière page s’est… envolée. Il y avait du vent. N’insistez pas, j’ai le vent en annexe.",
+    "nuit": "Il s’éteint quand on baisse le couvercle. Au matin, l’un de nous se lève et va l’allumer, au port.",
+    "lui": "S’Il revenait ? Il nous corrigerait. Un créateur, ça corrige. (elle serre la plainte contre elle)",
+    "port": "Elle regarde la mer, très droite, comme quelqu’un qui a perdu une page et qui sait où.",
+    "cachez": "Qu’est-ce que vous cachez derrière votre dos ? Donnez. Ou non. Donnez.",
+    "attend": "Ma plainte n’a pas de dernière page. Voilà. Je le dis. Ce n’est pas une raison pour regarder mon bateau.",
+    "midi": "Elle a monté le ton, puis le porte-voix, puis une chaise.",
+    "ticket": "Le dossier avance. La directrice a pris un ticket. Elle fait la queue toute seule, c’est très émouvant.",
+    "cornet": "Pour l’entendre, il faut le mettre là-haut. Ici, nous nous entendons déjà.",
+    "cale": "Un monde abandonné ? Donnez-moi son nom, j’ouvre un dossier.",
+    "attendre": "Quarante mètres de plainte, et une seule phrase à dire. Trouvez-moi une oreille, je m’occupe de la bouche.",
+    "page": "Je l’ai pliée dans ma manche. Une lettre, ça se garde près de soi."
+  },
+  "geant": {
+    "bafouille": "Je suis un gé… un gé… un gentil monsieur.",
+    "non": "Cela ne se remplit pas dans la case « géant ».",
+    "non2": "Le dernier avait au moins un œil dans le ciel. Affiche à l’appui.",
+    "matin": "Je l’ai été ce matin.",
+    "matin2": "Il me faut un géant de l’après-midi.",
+    "chaise": "Cela dépend de la chaise.",
+    "chaise2": "La chaise est aux normes, monsieur. C’est vous qui êtes en cours.",
+    "dernier": "Le dernier géant connu mesurait un doigt. Un seul. C’était déjà beaucoup.",
+    "dit": "Je suis un géant.",
+    "poussiere": "Vous avez une poussière dans l’œil gauche.",
+    "clocher": "C’était votre clocher.",
+    "recu": "(elle remplit un formulaire haut comme elle) Géant. Un. Nous vous attendions depuis 2 192 matins.",
+    "demandes": "Quarante mètres de plainte. En résumé : un reçu à l’échelle du préjudice, de quoi manger, et Celui qui nous a faits.",
+    "deux": "J’en ai deux. Je n’ai montré que celui-là.",
+    "deux2": "Un seul suffira. Avec deux, il faudrait deux dossiers."
+  },
+  "demande": {
+    "recu": "Nous avons eu un gros ennui. Il nous faut un gros reçu.",
+    "taille": "Gros comment ?",
+    "taille2": "Il y a déjà des barrières autour.",
+    "manger": "Nous dînons de la même miette depuis le mois de mars. Elle a un nom, maintenant. C’est gênant.",
+    "menu": "Elle montre l’ardoise du menu, puis regarde ailleurs, par pudeur."
+  },
+  "createur": {
+    "parti": "Reste Lui. Il est parti il y a six ans, sur ces mots : « Je reviens, je vais juste… »",
+    "phrase": "Juste quoi ?",
+    "trace": "Il est descendu avant la fin. Voici Sa seule trace : la vallée où Il s’est appuyé. Trouvez-Le.",
+    "encore": "Une vallée, onze plis, une cicatrice. On la voit mieux du bord du monde, à ce qu’on dit."
+  },
+  "chemin_bord": {
+    "regard": "Le chemin du bord. Un panneau dit : « Sans issue, mais belle vue. »"
+  },
+  "chemin_rature": {
+    "regard": "Le chemin de Rature. Il a été dessiné à main levée."
+  },
+  "vallee_loin": {
+    "regard": "Onze plis, tous arrondis, et une petite cicatrice en travers.",
+    "recule": "Odilon recule d’un pas. Puis de deux. Puis il regarde sa propre main.",
+    "pouce": "Ce n’est pas une vallée. C’est une empreinte de pouce.",
+    "regard2": "Un pouce de trois kilomètres. Quelqu’un s’est appuyé là, avec de la peinture.",
+    "objet": "C’est à trois kilomètres. Je lance très mal."
+  },
+  "pancarte": {
+    "regard": "« Ici s’arrête le monde. Ensuite, c’est du carton. » On ne peut pas dire qu’on n’était pas prévenu."
+  },
+  "ficelle": {
+    "regard": "La ficelle de la boîte. D’ici, on dirait l’amarre d’un paquebot.",
+    "non": "Pas touche ! C’est la fermeture du monde !"
+  },
+  "gardien": {
+    "regard": "Le gardien du bord. Il vérifie que personne ne tombe dans l’emballage.",
+    "monde": "Ici, c’est le monde. Là, c’est le carton. Il ne faut pas mélanger.",
+    "apres": "Et après le carton ?",
+    "pouce": "Des bruits de bus. Mais regardez plutôt la vallée, tout le monde vient pour la vallée.",
+    "photo": "Pour la vallée, reculez un peu. Pas trop. Voilà, là, vous êtes au bord.",
+    "six": "Six ans que je garde le bord. Il n’a pas bougé d’un poil. Je suis assez fier.",
+    "sandwich": "Je ne mange pas au bord. Les miettes tombent dans le néant, et après on m’écrit.",
+    "objet": "Ne posez rien au bord. C’est le début du rangement, et le rangement, c’est la fin."
+  },
+  "tamponner": {
+    "fait": "« Reçu. » Ma plus belle écriture, en plus grand.",
+    "quoi": "Je ne tamponne rien sans savoir ce que je reçois.",
+    "sandwich": "Il a déjà été reçu. Hier. Avec cornichons.",
+    "deja": "Il en a déjà une. À mon nom. Je ne tiens pas à créer un doute."
+  },
+  "combi": {
+    "tampon": "« Reçu » ne va pas là-dessus. Ce serait inexact.",
+    "sandwich": "Je ne mélange pas le service et le déjeuner.",
+    "reglement": "Le règlement n’aime pas qu’on le mélange.",
+    "etiquette": "Une étiquette sert à une chose à la fois. C’est tout le principe.",
+    "carte": "Cela ne m’aidera pas à lire la carte.",
+    "goutte_lorgnette": "De la buée. Les petites choses n’ont pas besoin de brouillard en plus.",
+    "registre_tableau": "Quatre cent douze coins, quatre cent douze noms, un soleil. Tout est à sa place, sauf l’auteur.",
+    "lorgnette": "À travers le petit bout, c’est la même chose, en plus loin de moi.",
+    "goutte": "Non. C’est une goutte, elle n’a droit qu’à une seule bêtise.",
+    "papiers": "Je ne mélange pas les papiers. C’est comme cela que naissent les annexes.",
+    "cornet_portevoix": "L’un parle, l’autre écoute. Ils s’entendraient bien, mais pas dans ma sacoche.",
+    "portevoix": "Il fait déjà assez de bruit tout seul.",
+    "cornet": "Le cornet attend un son. Cela n’en fait pas.",
+    "cale": "Je ne cale plus rien avec. Elle est à quelqu’un."
+  },
+  "lorgnette": {
+    "viser": "Il faut viser. Une lorgnette, cela se pose sur l’endroit où l’on va.",
+    "sucre": "Le petit bout, sans viser. Un sucrier, quelque part. C’est propre. Il n’y a personne. Quelqu’un ici adorerait."
+  },
+  "usage": {
+    "lorgnette": "Regarder dedans",
+    "sandwich": "Manger"
+  },
+  "note": {
+    "mission": "Mission : rendre une boîte à chapeau qui proteste à la Manufacture des mondes. On y jure qu’on n’a rien perdu.",
+    "noeud": "La boîte est nouée de l’intérieur. On n’ouvre pas chez les gens sans demander.",
+    "planete": "Dans la boîte : la planète Brouillon, 412 habitants. Six ans qu’on l’a oubliée dans un bus.",
+    "bouts": "La lorgnette : petit bout pour entrer dans les petites choses, gros bout pour en sortir.",
+    "reglement": "Dernier article du règlement : « Un monde est terminé quand son auteur le signe. »",
+    "bulletin": "Au mur de l’atelier, un bulletin d’un seul mot : « Presque. »",
+    "tasse": "Sur la tasse de Théodule : une empreinte de pouce, à la peinture bleue.",
+    "theodule": "Celui qui fabrique les mondes s’appelle Théodule Ébauche. Il a trente gommes et l’air de s’excuser.",
+    "geants": "Rature ne parle qu’aux géants. En bas, je suis à la taille de tout le monde. En haut, non.",
+    "affiche": "Le seul géant qu’on ait vu, à Rature, c’était un œil dans le ciel.",
+    "demandes": "Les trois demandes de Paulette : un reçu à l’échelle du préjudice, de quoi manger, et leur créateur.",
+    "faim": "Au menu de Rature : miette, miette froide, fond de miette.",
+    "barrieres": "Dans le désert, quatre barrières gardent l’emplacement d’une grand-place qui n’existe pas.",
+    "place": "Mon étiquette est devenue une grand-place. J’aurais dû soigner les marges.",
+    "mont": "Mon sandwich est devenu le mont Jambon-Beurre. J’avais faim, eux aussi.",
+    "carte": "« Je reviens, je vais juste… » Le créateur a laissé une phrase sans fin et une vallée à onze plis.",
+    "empreinte": "La Vallée du Pouce porte bien son nom. C’est une empreinte.",
+    "pouce": "Même pouce sur la vallée et sur la tasse : la planète est à Théodule.",
+    "corrections": "Trois « fautes » à corriger avant midi : les girafes, la mer, le soleil. Demander aux habitants ce qu’ils en pensent.",
+    "poireaux": "Les poireaux de Rature ne poussent que sous les girafes. Ce soir, ils sont secs.",
+    "soif": "Germaine chatouille les nuages, les nuages rient, il pleut. Mais Germaine a soif. Il lui faudrait une goutte, une vraie, posée d’en haut.",
+    "goutte": "J’ai demandé une goutte d’eau à Vrac. Il en a eu une autre dans l’œil.",
+    "pluie": "Les girafes à l’envers font pleuvoir. À l’endroit, ce serait la sécheresse.",
+    "coins": "Au port, chaque habitant a son coin de mer. Quatre cent douze coins.",
+    "ronde": "Sur une mer ronde, on ne saurait pas où se retrouver.",
+    "tour": "Chaque matin, quelqu’un se lève pour allumer le soleil. Demain, c’est Paulette, pour la troisième fois.",
+    "jour": "J’ai allumé le soleil. Quatre cent douze bonjours.",
+    "manque": "La dernière page de la plainte s’est « envolée ». Paulette évite de regarder son bateau.",
+    "page": "La voile du bateau de Paulette : page 41 sur 41.",
+    "peur": "Plus rien à corriger. Mais Théodule croit que ses habitants se croient oubliés, et il a raison.",
+    "bache": "Vrac garde les mondes refusés de Théodule, et il les arrose. Ils sont parfaits. Il faudrait les voir de plus près.",
+    "cachee": "Dans chaque monde parfait, derrière la montagne : une girafe à l’envers.",
+    "invite": "Paulette veut bien le voir. Sans gomme, et avec un ticket.",
+    "casquette": "Théodule viendrait bien, s’il avait quelque chose sur la tête.",
+    "venu": "J’ai prêté ma casquette. J’ai froid à la fonction.",
+    "suite": "« Je reviens, je vais juste… » À l’observatoire, on médite la suite depuis six ans. Quelqu’un la connaît.",
+    "chercher": "Théodule connaît la fin de la phrase. C’est à lui de la dire.",
+    "dessins": "Cinq dessins à remettre en ordre. L’ombre grandit, puis elle se voûte.",
+    "voisine": "Sur l’étagère du Bureau, la voisine de Brouillon était la boîte n° 0. Toutes les nuits, quelqu’un venait s’asseoir devant, avec une lampe.",
+    "nom": "Il y a un nom sur la boîte n° 0. Il commence par « O. Pass… » Je connais quelqu’un.",
+    "midi": "Midi. La gomme descend. Théodule est resté en bas, avec les siens. À moi de parler à la directrice.",
+    "sourd": "Mme Parangon n’entend qu’un grésillement. Il faut que Rature parle plus fort, et qu’il y ait quelque chose pour l’entendre.",
+    "portevoix": "Paulette m’a confié son porte-voix, pour ceux qui ne sont jamais d’accord.",
+    "choeur": "Patients et Coursiers chantent dans le même porte-voix. « Ne changez rien. »",
+    "refuse": "Elle n’entrera pas d’elle-même par le petit bout. Dommage qu’on ne puisse pas la faire entrer par le monocle.",
+    "monocle": "Elle pose son monocle sur le pupitre avant chaque verdict. Une lentille, cela se change.",
+    "porte": "La porte du bureau ne tient ouverte que par une cale. Sans elle, personne ne sort.",
+    "cale": "La cale de porte est un petit monde cabossé, signé P.",
+    "article": "Dernier article du règlement : « Un monde est terminé quand son auteur le signe. »",
+    "dedans": "Mme Parangon est entrée dans une planète. Elle n’a pas été gommée. C’est déjà plus que ce qu’elle prévoyait pour les autres.",
+    "averse": "Il a plu sur Mme Parangon. Elle n’a rien redressé.",
+    "signer": "Théodule doit signer, en grand, dans le désert. Il est remonté chercher une plume. Il a dit pour combien de temps.",
+    "recu": "« Objet perdu : un créateur. Propriétaire : la planète Brouillon. Rendu en bon état, un peu flou. »"
+  },
+  "but": {
+    "plainte": {
+      "titre": "Une boîte qui proteste",
+      "ouvrir": {
+        "nom": "Faire ouvrir la boîte",
+        "regarder": "Regarder de près comment elle est fermée.",
+        "demander": "Nouée de l’intérieur. Et si on demandait poliment ?",
+        "fait": "Ouverte, de l’intérieur, à ma demande."
+      },
+      "entrer": {
+        "nom": "Entrer chez les plaignants",
+        "longueur": "Dans la réserve, une lorgnette sert de cale. Trouver aussi long et aussi inutile.",
+        "cale": "Le règlement est exactement de la bonne longueur pour l’étagère de Vrac.",
+        "petit": "Se pencher sur la planète et poser la lorgnette sur l’endroit où l’on veut aller.",
+        "fait": "Entré, par le petit bout."
+      },
+      "geant": {
+        "nom": "Être reçu au guichet",
+        "guichet": "Voir Paulette, au guichet de Rature.",
+        "cligner": "Ils n’ont jamais vu d’un géant qu’un œil. Ressortir, se pencher sur la ville, et cligner.",
+        "redire": "Tout Rature a vu mon œil. Retourner le dire à Paulette.",
+        "fait": "Géant, sur présentation d’un œil."
+      }
+    },
+    "demandes": {
+      "titre": "Les trois demandes de Rature",
+      "recu": {
+        "nom": "Un reçu à l’échelle du préjudice",
+        "etiquette": "Il faut une étiquette vierge. Il en sèche une dans la cour.",
+        "tampon": "L’étiquette est vierge, et j’ai un tampon.",
+        "grand": "La poser d’en haut, mais pas n’importe où. Il y a des barrières dans Rature qui attendent quelque chose.",
+        "desert": "Les barrières sont dans le désert. L’étiquette aussi, bientôt.",
+        "fait": "Reçu livré. On joue déjà à la pétanque dessus."
+      },
+      "manger": {
+        "nom": "De quoi manger",
+        "menu": "Lire le menu, à Rature.",
+        "cote": "Un sandwich ferait l’affaire. À côté de la ville, pas dessus.",
+        "fait": "Un sandwich, trois mille mètres."
+      },
+      "createur": {
+        "nom": "Celui qui les a faits",
+        "avant": "D’abord le reçu et le repas. Paulette suit l’ordre des annexes.",
+        "paulette": "Demander à Paulette ce qu’elle sait de Lui.",
+        "bord": "Aller voir la Vallée du Pouce depuis le bord du monde.",
+        "tasse": "Un pouce avec de la peinture. En haut, à l’atelier, quelqu’un en met sur sa tasse. Comparer avec la carte.",
+        "dire": "C’est Théodule. Lui dire que j’en ai une à lui rendre.",
+        "fait": "Trouvé, à son pouce."
+      }
+    },
+    "liste": {
+      "titre": "Les trois fautes de Théodule",
+      "girafes": {
+        "nom": "Les girafes à l’envers",
+        "pres": "Aller voir les prés, à côté de la ville. Regarder ce qui y pousse, et où.",
+        "germaine": "Demander à Germaine pourquoi les poireaux sont secs.",
+        "vrac": "Germaine a soif. En haut, Vrac a un arrosoir. Lui demander une seule goutte.",
+        "poser": "Poser la goutte d’en haut, dans les prés.",
+        "boire": "Dire à Germaine qu’elle a un lac.",
+        "dire": "Raconter la pluie à Théodule.",
+        "fait": "Elles restent à l’envers. Elles travaillent."
+      },
+      "mer": {
+        "nom": "La mer à coins",
+        "pecheur": "Au port, demander à un pêcheur ce qu’il pense des coins, et s’il a de quoi le prouver.",
+        "montrer": "Montrer le registre des coins à Théodule.",
+        "fait": "Elle reste carrée. Tout est occupé."
+      },
+      "soleil": {
+        "nom": "Le soleil à interrupteur",
+        "port": "Au port, lire le tableau de service, près de la cabane du soleil.",
+        "paulette": "C’est le tour de Paulette. Lui proposer de le prendre.",
+        "appuyer": "C’est mon tour. Appuyer sur l’interrupteur.",
+        "montrer": "Montrer le tableau de service à Théodule.",
+        "fait": "Il garde son interrupteur. On se lève pour lui."
+      }
+    },
+    "retour": {
+      "titre": "Ramener Théodule chez lui",
+      "preuve": {
+        "nom": "Une preuve qu’il n’a pas oublié",
+        "bache": "Vrac me fait confiance. Soulever la bâche.",
+        "lorgnette": "Regarder un de ces mondes parfaits par le petit bout.",
+        "paulette": "Dire à Paulette qu’il ne les a pas oubliés. Cette fois, c’est vrai.",
+        "fait": "Une girafe par monde. Paulette l’attend."
+      },
+      "venir": {
+        "nom": "Convaincre Théodule de descendre",
+        "avant": "Il ne viendra pas tant que Rature se croit oubliée.",
+        "inviter": "Lui dire que Paulette l’invite.",
+        "casquette": "Il a peur qu’on le reconnaisse. J’ai quelque chose sur la tête, moi.",
+        "fait": "Venu, sous ma casquette."
+      },
+      "phrase": {
+        "nom": "Finir la phrase",
+        "avant": "Pour cela, il faudra son auteur.",
+        "virgule": "Écouter la question de Frère Virgule, à l’observatoire.",
+        "demander": "Théodule est juste à côté. Lui demander, à lui.",
+        "parler": "Théodule sait la suite. Lui donner la parole devant Frère Virgule.",
+        "fait": "Une gomme. Neuf volumes, et c’était une gomme."
+      }
+    },
+    "page": {
+      "titre": "La fin de la plainte",
+      "dessins": {
+        "nom": "Ranger les dessins de Frère Virgule",
+        "premier": "Regarder l’ombre sur chaque dessin. Commencer par la plus petite.",
+        "suivant": "L’ombre grandit, toujours droite. Ensuite, elle se voûte.",
+        "fait": "En ordre. Je n’ai pas tout compris, et j’ai peur d’avoir compris."
+      },
+      "trouver": {
+        "nom": "Trouver la dernière page",
+        "plainte": "Demander à Paulette comment finit sa plainte.",
+        "port": "Paulette est au port. Lui parler.",
+        "voile": "Du papier, avec des lignes, en plein vent. Son bateau, au port.",
+        "fait": "Elle servait de voile."
+      },
+      "lire": {
+        "nom": "La lire avec Paulette",
+        "avant": "Il faut la page, et Paulette au port.",
+        "donner": "Donner la page à Paulette, au port.",
+        "fait": "Lue. Ce n’était pas une plainte."
+      }
+    },
+    "midi": {
+      "titre": "Arrêter la gomme",
+      "parler": {
+        "nom": "Parler à la directrice",
+        "bureau": "Ressortir par le gros bout, et dire à Mme Parangon qu’il y a des gens là-dedans.",
+        "fait": "Parlé. Elle n’entend que des grésillements."
+      },
+      "voix": {
+        "nom": "Une voix assez forte",
+        "avant": "Voir d’abord ce que la directrice accepte d’entendre.",
+        "paulette": "Dire à Paulette que, là-haut, on n’entend rien.",
+        "virgule": "Porter le porte-voix à Frère Virgule, au sommet du mont.",
+        "fait": "Quatre cent douze voix, presque ensemble."
+      },
+      "oreille": {
+        "nom": "De quoi les entendre",
+        "avant": "Voir d’abord ce que la directrice accepte d’entendre.",
+        "vrac": "Demander à Vrac quelque chose de petit qui ressemble à une oreille.",
+        "poser": "Accrocher le cornet au-dessus de la planète.",
+        "fait": "Un cornet, au-dessus de la planète."
+      },
+      "porte": {
+        "nom": "La porte du bureau",
+        "cale": "Elle est retenue par un drôle de caillou. Sans lui, elle se fermerait.",
+        "fait": "Fermée. Personne n’ira se perdre sous un meuble."
+      },
+      "entrer": {
+        "nom": "Faire entrer la directrice",
+        "avant": "Il faut d’abord qu’elle les entende.",
+        "ecouter": "Tout est prêt. Demander à Mme Parangon d’écouter.",
+        "porte": "Le monocle est sur le pupitre. Mais la porte est encore ouverte.",
+        "lentille": "Elle refuse la lorgnette, mais elle remet toujours son monocle.",
+        "fait": "Entrée, en roulant."
+      }
+    },
+    "presque": {
+      "titre": "Terminer un monde",
+      "temoins": {
+        "nom": "Trois témoins",
+        "qui": "Pour chaque faute, quelqu’un ou quelque chose peut répondre. Parler à Mme Parangon.",
+        "fait": "Entendus, tous les trois."
+      },
+      "cale": {
+        "nom": "Ce qu’elle a gardé",
+        "avant": "Les témoins d’abord.",
+        "rendre": "Lui rendre le petit monde signé P.",
+        "fait": "Rendu. Il n’était pas perdu, il tenait la porte."
+      },
+      "signer": {
+        "nom": "La signature de l’auteur",
+        "avant": "Il faut d’abord que la directrice la demande.",
+        "gomme": "Il tient une plume et une gomme. Une des deux est de trop.",
+        "fait": "Signé. Sans rien devant.",
+        "plume": "Théodule est en haut, dans le bureau, avec une plume. Lui dire à quoi servirait son nom."
+      },
+      "recu": {
+        "nom": "Un reçu exact",
+        "avant": "Après la signature.",
+        "sens": "Qui était perdu, au juste ? Et à qui manquait-il ?",
+        "fait": "Rendu à sa planète."
+      }
+    }
+  },
+  "soir": {
+    "liste": "Trois fautes, monsieur Ébauche. Les girafes, la mer, le soleil. À midi, je gomme. Avant midi, étonnez-moi.",
+    "trois": "Je remets les girafes à l’endroit, j’arrondis la mer, je règle le soleil. (il gomme l’air) Une nuit, c’est large. Enfin, c’est… Enfin.",
+    "plaisent": "Et si elles leur plaisaient, vos fautes ?",
+    "verifier": "Personne n’aime une mer à coins. Allez leur demander. Vous verrez bien.",
+    "couvercle": "Il baisse un peu le couvercle, à cause des courants d’air. Dans la boîte, le soleil s’éteint."
+  },
+  "raye": {
+    "toutes": "Les trois sont rayées. Il n’y a plus rien à corriger. (il cherche quelque chose à gommer) Alors le seul défaut, c’est moi.",
+    "revenir": "Vous pourriez descendre les voir.",
+    "oublies": "Six ans dans un bus. Ils croient que je les ai oubliés. Je ne peux pas entrer là-dedans et dire « pardon » avec cette tête-là.",
+    "deja": "Elle est déjà rayée. Je l’ai rayée deux fois, pour le plaisir.",
+    "coins": "Quatre cent douze habitants. Quatre cent douze coins. Chacun le sien.",
+    "coins2": "Ils ont compté les… Ils se sont installés dedans ? (il raye « arrondir la mer ») Je n’avais plus de compas.",
+    "soleil": "Le soleil ne se lève pas tout seul. Quelqu’un se lève avant lui. Depuis 2 192 matins.",
+    "soleil2": "Tous les matins ? À tour de rôle ? (il raye « régler le soleil ») Moi, je n’arrive même pas à me lever pour moi.",
+    "girafes": "Elles chatouillent les nuages avec les sabots. C’est pour cela qu’il pleut sur les poireaux.",
+    "girafes2": "J’avais tenu la feuille à l’envers. (il raye « retourner les girafes ») C’est… C’est mieux que l’endroit."
+  },
+  "sortie_reserve": {
+    "regard": "La réserve de Vrac. On entend quelqu’un arroser quelque chose."
+  },
+  "sortie_atelier": {
+    "regard": "L’atelier. La lumière y est encore allumée."
+  },
+  "venir": {
+    "peur": "Ils vont me demander pourquoi. Je n’ai pas de pourquoi. S’ils savaient que je ne les ai pas… S’ils voulaient bien que… Demandez-leur, vous.",
+    "invite": "Ils savent, pour les girafes cachées. La présidente vous attend.",
+    "reconnu": "Mais on va me reconnaître. Je suis sur les vitraux. Tout le monde me regardera la tête. Si j’avais quelque chose dessus…",
+    "casquette": "Odilon ôte sa casquette. Il la regarde. En vingt ans de service, c’est la première fois qu’il la prête.",
+    "monde": "Je peux vous poser une question ? Personne ne vous a jamais dit que vous aviez une tête à casquette ?",
+    "tete": "On me l’a dit. Mais on ne me l’a jamais empruntée.",
+    "toutes": "Je vous la rends. Je reviens, je vais juste… Non. Je vous la rends.",
+    "grande": "La casquette lui tombe sur le nez. C’est parfait : on ne voit plus que la casquette. La lorgnette se referme en rond.",
+    "chapeau": "Bonsoir, chapeau. (un temps) Ah, il y a quelqu’un dessous."
+  },
+  "mondes_caches": {
+    "regard": "Des mondes ronds, réglés, vides. Avec chacun sa petite montagne. De près, à l’œil nu, on ne voit rien derrière.",
+    "regard2": "Derrière chaque montagne, une girafe à l’envers, grande comme une puce. Il en a mis partout.",
+    "goutte": "Doucement ! Ils ont déjà eu la leur à six heures."
+  },
+  "cachee": {
+    "monde": "Le petit bout sur un monde parfait. Un horizon bien droit. Une montagne bien nette. Et derrière la montagne…",
+    "girafe": "… une girafe, minuscule, à l’envers. Elle a l’air d’attendre qu’on la trouve.",
+    "croyais": "Je croyais que c’était une poussière. J’ai failli souffler.",
+    "tous": "Il y en a une dans chaque monde. On ne fait pas cela quand on a oublié."
+  },
+  "goutte": {
+    "combien": "De l’eau ? Je vous mets combien ? J’ai des océans de mille mètres, des…",
+    "une": "Une goutte.",
+    "emu": "Une… (il pose la montagne) Vingt ans que je tiens ce magasin. Personne ne m’a jamais demandé quelque chose de petit. Tenez. C’est la meilleure."
+  },
+  "lac": {
+    "pose": "La goutte se pose dans l’herbe, sans éclabousser. En bas, on entend un très grand « plouf » et des applaudissements.",
+    "merci": "Joli lac, chevilles. Il ne manque que le bol.",
+    "annexe": "Annexe 44 : lac. Sans objet. Merci.",
+    "regard": "Ma goutte. Quelqu’un y a déjà mis un ponton et une interdiction de pêcher.",
+    "objet": "Je n’ai pas apporté un lac pour y jeter des choses."
+  },
+  "tour": {
+    "donner": "C’est votre tour, ce matin. Laissez-le-moi.",
+    "dormi": "Un géant de service… Ce n’est jamais arrivé. J’ai pris trois tours de suite, l’hiver dernier. Tout le monde avait un rhume.",
+    "mince": "Je me lève de toute façon.",
+    "signe": "(elle raye « P. Rature » et écrit « un géant ») N’appuyez pas trop fort. Il est sensible."
+  },
+  "oublies": {
+    "bafouille": "Il ne vous a pas ou… pas ou… pas outillés pour la pluie.",
+    "moi": "Vous n’en savez rien. Moi non plus. Revenez avec une pièce justificative.",
+    "dit": "Il ne vous a pas oubliés.",
+    "preuve": "Pièce justificative ?",
+    "girafe": "Depuis six ans, il cache une girafe à l’envers dans chaque monde qu’il fabrique. Derrière la montagne, pour que personne ne la corrige.",
+    "silence": "(elle range une feuille, puis la même feuille) À l’envers. Vous êtes sûr ?",
+    "vienne": "Alors qu’Il vienne. Sans gomme. Et qu’Il prenne un ticket, comme tout le monde."
+  },
+  "chemin_pres": {
+    "regard": "Le chemin des prés. Il est fléché vers le haut, pour les girafes."
+  },
+  "chemin_port": {
+    "regard": "Le chemin du port. Il fait un angle droit, par solidarité avec la mer."
+  },
+  "nuage": {
+    "regard": "Un nuage qui sourit, juste au-dessus des sabots. Il a l’air chatouilleux. Et sec.",
+    "regard2": "Il a tellement ri qu’il en pleut encore.",
+    "parler": "Le nuage glousse. Il croit qu’on va le chatouiller.",
+    "goutte": "Trop haut. Et un nuage, ça se remplit par en dessous.",
+    "objet": "Ce serait gentil, mais il n’a pas de mains."
+  },
+  "germaine": {
+    "regard": "Une girafe à l’envers. Elle a les pieds dans les nuages et la tête sur les épaules, en quelque sorte.",
+    "chevilles": "Bonjour, chevilles.",
+    "bonjour": "Bonjour, madame. Votre créateur propose de vous remettre à l’endroit.",
+    "encore": "Chevilles, vous me cachez l’herbe.",
+    "commencera": "Il commencera par vous, j’espère. C’est vous qui êtes à l’envers. Je ne voulais pas en parler.",
+    "arbres": "Les arbres sont en haut, monsieur, avec les gens qui ne savent pas ce qu’ils veulent. Moi, j’ai l’herbe et la conversation.",
+    "soif": "D’habitude je les arrose. Je chatouille le nuage, il rit, il pleut. Mais ce soir je n’ai rien bu, et on ne chatouille pas la gorge sèche.",
+    "soif2": "Il y a un lac derrière vous, chevilles. Poussez-vous, que je m’occupe de tout ça.",
+    "createur": "Un distrait. Il m’a dessinée comme ceci et il a dit « oups ». C’est mon deuxième prénom.",
+    "goutte": "Dans votre main, c’est une goutte pour vous. Il me la faudrait à ma taille, chevilles. Posée d’en haut.",
+    "papier": "Je lis dans l’autre sens, chevilles. Vous pouvez le retourner ? Non, vous.",
+    "objet": "Ça se mange ? Alors posez-le plus bas. Enfin, plus haut. Enfin, par terre.",
+    "ville": "Celle-là, elle a de très belles chevilles. Pointues."
+  },
+  "pluie": {
+    "boit": "Germaine boit la moitié du lac, à l’envers, ce qui prend un certain temps à monter.",
+    "eclate": "Un sabot frotte un nuage. Le nuage se retient, puis éclate. Il pleut sur les poireaux.",
+    "dessous": "Les poireaux ne poussent que sous les girafes.",
+    "metier": "C’est un métier, chevilles. Dites-le à monsieur « oups »."
+  },
+  "poireaux": {
+    "regard": "Des poireaux tout secs. Ils sont plantés en rond, juste sous les girafes. Nulle part ailleurs.",
+    "regard2": "Des poireaux magnifiques. Ils poussent à vue d’œil, et ils disent presque merci.",
+    "prendre": "Pas avant dimanche, chevilles. Dimanche, c’est soupe.",
+    "goutte": "Ma goutte est aussi petite que moi, ici. Elle ferait du bien à un seul poireau, et les autres seraient jaloux.",
+    "objet": "Ils demandent de l’eau, pas des papiers."
+  },
+  "registre_port": {
+    "regard": "« Registre des coins. » Quatre cent douze coins, quatre cent douze noms. Personne ne s’est disputé un angle depuis six ans.",
+    "deja": "J’ai déjà ma copie. Il en reste quatre cent onze.",
+    "demander": "Il y a des copies pour ça. Demandez-moi, je suis payé pour qu’on me demande.",
+    "objet": "On n’y inscrit que des gens. Des gens et un canard."
+  },
+  "mer": {
+    "regard": "Une mer carrée. Elle a quatre grands coins, et plein de petits, dans les vagues. On les a tous comptés.",
+    "baigner": "Au milieu, si vous voulez. Les coins sont pris.",
+    "objet": "Rien par-dessus bord. Ça flotterait dans le coin de quelqu’un."
+  },
+  "bateau": {
+    "regard": "Le bateau de la présidente. La voile est en papier, avec des lignes, et une écriture bien droite.",
+    "nu": "Un mât tout seul. On dirait une plainte sans objet.",
+    "prendre": "« Page 41 sur 41. » Le vent a bon dos.",
+    "rames": "Elle a des rames, vous savez. Elle ne s’en sert jamais, elle dit que ça manque de style.",
+    "non": "On ne déshabille pas un bateau sans raison. Surtout celui-là.",
+    "objet": "Il a déjà une voile, et elle n’est pas très étanche."
+  },
+  "tableau_port": {
+    "regard": "« Allumer le soleil. » Un nom par matin, 2 192 matins. Demain : P. Rature. Hier : P. Rature, à la place d’un enrhumé."
+  },
+  "soleil": {
+    "regard": "Le soleil est éteint. Vu de près, c’est une ampoule. Il ne faut pas le leur dire. Ils le savent.",
+    "regard2": "Le soleil. Il grésille un peu. Moi aussi, à cette heure-ci.",
+    "objet": "C’est chaud, un soleil. Même petit."
+  },
+  "interrupteur": {
+    "regard": "Un interrupteur, usé au milieu. Quatre cent douze doigts, à tour de rôle.",
+    "couchez": "Laissez-le allumé ! On vient juste de se dire bonjour !",
+    "tour": "Hé, vous ! C’est à celui qui est de service. Regardez le tableau.",
+    "objet": "Avec le doigt. On a essayé avec le coude, il a fait un drôle de midi."
+  },
+  "jour": {
+    "leve": "Clic. Le soleil hésite, grésille, et se lève. Dans toute la ville, des volets s’ouvrent, un par un.",
+    "bonjour": "Bonjour ! Bonjour ! Bonjour ! C’est le matin ! Quelqu’un s’est levé pour nous !",
+    "copie": "Matin 2 193, sans accroc. Tenez, une copie du tableau. C’est l’usage, quand on a fait son tour.",
+    "appuyer": "On appuie, et quatre cent douze personnes se disent bonjour. Je n’ai jamais eu un meilleur poste."
+  },
+  "pecheur": {
+    "regard": "Un pêcheur de coin. Il a une canne toute droite et une vue sur deux côtés.",
+    "coin": "Vous êtes dans mon coin, monsieur.",
+    "encore": "Vous y êtes encore. C’est vrai qu’il est bien.",
+    "objet": "Ça mord, ça ? Non ? Alors non.",
+    "quatre": "Une mer ronde, on y tourne. Une mer carrée, on s’y installe. Quatre cent douze coins, un par personne.",
+    "quatre2": "Un carré n’en a que quatre.",
+    "tour": "Les grands, oui. On a compté les petits.",
+    "ronde": "Ronde ? (il s’assoit) Et on se retrouverait où, le dimanche ?",
+    "registre": "Une copie ? Volontiers. On en a fait quatre cent douze, au cas où quelqu’un perdrait son coin.",
+    "copies": "Je connais un Bureau qui vous engagerait sur-le-champ."
+  },
+  "page": {
+    "deplie": "Votre voile, madame la présidente. Page 41 sur 41.",
+    "exigeons": "(elle la prend, et lit sans porte-voix) « En conséquence, nous exigeons que rien ne soit changé. Et qu’Il revienne. »",
+    "lettre": "On ne peut pas envoyer cela. Ce n’est pas une réclamation, c’est une lettre.",
+    "casquette": "Théodule ôte la casquette et la rend à Odilon. Dessous, il y a des cheveux en papier froissé que tout Rature connaît par les vitraux.",
+    "moi": "Je reviens. (il cherche une gomme, puis il la range) Voilà. C’est tout. Je reviens.",
+    "vous": "Vous avez… vous avez pris un ticket ?",
+    "ombre": "Une ombre immense, parfaitement ronde, passe sur la mer carrée.",
+    "midi": "Midi."
+  },
+  "boite_voisine": {
+    "regard": "Dehors, sur l’étagère, une autre boîte. Vue d’ici, c’est une falaise, avec une porte. Il y a un numéro dessus.",
+    "regard2": "La boîte n° 0. Elle a été notre voisine à tous, sans rien dire. Sous la porte, il y a toujours ce trait de lumière.",
+    "lorgnette": "Frère, c’est déjà bien assez près.",
+    "objet": "Je ne touche pas à cette boîte. Même d’ici. C’est une consigne."
+  },
+  "volumes": {
+    "regard": "« La Suite », en neuf volumes. Le premier s’appelle « Je vais juste ». Le neuvième aussi.",
+    "prendre": "Doucement, le tome quatre n’est pas d’accord avec le tome cinq.",
+    "regard2": "Le volume dix est commencé. Il s’appelle « La Gomme ». On sent qu’ils ont eu peur du titre."
+  },
+  "files": {
+    "regard": "Deux files devant la même porte. À gauche les Patients : Il va revenir. À droite les Coursiers : Il avait une course à faire.",
+    "patients": "Il va revenir. Nous attendons assis.",
+    "coursiers": "Il avait une course à faire. Nous attendons debout, pour l’aider à porter.",
+    "course": "Si c’était lourd, Il a pu avoir du retard.",
+    "assis": "Six ans de retard ! Vous voyez bien qu’Il va revenir !",
+    "objet": "Mettez-vous dans une file, peu importe laquelle. Non. Pas celle-là.",
+    "regard2": "Les deux files. Elles se sont rapprochées d’un demi-pas. C’est énorme.",
+    "murmure": "Il est revenu. Nous l’avions dit.",
+    "murmure2": "Il avait une course. Nous l’avions dit aussi.",
+    "chante": "Nous chantons debout. Ils chantent assis. Ça se croise au milieu.",
+    "portevoix": "Si je le donne à une file, l’autre se vexe. Plutôt à Frère Virgule."
+  },
+  "virgule": {
+    "regard": "Un moine en forme de virgule. Quand il se tait, on attend la suite.",
+    "registre": "Quatre cent douze noms. Il manque le Sien. Nous avons laissé une ligne.",
+    "page": "L’écriture de la présidente ! Rendez-la-lui, frère. Les dernières phrases, ça brûle les doigts.",
+    "objet": "Est-ce la suite ? Non ? Nous avons l’habitude.",
+    "dessins": "Nos dessins sont dans le désordre, frère. Le grand ménage. La lampe, elle, est toujours pareille. Regardez plutôt qui la porte.",
+    "port": "La présidente est descendue au port. Elle regarde son bateau. Cela lui arrive, quand elle relit sa plainte.",
+    "midi": "Midi, frère. J’ai médité sur beaucoup de choses. Jamais sur un plafond.",
+    "fort": "Chacun crie de son côté, frère. Il nous faudrait quelque chose qui réunisse les voix. La présidente a cela.",
+    "chante": "Nous tenons la note, frère. Trouvez-lui des oreilles.",
+    "cornet": "Un cornet ? Il écoute, il ne parle pas. Sa place est au-dessus de nous."
+  },
+  "suite": {
+    "question": "Il a dit : « Je reviens, je vais juste… » Nous avons rempli neuf volumes. Certains disent « sauver un autre monde ». Certains disent « me recueillir ». Quelle est la suite ?",
+    "encore": "« Je reviens, je vais juste… » Quelle est la suite, frère ?",
+    "sauver": "Tome deux. C’est beau. Mais on ne dit pas « juste » pour sauver un monde.",
+    "recueillir": "Tome six, chapitre « Avec ou sans coussin ». Cela n’a convaincu personne.",
+    "rien": "Tome sept. Il est vide. C’est le plus lu.",
+    "regarde": "Tout le monde regarde le nouveau, sous sa casquette trop grande. Théodule cherche une gomme dans l’air.",
+    "gomme": "… chercher une gomme.",
+    "silence": "Un très long silence.",
+    "gomme2": "Une gomme.",
+    "besoin": "J’en avais besoin.",
+    "trouvee": "Et vous l’avez trouvée ?",
+    "trente": "J’en ai trouvé trente. Je n’arrivais plus à rentrer.",
+    "volume": "Virgule ferme le neuvième volume.",
+    "raison": "Il reviendra, et il avait une course à faire. Mes frères, tout le monde avait raison. C’est très embêtant.",
+    "dessins": "Pour la peine, aidez-moi à ranger nos dessins, sur la tringle. Du premier au dernier. Vous comprendrez en regardant l’ombre."
+  },
+  "chercher": {
+    "air": "(il gomme l’air) Vous avez entendu ? Neuf volumes. Pour une phrase que j’ai dite en descendant d’un bus.",
+    "phrase": "Et la fin de la phrase ?",
+    "gomme": "(tout bas) J’allais juste chercher une gomme. Ne le leur dites pas. Ou alors… il faudrait que ce soit moi.",
+    "volumes": "Il y a un chapitre sur ma façon de tenir la porte. Je ne l’ai pas tenue. Elle était automatique.",
+    "partir": "Je reste derrière la casquette. Elle est très bien, votre casquette. On y est chez soi."
+  },
+  "dessin": {
+    "regard0": "La boîte d’à côté, une lampe, et une ombre. L’ombre est toute petite, elle arrive à peine à la poignée.",
+    "regard1": "La même boîte. L’ombre a un peu grandi. Elle se tient bien droite.",
+    "regard2": "La même boîte. L’ombre est grande, maintenant, et toujours droite.",
+    "regard3": "La même boîte. L’ombre est grande, et elle commence à se voûter.",
+    "regard4": "La même boîte. L’ombre est la plus grande de toutes, et la plus voûtée.",
+    "pose0": "Le premier dessin tient sur la tringle. Quelqu’un de tout petit, avec une lampe.",
+    "pose1": "Le deuxième tient aussi. La lampe est la même.",
+    "pose2": "Le troisième. L’ombre a fini de grandir.",
+    "pose3": "Le quatrième. La lampe a l’air plus lourde.",
+    "retombe": "Le dessin glisse de la tringle et retourne à son clou, vexé.",
+    "lampe": "Pas encore celui-là, frère. L’ombre était plus petite, ou plus droite.",
+    "patience": "Pas encore, frère. D’abord la phrase, ensuite les images.",
+    "objet": "Je ne pose rien sur un dessin. Il est encore en train d’attendre quelqu’un."
+  },
+  "voisine": {
+    "dessins": "Les cinq dessins sont en ordre. Une boîte à chaussures grande comme une falaise. Sous la porte, un trait de lumière. Et la même lampe, portée par quelqu’un qui grandit, puis qui se voûte.",
+    "nuits": "Notre voisine, pendant six ans. Et les anciens dessins étaient déjà dans le carton. Toutes les nuits, une lampe venait. Quelqu’un s’asseyait. Quelqu’un attendait. Puis la lampe repartait.",
+    "boite": "Et la boîte ?",
+    "lumiere": "Elle ne s’ouvrait pas. Mais la lumière restait un peu plus longtemps que la lampe.",
+    "nom": "« O. Pass… » La suite est derrière le coin.",
+    "regarde": "Cela ne me reg… ne me reg… Cela me regarde, je crois. Fixement.",
+    "regarde2": "C’est ce que nous nous sommes dit aussi. C’est pour cela que nous l’avons dessinée.",
+    "taire": "Odilon regarde le trait de lumière. Il regarde longtemps, pour quelqu’un que cela ne regarde pas."
+  },
+  "descendre": {
+    "regard": "Le sentier descend en lacets dans le beurre."
+  },
+  "midi": {
+    "gomme": "Le ciel descend. Il est rose et bleu, il a des bords, et il sent le caoutchouc.",
+    "plafond": "Annexe 45 : plafond ! Que quelqu’un prenne un ticket !",
+    "reste": "Montez, vous. Moi, je reste. Je suis parti une fois, ça m’a pris six ans.",
+    "monte": "Je reviens. Je vais juste parler à la directrice."
+  },
+  "gomme_ciel": {
+    "regard": "Une gomme grande comme un quartier. Elle prend son temps. Elle est précise.",
+    "objet": "Ce ciel-là n’accepte rien. Il efface."
+  },
+  "portevoix": {
+    "quarante": "Elle n’entend rien ? À quarante mètres de plainte ? (elle regarde son porte-voix) Je suis seule à crier. Voilà le défaut du dossier.",
+    "unir": "Portez-le à l’observatoire. Les Patients et les Coursiers ne se sont jamais mis d’accord. Ça ferait du volume."
+  },
+  "choeur": {
+    "ensemble": "Mes frères ! Patients, Coursiers ! Tous dans le même porte-voix !",
+    "nous": "Avec eux ?",
+    "nous2": "Avec eux ?",
+    "quoi": "Vous venez de dire la même chose en même temps. C’est un début.",
+    "changez": "Ne… changez… rien.",
+    "presque": "Presque ensemble. Gardez le « presque », il est joli."
+  },
+  "portraits": {
+    "regard": "Deux mondes, encadrés. Ils se ressemblent beaucoup. L’un des deux est peut-être une photo de l’autre."
+  },
+  "cornet": {
+    "pose": "Odilon coince le cornet dans la suspension de la lampe, juste au-dessus de la planète.",
+    "fremit": "Le cornet frémit. Tout en bas, quatre cent douze personnes prennent leur souffle.",
+    "murmure": "On entend mieux. On entend surtout qu’ils ne parlent pas tous en même temps.",
+    "combien": "Un cornet ? J’en ai un grand comme un clocher, un grand comme…",
+    "petit": "Un petit. Pour écouter quelqu’un de très petit.",
+    "deux": "Du petit ! Deux fois dans la même journée ! (il s’essuie les copeaux) Prenez le mien. J’y mets ma barbe, la nuit."
+  },
+  "cale_porte": {
+    "regard": "Un petit monde cabossé, sous la porte. Il y a un P dessus. Il est plein de coups de pied.",
+    "ferme": "Sans sa cale, la porte se referme toute seule. Elle attendait cela depuis des années.",
+    "air": "Qui a fermé cette porte ? (elle ne regarde pas ce qu’Odilon tient) Peu importe.",
+    "p": "Un P, en lettres d’enfant. La mer est de travers. Quelqu’un avait bien commencé.",
+    "objet": "Elle tient déjà la porte. C’est beaucoup, pour un monde."
+  },
+  "porte_jury": {
+    "regard": "La porte est ouverte, et de travers. Elle tient grâce à une petite boule.",
+    "regard2": "La porte est fermée. Elle a l’air soulagée.",
+    "non": "La porte ne s’ouvre plus. Elle a peur de Mme Parangon, et pour une fois, c’est réciproque.",
+    "sortir": "Si vous sortez, sortez droit.",
+    "cale": "La remettre là-dessous ? Non. Elle a assez servi de cale."
+  },
+  "sortie_jury": {
+    "regard": "Le bureau de la directrice. La moquette y fait des angles."
+  },
+  "monocle": {
+    "regard": "Son monocle. Elle le pose avant chaque verdict, pour ne pas le voir.",
+    "prendre": "Posez. C’est mon œil de verdict.",
+    "objet": "Il lui faut une lentille, pas un accessoire.",
+    "porte": "Elle ressortirait aussitôt par la porte, et elle irait très loin, vu sa taille. Il faudrait que la porte soit fermée.",
+    "lentille": "Odilon ôte une lentille de la lorgnette et la glisse dans le monocle. La lorgnette en a deux. Le Bureau prévoit tout.",
+    "verdict": "Mon verdict est le suivant. (elle met son monocle)",
+    "disparait": "Le petit bout. Mme Parangon devient une bille, puis un point, puis une affaire intérieure."
+  },
+  "chute": {
+    "roule": "La grand-place. Mme Parangon tombe du ciel et roule jusqu’au guichet. Elle est ronde, donc elle roule bien.",
+    "ticket": "Avez-vous un ticket ?",
+    "directrice": "Je suis la directrice.",
+    "geant": "Alors vous passerez après monsieur, qui est un géant.",
+    "girafes": "Ces girafes sont à l’envers.",
+    "chevilles": "Bonjour, chevilles."
+  },
+  "parangon": {
+    "regard": "Une sphère sur deux pointes de compas. Elle regarde ma cravate, qui se redresse.",
+    "salut": "Il est midi moins un trait. Tenez-vous droit.",
+    "salut2": "Vous penchez encore. À gauche. De deux degrés.",
+    "lorgnette": "Je ne regarde jamais par le petit bout. On y voit des détails.",
+    "cale": "Rangez cela. (elle a tendu la main, puis l’a reprise) C’était sous la porte. Cela n’a pas de nom.",
+    "cornet": "Ce n’est pas droit. Mettez-le quelque part où je ne le verrai pas. En l’air, par exemple.",
+    "objet": "Mesuré ? Non ? Alors je ne l’ai pas vu.",
+    "vide": "Un monde réussi est vide. Celui-ci fait du bruit.",
+    "quel": "Quel bruit ? Écoutez-les, au moins. Ils parlent.",
+    "entends": "Je n’entends rien. Quelques grésillements. On ne discute pas avec un grésillement.",
+    "entrer": "Entrer là-dedans ? Par le petit bout ? Je suis la directrice, monsieur. J’entre par le gros.",
+    "monocle": "Je l’essuie avant chaque verdict. Un verdict sur une poussière, cela s’est vu : c’était une île.",
+    "petite": "Mme Parangon, à la taille de tout le monde. Elle a l’air d’avoir perdu quelque chose. Trois mètres, à peu près.",
+    "assise": "Elle s’est assise. Par terre. De travers. Elle tient son petit monde sur les genoux.",
+    "mouillee": "(elle regarde sa main mouillée) Je n’avais jamais eu de temps qu’il fait.",
+    "poche": "Elle regarde ma sacoche. Il y a là-dedans quelque chose qui est à elle.",
+    "attend": "J’attends la signature. (elle ne regarde pas l’heure)",
+    "dessin": "Conforme au dessin. C’est la première fois que je regarde le dessin.",
+    "objet2": "Je n’ai besoin de rien. (un temps) De rien de tout cela."
+  },
+  "ecouter": {
+    "fremit": "Le cornet de Vrac frémit. On entend, tout petit, quatre cent douze personnes qui disent la même chose, presque ensemble.",
+    "rien": "Je n’ai rien entendu. (elle essuie son monocle) De conforme.",
+    "pose": "Elle pose le monocle sur le pupitre, le temps de prendre son élan pour le verdict."
+  },
+  "temoin": {
+    "trois": "Trois fautes. Girafes, coins, soleil. Vous avez quelqu’un à me présenter, je suppose ?",
+    "encore": "Je vous écoute. De très près, apparemment.",
+    "deja": "Je l’ai déjà entendu. Je m’en souviens fort bien. Au suivant.",
+    "girafes": "On ne tient pas debout sur le menton.",
+    "girafes2": "On ne tient pas debout sur des compas non plus, chevilles. Et pourtant on se parle.",
+    "coins": "Quatre cent douze coins, quatre cent douze noms. (elle tourne les pages) Tout est… tout est à sa place.",
+    "coins2": "On vous en a gardé un, madame. Il donne sur deux côtés.",
+    "soleil": "Un soleil avec un interrupteur. Et on se lève pour lui. Depuis 2 192 matins. Sans contremaître ?",
+    "soleil2": "Avec un réveil, madame. On se le passe.",
+    "girafes_registre": "Il n’y a pas une seule girafe dans ce registre. J’ai vérifié à G.",
+    "girafes_tableau": "Les girafes allument le soleil ? Avec quoi ? (elle regarde les sabots) Non.",
+    "coins_germaine": "Une girafe n’a pas d’avis sur la géométrie.",
+    "coins_tableau": "Ce papier parle du matin. Je vous parle de la mer.",
+    "soleil_germaine": "Elle dit que le soleil est en bas. Témoin irrecevable.",
+    "soleil_registre": "Des coins. Un soleil n’a pas de coins. Encore heureux.",
+    "pleut": "Il se met à pleuvoir. Mme Parangon regarde l’eau tomber sur les poireaux, puis sa main.",
+    "pleut2": "Il pleut. Aucun de mes mondes n’a jamais… (elle s’arrête) C’est mesuré ?",
+    "arrose": "Non. C’est arrosé."
+  },
+  "cale": {
+    "tot": "Rangez cela. Nous parlions des fautes des autres.",
+    "tient": "Odilon lui montre la cale de porte. Elle la reprend, vite, et la tient contre elle.",
+    "essai": "Celui-là, c’était un essai.",
+    "garde": "Vous l’avez gardé.",
+    "porte": "Il fallait bien caler la porte.",
+    "regle": "(très droite, un peu mouillée) Dernier article du règlement. Un monde est terminé quand son auteur le signe. Celui-ci n’est pas signé. Je ne gomme que les mondes terminés. Trouvez-moi l’auteur.",
+    "moi": "(il lève la main, comme à l’école) C’est moi. C’est… Oui. C’est moi.",
+    "sort": "Théodule repart par le gros bout de la lorgnette, chercher une plume. Il dit où il va, et pour combien de temps. Trois fois."
+  },
+  "signer": {
+    "presque": "J’ai la plume, j’ai le désert. J’écris : « Presque Théodule. » (il cherche son approbation) On peut mettre « presque » ?",
+    "bafouille": "Ce monde est ter… est ter… est terriblement bien commencé.",
+    "pas_encore": "Pas encore. Il manque quelqu’un en bas de la page.",
+    "nom": "Ils ont un fleuve à baptiser. Il leur faudrait votre nom.",
+    "nom2": "Un fleuve ? Il n’y a pas de… Oh. Avec mon nom ? Mon nom, sans rien devant ? (il lève la gomme, au cas où)",
+    "plume": "Hé ! Et je signe avec quoi, moi ? (il reprend la plume, il garde la gomme)",
+    "gomme": "Odilon tend la main. Théodule regarde la plume, puis la gomme. Il lui donne la gomme.",
+    "sans": "C’est la première. Celle du bus. (il respire) Bon.",
+    "signe": "Il signe. L’encre bleue coule entre les dunes. En bas, on court avec des seaux, des barques et un discours.",
+    "termine": "Ce monde est terminé.",
+    "coins": "La mer a des coins.",
+    "expres": "Oui. (il ne gomme rien) C’est fait exprès.",
+    "conforme": "(très bas) Conforme… au dessin."
+  },
+  "recu": {
+    "demande": "Dernière formalité, géant. Votre reçu dit : « Objet perdu : une planète. Propriétaire : un créateur. » Relisez. Nous n’étions pas perdus, nous étions là.",
+    "planete_createur": "C’est ce qui était écrit. C’est ce qui était faux.",
+    "planete_planete": "Nous nous appartenons, c’est entendu. Mais on ne se rend pas soi-même. J’ai essayé, au guichet.",
+    "planete_bus": "Le bus n’a jamais voulu de nous. Il l’a dit plusieurs fois, dans les virages.",
+    "createur_createur": "Un créateur qui se perd lui-même et se rend à lui-même ? Il a essayé six ans.",
+    "createur_bus": "Il y a laissé sa meilleure idée. C’est bien assez pour un bus.",
+    "gomme_createur": "Il l’a cherchée six ans. Laissez-le ne pas la retrouver.",
+    "gomme_planete": "Une gomme ? À nous ? Géant, un peu de tact.",
+    "gomme_bus": "Je ne tamponne pas pour une gomme.",
+    "bon": "(elle tamponne) « Objet perdu : un créateur. Propriétaire : la planète Brouillon. Rendu en bon état, un peu flou. »",
+    "marge": "Dans la marge, une ligne est barrée, d’une écriture bien droite : « Il nous a oubliés. »"
+  },
+  "epilogue": {
+    "fleuve": "Le fleuve Signature se lit très bien depuis l’observatoire. L’accent est devenu une île. On s’y baigne le jeudi.",
+    "fete": "Les Patients et les Coursiers ne font plus qu’une file. Une fois l’an, c’est la fête de la Gomme : on n’efface rien, et on dîne.",
+    "coin": "Je passe mes dimanches ici. Coin 413. Il est un peu de travers. (il ne gomme rien)",
+    "arrose": "J’ai mis une cale neuve à ma porte. L’autre est sur mon bureau. Je l’arrose. Très légèrement.",
+    "vrac": "Ce matin-là, Vrac a vendu à Théodule un nuage de poche. Un petit. Il a fait un paquet cadeau.",
+    "lumiere": "Odilon. Reçu bien reçu. Quant à ce que votre moine a vu de son étagère : la lumière sous la porte est une ampoule oubliée.",
+    "renvoi": "En bas de la feuille, en tout petit : « Ne vous en occupez pas. Je m’en occupe. »",
+    "bus": "Le soir, dans le bus du retour, Odilon raconte sa journée à son voisin. Il n’oublie rien sur le siège.",
+    "raconte": "… puis j’ai posé le sandwich à côté de la capitale, et la girafe a remercié mes chevilles.",
+    "applaudit": "Tout le bus applaudit.",
+    "magnifique": "Magnifique. Le coup du sandwich étiqueté ! Vous concourez dans quelle catégorie ?",
+    "vrai": "Mais c’est vrai.",
+    "personnage": "Et il reste dans le personnage ! (il écrit) Je vous inscris.",
+    "carton": "Il lui tend un carton doré. « Championnat du monde du mensonge. Bobard-les-Bains. Candidat n° 13. »"
+  }
+}

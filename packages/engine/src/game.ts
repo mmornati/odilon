@@ -108,7 +108,7 @@ export class Game {
     this.run++;
     this.skip?.();
     this.closePop();
-    this.view.classList.remove('od-dark', 'od-fade');
+    this.view.classList.remove('od-dark', 'od-fade', 'od-iris');
     this.sound.scene('titre');
     const saved = store.get<Save>(this.saveKey);
     const usable = !!saved && validState(this.ep, saved.state);
@@ -264,11 +264,13 @@ export class Game {
       if (e.e === 'say') await this.say(e.who, e.key, shown);
       else if (e.e === 'state') { shown = e.state; this.stage.sync(e.state); }
       else if (e.e === 'scene') {
-        this.view.classList.add('od-fade');
-        await this.wait(320);
+        const cut = e.by ? 'od-iris' : 'od-fade';
+        if (e.by) this.sound.play('lorgnette');
+        this.view.classList.add(cut);
+        await this.wait(e.by ? 520 : 320);
         await this.stage.enter({ ...last, scene: e.scene, from: e.from });
         this.sound.scene(this.ep.scenes[e.scene]!.music);
-        this.view.classList.remove('od-fade');
+        this.view.classList.remove(cut);
         this.toast(this.t(`lieu.${this.ep.scenes[e.scene]!.art ?? e.scene}`), 'lieu');
       } else if (e.e === 'walk') { this.skip = () => this.stage.hurry(); await this.stage.walk(...e.to, true); this.skip = null; }
       else if (e.e === 'dark') { this.view.classList.toggle('od-dark', e.on); await this.wait(900); }

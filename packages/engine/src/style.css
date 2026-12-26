@@ -24,6 +24,9 @@ html, body { margin: 0; height: 100%; background: var(--ink); overscroll-behavio
 .od-view { cursor: default; }
 .od-view > canvas { position: absolute; inset: 0; transition: opacity .3s; }
 .od-fade > canvas, .od-fade .od-bubble, .od-dark > canvas { opacity: 0; } .od-dark > canvas { transition-duration: .8s; }
+/* Par la lorgnette : l'image se ferme en rond, puis se rouvre. */
+.od-view > canvas { clip-path: circle(75% at 50% 50%); transition: opacity .3s, clip-path .5s ease-in-out; }
+.od-iris > canvas { clip-path: circle(0% at 50% 50%); } .od-iris .od-bubble { opacity: 0; }
 .od-zones { position: absolute; inset: 0; }
 .od-zone { position: absolute; background: none; border: 0; padding: 0; border-radius: 1.2em; }
 .od-zone::after { content: ''; position: absolute; left: 50%; top: 50%; width: 1.3em; height: 1.3em; margin: -.65em; border-radius: 48% 52% 55% 45%; background: var(--paper); border: .24em solid var(--ink); opacity: 0; transform: scale(.4); transition: .2s; pointer-events: none; }

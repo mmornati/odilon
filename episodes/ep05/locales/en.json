@@ -1,0 +1,1640 @@
+{
+  "titre": {
+    "serie": "The Lost Property Office",
+    "episode": "Episode 5",
+    "nom": "The Forgotten Planet",
+    "partie": "In three acts"
+  },
+  "fin": {
+    "titre": "The end of The Forgotten Planet",
+    "texte": "The planet has been returned, and so has its creator. And somebody has just entered Odilon for the World Lying Championship.",
+    "bilan": "Lies made true: {n}"
+  },
+  "acte": {
+    "acte1": {
+      "menu": "Act 1"
+    },
+    "acte2": {
+      "menu": "Act 2",
+      "titre": "Act 2: The Great Absent-Minded One",
+      "texte": "Draft will be rubbed out tomorrow at noon exactly. Théodule has one night to correct his mistakes. Provided they are mistakes."
+    },
+    "acte3": {
+      "menu": "Act 3",
+      "titre": "Act 3: Almost",
+      "texte": "Noon. Mrs Parangon’s eraser is coming down on Smudge. Théodule has stayed below, with his own. Odilon does the running up and down."
+    }
+  },
+  "qui": {
+    "o": "Odilon",
+    "t": "Théodule Ébauche",
+    "m": "Mrs Parangon",
+    "v": "Maurice Vrac",
+    "p": "Paulette Smudge",
+    "g": "Germaine",
+    "f": "Brother Comma",
+    "h": "A resident",
+    "k": "The keeper of the edge",
+    "c": "A corner fisherman",
+    "a": "The Patients",
+    "b": "The Errandists",
+    "z": "All of Smudge, almost together",
+    "j": "The hat box",
+    "q": "Mrs Quittance, by pneumatic post",
+    "y": "A passenger on the bus",
+    "n": "Narrator"
+  },
+  "lieu": {
+    "cour": "The yard of the Worldworks",
+    "magasin": "Vrac’s stockroom",
+    "atelier": "Théodule’s workshop",
+    "planete": "Draft, seen from above",
+    "rature": "Smudge, capital of Draft",
+    "bord": "The edge of the world",
+    "girafes": "The giraffe meadows",
+    "port": "The harbour of the square sea",
+    "observatoire": "The observatory on Mount Ham-and-Butter",
+    "jury": "Mrs Parangon’s office",
+    "fleuve": "The Signature River"
+  },
+  "panneau": {
+    "redresser": "Stand up straight",
+    "manufacture": "THE WORLDWORKS",
+    "reserve": "STORES",
+    "rond": "A world is round,",
+    "regle": "regular and empty. Thank you.",
+    "fragile": "FRAGILE",
+    "habite": "and inhabited",
+    "oceans": "Oceans by the yard.",
+    "nuages": "Clouds by weight.",
+    "bulletin": "Report",
+    "presque": "Almost.",
+    "reclamations": "COMPLAINTS",
+    "arrete": "THE WORLD STOPS HERE",
+    "carton": "After that, it’s cardboard.",
+    "zero": "No. 0",
+    "devise": "ROUND. REGULAR. EMPTY.",
+    "objet": "It’s hanging perfectly well already."
+  },
+  "mensonge": {
+    "geant": {
+      "dit": "I am a giant.",
+      "faux": "Somebody very small would have to see me from very close.",
+      "vrai": "All of Smudge has seen my eye. There was a steeple in it."
+    },
+    "oublies": {
+      "dit": "He hasn’t forgotten you.",
+      "faux": "He left it on a bus for six years. I would need proof.",
+      "vrai": "He hides an upside-down giraffe behind every perfect mountain."
+    },
+    "termine": {
+      "dit": "This world is finished.",
+      "faux": "A world is finished when its author signs it. We’re short of an author.",
+      "vrai": "Signed, in the desert, in blue ink. Without “almost”."
+    },
+    "regarde": {
+      "dit": "This is none of my business.",
+      "faux": "It is my business. Very much so.",
+      "vrai": "It is no longer my business."
+    }
+  },
+  "cible": {
+    "boite": "The hat box",
+    "brouillon": "The planet Draft",
+    "reglement": "The roll against the wall",
+    "ecriteau": "The notice",
+    "fil": "The washing line",
+    "etiq_fil": "The dangling label",
+    "cheminee": "The chimney",
+    "porte_atelier": "The workshop",
+    "porte_reserve": "The stores",
+    "sortie_cour": "To the yard",
+    "montagnes": "The mountains",
+    "oceans": "The oceans",
+    "nuages": "The clouds",
+    "parfaits": "The worlds on the shelf",
+    "lorgnette_cale": "The spyglass under the shelf",
+    "reglement_cale": "The rules under the shelf",
+    "bache": "The tarpaulin",
+    "arrosoir": "The watering can",
+    "vrac": "Maurice Vrac",
+    "bulletin": "The pinned-up paper",
+    "suspendus": "The hanging worlds",
+    "gommes": "The erasers",
+    "tasse": "The mug",
+    "theodule": "Théodule Ébauche",
+    "z_ville": "Smudge, the capital",
+    "z_mont": "Mount Ham-and-Butter",
+    "z_desert": "The desert",
+    "z_mer": "The square sea",
+    "z_vallee": "Thumb Valley",
+    "z_pres": "The meadows, next to the town",
+    "z_bord": "The edge of the box",
+    "redresser": "The table",
+    "guichet": "The counter",
+    "affiches": "The poster",
+    "menu": "The menu board",
+    "barrieres": "The barriers",
+    "grand_place": "The town square",
+    "mont": "Mount Ham-and-Butter",
+    "habitants": "The residents",
+    "paulette": "Paulette Smudge",
+    "chemin_bord": "The road to the edge",
+    "vallee_loin": "Thumb Valley",
+    "pancarte": "The sign",
+    "ficelle": "The string",
+    "gardien": "The keeper of the edge",
+    "chemin_rature": "The road to Smudge",
+    "sortie_reserve": "To the stores",
+    "sortie_atelier": "To the workshop",
+    "mondes_caches": "The worlds under the tarpaulin",
+    "chemin_pres": "The road to the meadows",
+    "nuage": "The cloud",
+    "germaine": "Germaine",
+    "poireaux": "The vegetable patch",
+    "lac": "The lake",
+    "chemin_port": "The road to the harbour",
+    "registre_port": "The register",
+    "mer": "The square sea",
+    "bateau": "Paulette’s boat",
+    "tableau_port": "The duty roster",
+    "soleil": "The sun",
+    "interrupteur": "The switch",
+    "pecheur": "The corner fisherman",
+    "theodule_port": "Mr Nobody",
+    "dessin0": "The drawing at the top left",
+    "dessin1": "The drawing at the bottom, in the middle",
+    "dessin2": "The drawing at the bottom left",
+    "dessin3": "The drawing at the top, in the middle",
+    "dessin4": "The drawing on the far right",
+    "boite_voisine": "The box next door",
+    "volumes": "The nine volumes",
+    "files": "The two queues",
+    "virgule": "Brother Comma",
+    "theodule_obs": "Théodule, under the cap",
+    "descendre": "The footpath",
+    "gomme_ciel": "The sky",
+    "parangon": "Mrs Parangon",
+    "parangon_assise": "Mrs Parangon",
+    "portraits": "The portraits",
+    "cale": "The door wedge",
+    "porte_jury": "The door",
+    "monocle": "The monocle",
+    "sortie_jury": "To the office"
+  },
+  "verbe": {
+    "boite": {
+      "take": "Pull the string",
+      "use": "Shake"
+    },
+    "brouillon": {
+      "talk": "Listen closely",
+      "use": "Lean over it"
+    },
+    "porte_atelier": {
+      "use": "Go in"
+    },
+    "porte_reserve": {
+      "use": "Go in"
+    },
+    "sortie_cour": {
+      "use": "Go out"
+    },
+    "z_ville": {
+      "use": "Go there",
+      "talk": "Bring your eye close and blink"
+    },
+    "z_mont": {
+      "use": "Go there"
+    },
+    "z_desert": {
+      "use": "Go there"
+    },
+    "z_mer": {
+      "use": "Go there"
+    },
+    "z_vallee": {
+      "use": "Go there"
+    },
+    "z_pres": {
+      "use": "Go there"
+    },
+    "z_bord": {
+      "use": "Go there"
+    },
+    "redresser": {
+      "use": "Stand up straight"
+    },
+    "guichet": {
+      "use": "Take a ticket"
+    },
+    "grand_place": {
+      "use": "Look down the hole"
+    },
+    "mont": {
+      "use": "Climb it"
+    },
+    "chemin_bord": {
+      "use": "Go there"
+    },
+    "chemin_rature": {
+      "use": "Go there"
+    },
+    "sortie_reserve": {
+      "use": "Go there"
+    },
+    "sortie_atelier": {
+      "use": "Go there"
+    },
+    "bache": {
+      "take": "Lift it"
+    },
+    "chemin_pres": {
+      "use": "Go there"
+    },
+    "chemin_port": {
+      "use": "Go there"
+    },
+    "poireaux": {
+      "take": "Pick some"
+    },
+    "mer": {
+      "use": "Have a swim"
+    },
+    "bateau": {
+      "take": "Take down the sail"
+    },
+    "interrupteur": {
+      "use": "Press it"
+    },
+    "descendre": {
+      "use": "Go down"
+    },
+    "dessin0": {
+      "take": "Put it on the rail"
+    },
+    "dessin1": {
+      "take": "Put it on the rail"
+    },
+    "dessin2": {
+      "take": "Put it on the rail"
+    },
+    "dessin3": {
+      "take": "Put it on the rail"
+    },
+    "dessin4": {
+      "take": "Put it on the rail"
+    },
+    "cale": {
+      "take": "Pull it out"
+    },
+    "porte_jury": {
+      "use": "Push it"
+    },
+    "sortie_jury": {
+      "use": "Go there"
+    }
+  },
+  "objet": {
+    "tampon": "“RECEIVED” stamp",
+    "sandwich": "Labelled sandwich",
+    "reglement": "Rolled-up rules",
+    "etiquette": "Blank label",
+    "etiquette_recu": "Stamped label",
+    "carte": "Map of the valley",
+    "lorgnette": "Spyglass",
+    "goutte": "Drop of water",
+    "registre": "Register of corners",
+    "tableau": "Duty roster",
+    "page": "Last page",
+    "portevoix": "Megaphone",
+    "cornet": "Wood-shavings cone",
+    "cale": "Door wedge"
+  },
+  "vue": {
+    "tampon": "“Received.” It’s the only thing it can say, but it says it well.",
+    "sandwich": "Ham and butter. Labelled with my name, so it can’t get lost. It has served for six days.",
+    "sandwich_manger": "Not while I’m on duty. And not while it is, either.",
+    "reglement": "“Article one: a world is round, regular and empty.” Forty more follow. The last one: “A world is finished when its author signs it.”",
+    "etiquette": "A planet label. “Inhabitants:”, and it’s been crossed out in advance.",
+    "etiquette_recu": "“Received: your complaint. The Office.” In letters as tall as houses, for anyone living down there.",
+    "carte": "Eleven round folds and a little scar. A peculiar valley. I ought to look at it from a distance.",
+    "carte2": "Eleven folds and a scar. It’s not a valley, it’s a thumb. Now to find the rest of the gentleman.",
+    "lorgnette": "“Small end, small things.” The small one to go in, the big one to come back. Best not to mix them up.",
+    "goutte": "One drop. Somewhere, it’s a lake waiting to happen.",
+    "registre": "Four hundred and twelve corners, four hundred and twelve names. “Nobody goes round in circles.”",
+    "tableau": "“Switch on the sun.” 2,192 mornings, one name per morning. Not a single absence.",
+    "page": "The last page of the complaint. It’s been out in the wind. I won’t read it without its owner.",
+    "portevoix": "Paulette’s megaphone. It’s still warm.",
+    "cornet": "A cone for wood shavings. Turned over a very small noise, with an ear above it, it becomes something else.",
+    "cale": "A dented little world, signed P. In the handwriting of a child who’s trying hard."
+  },
+  "sortie": {
+    "objet": "It’s a way through, not a counter."
+  },
+  "intro": {
+    "mission": "Odilon. One hat box, found in a suitcase, found on a train. It is protesting. Return it to the Worldworks, where they swear nothing has been lost. Take a sandwich.",
+    "muret": "End of the line. Odilon puts the hat box down on the low wall. The hat box clears its throat.",
+    "plainte": "We wish to lodge a complaint.",
+    "qui": "Against whom?",
+    "vous": "We’ll start with you. It’s more convenient, you’re here.",
+    "motif": "On what grounds?",
+    "train": "The train. The bends. A suitcase that talked in its sleep."
+  },
+  "boite": {
+    "regard": "“Fragile and inhabited.” The knot is beautifully tied. It’s tied from the inside.",
+    "tirer": "Annex 12: attempted break-in.",
+    "dedans": "The string pulled back. It’s tied from the inside.",
+    "secouer": "I’ve been asked not to. I’m not often asked something so simple.",
+    "tampon": "Don’t stamp anything. We have roofs.",
+    "sandwich": "What’s that smell of ham? Answer us, it’s the only point that interests us.",
+    "objet": "Put that on the ground, slowly, and step back.",
+    "qui": "The planet Draft. Smudge, capital city. Four hundred and twelve inhabitants, one sea, one desert, some giraffes.",
+    "combien": "In a hat box.",
+    "combien2": "We didn’t choose the packaging.",
+    "virages": "Thirty-one bends, sir. At every bend, the sea changes corners.",
+    "valise": "The suitcase isn’t to blame. It was dreaming.",
+    "valise2": "It was dreaming about violets. That’s Annex 7.",
+    "ordre": "We’ve been told that before. We were told that for six years, on a bus. We stayed shut."
+  },
+  "ouvrir": {
+    "silence": "A silence. Then very small footsteps, a great many of them.",
+    "glisse": "The string slides off by itself. The lid lifts. Underneath, there is a horizon.",
+    "premier": "In six years, you’re the first one to ask.",
+    "planete": "I was expecting a hat."
+  },
+  "choix": {
+    "boite": {
+      "qui": "Who are you, exactly?",
+      "virages": "Tell me about those bends.",
+      "ordre": "Open up, please. It’s regulations.",
+      "ouvrir": "Would you like to open up?",
+      "partir": "I’ll let you think it over."
+    },
+    "vrac": {
+      "metier": "What do you sell, exactly?",
+      "planete": "Would you have lost a planet?",
+      "fabrique": "Who makes the worlds here?",
+      "petit": "Have you nothing small?"
+    },
+    "theodule": {
+      "planete": "Would you have lost a planet?",
+      "mondes": "Do you make all these worlds?",
+      "presque": "Which world was the “Almost” for?",
+      "vallee": "I have one to return to you."
+    },
+    "guichet": {
+      "plainte": "I’ve come about the complaint.",
+      "geant": "I am a giant.",
+      "matin": "I was one this morning.",
+      "chaise": "It depends on the chair.",
+      "dernier": "Have you ever seen any giants?",
+      "yeux": "I have two of them, you know.",
+      "recu": "What sort of receipt do you want?",
+      "manger": "Are you hungry?",
+      "createur": "And the One who made you?",
+      "partir": "I’ll be back. Really."
+    },
+    "theodule2": {
+      "liste": "What’s on the list?",
+      "reste": "And what if we corrected nothing?",
+      "girafes": "The giraffes make it rain.",
+      "cachee": "I looked behind a mountain.",
+      "venir": "Come to Smudge with me.",
+      "invite": "Paulette has invited you.",
+      "casquette": "Lend him your cap"
+    },
+    "vrac2": {
+      "monde": "Did you see him make the planet?",
+      "goutte": "Would you have a drop of water?",
+      "baches": "What’s under the tarpaulin?",
+      "directrice": "And the director?"
+    },
+    "paulette2": {
+      "conclusion": "How does your complaint end?",
+      "nuit": "What happened to the sun?",
+      "tour": "Let me take your sun duty.",
+      "lui": "What if he came back?",
+      "oublies": "He hasn’t forgotten you."
+    },
+    "germaine": {
+      "endroit": "Don’t you want to be the right way up?",
+      "arbres": "Have you never felt like grazing on the trees?",
+      "poireaux": "Your leeks are thirsty.",
+      "boire": "I’ve brought you a lake.",
+      "createur": "Do you remember him?",
+      "partir": "Goodbye, madam."
+    },
+    "pecheur": {
+      "coin": "How many corners does your sea have?",
+      "ronde": "What if it were rounded off?",
+      "registre": "May I take a copy of the register?",
+      "partir": "I’ll give you your corner back."
+    },
+    "suite": {
+      "sauver": "“… save another world.”",
+      "recueillir": "“… gather my thoughts.”",
+      "rien": "“… do nothing at all.”",
+      "monsieur": "Ask the gentleman under the cap.",
+      "partir": "I’ll meditate on the rest."
+    },
+    "theodule3": {
+      "chercher": "What were you going to do, that day?",
+      "volumes": "Have you read the nine volumes?",
+      "tenir": "Are you holding up?",
+      "partir": "I’ll let you breathe."
+    },
+    "voisine": {
+      "nom": "Was there a name on it?",
+      "regarde": "This is none of my business.",
+      "taire": "Say nothing"
+    },
+    "paulette4": {
+      "attendre": "What do you want to tell her?",
+      "page": "What did you do with the last page?",
+      "sourde": "Up there, she can’t hear a thing."
+    },
+    "parangon": {
+      "arreter": "There are people on that planet.",
+      "entrer": "Go and see for yourself.",
+      "monocle": "You wipe that monocle a lot.",
+      "ecouter": "Listen.",
+      "partir": "I’m straightening up, madam."
+    },
+    "vrac3": {
+      "gommer": "Is she really going to do it?",
+      "cornet": "Would you have a small cone?",
+      "porte": "And the door to her office?"
+    },
+    "temoins": {
+      "titre": "Three faults, three witnesses",
+      "debuts": "The fault…",
+      "fins": "… and its witness",
+      "coller": "Introduce",
+      "girafes": "The upside-down giraffes",
+      "coins": "The corners of the sea",
+      "soleil": "The sun with a switch",
+      "germaine": "Germaine",
+      "registre": "The register of corners",
+      "tableau": "The duty roster",
+      "partir": "One moment, madam."
+    },
+    "signer": {
+      "termine": "This world is finished.",
+      "fleuve": "They have a river to christen.",
+      "plume": "Take the pen from him",
+      "gomme": "Take the eraser from him",
+      "partir": "Take your time. But not six years."
+    },
+    "recu": {
+      "titre": "Correct the receipt",
+      "debuts": "Lost item:",
+      "fins": "Owner:",
+      "coller": "Sign",
+      "planete": "the planet Draft",
+      "createur": "a creator",
+      "gomme": "an eraser",
+      "bus": "the bus company",
+      "partir": "I’ll read it again."
+    }
+  },
+  "brouillon": {
+    "regard": "An entire planet, with a right-angled sea. From here, something seems to be moving.",
+    "parler": "There’s a murmur, then the sound of a door, then someone saying “Next”.",
+    "loin": "They’re too far away. Or I’m too big, it comes to the same thing.",
+    "objet": "I need to choose the spot. One doesn’t just put a thing down “on a planet”.",
+    "regard2": "It’s day in the box and night in the workshop. No one thought to synchronise them.",
+    "nuit": "It’s night in there. A cardboard night, with little lit-up windows.",
+    "midi": "Draft, on the desk, right in the middle, perfectly straight. It’s been measured.",
+    "signe": "Draft, signed. It leans a little. Nobody is straightening it.",
+    "cornet": "… a thing… change… a thing…"
+  },
+  "reglement": {
+    "regard": "The rules of the Worldworks. A yard long, not counting the exceptions.",
+    "prendre": "I’m borrowing it. No one had ever unrolled it, that’s the original ribbon.",
+    "objet": "The rules don’t provide for that. I checked the thickness."
+  },
+  "ecriteau": {
+    "regard": "“A world is round, regular and empty. Thank you.” It’s the “thank you” that worries me."
+  },
+  "fil": {
+    "regard": "Planets hung out to dry. The one with the ring is dripping slightly.",
+    "prendre": "They’re still damp. And I haven’t got a planet basket.",
+    "objet": "That would take a more serious clothes peg."
+  },
+  "etiq_fil": {
+    "regard": "A blank label. The planet hasn’t got a name yet, but it has a drying date.",
+    "prendre": "Blank, and the right size for a planet. One never has enough labels.",
+    "tampon": "I’m not going to acknowledge receipt of a planet that’s drying."
+  },
+  "cheminee": {
+    "regard": "A planet has got caught on the chimney. Nobody seems to be in a hurry."
+  },
+  "porte_atelier": {
+    "regard": "The workshop. Someone is rubbing something out in there."
+  },
+  "porte_reserve": {
+    "regard": "The stores. It smells of fresh mountain."
+  },
+  "sortie_cour": {
+    "regard": "The yard, the washing line, the open air."
+  },
+  "montagnes": {
+    "regard": "Three mountains, with eternal snow. Guaranteed for two years.",
+    "prendre": "You lift a mountain with your knees. You haven’t got the knees."
+  },
+  "oceans": {
+    "regard": "Rolls of ocean. The end that sticks out is still wet.",
+    "prendre": "How many yards? I don’t cut anything under a thousand."
+  },
+  "nuages": {
+    "regard": "Loose clouds, and a few sunsets in jars.",
+    "prendre": "If you take one, take them all. On its own, it cries."
+  },
+  "parfaits": {
+    "regard": "Round, regular, empty worlds. Like bowling balls with a degree.",
+    "prendre": "Sold by the dozen. Nobody wants any, but by the dozen."
+  },
+  "rayon": {
+    "objet": "Nothing open goes on my shelves."
+  },
+  "lorgnette_cale": {
+    "regard": "A spyglass. It’s holding up the shelf all on its own. One small end, one big end, and two oceans on top.",
+    "non": "Hands off! Without that, I’d have two oceans on my feet. I’d need something just as long, and just as useless.",
+    "sandwich": "A sandwich? Under two oceans? It’ll get soggy.",
+    "objet": "Too short. I need length."
+  },
+  "echange": {
+    "soutient": "Exactly the right length. It’s the first time the rules have ever supported anything.",
+    "bouts": "A spyglass. There’s an inscription: “Small end, small things.”"
+  },
+  "reglement_cale": {
+    "regard": "The rules are holding up two oceans. They’ve never been so respected.",
+    "non": "Oh no. For once, we’re applying them.",
+    "objet": "Leave it, it’s holding. Don’t even look at it too hard.",
+    "article": "The end of the roll is sticking out. Last article: “A world is finished when its author signs it.” Nobody had ever read that far."
+  },
+  "bache": {
+    "regard": "A tarpaulin, with round things underneath. The floor is wet all around it.",
+    "non": "That’s private. It’s… it’s potatoes.",
+    "regard2": "The tarpaulin. There’s a puddle round it. Potatoes don’t usually need that much water.",
+    "leve": "You asked me for a drop. You, I can show. (he lifts the tarpaulin)",
+    "jolis": "Those aren’t potatoes.",
+    "arrose": "The lad’s worlds. Rejected. They’re perfect, nothing grows on them. I water them anyway, you never know."
+  },
+  "arrosoir": {
+    "regard": "A well-worn watering can, in a stockroom without a single plant.",
+    "non": "Leave the watering can alone. It’s for… the dust.",
+    "regard2": "The watering can. It’s still full. Nobody would miss one drop of that.",
+    "demander": "Ask me. You don’t help yourself here, you ask."
+  },
+  "vrac": {
+    "regard": "A beard of wood shavings, and a mountain under one arm, the way others carry a newspaper.",
+    "salut": "Mind the mountain. You’re here for something big, I hope?",
+    "salut2": "Still no volcano? I’ve got one that’s getting impatient.",
+    "sandwich": "No thanks, I’ve already had a hill.",
+    "lorgnette": "Keep it. Small things and me, we’ve never been introduced.",
+    "objet": "Is it by the yard or by weight? Then it’s not for me.",
+    "metier": "Oceans go by the yard. Clouds go by weight. And weight is heavy.",
+    "nuage": "A cloud is heavy?",
+    "lourd": "A cloud with worries, yes.",
+    "planete": "An inhabited planet? That didn’t come from here. We only sell empty. And I don’t fit in the box.",
+    "volcan": "I tried, with a volcano.",
+    "fabrique": "Young Ébauche, in the workshop. Twenty-four years old, thirty erasers. He makes perfect worlds. He looks as if he’s apologising every time.",
+    "petit": "Something small? Nobody asks for small, here.",
+    "petit2": "Do you miss it?",
+    "petit3": "I never said that. (he puts a mountain away, twice)",
+    "regard2": "He’s holding the watering can behind his back. It sticks out on both sides.",
+    "soir": "I wasn’t watering. I was counting the drops. For the inventory.",
+    "goutte": "Don’t give it back. Once a drop’s been given, it’s given.",
+    "registre": "That’s written very small. (he leans in) It’s pretty, very small.",
+    "monde": "He made the one in the box in three nights. He was laughing to himself. Since then he makes worlds in ten minutes, and he doesn’t laugh.",
+    "bache_oui": "Lift it, go on. With your knees.",
+    "bache_non": "Potatoes, I tell you. Round ones. Blue ones.",
+    "directrice": "Mrs Parangon? She likes things straight. She once straightened a volcano. It never got over it.",
+    "regard3": "He’s put all his mountains down. He’s biting his shavings.",
+    "midi": "Noon. I’ve watered them twice. I didn’t know what else to do.",
+    "cale": "Well, well. I wondered where that had got to. I was the one who sold her the paint, when she was little.",
+    "portevoix": "It’s minuscule! (he holds it between two fingernails) You must be able to hear yourself think in there.",
+    "gommer": "She’s rubbed out eleven worlds. None of them had asked for anything. This is the first one to answer back.",
+    "porte": "It won’t shut. It’s crooked. She wedges it with some old thing of hers, she won’t say what. Take that out, the door slams, and nobody gets out."
+  },
+  "bulletin": {
+    "regard": "A report, signed P. A single word, in red ink: “Almost.” The pin was pushed in very hard.",
+    "prendre": "Leave it. I reread it. (he rubs out the air) I don’t reread it.",
+    "tampon": "That has been received quite enough."
+  },
+  "suspendus": {
+    "regard": "Perfect worlds, hanging from the ceiling. None of them casts a shadow, that would be a flaw."
+  },
+  "gommes": {
+    "regard": "Thirty erasers. Not a single pencil.",
+    "prendre": "Not that one! That’s the one for regrets. The other is for small regrets.",
+    "objet": "Don’t put anything there, I might rub it out by accident.",
+    "regard2": "Thirty erasers. That’s a lot, for someone who only ever made one crooked world.",
+    "seul": "He isn’t using them any more. I’ll let them rest.",
+    "objet2": "The erasers have enough to do as it is."
+  },
+  "tasse": {
+    "regard": "A mug covered in paint. There’s a print on it, in blue. A thumb.",
+    "prendre": "That’s my mug. It’s a failure as well, the handle is on the wrong side.",
+    "deja": "Eleven folds, one scar. Already checked, on my fingers.",
+    "plis": "Odilon lays the map beside the mug. Eleven folds. Eleven folds. One little scar. One little scar.",
+    "trouve": "This gentleman put his thumb on a world. I must ask him which one.",
+    "rapport": "A map and a mug. I don’t see the connection yet. I’d need to see that valley for real, from a distance.",
+    "sandwich": "Not in the mug, it’s already eaten.",
+    "objet": "Careful, the handle’s only holding out of politeness."
+  },
+  "theodule": {
+    "regard": "Hair like crumpled paper and an apron full of erasers. He erases the air after speaking.",
+    "salut": "Hello. Well, hel… No. (he rubs out the air) Hello.",
+    "salut2": "You again. That’s very g… That’s rather… Yes.",
+    "carte": "A valley? Never seen it. (he puts his hands in his pockets)",
+    "carte2": "He has already hidden his thumb. I might as well tell him straight out.",
+    "sandwich": "I eat when a world turns out well. I’m quite slim.",
+    "etiquette": "Is there a line for “Inhabitants”? Cross it out. Cross it out properly.",
+    "objet": "Does it need correcting? No? Then I don’t know what to do with it.",
+    "jamais": "I’ve never made a planet. (he rubs out the air) Or only a small one. (he rubs) Or else it was someone else.",
+    "gomme": "Three sentences. He left me one.",
+    "mondes": "Round. Regular. Empty. Mrs Parangon says they meet the standard. She never says “pretty”.",
+    "vides": "And what do you think of them?",
+    "vides2": "Empty.",
+    "presque": "That was for another world. An old one. I mislaid it. I was on a bus. I was coming back, I was just getting off to…",
+    "presque2": "He rubs out the air so hard that the report flutters.",
+    "regard2": "He has already rubbed out half his list. It was the half where he said good evening.",
+    "soir": "Did you ask them? What did they say? No, don’t tell me. Do.",
+    "soir2": "What time is it? Don’t tell me. Tell the eraser.",
+    "goutte": "Water? You want me to do a watercolour? Now?",
+    "liste": "One: turn the giraffes over. Two: round off the sea. Three: adjust the sun. Four: (it’s been rubbed out).",
+    "demande": "And if I brought you proof that these mistakes are useful to someone?",
+    "demande2": "A useful mistake? There’s no such thing. (a pause) I’d need it in writing.",
+    "cachee": "There’s an upside-down giraffe behind every mountain.",
+    "cachee2": "You looked behind them.",
+    "cachee3": "I put one in every time. Tiny. It was just to keep my hand in. (he doesn’t rub it out)",
+    "casquette": "Théodule, under my cap. It looks as if the cap found him by the side of the road.",
+    "port": "They say good morning to one another. Did you hear? All of them. (he doesn’t rub anything out)",
+    "page": "It isn’t mine to read. It’s hers.",
+    "apres": "Thirty erasers. And now they’re going to discuss it in a volume ten.",
+    "salue": "I’ve been told “good evening, hat” three times. I think it’s working.",
+    "midi": "He’s counting his people. Each time he finds one too many. It’s him.",
+    "midi2": "I told them I was staying. They gave me a corner. Number 413. It’s very nice.",
+    "midi3": "Tell her that… No. Just tell her no.",
+    "signer": "Théodule, with a pen in one hand and an eraser in the other. Both are shaking, in different ways.",
+    "signe2": "It’s crooked. (he looks at it for a long time) I’m not touching it."
+  },
+  "aveu": {
+    "vallee": "It has a valley. With eleven folds and a little scar.",
+    "pouce": "Théodule looks at his thumb, then puts it in his pocket. He takes out an eraser. He puts the eraser in his mouth.",
+    "ratee": "It’s a failure. The sea has corners.",
+    "annexe": "They’ve noticed. It’s Annex 3.",
+    "ils": "… Who’s “they”?",
+    "porte": "The door opens by itself, because it is afraid of Mrs Parangon.",
+    "habite": "An inhabited world? Here? Not up to standard.",
+    "madame": "Madam, there are four hundred… (he rubs out the air) There are people.",
+    "midi": "It will be rubbed out tomorrow, at noon exactly. Not “around” noon, Mr Ébauche.",
+    "fin": "She straightens the planet with one finger and leaves. In the box, four hundred and twelve people wonder why everything is leaning."
+  },
+  "petit": {
+    "trop_grand": "I’m too big. If I put a foot in there, it would be an annex all by itself."
+  },
+  "z_vallee": {
+    "entrer": "Too many folds. I’d arrive creased.",
+    "regard": "A valley all in circles. Eleven folds, nice and regular.",
+    "etiquette": "It would slip into the folds and turn up again as Annex something.",
+    "sandwich": "The butter would melt into the folds. It’s no way to treat a valley.",
+    "regard2": "Eleven folds. He leaned there for a second, and there’s an inn already.",
+    "goutte": "It would make eleven little rivers. I’d be asked to name them."
+  },
+  "z_ville": {
+    "regard": "A town the size of a matchbox. There are people at the windows. They’re closing the shutters.",
+    "regard2": "Smudge. Someone’s waving at me. Or shaking a rug.",
+    "etiquette": "Regulations forbid acknowledging receipt of a town by flattening it.",
+    "sandwich": "Annex 41: shadow of a sandwich, without notice!",
+    "sandwich2": "Not on top, then. Next to it.",
+    "tampon": "Put that building away at once!",
+    "goutte": "Annex 43: flood! Take that back!",
+    "regard3": "Smudge, in the shadow of an eraser. They’re waving flags. I think they’re handkerchiefs.",
+    "cornet": "Too close, and it would make a volcano. It needs to hang above the box."
+  },
+  "z_mont": {
+    "regard": "My sandwich. There’s already snow on the summit, and a footpath.",
+    "etiquette": "It’s already labelled. It’s a model of its kind.",
+    "entrer": "The footpath is new, and the ink on the map is still wet. They’d tell me it’s not allowed.",
+    "goutte": "Soggy bread. I’d never forgive myself.",
+    "regard2": "Mount Ham-and-Butter. The whole town is climbing towards the observatory."
+  },
+  "z_desert": {
+    "regard": "A desert. In the middle, four barriers, around nothing.",
+    "regard2": "My label. They’ve already put benches on it.",
+    "sandwich": "In the sand? That would be disrespectful. To the sandwich.",
+    "goutte": "Not on the town square, it’s cardboard! We’ve only just swept it!",
+    "regard3": "“Théodule”, in blue ink. There are boats on it already."
+  },
+  "z_mer": {
+    "regard": "A square sea. The waves turn at right angles, taking care.",
+    "etiquette": "The ink would run. They’d read “devieceR”, and that would be yet another annex.",
+    "sandwich": "Hey! We’re fishing here! No croutons!",
+    "goutte": "We’ve already got some, thanks. It’s even numbered.",
+    "regard2": "The square sea. Everyone is in their corner, and everyone is holding hands. It’s quite a stretch.",
+    "entrer": "All the corners are taken, and everyone’s holding their breath. I’d make waves."
+  },
+  "z_pres": {
+    "regard": "Meadows, and two upside-down giraffes. They’re standing on their chins. They look perfectly fine.",
+    "etiquette": "Don’t even think about it, ankles. That’s our lunch.",
+    "regard2": "Two giraffes beside a lake. They drink upside down. It’s right side up for them.",
+    "regard3": "The giraffes are watching the eraser. From their point of view, it’s going up.",
+    "entrer": "Germaine has gone into town. She said she wanted a word with some ankles."
+  },
+  "z_bord": {
+    "regard": "The edge of the box. Pink cardboard, then the table, then everything else.",
+    "etiquette": "At the edge, it would fall off. A lost receipt: the Office would never recover.",
+    "sandwich": "Nobody lives out here but me. And I’m on a diet.",
+    "goutte": "The cardboard would warp. The world would have waves on its walls.",
+    "entrer": "The keeper is asleep. He’s put up a notice: “Edge closed, please don’t fall.”"
+  },
+  "poser": {
+    "non": "Not on people. It’s a rule I’ve just invented, and I like it.",
+    "vierge": "It’s blank. A receipt gets stamped first.",
+    "faim": "I’m not going to put a sandwich on people without knowing whether they’re hungry.",
+    "table": "The table hasn’t asked for anything.",
+    "papier": "The papers are for Théodule. They already know everything that’s in them down here.",
+    "cale": "A world on a world? There’d be trouble with the neighbours.",
+    "portevoix": "It came from down there. I’m not going to drop it on them.",
+    "cornet": "Not on it. Above it."
+  },
+  "redresser": {
+    "regard": "The table, as far as the eye can see. From down there, it must be the universe."
+  },
+  "place": {
+    "posee": "The label comes down on the desert, exactly between the barriers. A great “flap” raises a little sand.",
+    "balais": "The town square! It’s been delivered! It even has a hole!",
+    "annexe": "Receipt to the scale of the damage. Annex 1 is closed. Mind you, there are more."
+  },
+  "mont": {
+    "pose": "The sandwich settles next to the town, as gently as a hot-air balloon. The ground shakes all the same.",
+    "crie": "A mountain! It smells of butter!",
+    "annexe": "Annex 41, withdrawn. Replaced by a national holiday.",
+    "merci": "Nicely aimed, ankles.",
+    "regard": "Mount Ham-and-Butter, ten thousand feet of bread. You can see my name on the label, at the summit.",
+    "interdit": "The footpath opens tonight! Brother Comma is moving his observatory up there!",
+    "objet": "It has everything it needs. Butter and ham.",
+    "regard2": "Mount Ham-and-Butter. At the top, a little straw dome: Brother Comma’s observatory."
+  },
+  "arrivee": {
+    "ville": "He fell from the sky! With a hat on! Like everybody else!",
+    "desert": "Odilon lands in the sand, between the barriers, and lets himself be escorted into town.",
+    "desert2": "Not here, sir, it’s reserved. We don’t yet know what for.",
+    "mer": "Odilon falls into the sea, very near an angle. Somebody coughs.",
+    "coin": "You’re in my corner, sir.",
+    "pardon": "I beg your pardon. I was looking for the middle.",
+    "mer2": "Same wave, same cough. He is dropped off in Smudge, wrung out.",
+    "girafe": "Odilon lands on something warm, with four hooves pointing at the sky.",
+    "chevilles": "Good morning, ankles.",
+    "girafe2": "The giraffe drops him in town, without turning round. She’s already the wrong way round.",
+    "chevilles2": "You again, ankles. The town is that way. No, the other that way.",
+    "bord": "Halt! One more step and you’re in the packaging.",
+    "port": "This time Odilon aims next to the water. It’s night. Out on the sea, everybody is waiting in their corner.",
+    "pres": "From down here, the grass is a well-mannered forest. Something very tall is breathing, very close to the ground."
+  },
+  "oeil": {
+    "pourquoi": "Show them my eye? For no reason, that would be rude. Especially at this size.",
+    "assez": "They’ve seen enough of my eye. There are postcards already.",
+    "regarde": "The sky… The sky is looking at us.",
+    "silence": "Nobody move. Who’s taken a ticket?",
+    "cligne": "The eye blinks. It’s night, then day. Three people wish one another good night, then good morning.",
+    "fenetres": "Close the windows! (a pause) Open the windows. It’s a member of the public.",
+    "fait": "There. I think I’ve been seen."
+  },
+  "guichet": {
+    "regard": "The complaints counter. There’s a queue of one. It’s the president.",
+    "ticket": "You’re number 1. So am I. I’ll go first.",
+    "traverse": "Her turn comes. Paulette walks round the counter, greets herself, thanks herself, and comes back.",
+    "ouvert": "Giants don’t need a ticket. You wouldn’t fit in the queue.",
+    "objet": "Not on the counter. The counter is pending.",
+    "geants": "Complaints may only be handed over to giants. Are you a giant?",
+    "ferme": "“Closed. The president is at the harbour. Take a ticket, you never know.”",
+    "nuit": "The night counter. It’s the same one, with somebody yawning.",
+    "objet2": "The counter is asleep. I’m not pressing anything."
+  },
+  "affiches": {
+    "regard": "“Have you seen this giant?” There’s only an eye, drawn from memory. It’s all anyone ever saw of him."
+  },
+  "menu": {
+    "regard": "“Monday: crumb. Tuesday: cold crumb. Wednesday: scrapings of crumb.”",
+    "dimanche": "On Sundays, we look at Monday.",
+    "sandwich": "I’ll read the menu first. It’s only polite.",
+    "sandwich2": "Down here, my sandwich is as small as I am. It would make one more crumb. From up there, on the other hand…",
+    "regard2": "“Monday: ham. Tuesday: butter. Wednesday: both.” They’ve crossed out “crumb” with terrible care."
+  },
+  "barrieres": {
+    "regard": "“Site reserved for the town square.” There are barriers, an opening date, and no square.",
+    "etiquette": "Down here it’s the size of a ticket. It should be put down from above.",
+    "objet": "There’s a good place for that, but it isn’t this one."
+  },
+  "grand_place": {
+    "regard": "The town square. Pure cardboard, with my stamp in the middle. They sweep it in the direction of the lettering.",
+    "trou": "The hole for the string. There’s a draught coming out of it, and a faint smell of pneumatic tube."
+  },
+  "habitants": {
+    "regard": "Residents. They have very different hats and exactly the same worry.",
+    "matin": "Good morning! It is morning, isn’t it? Somebody switched it on, I believe.",
+    "girafes": "Don’t say anything to the giraffes. They think it’s us.",
+    "deborder": "Six years on a bus, sir. We know all the connections.",
+    "objet": "That’s kind, but where would I put it? I have one cupboard, and it’s three words wide.",
+    "jour": "It’s light! Who was on duty? You? We’ll put you on the stamps!",
+    "nuit": "The sun went out just like that. We didn’t even get to say good night.",
+    "nuit2": "Somebody will go and switch it on. Somebody always does.",
+    "midi": "We were told noon exactly. We’ve dressed for it.",
+    "midi2": "If we all hold hands, are we harder to rub out?"
+  },
+  "paulette": {
+    "regard": "President, clerk and complainant. As tall as a matchstick, megaphone included.",
+    "salut": "Take a seat. There are annexes.",
+    "salut2": "You were sitting down, I believe.",
+    "sandwich": "(she sniffs, with great dignity) At that size, it’s a bribe. Any bigger, and it would be a policy.",
+    "etiquette": "Blank. I sign many things, but not emptiness.",
+    "recu": "That’s a pocket receipt. Our troubles are not pocket-sized.",
+    "tampon": "Nice stamp. We had one like it, but it’s been used as the town hall.",
+    "objet": "Is it part of the file? No? Then it’s an annex.",
+    "regard2": "She’s holding up her complaint and her eyelids. Both are a strain.",
+    "soir": "The office is open at night. So are troubles.",
+    "registre": "The register of corners. Mine is number 1. It’s the best one for complaining.",
+    "tableau": "Not one absence in 2,192 mornings. It’s the only thing I don’t complain about.",
+    "goutte": "Not indoors, if you please.",
+    "conclusion": "There isn’t one. The last page… blew away. It was windy. Don’t press the point, I’ve got the wind in an annex.",
+    "nuit": "It goes out when the lid comes down. In the morning, one of us gets up and goes to switch it on, at the harbour.",
+    "lui": "If He came back? He’d correct us. That’s what creators do. (she hugs the complaint)",
+    "port": "She’s looking at the sea, very upright, like someone who has lost a page and knows where.",
+    "cachez": "What are you hiding behind your back? Give it here. Or don’t. Give it here.",
+    "attend": "My complaint has no last page. There. I’ve said it. That’s no reason to look at my boat.",
+    "midi": "She’s raised her voice, then her megaphone, then a chair.",
+    "ticket": "The case is moving forward. The director has taken a ticket. She’s queuing all by herself, it’s very moving.",
+    "cornet": "To hear us, it has to go up there. Down here, we can hear ourselves already.",
+    "cale": "An abandoned world? Give me its name, I’ll open a file.",
+    "attendre": "Forty yards of complaint, and just one sentence to say. You find me an ear, I’ll see to the mouth.",
+    "page": "I’ve folded it up in my sleeve. One keeps a letter close."
+  },
+  "geant": {
+    "bafouille": "I am a gi… a gi… a gifted amateur.",
+    "non": "That doesn’t go in the box marked “giant”.",
+    "non2": "The last one at least had an eye in the sky. See poster.",
+    "matin": "I was one this morning.",
+    "matin2": "I need an afternoon giant.",
+    "chaise": "It depends on the chair.",
+    "chaise2": "The chair is up to code, sir. You’re the one that’s pending.",
+    "dernier": "The last known giant was one finger tall. Just the one. That was already a lot.",
+    "dit": "I am a giant.",
+    "poussiere": "You’ve got a speck in your left eye.",
+    "clocher": "That was your steeple.",
+    "recu": "(she fills in a form as tall as she is) Giant. One. We’ve been expecting you for 2,192 mornings.",
+    "demandes": "Forty yards of complaint. In short: a receipt to the scale of the damage, something to eat, and the One who made us.",
+    "deux": "I have two. I only showed you that one.",
+    "deux2": "One will do. With two, we’d need two files."
+  },
+  "demande": {
+    "recu": "We’ve had a big problem. We need a big receipt.",
+    "taille": "How big?",
+    "taille2": "There are already barriers around it.",
+    "manger": "We’ve been dining on the same crumb since March. It has a name now. It’s awkward.",
+    "menu": "She points at the menu board, then looks away, out of modesty."
+  },
+  "createur": {
+    "parti": "That leaves Him. He went away six years ago, with these words: “Back in a moment, I’m just going to…”",
+    "phrase": "Just going to what?",
+    "trace": "He got off before the end. Here is His only trace: the valley where He leaned. Find Him.",
+    "encore": "One valley, eleven folds, one scar. They say you see it better from the edge of the world."
+  },
+  "chemin_bord": {
+    "regard": "The road to the edge. A sign says: “Dead end, but a fine view.”"
+  },
+  "chemin_rature": {
+    "regard": "The road to Smudge. It was drawn freehand."
+  },
+  "vallee_loin": {
+    "regard": "Eleven folds, all curved, and a little scar running across.",
+    "recule": "Odilon takes one step back. Then two. Then he looks at his own hand.",
+    "pouce": "It’s not a valley. It’s a thumbprint.",
+    "regard2": "A thumb two miles long. Somebody leaned there, with paint on.",
+    "objet": "It’s two miles away. I’m a terrible shot."
+  },
+  "pancarte": {
+    "regard": "“The world stops here. After that, it’s cardboard.” You can’t say you weren’t warned."
+  },
+  "ficelle": {
+    "regard": "The string from the box. From here, it looks like a ship’s mooring rope.",
+    "non": "Don’t touch! That’s how the world closes!"
+  },
+  "gardien": {
+    "regard": "The keeper of the edge. He makes sure nobody falls into the packaging.",
+    "monde": "Here’s the world. There’s the cardboard. You mustn’t mix them up.",
+    "apres": "And after the cardboard?",
+    "pouce": "Bus noises. But look at the valley instead, everyone comes for the valley.",
+    "photo": "For the valley, step back a little. Not too far. There, now you’re on the edge.",
+    "six": "Six years I’ve been keeping the edge. It hasn’t budged an inch. I’m rather proud.",
+    "sandwich": "I don’t eat at the edge. The crumbs fall into the void, and then I get letters.",
+    "objet": "Don’t put anything down at the edge. That’s where tidying starts, and tidying is the end."
+  },
+  "tamponner": {
+    "fait": "“Received.” My best handwriting, only bigger.",
+    "quoi": "I don’t stamp anything until I know what I’m receiving.",
+    "sandwich": "It’s already been received. Yesterday. With gherkins.",
+    "deja": "It already has one. With my name on it. I’d rather not create any doubt."
+  },
+  "combi": {
+    "tampon": "“Received” doesn’t go on that. It would be inaccurate.",
+    "sandwich": "I don’t mix business and lunch.",
+    "reglement": "The rules don’t like being mixed.",
+    "etiquette": "A label is for one thing at a time. That’s the whole point.",
+    "carte": "That won’t help me read the map.",
+    "goutte_lorgnette": "Condensation. Small things don’t need fog as well.",
+    "registre_tableau": "Four hundred and twelve corners, four hundred and twelve names, one sun. Everything is in its place, except the author.",
+    "lorgnette": "Through the small end it’s the same thing, only further from me.",
+    "goutte": "No. It’s one drop, it only gets one mistake.",
+    "papiers": "I don’t mix up papers. That’s how annexes are born.",
+    "cornet_portevoix": "One talks, the other listens. They’d get on well, but not in my satchel.",
+    "portevoix": "It makes quite enough noise on its own.",
+    "cornet": "The cone is waiting for a sound. That doesn’t make one.",
+    "cale": "I’m not wedging anything with it. It belongs to somebody."
+  },
+  "lorgnette": {
+    "viser": "I need to aim. You put a spyglass on the place you want to go.",
+    "sucre": "The small end, without aiming. A sugar bowl, somewhere. It’s clean. There’s nobody there. Someone around here would adore it."
+  },
+  "usage": {
+    "lorgnette": "Look through it",
+    "sandwich": "Eat it"
+  },
+  "note": {
+    "mission": "Assignment: return a protesting hat box to the Worldworks. They swear they’ve lost nothing.",
+    "noeud": "The box is tied from the inside. One doesn’t open people’s homes without asking.",
+    "planete": "In the box: the planet Draft, 412 inhabitants. Left on a bus six years ago.",
+    "bouts": "The spyglass: small end to go into small things, big end to come out.",
+    "reglement": "Last article of the rules: “A world is finished when its author signs it.”",
+    "bulletin": "On the workshop wall, a one-word report: “Almost.”",
+    "tasse": "On Théodule’s mug: a thumbprint, in blue paint.",
+    "theodule": "The one who makes the worlds is called Théodule Ébauche. He has thirty erasers and an apologetic look.",
+    "geants": "Smudge only talks to giants. Down there, I’m the same size as everyone. Up here, I’m not.",
+    "affiche": "The only giant Smudge ever saw was an eye in the sky.",
+    "demandes": "Paulette’s three demands: a receipt to the scale of the damage, something to eat, and their creator.",
+    "faim": "On the menu in Smudge: crumb, cold crumb, scrapings of crumb.",
+    "barrieres": "In the desert, four barriers guard the site of a town square that doesn’t exist.",
+    "place": "My label has become a town square. I should have taken more care with the margins.",
+    "mont": "My sandwich has become Mount Ham-and-Butter. I was hungry, but so were they.",
+    "carte": "“Back in a moment, I’m just going to…” The creator left an unfinished sentence and an eleven-fold valley.",
+    "empreinte": "Thumb Valley is well named. It’s a thumbprint.",
+    "pouce": "Same thumb on the valley and on the mug: the planet is Théodule’s.",
+    "corrections": "Three “faults” to correct before noon: the giraffes, the sea, the sun. Ask the residents what they think.",
+    "poireaux": "Smudge’s leeks only grow under the giraffes. Tonight, they’re dry.",
+    "soif": "Germaine tickles the clouds, the clouds laugh, it rains. But Germaine is thirsty. She needs a drop, a proper one, put down from above.",
+    "goutte": "I asked Vrac for a drop of water. He got another one in his eye.",
+    "pluie": "The upside-down giraffes make it rain. The right way up, there’d be a drought.",
+    "coins": "At the harbour, every resident has their own corner of the sea. Four hundred and twelve corners.",
+    "ronde": "On a round sea, nobody would know where to meet.",
+    "tour": "Every morning, someone gets up to switch on the sun. Tomorrow it’s Paulette, for the third time.",
+    "jour": "I switched on the sun. Four hundred and twelve good mornings.",
+    "manque": "The last page of the complaint “blew away”. Paulette is avoiding looking at her boat.",
+    "page": "The sail of Paulette’s boat: page 41 of 41.",
+    "peur": "Nothing left to correct. But Théodule thinks his people think they’ve been forgotten, and he’s right.",
+    "bache": "Vrac keeps Théodule’s rejected worlds, and waters them. They’re perfect. They deserve a closer look.",
+    "cachee": "In every perfect world, behind the mountain: an upside-down giraffe.",
+    "invite": "Paulette is willing to see him. No erasers, and he must take a ticket.",
+    "casquette": "Théodule would come, if he had something on his head.",
+    "venu": "I’ve lent my cap. My official capacity feels chilly.",
+    "suite": "“Back in a moment, I’m just going to…” At the observatory they’ve been meditating on the rest for six years. Somebody knows it.",
+    "chercher": "Théodule knows the end of the sentence. It’s up to him to say it.",
+    "dessins": "Five drawings to put in order. The shadow grows, then stoops.",
+    "voisine": "On the Office shelf, Draft’s neighbour was Box No. 0. Every night, someone came and sat in front of it, with a lamp.",
+    "nom": "There’s a name on Box No. 0. It begins with “O. Pass…” I know someone.",
+    "midi": "Noon. The eraser is coming down. Théodule has stayed below, with his own. It’s up to me to talk to the director.",
+    "sourd": "Mrs Parangon only hears crackling. Smudge needs to speak louder, and there has to be something to hear it with.",
+    "portevoix": "Paulette has entrusted me with her megaphone, for the people who never agree.",
+    "choeur": "Patients and Errandists are singing into the same megaphone. “Don’t change a thing.”",
+    "refuse": "She won’t go in by the small end of her own accord. A pity she can’t be got in by the monocle.",
+    "monocle": "She puts her monocle on the desk before each verdict. A lens can be swapped.",
+    "porte": "Only a wedge keeps the office door open. Without it, nobody gets out.",
+    "cale": "The door wedge is a dented little world, signed P.",
+    "article": "Last article of the rules: “A world is finished when its author signs it.”",
+    "dedans": "Mrs Parangon has entered a planet. She has not been rubbed out. That’s already more than she had planned for the others.",
+    "averse": "It rained on Mrs Parangon. She didn’t straighten anything.",
+    "signer": "Théodule must sign, up above, in the desert. He’s gone up to get a pen. He said how long he’d be.",
+    "recu": "“Lost item: one creator. Owner: the planet Draft. Returned in good condition, slightly blurred.”"
+  },
+  "but": {
+    "plainte": {
+      "titre": "A protesting box",
+      "ouvrir": {
+        "nom": "Get the box opened",
+        "regarder": "Look closely at how it’s closed.",
+        "demander": "Tied from the inside. How about asking politely?",
+        "fait": "Opened, from the inside, at my request."
+      },
+      "entrer": {
+        "nom": "Get in to see the complainants",
+        "longueur": "In the stores, a spyglass is used as a prop. Find something just as long and just as useless.",
+        "cale": "The rules are exactly the right length for Vrac’s shelf.",
+        "petit": "Lean over the planet and put the spyglass on the place you want to go.",
+        "fait": "In, by the small end."
+      },
+      "geant": {
+        "nom": "Be seen at the counter",
+        "guichet": "See Paulette, at the counter in Smudge.",
+        "cligner": "All they’ve ever seen of a giant is an eye. Go back out, lean over the town, and blink.",
+        "redire": "All of Smudge has seen my eye. Go back and tell Paulette.",
+        "fait": "A giant, on presentation of one eye."
+      }
+    },
+    "demandes": {
+      "titre": "Smudge’s three demands",
+      "recu": {
+        "nom": "A receipt to the scale of the damage",
+        "etiquette": "I need a blank label. There’s one drying in the yard.",
+        "tampon": "The label is blank, and I have a stamp.",
+        "grand": "Put it down from above, but not just anywhere. There are barriers in Smudge waiting for something.",
+        "desert": "The barriers are in the desert. So will the label be, soon.",
+        "fait": "Receipt delivered. They’re already playing bowls on it."
+      },
+      "manger": {
+        "nom": "Something to eat",
+        "menu": "Read the menu, in Smudge.",
+        "cote": "A sandwich would do. Next to the town, not on top of it.",
+        "fait": "One sandwich, ten thousand feet."
+      },
+      "createur": {
+        "nom": "The One who made them",
+        "avant": "The receipt and the meal first. Paulette goes by the order of the annexes.",
+        "paulette": "Ask Paulette what she knows about Him.",
+        "bord": "Go and look at Thumb Valley from the edge of the world.",
+        "tasse": "A thumb with paint on it. Up in the workshop, someone gets paint on their mug. Compare it with the map.",
+        "dire": "It’s Théodule. Tell him I have one to return to him.",
+        "fait": "Found, by his thumb."
+      }
+    },
+    "liste": {
+      "titre": "Théodule’s three faults",
+      "girafes": {
+        "nom": "The upside-down giraffes",
+        "pres": "Go and see the meadows, next to the town. Look at what grows there, and where.",
+        "germaine": "Ask Germaine why the leeks are dry.",
+        "vrac": "Germaine is thirsty. Up above, Vrac has a watering can. Ask him for a single drop.",
+        "poser": "Put the drop down from above, in the meadows.",
+        "boire": "Tell Germaine she has a lake.",
+        "dire": "Tell Théodule about the rain.",
+        "fait": "They stay upside down. They’re working."
+      },
+      "mer": {
+        "nom": "The sea with corners",
+        "pecheur": "At the harbour, ask a fisherman what he thinks of the corners, and whether he can prove it.",
+        "montrer": "Show the register of corners to Théodule.",
+        "fait": "It stays square. Every corner is taken."
+      },
+      "soleil": {
+        "nom": "The sun with a switch",
+        "port": "At the harbour, read the duty roster, near the sun’s hut.",
+        "paulette": "It’s Paulette’s turn. Offer to take it.",
+        "appuyer": "It’s my turn. Press the switch.",
+        "montrer": "Show the duty roster to Théodule.",
+        "fait": "It keeps its switch. People get up for it."
+      }
+    },
+    "retour": {
+      "titre": "Bring Théodule home",
+      "preuve": {
+        "nom": "Proof that he hasn’t forgotten",
+        "bache": "Vrac trusts me. Lift the tarpaulin.",
+        "lorgnette": "Look at one of those perfect worlds through the small end.",
+        "paulette": "Tell Paulette he hasn’t forgotten them. This time, it’s true.",
+        "fait": "One giraffe per world. Paulette is expecting him."
+      },
+      "venir": {
+        "nom": "Persuade Théodule to come down",
+        "avant": "He won’t come as long as Smudge thinks it’s been forgotten.",
+        "inviter": "Tell him that Paulette has invited him.",
+        "casquette": "He’s afraid of being recognised. I have something on my head.",
+        "fait": "He came, under my cap."
+      },
+      "phrase": {
+        "nom": "Finish the sentence",
+        "avant": "That will take its author.",
+        "virgule": "Hear Brother Comma’s question, at the observatory.",
+        "demander": "Théodule is standing right there. Ask him.",
+        "parler": "Théodule knows what comes next. Let him say it in front of Brother Comma.",
+        "fait": "An eraser. Nine volumes, and it was an eraser."
+      }
+    },
+    "page": {
+      "titre": "The end of the complaint",
+      "dessins": {
+        "nom": "Put Brother Comma’s drawings in order",
+        "premier": "Look at the shadow in each drawing. Start with the smallest.",
+        "suivant": "The shadow grows, still upright. Then it stoops.",
+        "fait": "In order. I didn’t understand everything, and I’m afraid I might have."
+      },
+      "trouver": {
+        "nom": "Find the last page",
+        "plainte": "Ask Paulette how her complaint ends.",
+        "port": "Paulette is at the harbour. Talk to her.",
+        "voile": "Paper, with ruled lines, out in the wind. Her boat, at the harbour.",
+        "fait": "It was being used as a sail."
+      },
+      "lire": {
+        "nom": "Read it with Paulette",
+        "avant": "I need the page, and Paulette at the harbour.",
+        "donner": "Give the page to Paulette, at the harbour.",
+        "fait": "Read. It wasn’t a complaint."
+      }
+    },
+    "midi": {
+      "titre": "Stop the eraser",
+      "parler": {
+        "nom": "Talk to the director",
+        "bureau": "Go back out by the big end, and tell Mrs Parangon there are people in there.",
+        "fait": "Talked to. She only hears crackling."
+      },
+      "voix": {
+        "nom": "A loud enough voice",
+        "avant": "First see what the director is willing to hear.",
+        "paulette": "Tell Paulette that nothing can be heard up there.",
+        "virgule": "Take the megaphone to Brother Comma, on top of the mountain.",
+        "fait": "Four hundred and twelve voices, almost together."
+      },
+      "oreille": {
+        "nom": "Something to hear them with",
+        "avant": "First see what the director is willing to hear.",
+        "vrac": "Ask Vrac for something small that looks like an ear.",
+        "poser": "Hang the cone above the planet.",
+        "fait": "A cone, above the planet."
+      },
+      "porte": {
+        "nom": "The office door",
+        "cale": "It’s being held by a funny sort of pebble. Without it, the door would shut.",
+        "fait": "Closed. Nobody will get lost under the furniture."
+      },
+      "entrer": {
+        "nom": "Get the director to go in",
+        "avant": "She must hear them first.",
+        "ecouter": "Everything is ready. Ask Mrs Parangon to listen.",
+        "porte": "The monocle is on the desk. But the door is still open.",
+        "lentille": "She refuses the spyglass, but she always puts her monocle back on.",
+        "fait": "In, rolling."
+      }
+    },
+    "presque": {
+      "titre": "Finish a world",
+      "temoins": {
+        "nom": "Three witnesses",
+        "qui": "For each fault, someone or something can answer. Talk to Mrs Parangon.",
+        "fait": "Heard, all three."
+      },
+      "cale": {
+        "nom": "What she kept",
+        "avant": "The witnesses first.",
+        "rendre": "Give her back the little world signed P.",
+        "fait": "Returned. It wasn’t lost, it was holding the door."
+      },
+      "signer": {
+        "nom": "The author’s signature",
+        "avant": "First the director has to ask for it.",
+        "gomme": "He’s holding a pen and an eraser. One of the two is one too many.",
+        "fait": "Signed. With nothing in front.",
+        "plume": "Théodule is up in the office, with a pen. Tell him what his name would be used for."
+      },
+      "recu": {
+        "nom": "An accurate receipt",
+        "avant": "After the signature.",
+        "sens": "Who was lost, exactly? And who was missing him?",
+        "fait": "Returned to his planet."
+      }
+    }
+  },
+  "soir": {
+    "liste": "Three faults, Mr Ébauche. The giraffes, the sea, the sun. At noon, I erase. Before noon, surprise me.",
+    "trois": "I’ll put the giraffes the right way up, round off the sea, adjust the sun. (he rubs out the air) One night is plenty. Well, it’s… Well.",
+    "plaisent": "And what if they like your mistakes?",
+    "verifier": "Nobody likes a sea with corners. Go and ask them. You’ll see.",
+    "couvercle": "He lowers the lid a little, because of the draught. In the box, the sun goes out."
+  },
+  "raye": {
+    "toutes": "All three crossed out. There’s nothing left to correct. (he looks for something to erase) So the only flaw is me.",
+    "revenir": "You could go down and see them.",
+    "oublies": "Six years on a bus. They think I forgot them. I can’t walk in there and say “sorry” with this face.",
+    "deja": "It’s already crossed out. I crossed it out twice, for the pleasure of it.",
+    "coins": "Four hundred and twelve inhabitants. Four hundred and twelve corners. One each.",
+    "coins2": "They counted the… They moved in? (he crosses out “round off the sea”) I’d run out of compasses.",
+    "soleil": "The sun doesn’t rise by itself. Someone gets up before it does. For 2,192 mornings.",
+    "soleil2": "Every morning? Taking turns? (he crosses out “adjust the sun”) I can’t even get up for myself.",
+    "girafes": "They tickle the clouds with their hooves. That’s why it rains on the leeks.",
+    "girafes2": "I was holding the page upside down. (he crosses out “turn the giraffes over”) It’s… It’s better than the right way up."
+  },
+  "sortie_reserve": {
+    "regard": "Vrac’s stores. You can hear someone watering something."
+  },
+  "sortie_atelier": {
+    "regard": "The workshop. The light is still on."
+  },
+  "venir": {
+    "peur": "They’ll ask me why. I haven’t got a why. If they knew I hadn’t… If they didn’t mind my… You ask them.",
+    "invite": "They know about the hidden giraffes. The president is expecting you.",
+    "reconnu": "But they’ll recognise me. I’m on the stained glass. Everyone will look at my head. If only I had something on it…",
+    "casquette": "Odilon takes off his cap. He looks at it. In twenty years of service, it’s the first time he has ever lent it.",
+    "monde": "May I ask you something? Has nobody ever told you that you have a head made for a cap?",
+    "tete": "I’ve been told. But no one has ever borrowed it.",
+    "toutes": "I’ll give it back. I’ll be back in a moment, I’m just going to… No. I’ll give it back.",
+    "grande": "The cap comes down over his nose. It’s perfect: all you can see is the cap. The spyglass closes in a circle.",
+    "chapeau": "Good evening, hat. (a pause) Oh, there’s someone under it."
+  },
+  "mondes_caches": {
+    "regard": "Round, regular, empty worlds. Each with its little mountain. With the naked eye, you can’t see anything behind it.",
+    "regard2": "Behind every mountain, an upside-down giraffe the size of a flea. He put them everywhere.",
+    "goutte": "Careful! They already had theirs at six o’clock."
+  },
+  "cachee": {
+    "monde": "The small end on a perfect world. A nice straight horizon. A nice neat mountain. And behind the mountain…",
+    "girafe": "… a giraffe, tiny, upside down. She looks as if she’s been waiting to be found.",
+    "croyais": "I thought it was a speck of dust. I nearly blew on it.",
+    "tous": "There’s one in every world. You don’t do that when you’ve forgotten."
+  },
+  "goutte": {
+    "combien": "Water? How much can I get you? I’ve got oceans in thousand-yard rolls, I’ve got…",
+    "une": "One drop.",
+    "emu": "One… (he puts the mountain down) Twenty years I’ve run these stores. Nobody has ever asked me for something small. Here. It’s the best one."
+  },
+  "lac": {
+    "pose": "The drop settles on the grass without a splash. Down below, there’s a very big “splosh” and some applause.",
+    "merci": "Nice lake, ankles. All it needs is a bowl.",
+    "annexe": "Annex 44: lake. No further action. Thank you.",
+    "regard": "My drop. Somebody has already built a jetty and banned fishing.",
+    "objet": "I didn’t bring a lake just to throw things in it."
+  },
+  "tour": {
+    "donner": "It’s your turn this morning. Let me take it.",
+    "dormi": "A giant on duty… It’s never been done. I took three turns running last winter. Everybody had a cold.",
+    "mince": "I’ll be up anyway.",
+    "signe": "(she crosses out “P. Smudge” and writes “a giant”) Don’t press too hard. It’s sensitive."
+  },
+  "oublies": {
+    "bafouille": "He hasn’t forgo… forgo… forgone conclusions.",
+    "moi": "You don’t know that. Neither do I. Come back with supporting documents.",
+    "dit": "He hasn’t forgotten you.",
+    "preuve": "Supporting documents?",
+    "girafe": "For six years, he’s been hiding an upside-down giraffe in every world he makes. Behind the mountain, so that nobody will correct it.",
+    "silence": "(she files a sheet, then the same sheet) Upside down. You’re sure?",
+    "vienne": "Then let Him come. No erasers. And He can take a ticket, like everybody else."
+  },
+  "chemin_pres": {
+    "regard": "The road to the meadows. The arrows point up, for the giraffes."
+  },
+  "chemin_port": {
+    "regard": "The road to the harbour. It turns at a right angle, out of solidarity with the sea."
+  },
+  "nuage": {
+    "regard": "A smiling cloud, just above the hooves. It looks ticklish. And dry.",
+    "regard2": "It laughed so much that it’s still raining.",
+    "parler": "The cloud giggles. It thinks it’s about to be tickled.",
+    "goutte": "Too high. And clouds are filled from underneath.",
+    "objet": "A kind thought, but it hasn’t any hands."
+  },
+  "germaine": {
+    "regard": "An upside-down giraffe. She has her feet in the clouds and her head on the ground, so to speak.",
+    "chevilles": "Good morning, ankles.",
+    "bonjour": "Good morning, madam. Your creator is offering to put you the right way up.",
+    "encore": "Ankles, you’re blocking my view of the grass.",
+    "commencera": "I hope he’ll start with you. You’re the one who’s upside down. I didn’t like to mention it.",
+    "arbres": "Trees are up there, sir, with the people who don’t know what they want. Down here I have grass and conversation.",
+    "soif": "I usually water them. I tickle the cloud, it laughs, it rains. But I’ve had nothing to drink tonight, and one can’t tickle with a dry throat.",
+    "soif2": "There’s a lake behind you, ankles. Move over and I’ll see to all that.",
+    "createur": "Absent-minded. He drew me like this and said “oops”. It’s my middle name.",
+    "goutte": "In your hand, that’s a drop your size. I’d need one my size, ankles. Put down from above.",
+    "papier": "I read the other way up, ankles. Could you turn round? No, you.",
+    "objet": "Is it edible? Then put it lower. I mean higher. I mean on the ground.",
+    "ville": "That one has very fine ankles. Pointed ones."
+  },
+  "pluie": {
+    "boit": "Germaine drinks half the lake, upside down, which takes some time to go up.",
+    "eclate": "A hoof rubs a cloud. The cloud holds it in, then bursts out laughing. It rains on the leeks.",
+    "dessous": "The leeks only grow under the giraffes.",
+    "metier": "It’s a profession, ankles. Tell that to Mr “Oops”."
+  },
+  "poireaux": {
+    "regard": "Bone-dry leeks. They’re planted in circles, right under the giraffes. Nowhere else.",
+    "regard2": "Magnificent leeks. They’re growing as you watch, and very nearly saying thank you.",
+    "prendre": "Not before Sunday, ankles. Sunday is soup.",
+    "goutte": "My drop is as small as I am down here. It would do one leek good, and the others would be jealous.",
+    "objet": "They want water, not paperwork."
+  },
+  "registre_port": {
+    "regard": "“Register of corners.” Four hundred and twelve corners, four hundred and twelve names. No one has argued over an angle in six years.",
+    "deja": "I’ve already got my copy. There are four hundred and eleven left.",
+    "demander": "There are copies for that. Ask me, I’m paid to be asked.",
+    "objet": "Only people are entered in it. People and one duck."
+  },
+  "mer": {
+    "regard": "A square sea. It has four big corners, and plenty of little ones in the waves. They’ve all been counted.",
+    "baigner": "In the middle, if you like. The corners are taken.",
+    "objet": "Nothing overboard. It would drift into somebody’s corner."
+  },
+  "bateau": {
+    "regard": "The president’s boat. The sail is made of paper, with ruled lines and very upright handwriting.",
+    "nu": "A mast on its own. It looks like a complaint with nothing to complain about.",
+    "prendre": "“Page 41 of 41.” The wind gets blamed for everything.",
+    "rames": "She has oars, you know. She never uses them, she says they lack style.",
+    "non": "You don’t undress a boat for no reason. Least of all that one.",
+    "objet": "It already has a sail, and not a very waterproof one."
+  },
+  "tableau_port": {
+    "regard": "“Switch on the sun.” One name per morning, 2,192 mornings. Tomorrow: P. Smudge. Yesterday: P. Smudge, standing in for someone with a cold."
+  },
+  "soleil": {
+    "regard": "The sun is off. Up close, it’s a light bulb. One mustn’t tell them. They know.",
+    "regard2": "The sun. It’s crackling a little. So do I, at this hour.",
+    "objet": "Suns are hot. Even small ones."
+  },
+  "interrupteur": {
+    "regard": "A switch, worn in the middle. Four hundred and twelve fingers, taking turns.",
+    "couchez": "Leave it on! We’ve only just said good morning!",
+    "tour": "Hey, you! That’s for whoever’s on duty. Look at the roster.",
+    "objet": "Use your finger. We tried it with an elbow once, and got a very odd noon."
+  },
+  "jour": {
+    "leve": "Click. The sun hesitates, crackles, and rises. All over town, shutters open, one after another.",
+    "bonjour": "Good morning! Good morning! Good morning! It’s morning! Somebody got up for us!",
+    "copie": "Morning 2,193, not a hitch. Here, a copy of the roster. It’s customary, once you’ve done your turn.",
+    "appuyer": "You press, and four hundred and twelve people wish each other good morning. I’ve never had a better job."
+  },
+  "pecheur": {
+    "regard": "A corner fisherman. He has a very straight rod and a view on two sides.",
+    "coin": "You’re in my corner, sir.",
+    "encore": "You’re still in it. I must admit it’s a good one.",
+    "objet": "Do the fish go for it? No? Then no.",
+    "quatre": "In a round sea, you go round. In a square sea, you settle in. Four hundred and twelve corners, one per person.",
+    "quatre2": "A square only has four.",
+    "tour": "Four big ones, yes. We counted the little ones.",
+    "ronde": "Round? (he sits down) And where would we all meet, on Sundays?",
+    "registre": "A copy? Gladly. We made four hundred and twelve, in case anybody lost their corner.",
+    "copies": "I know an Office that would hire you on the spot."
+  },
+  "page": {
+    "deplie": "Your sail, Madam President. Page 41 of 41.",
+    "exigeons": "(she takes it, and reads without her megaphone) “We therefore demand that nothing be changed. And that He come back.”",
+    "lettre": "We can’t send that. It isn’t a complaint, it’s a letter.",
+    "casquette": "Théodule takes off the cap and gives it back to Odilon. Underneath is the crumpled-paper hair that all of Smudge knows from the stained glass.",
+    "moi": "I’m back. (he reaches for an eraser, then puts it away) There. That’s all. I’m back.",
+    "vous": "Have you… have you taken a ticket?",
+    "ombre": "A huge, perfectly round shadow passes over the square sea.",
+    "midi": "Noon."
+  },
+  "boite_voisine": {
+    "regard": "Outside, on the shelf, another box. From here, it’s a cliff, with a door in it. There’s a number on it.",
+    "regard2": "Box No. 0. It’s been everyone’s neighbour, and never said a word. There’s still that line of light under the door.",
+    "lorgnette": "Brother, that is quite close enough.",
+    "objet": "I don’t touch that box. Not even from here. Those are my orders."
+  },
+  "volumes": {
+    "regard": "“What Came Next”, in nine volumes. The first is called “I’m Just Going To”. So is the ninth.",
+    "prendre": "Careful, volume four disagrees with volume five.",
+    "regard2": "Volume ten has been started. It’s called “The Eraser”. You can tell the title frightened them."
+  },
+  "files": {
+    "regard": "Two queues at the same door. On the left, the Patients: He will come back. On the right, the Errandists: He had an errand to run.",
+    "patients": "He will come back. We wait sitting down.",
+    "coursiers": "He had an errand to run. We wait standing up, to help him carry.",
+    "course": "If it was heavy, He may have been delayed.",
+    "assis": "Six years’ delay! You see, He’s bound to come back!",
+    "objet": "Join a queue, it doesn’t matter which. No. Not that one.",
+    "regard2": "The two queues. They’ve moved half a step closer together. That’s enormous.",
+    "murmure": "He came back. We said He would.",
+    "murmure2": "He had an errand. We said that too.",
+    "chante": "We sing standing up. They sing sitting down. It meets in the middle.",
+    "portevoix": "If I give it to one queue, the other will sulk. Brother Comma, rather."
+  },
+  "virgule": {
+    "regard": "A monk shaped like a comma. When he stops talking, you wait for the rest.",
+    "registre": "Four hundred and twelve names. His is missing. We left a line.",
+    "page": "The president’s handwriting! Give it back to her, brother. Last sentences burn the fingers.",
+    "objet": "Is it what comes next? No? We’re used to it.",
+    "dessins": "Our drawings are out of order, brother. Spring cleaning. The lamp is always the same. Look instead at who’s holding it.",
+    "port": "The president has gone down to the harbour. She’s looking at her boat. She does that when she rereads her complaint.",
+    "midi": "Noon, brother. I have meditated on many things. Never on a ceiling.",
+    "fort": "Everyone is shouting on their own, brother. We need something to bring the voices together. The president has one.",
+    "chante": "We’re holding the note, brother. Find her some ears.",
+    "cornet": "A cone? It listens, it doesn’t speak. Its place is above us."
+  },
+  "suite": {
+    "question": "He said: “Back in a moment, I’m just going to…” We have filled nine volumes. Some say “save another world”. Some say “gather my thoughts”. What comes next?",
+    "encore": "“Back in a moment, I’m just going to…” What comes next, brother?",
+    "sauver": "Volume two. It’s beautiful. But one doesn’t say “just” about saving a world.",
+    "recueillir": "Volume six, chapter “With or Without a Cushion”. It convinced nobody.",
+    "rien": "Volume seven. It’s blank. It’s the most widely read.",
+    "regarde": "Everybody looks at the newcomer, under the cap that’s too big for him. Théodule reaches for an eraser in the air.",
+    "gomme": "… get an eraser.",
+    "silence": "A very long silence.",
+    "gomme2": "An eraser.",
+    "besoin": "I needed one.",
+    "trouvee": "And did you find it?",
+    "trente": "I found thirty. I couldn’t find my way back.",
+    "volume": "Comma closes the ninth volume.",
+    "raison": "He will return, and he had an errand to run. Brothers, everyone was right. This is most awkward.",
+    "dessins": "In return, help me put our drawings in order, on the rail. From first to last. Watch the shadow and you’ll see."
+  },
+  "chercher": {
+    "air": "(he rubs out the air) Did you hear? Nine volumes. For something I said getting off a bus.",
+    "phrase": "And the end of the sentence?",
+    "gomme": "(very quietly) I was just going to get an eraser. Don’t tell them. Or else… it would have to be me.",
+    "volumes": "There’s a chapter about the way I held the door. I didn’t hold it. It was automatic.",
+    "partir": "I’m staying behind the cap. It’s a very good cap. One feels at home in it."
+  },
+  "dessin": {
+    "regard0": "The box next door, a lamp, and a shadow. The shadow is very small, it barely reaches the door handle.",
+    "regard1": "The same box. The shadow has grown a little. It’s standing up very straight.",
+    "regard2": "The same box. The shadow is tall now, and still upright.",
+    "regard3": "The same box. The shadow is tall, and it’s beginning to stoop.",
+    "regard4": "The same box. The shadow is the tallest of all, and the most stooped.",
+    "pose0": "The first drawing stays on the rail. Someone very small, with a lamp.",
+    "pose1": "The second one stays too. The lamp is the same.",
+    "pose2": "The third. The shadow has stopped growing up.",
+    "pose3": "The fourth. The lamp looks heavier.",
+    "retombe": "The drawing slips off the rail and goes back to its nail, offended.",
+    "lampe": "Not that one yet, brother. The shadow was smaller, or straighter.",
+    "patience": "Not yet, brother. First the sentence, then the pictures.",
+    "objet": "I’m not putting anything on a drawing. It’s still waiting for someone."
+  },
+  "voisine": {
+    "dessins": "The five drawings are in order. A shoebox as big as a cliff. Under the door, a line of light. And the same lamp, held by someone who grows up, then begins to stoop.",
+    "nuits": "Our neighbour, for six years. And the old drawings were already in the cardboard. Every night, a lamp would come. Someone sat down. Someone waited. Then the lamp went away again.",
+    "boite": "And the box?",
+    "lumiere": "It never opened. But the light stayed a little longer than the lamp.",
+    "nom": "“O. Pass…” The rest is round the corner.",
+    "regarde": "This is none of my bus… none of my bus… It’s my business, I think. Very much so.",
+    "regarde2": "That’s what we thought too. That’s why we drew it.",
+    "taire": "Odilon looks at the line of light. He looks for a long time, for someone whose business it isn’t."
+  },
+  "descendre": {
+    "regard": "The footpath winds down through the butter."
+  },
+  "midi": {
+    "gomme": "The sky is coming down. It is pink and blue, it has edges, and it smells of india rubber.",
+    "plafond": "Annex 45: ceiling! Somebody take a ticket!",
+    "reste": "You go up. I’m staying. I left once, and it took me six years.",
+    "monte": "I’ll be back. I’m just going to have a word with the director."
+  },
+  "gomme_ciel": {
+    "regard": "An eraser the size of a neighbourhood. It’s taking its time. It’s being precise.",
+    "objet": "This sky doesn’t accept anything. It erases."
+  },
+  "portevoix": {
+    "quarante": "She can’t hear a thing? With forty yards of complaint? (she looks at her megaphone) I’m the only one shouting. That’s the flaw in the case.",
+    "unir": "Take it to the observatory. The Patients and the Errandists have never agreed on anything. That would add up to some volume."
+  },
+  "choeur": {
+    "ensemble": "Brothers! Patients, Errandists! Everyone into the same megaphone!",
+    "nous": "With them?",
+    "nous2": "With them?",
+    "quoi": "You’ve just said the same thing at the same time. It’s a start.",
+    "changez": "Don’t… change… a thing.",
+    "presque": "Almost together. Keep the “almost”, it’s pretty."
+  },
+  "portraits": {
+    "regard": "Two worlds, framed. They look very much alike. One of them may be a photograph of the other."
+  },
+  "cornet": {
+    "pose": "Odilon wedges the cone into the lamp fitting, just above the planet.",
+    "fremit": "The cone quivers. Far below, four hundred and twelve people are taking a breath.",
+    "murmure": "You can hear better. Mostly you can hear that they’re not all speaking at once.",
+    "combien": "A cone? I’ve got one the size of a steeple, one the size of…",
+    "petit": "A small one. For listening to somebody very small.",
+    "deux": "Small! Twice in one day! (he wipes his shavings) Take mine. I keep my beard in it at night."
+  },
+  "cale_porte": {
+    "regard": "A dented little world, under the door. There’s a P on it. It’s been kicked a lot.",
+    "ferme": "Without its wedge, the door closes by itself. It’s been waiting for this for years.",
+    "air": "Who closed that door? (she doesn’t look at what Odilon is holding) It doesn’t matter.",
+    "p": "A P, in a child’s hand. The sea is crooked. Someone had got off to a good start.",
+    "objet": "It’s already holding a door open. That’s a lot, for a world."
+  },
+  "porte_jury": {
+    "regard": "The door is open, and crooked. A little ball is holding it.",
+    "regard2": "The door is closed. It looks relieved.",
+    "non": "The door won’t open any more. It’s afraid of Mrs Parangon and, for once, the feeling is mutual.",
+    "sortir": "If you’re leaving, leave in a straight line.",
+    "cale": "Put it back under there? No. It’s been a wedge for long enough."
+  },
+  "sortie_jury": {
+    "regard": "The director’s office. Even the carpet has corners."
+  },
+  "monocle": {
+    "regard": "Her monocle. She puts it down before each verdict, so as not to see it.",
+    "prendre": "Put it down. That’s my verdict eye.",
+    "objet": "It needs a lens, not an accessory.",
+    "porte": "She’d be straight out of that door, and at that size it could take us days to find her. The door ought to be closed first.",
+    "lentille": "Odilon takes one lens out of the spyglass and slips it into the monocle. The spyglass has two. The Office thinks of everything.",
+    "verdict": "My verdict is as follows. (she puts on her monocle)",
+    "disparait": "The small end. Mrs Parangon becomes a marble, then a dot, then an internal matter."
+  },
+  "chute": {
+    "roule": "The town square. Mrs Parangon falls from the sky and rolls all the way to the counter. She is round, so she rolls well.",
+    "ticket": "Have you got a ticket?",
+    "directrice": "I am the director.",
+    "geant": "Then you’ll go after this gentleman, who is a giant.",
+    "girafes": "Those giraffes are upside down.",
+    "chevilles": "Good morning, ankles."
+  },
+  "parangon": {
+    "regard": "A sphere on two compass points. She’s looking at my tie, which is straightening itself.",
+    "salut": "It is one tick to noon. Stand up straight.",
+    "salut2": "You’re still leaning. To the left. By two degrees.",
+    "lorgnette": "I never look through the small end. One sees details.",
+    "cale": "Put that away. (she held out her hand, then took it back) It was under the door. It hasn’t got a name.",
+    "cornet": "That isn’t straight. Put it somewhere I can’t see it. Up in the air, for example.",
+    "objet": "Has it been measured? No? Then I haven’t seen it.",
+    "vide": "A successful world is empty. This one makes a noise.",
+    "quel": "What noise? Do at least listen to them. They’re talking.",
+    "entends": "I hear nothing. Some crackling. One does not negotiate with crackling.",
+    "entrer": "Go in there? By the small end? I am the director, sir. I enter by the big one.",
+    "monocle": "I wipe it before each verdict. I once passed verdict on a speck of dust. It turned out to be an island.",
+    "petite": "Mrs Parangon, the same size as everyone else. She looks as if she’s lost something. About ten feet of it.",
+    "assise": "She’s sitting down. On the ground. Crookedly. She has her little world on her lap.",
+    "mouillee": "(she looks at her wet hand) I have never had weather before.",
+    "poche": "She’s looking at my satchel. There’s something in there that belongs to her.",
+    "attend": "I am waiting for the signature. (she doesn’t look at the time)",
+    "dessin": "True to the drawing. It’s the first time I’ve looked at the drawing.",
+    "objet2": "I don’t need anything. (a pause) Not any of that."
+  },
+  "ecouter": {
+    "fremit": "Vrac’s cone quivers. Very faintly, you can hear four hundred and twelve people saying the same thing, almost together.",
+    "rien": "I heard nothing. (she wipes her monocle) That meets the standard.",
+    "pose": "She puts the monocle down on the desk, while she works up to the verdict."
+  },
+  "temoin": {
+    "trois": "Three faults. Giraffes, corners, sun. You have somebody to introduce to me, I suppose?",
+    "encore": "I’m listening. From very close up, it would seem.",
+    "deja": "I’ve already heard that one. I remember it perfectly well. Next.",
+    "girafes": "One cannot stand on one’s chin.",
+    "girafes2": "One can’t stand on a pair of compasses either, ankles. And yet here we are, chatting.",
+    "coins": "Four hundred and twelve corners, four hundred and twelve names. (she turns the pages) Everything is… everything is in its place.",
+    "coins2": "We’ve kept you one, madam. It has a view on two sides.",
+    "soleil": "A sun with a switch. And people get up for it. For 2,192 mornings. With no foreman?",
+    "soleil2": "With an alarm clock, madam. We pass it round.",
+    "girafes_registre": "There isn’t a single giraffe in this register. I looked under G.",
+    "girafes_tableau": "The giraffes switch on the sun? With what? (she looks at the hooves) No.",
+    "coins_germaine": "A giraffe has no opinion on geometry.",
+    "coins_tableau": "This paper is about mornings. I’m talking about the sea.",
+    "soleil_germaine": "She says the sun is at the bottom. Witness inadmissible.",
+    "soleil_registre": "Corners. A sun has no corners. Thank goodness.",
+    "pleut": "It begins to rain. Mrs Parangon watches the water falling on the leeks, then looks at her hand.",
+    "pleut2": "It’s raining. None of my worlds has ever… (she stops) Is it measured?",
+    "arrose": "No. It’s watered."
+  },
+  "cale": {
+    "tot": "Put that away. We were discussing other people’s faults.",
+    "tient": "Odilon shows her the door wedge. She snatches it back and holds it against her.",
+    "essai": "That one was a trial run.",
+    "garde": "You kept it.",
+    "porte": "Something had to hold the door.",
+    "regle": "(very upright, slightly damp) Last article of the rules. A world is finished when its author signs it. This one isn’t signed. And I only pass verdict on finished worlds. Find me the author.",
+    "moi": "(he raises his hand, as if at school) It’s me. It’s… Yes. It’s me.",
+    "sort": "Théodule goes back out by the big end of the spyglass, to get a pen. He says where he’s going and for how long. Three times."
+  },
+  "signer": {
+    "presque": "I’ve got the pen, I’ve got the desert. I’m writing: “Almost Théodule.” (he looks for approval) Can I put “almost”?",
+    "bafouille": "This world is fin… is fin… is finely begun.",
+    "pas_encore": "Not yet. There’s somebody missing at the bottom of the page.",
+    "nom": "They have a river to christen. They’d need your name.",
+    "nom2": "A river? There isn’t any… Oh. With my name? My name, with nothing in front? (he raises the eraser, just in case)",
+    "plume": "Hey! What am I supposed to sign with? (he takes back the pen, he hangs on to the eraser)",
+    "gomme": "Odilon holds out his hand. Théodule looks at the pen, then at the eraser. He gives him the eraser.",
+    "sans": "That’s the first one. The one from the bus. (he breathes) Right.",
+    "signe": "He signs. The blue ink runs between the dunes. Down below, people are running with buckets, boats and a speech.",
+    "termine": "This world is finished.",
+    "coins": "The sea has corners.",
+    "expres": "Yes. (he rubs out nothing) It’s meant to.",
+    "conforme": "(very quietly) True… to the drawing."
+  },
+  "recu": {
+    "demande": "One last formality, giant. Your receipt says: “Lost item: one planet. Owner: one creator.” Read it again. We weren’t lost, we were right here.",
+    "planete_createur": "That’s what it said. That’s what was wrong.",
+    "planete_planete": "We belong to ourselves, granted. But one can’t return oneself. I’ve tried, at the counter.",
+    "planete_bus": "The bus never wanted us. It said so several times, on the bends.",
+    "createur_createur": "A creator who loses himself and returns himself to himself? He tried that for six years.",
+    "createur_bus": "He left his best idea on it. That’s quite enough for a bus.",
+    "gomme_createur": "He looked for it for six years. Let him not find it.",
+    "gomme_planete": "An eraser? For us? A little tact, giant.",
+    "gomme_bus": "I’m not stamping anything for an eraser.",
+    "bon": "(she stamps it) “Lost item: one creator. Owner: the planet Draft. Returned in good condition, slightly blurred.”",
+    "marge": "In the margin, one line has been crossed out, in very upright handwriting: “He forgot us.”"
+  },
+  "epilogue": {
+    "fleuve": "The Signature River reads very well from the observatory. The accent has become an island. People swim there on Thursdays.",
+    "fete": "The Patients and the Errandists are now a single queue. Once a year it’s the Feast of the Eraser: we erase nothing, and have dinner.",
+    "coin": "I spend my Sundays here. Corner 413. It’s a bit crooked. (he rubs out nothing)",
+    "arrose": "I’ve put a new wedge under my door. The other one is on my desk. I water it. Very lightly.",
+    "vrac": "That morning, Vrac sold Théodule a pocket cloud. A small one. He gift-wrapped it.",
+    "lumiere": "Odilon. Receipt received. As for what your monk saw from his shelf: the light under the door is a forgotten bulb.",
+    "renvoi": "At the foot of the page, in very small writing: “Do not concern yourself with it. I am seeing to it.”",
+    "bus": "That evening, on the bus home, Odilon tells the passenger beside him about his day. He leaves nothing on the seat.",
+    "raconte": "… and then I put the sandwich down next to the capital, and the giraffe thanked my ankles.",
+    "applaudit": "The whole bus applauds.",
+    "magnifique": "Magnificent. The labelled sandwich, what a touch! Which category are you competing in?",
+    "vrai": "But it’s true.",
+    "personnage": "And he stays in character! (he’s writing) I’m putting you down.",
+    "carton": "He hands him a gilt-edged card. “World Lying Championship. Fibbington Spa. Contestant No. 13.”"
+  }
+}
