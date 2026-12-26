@@ -13,8 +13,9 @@
 - **[Episode 3, "Nobody's Echo"](https://odilon.mornati.net/?episode=ep03)**: two moons that are no longer on speaking terms, and an echo in a pickle jar.
 - **[Episode 4, "The Suitcase from Carriage 6"](https://odilon.mornati.net/?episode=ep04)**: a night train, a suitcase nobody recognises, and people who always give one detail too many.
 - **[Episode 5, "The Forgotten Planet"](https://odilon.mornati.net/?episode=ep05)**: a hatbox files a complaint, and someone has to go inside to take its statement. Its inhabitants are looking for their creator.
+- **[Episode 6, "The Grand Prix of Fibs"](https://odilon.mornati.net/?episode=ep06)**: a town where everybody lies, a cup to give back to the best liar in the world, and a contest that signs up the only man who cannot lie.
 
-Odilon Passavant works for the Lost Property Office. He travels to return what people have lost: a bell clapper to a village where it is Tuesday, a bath plug to a beach with no sea, an echo to nobody, a suitcase to someone who swears he doesn't own one, a planet to the man who left it on a bus. Nobody seems keen to get their things back, and Odilon has an awkward flaw for an investigator: he cannot lie. When a lie would help, he first has to make it true.
+Odilon Passavant works for the Lost Property Office. He travels to return what people have lost: a bell clapper to a village where it is Tuesday, a bath plug to a beach with no sea, an echo to nobody, a suitcase to someone who swears he doesn't own one, a planet to the man who left it on a bus, a cup to a champion who swears she never won it. Nobody seems keen to get their things back, and Odilon has an awkward flaw for an investigator: he cannot lie. When a lie would help, he first has to make it true.
 
 It is a point and click adventure in the spirit of the 90s classics: ink drawings, exaggerated characters, puzzles that are absurd but logical. You cannot die or get stuck, and every bad idea gets its own reply.
 
@@ -45,7 +46,7 @@ npm run build    # static site in apps/web/dist
 ## What is in the repository
 
 - `packages/engine`: the engine shared by all episodes (rules, PixiJS stage, sound, interface, automatic solver)
-- `episodes/ep01`, `episodes/ep02`, `episodes/ep03`, `episodes/ep04`, `episodes/ep05`: the episodes (story, texts, generated images)
+- `episodes/ep01`, `episodes/ep02`, `episodes/ep03`, `episodes/ep04`, `episodes/ep05`, `episodes/ep06`: the episodes (story, texts, generated images)
 - `apps/web`: the web page, which only loads the episode being played
 - `art`: vector drawings and the script that turns them into images
 

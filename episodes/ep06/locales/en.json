@@ -1,0 +1,1648 @@
+{
+  "titre": {
+    "serie": "The Lost Property Office",
+    "episode": "Episode 6",
+    "nom": "The Grand Prix of Fibs",
+    "partie": "In three acts"
+  },
+  "fin": {
+    "titre": "The end of The Grand Prix of Fibs",
+    "texte": "The cup has been returned, and somebody was believed. Second prize is a trip by teleportation. Perfectly safe, apparently.",
+    "bilan": "Lies made true: {n}"
+  },
+  "acte": {
+    "acte1": {
+      "menu": "Act 1"
+    },
+    "acte2": {
+      "menu": "Act 2",
+      "titre": "Act 2: The Green Light",
+      "texte": "The baron has the cup. Léonie has three versions of the story. And the only machine in town that ever told the truth has been unplugged for nine years."
+    },
+    "acte3": {
+      "menu": "Act 3",
+      "titre": "Act 3: Silence in the House",
+      "texte": "A true sentence must be said again, at the same microphone, without anyone laughing. In the only town in the world where people laugh on demand."
+    }
+  },
+  "qui": {
+    "o": "Odilon",
+    "k": "Hyacinthe Craque",
+    "l": "Léonie",
+    "b": "The Baron of Balderdash",
+    "j": "Gérard Lebrun",
+    "v": "Véra",
+    "s": "The Sincere",
+    "c": "Tattle",
+    "g": "The ticket window",
+    "r": "A voice behind the curtain",
+    "u": "A spa guest",
+    "p": "A voice in the audience",
+    "d": "A lady",
+    "m": "A gentleman",
+    "q": "Mrs Quittance, by pneumatic post",
+    "n": "Narrator"
+  },
+  "lieu": {
+    "promenade": "The Promenade",
+    "hall": "The lobby of the Palace of Fibs",
+    "placard": "The closet",
+    "scene": "The stage",
+    "bains": "The baths",
+    "coulisses": "Backstage",
+    "loge": "The baron’s dressing room",
+    "mur": "The wall of champions",
+    "regie": "The control room",
+    "finale": "The final"
+  },
+  "panneau": {
+    "quittez": "You are now leaving",
+    "bobard": "Fibbing-on-Sea",
+    "heure": "On time",
+    "eau": "Clear water",
+    "grand_hotel": "Grand Hotel",
+    "palais": "The Palace",
+    "sortie": "Way out",
+    "interet": "Nothing here",
+    "echarpe": "NOT THE MAYOR",
+    "sincere": "The Sincere",
+    "championne": "Three-time champion",
+    "closes": "Entries closed",
+    "honnetes": "Honest folk welcome",
+    "grand_prix": "Grand Prix",
+    "du_bobard": "of Fibs",
+    "serviette": "No towels",
+    "objet": "It’s meant for reading, not for accessorising.",
+    "chateau": "Real castle",
+    "regle1": "Rules",
+    "regle2": "A professional",
+    "regle3": "always lies.",
+    "regle4": "Even at dinner.",
+    "regle5": "Even asleep.",
+    "surtout": "Whatever you do,",
+    "branchez": "plug me in.",
+    "lebrun": "G. Lebrun",
+    "bilans": "accounts",
+    "moins_de_dix": "Under-tens champion: O. Passavant",
+    "phrase": "Winning sentence: withdrawn by the winner",
+    "cassee": "Broken that year.",
+    "coupable": "Culprit: a little girl.",
+    "classee": "Case closed.",
+    "riez": "LAUGH",
+    "ecoutez": "LISTEN",
+    "applaudissez": "APPLAUD",
+    "ha": "HA HA HA",
+    "partez": "Leave before you’ve left.",
+    "illico": "House of Illico"
+  },
+  "objet": {
+    "coupe": "Léonie Balivert’s cup",
+    "carton": "The golden card, contestant no. 13",
+    "serviette": "A very soapy towel",
+    "cygne": "A clean swan",
+    "carte": "G. Lebrun’s card",
+    "ruban_a": "A piece of ribbon: the date",
+    "ruban_b": "A piece of ribbon: “TRUE”",
+    "ruban_c": "A piece of ribbon: the laughter",
+    "ruban": "The ribbon from the final",
+    "ecoutez": "The “LISTEN” card",
+    "rouleau": "The roll of laughter",
+    "diplome": "A diploma to be signed"
+  },
+  "intro": {
+    "mission": "Assignment: return a cup, left in a taxi, to Mrs Léonie Balivert, Fibbing-on-Sea. You have also been entered for the World Lying Championship. It’s a clerical error. Do not win.",
+    "bus": "The bus drops Odilon under an arch wishing him a safe trip home. A very happy gentleman comes running.",
+    "revoir": "Goodbye! We weren’t expecting anyone, least of all you!",
+    "erreur": "Good morning. I was entered by mistake.",
+    "commence": "By mistake! He’s started already! I hate it. I’m not the mayor.",
+    "echarpe": "It says so on your sash.",
+    "vrai": "Then it must be true."
+  },
+  "palais": {
+    "quoi": "“Nothing here.” I don’t open a door to nothing without good reason. And I’m looking for a Palace.",
+    "regard": "A dome, columns, purple drapes, a golden ball. And a sign: “Nothing here”.",
+    "regard2": "The Palace of Fibs. In this town, the bigger the thing, the less they’ll admit to it."
+  },
+  "sortie": {
+    "objet": "I’d rather keep that and go through with my hands free. Well, one of them."
+  },
+  "arche": {
+    "regard": "“You are now leaving Fibbing-on-Sea.” I’ve only just come in. The arch wishes a good trip home to people who are arriving."
+  },
+  "mer": {
+    "regard": "The sea. That, at least, isn’t wearing a rosette.",
+    "objet": "I’ve had trouble with a sea before. I keep my distance."
+  },
+  "horloge": {
+    "regard": "Nine o’clock. “On time”, the plate insists. The sun, for its part, has already done most of its day."
+  },
+  "fleche": {
+    "non": "I’ve already got a Palace. And a closet, if I want one.",
+    "grand_hotel": "Odilon follows the arrow to the Grand Hotel. A corridor, a door, then darkness.",
+    "palais": "Odilon follows the arrow to the Palace. It turns three times, and ends behind a door.",
+    "sortie": "“Way out.” Odilon opens it, steps in, and the door shuts carefully behind him."
+  },
+  "fleche_grand_hotel": {
+    "regard": "The Grand Hotel, to the right. To the right, there’s a fountain."
+  },
+  "fleche_palais": {
+    "regard": "The Palace, to the left. To the left, there’s the sea."
+  },
+  "fleche_sortie": {
+    "regard": "Way out, that way. That way is also the way in."
+  },
+  "empreintes": {
+    "regard": "Brown footprints. They lead from the “clear water” fountain to the baths. In a hurry.",
+    "objet": "One adds nothing to a footprint. One would lose the first."
+  },
+  "fontaine": {
+    "regard": "“Clear water.” It’s brown, it’s thick, and it goes “glug” before you touch it.",
+    "regard2": "Clear water. It’s all over my moustache.",
+    "prendre": "I’ve nothing to carry it in. It looks as though it could walk by itself.",
+    "assez": "I’ve drunk enough of that water for a whole career.",
+    "gargouille": "Odilon leans in for a taste. The fountain takes a run-up.",
+    "boue": "Mud. On the coat, in the pockets, and right up under the cap.",
+    "teint1": "It doesn’t show at all!",
+    "claire": "Clear indeed.",
+    "coupe": "One fills a cup with champagne. Not with whatever comes out of there.",
+    "objet": "I’d like to get it back the same colour."
+  },
+  "craque": {
+    "regard": "A smile with too many teeth, a checked jacket, a red rosette. The sash says “Not the mayor”.",
+    "salut": "Go away, dear fellow! I haven’t a minute to spare for you!",
+    "salut2": "You again! How tedious!",
+    "coupe": "Never seen it before.",
+    "coupe2": "He uses it to comb his hair.",
+    "carton": "Number thirteen? A number that brings luck to everybody except the others!",
+    "objet": "Magnificent! I’ll take a thousand! Have it back.",
+    "palais": "The Palace of Fibs? It isn’t behind the “Nothing here” door! Certainly not!",
+    "palais_non": "It’s behind the “Nothing here” door. I’ll write it down the right way round.",
+    "palais_tel": "“Not behind the ‘Nothing here’ door.” Right. That’s one door less.",
+    "zut": "You haven’t understood a thing!",
+    "panneaux": "Our signs are accurate, all three of them! Follow them with your eyes shut!",
+    "panneaux_non": "The signs are wrong, all three of them. Better keep one’s eyes open.",
+    "panneaux_tel": "Accurate. Very good. I’ll follow the first arrow.",
+    "maire": "Me, the mayor? Never in my life!",
+    "maire_non": "Untrue! I deny it! Call me anything but Mr Mayor!",
+    "merci": "Very well, Mr Mayor.",
+    "maire_tel": "He isn’t the mayor. The sash agrees with him. That makes two opinions.",
+    "leonie": "Léonie Balivert? She isn’t at the baths! Look anywhere else!",
+    "leonie_non": "She is at the baths. Thank you. I need more witnesses.",
+    "leonie_tel": "Anywhere else, then. I’ll make a start.",
+    "gagner": "To win? Be plausible! The audience loves plausible!",
+    "gagner_non": "The audience boos anything plausible. All I’ve got is memories. That should do.",
+    "gagner_tel": "Plausible. I came by bus. There.",
+    "cocarde": "This rosette? It doesn’t mean a thing! And whatever you do, don’t look at the back of your card!",
+    "bonsoir": "Good morning! The show’s over! Go home!",
+    "ruban": "A broken machine! Broken paper! It’s all perfectly broken!",
+    "baron": "The baron? He makes it all up himself! I never write a word for him!",
+    "machine": "The Sincere? Broken! I checked it myself!",
+    "venir": "Follow you backstage? Talk to a machine? Never!",
+    "baron_non": "You write it all for him. Hence the cuffs.",
+    "baron_tel": "He makes it all up. There’s a man of talent. I have doubts about the man, and about the talent.",
+    "machine_non": "She isn’t broken, and nobody checked. Two facts for one sentence.",
+    "machine_tel": "Broken. People have been writing that down as it is for nine years.",
+    "venir_oui": "You’re coming. Splendid. It’s at the back, on the right.",
+    "arrive_pas": "I’m not coming! I’m not coming!",
+    "venir_tel": "Never, then. Pity, he ran all the way to the door to tell me so.",
+    "bloque": "The mayor. He’s been smiling since the question. Somebody’s dusted him.",
+    "n_o_n": "N… O… Y… E…"
+  },
+  "curiste": {
+    "regard": "A bathrobe, a towel for a turban, a blue rosette. He’s drinking what comes out of the fountain. In little sips, like a connoisseur.",
+    "coupe1": "That’s mine!",
+    "coupe2": "No.",
+    "objet1": "I’ve got one just like it!",
+    "objet2": "I don’t know what it is.",
+    "heure1": "The clock? It’s perfectly on time.",
+    "heure2": "It’s six hours slow. And very consistent about it.",
+    "heure3": "I wind it up myself, in the evening, dancing.",
+    "heure_oui": "False, true, false: the second one’s good. Six hours slow. So it’s three o’clock.",
+    "horloge_non": "The clock isn’t on time. Correct, but it doesn’t tell me the time.",
+    "neuf_heures": "It isn’t six hours slow. So it’s nine o’clock. So I’m early. So…",
+    "laquelle": "Three sentences, and they don’t go together. There must be a rule.",
+    "leonie1": "Léonie Balivert? Dead. A superb end.",
+    "leonie2": "She hires out towels.",
+    "leonie3": "Exclusively to seals.",
+    "leonie_oui": "She hires out towels. That’s the middle sentence: I’m keeping it.",
+    "morte_non": "She isn’t dead. Good. It would have complicated the receipt.",
+    "sans_serviettes": "She doesn’t hire out towels. So let’s look where there aren’t any.",
+    "eau1": "The water? Crystal clear.",
+    "eau2": "It stains.",
+    "eau3": "I saw a trout in it. It was reading.",
+    "eau_non": "Not clear. One could see that, but it’s nicer in writing.",
+    "eau_tel": "Crystal clear. I’m writing it down. The ink is, at least.",
+    "cocarde1": "I won it in the war.",
+    "cocarde2": "I’m an amateur.",
+    "cocarde3": "An amateur of wars."
+  },
+  "chemin_bains": {
+    "regard": "A duckboard path. Steam comes out of it, and a little tune played the right way round."
+  },
+  "placard": {
+    "un": "A closet. That’s not what it said on the sign.",
+    "encore": "Hello. Me again. Oh, somebody’s put a chair in.",
+    "trois": "Hello. Me again.",
+    "quatre": "I’m starting to recognise the broom.",
+    "regard": "“Way out.” A door ajar, darkness, a broom.",
+    "regard2": "“Way out.” My closet.",
+    "expres": "This time it’s on purpose.",
+    "objet": "It’s quite furnished enough already.",
+    "chez_moi": "Hello. It’s me."
+  },
+  "porte_placard": {
+    "regard": "A door. There’s light under it. That’s the way one regrets coming in."
+  },
+  "balai": {
+    "regard": "A broom. No rosette.",
+    "parler": "Hello. Come here often? It doesn’t lie. It’s very restful.",
+    "prendre": "It’s the only resident of this town who is where they ought to be. I’ll leave it there.",
+    "objet": "The cleaning’s been done. As far as it can be in the dark."
+  },
+  "etagere": {
+    "regard": "An empty jar, a box, a loaf of soap, a ball of wool. The inventory of a town that swears it never tidies up."
+  },
+  "chaise": {
+    "regard": "A chair. It wasn’t here the first time. Somebody’s thinking of me.",
+    "regard2": "My chair. Somebody’s even added a cushion.",
+    "asseoir": "Odilon Passavant, closet, you say? Yes. Third door. One gets used to it.",
+    "objet": "I’m not leaving anything here. I’ll be back often enough.",
+    "stable": "The closet chair doesn’t wobble. Every chair in this town wobbles. Something’s propping it up.",
+    "branle": "It wobbles. All is as it should be.",
+    "laisse": "I’ll leave it for the next person.",
+    "carton": "A folded card under the right foot: “LISTEN”. So that’s what they used it for.",
+    "penche": "The chair tilts. The cushion does its best."
+  },
+  "sortie_plage": {
+    "regard": "To the Promenade. On this side it says “No entry”."
+  },
+  "guirlandes": {
+    "regard": "Garlands of sea-green paper. Long printed ribbons, cut up for the party.",
+    "prendre": "One doesn’t take down other people’s parties. Not without knowing why.",
+    "regard2": "The garlands! Sea-green paper. They’re The Sincere’s old ribbons, one per final. The one from nine years ago has its date on it.",
+    "regard3": "Garlands, with a nine-year gap.",
+    "pris": "“Final, nine years ago.” They hung the truth from the ceiling to look pretty.",
+    "assez": "I’ve taken the right piece. The rest can carry on partying."
+  },
+  "championne": {
+    "regard": "“Three-time champion.” A great red mane, earrings like chandeliers. Léonie Balivert. The photos stop nine years ago.",
+    "regard2": "Three photos, three cups. In the third, she isn’t looking at the camera. She’s looking at the audience.",
+    "coupe": "It’s the same cup, all right. In the photo she’s holding it the way you hold a dish that’s too hot."
+  },
+  "mur": {
+    "prendre": "Help yourself, it’s all for sale. In other words, put that back.",
+    "nuit": "The lobby, at night. Véra is holding a torch. A little boy in a cap, a cup in his arms, looking as if he’d rather be elsewhere. To his right the photo stops, cut with scissors. A small hand is left.",
+    "vous": "“Under-tens champion: O. Passavant.” That’s you.",
+    "pas_moi": "It’s not m… not m…",
+    "arrete": "He stops.",
+    "entendu": "I’ve heard somebody not finish that sentence before.",
+    "main": "Whose hand is that?",
+    "main2": "I don’t know. Somebody took scissors to it. Good ones: it starts off very straight.",
+    "coupe": "That little cup is broken.",
+    "coupe2": "And glued. “Culprit: a little girl.” They always say that.",
+    "souviens": "I don’t remember it.",
+    "sourit": "He isn’t smiling. Usually, people who win smile.",
+    "quelquun": "And there, there was somebody.",
+    "fin": "The torch stays on the small hand for a while. Then Véra switches it off, out of politeness."
+  },
+  "petite_photo": {
+    "regard": "A small frame, right at the bottom, in the shade. Something to do with children. I haven’t got my old man’s glasses on me.",
+    "regard2": "A little boy in a cap, in the shade. Looking as if he’d rather be elsewhere.",
+    "regard3": "I saw it close up last night. I prefer it from a distance."
+  },
+  "cafard": {
+    "regard": "A green parrot, offended. No rosette: animals can’t compete. He repeats what people say when they think they’re alone.",
+    "leonie": "I’m not Léonie. I’m not Léonie.",
+    "qui": "Nobody asked you. And you didn’t come up with that by yourself.",
+    "leonie2": "I’m not Léonie. Towel? I’m not Léonie.",
+    "prendre": "Help! Help! Towel?",
+    "coupe": "Four point two kilos. Four point two kilos.",
+    "objet": "No crumbs, no crumbs.",
+    "retourner": "Don’t turn me around. I get dizzy.",
+    "ou": "At the counter. At the counter. No, sir, she isn’t here.",
+    "seuls": "Nobody can hear me. Nobody can hear me. I’m voting for myself.",
+    "seuls2": "That one’s the mayor.",
+    "branchez": "Plug me in. Plug me in. Nobody reads.",
+    "manchettes": "Write it on your sleeve, Gérard. Write it on your sleeve.",
+    "phoque": "Eleven minutes. I counted. Eleven minutes.",
+    "chaise": "The chair doesn’t wobble. The chair doesn’t wobble. Funny.",
+    "oreilles": "Reserved for nobody. Reserved for nobody. Sniff.",
+    "pas_moi": "How does she know? How does she know? Sorry, too soon."
+  },
+  "guichet": {
+    "regard": "“Entries closed.” There’s a clerk, a rubber stamp and a notice: “Honest folk welcome.”",
+    "menteur": "Are you a liar?",
+    "encore": "You’re entered. I’m telling you because it gives me no pleasure.",
+    "carton": "A golden card. Very good. That proves nothing. I have to ask the question.",
+    "carton2": "Number thirteen, stamped. Don’t lose it, or you’d be free.",
+    "coupe": "Cups are for the end. And for other people.",
+    "objet": "I’d need that in triplicate, all three different.",
+    "non": "No.",
+    "tamponne": "The clerk stamps without looking up.",
+    "tous": "That’s what they all say.",
+    "trois_heures": "First round at three o’clock sharp. Stage door’s behind the curtain. They’ll ask you the time.",
+    "oui": "Ye… ye… yet to be decided. Where do I sign?",
+    "nulle_part": "Nowhere. Answer the question.",
+    "agent": "I am an agent, third class.",
+    "agent2": "That doesn’t answer the question. In fact it answers it rather well.",
+    "leonie": "Léonie Balivert? Vanished. Ask the ones who swear they don’t know. It takes three people to make one truth here.",
+    "reglement": "The rules fit on one line: rosettes are to be respected. Everything else is false.",
+    "lequel": "That sentence too?",
+    "lequel2": "… Next.",
+    "vol": "A theft? At the Palace of Fibs? Fill in this form. It’s a fake.",
+    "vol2": "The cup goes to the winner of the duel. You may challenge whoever you like, at the microphone.",
+    "photo": "Whoever cut it asked for a receipt. I didn’t keep the copy. I really didn’t.",
+    "placard": "The cushion? I don’t know what you’re talking about. Is it comfy?"
+  },
+  "porte_scene": {
+    "regard": "A red curtain. Stage door, according to the clerk. Somebody’s breathing behind it.",
+    "regard2": "The stage door. They don’t ask me the time any more. I’m known."
+  },
+  "porte": {
+    "fermee": "You’ve been on! Go and savour it. In the closet, in the bath, wherever you like.",
+    "heure": "Nobody comes in till three o’clock. What time is it?",
+    "inscrit": "Contestants only. You’re not entered. I can hear it in your shoes.",
+    "carton": "I’m a curtain, I can’t read. Just tell me the time.",
+    "objet": "Don’t hand me anything, I haven’t got hands.",
+    "neuf": "The clock on the Promenade says nine.",
+    "neuf2": "Then you’re early. Go and wait in there. It’s comfortable.",
+    "montre": "My watch has stopped. On a Tuesday.",
+    "montre2": "Good for it. Come back when it’s changed its mind.",
+    "sais_pas": "I don’t know.",
+    "sais_pas2": "An honest answer! We haven’t got a box for that.",
+    "trois": "Three o’clock. The clock says nine, and it’s six hours slow.",
+    "trois2": "… Nobody’s ever done the sum before. Come in, come in!"
+  },
+  "sortie_promenade": {
+    "regard": "To the Promenade."
+  },
+  "cabines": {
+    "regard": "Two striped cabins. On each: “Vacant”.",
+    "occupee": "Nobody in here! Do come in!… No!",
+    "objet": "One doesn’t slide things under a cabin door."
+  },
+  "douche": {
+    "regard": "A shower head. It drips in time.",
+    "use": "An agent doesn’t shower on duty. Even when he should.",
+    "use2": "Done. Three times. She didn’t say anything, she counted the rinses.",
+    "objet": "That can’t be washed."
+  },
+  "papier_vert": {
+    "regard": "The bathroom paper. Sea-green, with little printed lines. It looks like a receipt.",
+    "prendre": "Do take it, I’ve far too much. It’s my last roll.",
+    "date": "Sea-green paper, printed. This one bears the date of the final, and one word: “TRUE”.",
+    "pris": "I’ll take the first yard. It’s the only one that hasn’t been used."
+  },
+  "cygnes": {
+    "regard": "Towels folded into animals, under a sign saying “No towels”. Somebody here knows how to tell a story.",
+    "prendre": "Those aren’t animals. And they don’t bite."
+  },
+  "leonie": {
+    "regard": "An enormous red mane, a sequinned dress under a bathrobe. No rosette.",
+    "regard2": "A red mane, earrings like chandeliers. The photos in the lobby, plus nine years and a bathrobe.",
+    "serviette": "Towel?",
+    "encore": "You’re not disturbing me in the least.",
+    "coupe": "I can’t see what you’ve got in your arms. And I’m not looking. We only serve spa guests here.",
+    "objet": "Just what I needed. I’ve always dreamt of one.",
+    "animaux": "No, it isn’t a rabbit. It’s a towel.",
+    "oreilles": "It’s got ears.",
+    "oreilles2": "That happens, with towels.",
+    "heureuse": "I’m not Léonie Balivert. And I’m very happy, thank you.",
+    "apres": "There’s a little girl in the lobby with nothing to show you. Don’t go.",
+    "encore2": "You’re never here, are you.",
+    "coupe2": "Take it back. I don’t want it. Put it a long way away.",
+    "cygne": "It’s not a swan. Keep it nicely folded.",
+    "regard3": "Léonie Balivert, in her bathrobe, near the way out. She’s folded three programmes into swans.",
+    "jamais_prete": "I haven’t got stage fright. I’ve never had stage fright.",
+    "encore3": "Take all the time you like. I’m not watching the clock.",
+    "coupe3": "No. It still says “liar” on it. And I said: not on any condition.",
+    "ecoutez": "“Listen.” They had a card for that. I don’t find it funny at all.",
+    "diplome": "The greatest liar in the world, you? Very believable.",
+    "peur": "No, they won’t laugh. They never laugh.",
+    "peur2": "I’ll see to it.",
+    "silence": "I can’t hear any difference.",
+    "silence2": "That’s silence. It’s just been put in.",
+    "regard4": "Léonie Balivert. No rosette, no swan, and a smile that hasn’t been rehearsed.",
+    "moins": "It feels odd, silence. You can hear yourself think. I’d forgotten my own voice."
+  },
+  "vue": {
+    "coupe": "“To the best liar in the world. Léonie Balivert.” Four point two kilos, base included. It was found in a taxi, nine years ago.",
+    "carton": "“World Lying Championship. Contestant no. 13.” There’s something printed on the back.",
+    "carton_dos": "“A rosette is to be respected. RED: always lies. BLUE: one false sentence, one true, one false. NO ROSETTE: check.”",
+    "carton2": "Red: always false, turn it around. Blue: false, true, false. No rosette: check. Contestant no. 13, alas.",
+    "serviette": "It’s foaming by itself. You could rub out a newspaper with it.",
+    "cygne": "A clean swan. She says it isn’t one. I’m happy to agree, and I’m keeping it.",
+    "carte": "“G. Lebrun, accounts.” Same handwriting as on the cleaner’s bill. Very small, very straight.",
+    "ruban_a": "“Final, nine years ago. Sentence:” and then a coffee stain, right on the sentence.",
+    "ruban_b": "“TRUE.” In capitals, and stamped twice. She was insisting.",
+    "ruban_c": "“Laughter: 11 minutes.” And little lines, like a heart running.",
+    "ruban": "“Final, nine years ago. Sentence: (coffee). TRUE. Laughter: 11 minutes.”",
+    "ecoutez": "“LISTEN.” Slightly squashed by nine years of chair.",
+    "rouleau": "A roll of laughter. “Final. The best one.” I need somebody who knows how to cancel things.",
+    "rouleau2": "Eleven minutes of laughter, backwards. With a note from Gérard in the margin.",
+    "diplome": "“Odilon Passavant, greatest liar in the world.” Three lines to sign on: the mayor, the baron, The Sincere.",
+    "diplome2": "An almost-signed diploma. We’re getting on with the lying, in all honesty.",
+    "diplome3": "“Odilon Passavant, greatest liar in the world.” Signed, dated, stamped. Official."
+  },
+  "combi": {
+    "carton_coupe": "The card fits in the cup. It gets me nowhere, but it’s tidy.",
+    "carton": "A contestant’s card is only good for being a contestant. That’s the whole trouble.",
+    "coupe": "Nothing else goes in the cup. It belongs to somebody.",
+    "recoller": "One would need to know the order. The one who printed it may remember.",
+    "coupe_cygne": "The swan fits in the cup. It looks as if it’s won.",
+    "serviette": "No: anything written on it would come off.",
+    "cygne": "The swan prefers not to be involved.",
+    "carte": "An accountant doesn’t get mixed up with things. That’s actually the job.",
+    "ruban": "It’s nine-year-old paper. I’m only touching it with my eyes.",
+    "ecoutez": "That card only asks for one thing.",
+    "rouleau": "No. Laughter stains.",
+    "diplome": "Official documents aren’t to be mixed with things. Even fake ones."
+  },
+  "scene": {
+    "ouverture": "Ladies and gentlemen, go home! Nothing is going to happen!",
+    "favori": "Here is a perfect stranger, whom nobody ever applauds: the Baron of Balderdash!",
+    "manchette": "The baron raises his arm, looks at his cuff, and takes the plunge.",
+    "volcan": "I dined last night with a volcano. It paid.",
+    "genie": "A volcano! It paid!",
+    "treize": "And now, an old hand at the game: contestant number thirteen!",
+    "tapote": "A spotlight. A thousand seats. Odilon taps the microphone and apologises to it."
+  },
+  "manche": {
+    "jamais": "Good evening. I never lie.",
+    "tonnerre": "Thunderous applause.",
+    "matiere": "What an opening! Dreadful!",
+    "bus": "I came by bus.",
+    "vraisemblable": "Plausible! Boo!",
+    "bus2": "It was nearly on time.",
+    "mer": "I saw a sea that was closed for the holidays.",
+    "mer_salle": "Applause. In the third row, somebody compares it with their own.",
+    "mer_voix": "My sister-in-law had one just like it!",
+    "echo": "I returned an echo to somebody. They knew it by its voice.",
+    "echo_salle": "A few laughs. They’d like more.",
+    "echo_voix": "Heard it before! Before!",
+    "valise": "I took a suitcase back to carriage number six. It was running very late.",
+    "valise_salle": "Applause. But everybody here has lost a suitcase.",
+    "valise_voix": "Louder! Taller!",
+    "mardi": "I spent a week in a village where it’s been Tuesday for forty years. I was the harp tuner, on an egg slicer. My witness was a goat.",
+    "eventee": "A lady in the front row has to be fanned.",
+    "signe": "And the goat signed, I suppose?",
+    "sabot": "With her hoof.",
+    "debout": "On their feet. All of them. Odilon looks behind him to see who they’re applauding.",
+    "nul": "Hopeless! Eliminated! Let nobody remember his name!",
+    "rouge": "Red rosette. So I’m through. And yet I didn’t lie.",
+    "qualifie": "Round won. I’m under orders not to look impressed."
+  },
+  "bain": {
+    "bafouille": "I’m here for a b… a b… a bit of a read.",
+    "sale": "You’re very dirty, my dear sir. Come back when you’re less so.",
+    "dit": "I’m here for a bath.",
+    "incontestable": "He is covered in mud up to his moustache. There’s no denying it.",
+    "propre": "You’re very clean."
+  },
+  "nom": {
+    "dit": "And you are Léonie Balivert.",
+    "connais": "Don’t know her. She was no good. She never won three times.",
+    "cygne": "This is not a swan."
+  },
+  "coupe": {
+    "dit": "I have your cup.",
+    "arrete": "The towel stops becoming a swan.",
+    "poids": "It isn’t mine. Four point two kilos, base included. Never seen it.",
+    "micro": "I’m always happy to discuss cups with people who’ve never stood at that microphone.",
+    "contraire": "She only ever says the opposite. One would have to stand at that microphone first.",
+    "telle": "It isn’t hers. Fine. I’ll go and find another Léonie Balivert who knows it weighs four point two kilos.",
+    "telle2": "Good luck. There are lots of us."
+  },
+  "vol": {
+    "a_vous": "It’s yours.",
+    "posez": "… Put it down there.",
+    "regarde": "She looks at it. For a long while. She says nothing false, which is new.",
+    "cape": "A black cape. A burst of laughter rehearsed at home. The cup is gone.",
+    "a_moi": "This cup is mine!",
+    "rire": "“Laugh.” Ha!",
+    "ment": "He’s lying.",
+    "reglement": "Of course he’s lying. It’s in the rules.",
+    "fin": "The baron exits right, the mayor left. That leaves one agent covered in mud, and one unfolded towel."
+  },
+  "choix": {
+    "craque": {
+      "palais": "Where is the Palace of Fibs?",
+      "panneaux": "Can one trust the signs?",
+      "maire": "Are you the mayor?",
+      "leonie": "I’m looking for Léonie Balivert.",
+      "gagner": "How does one win this contest?",
+      "cocarde": "What does your rosette mean?"
+    },
+    "r_palais": {
+      "contraire": "“The Palace is behind the ‘Nothing here’ door.”",
+      "telle": "Write it down as it is"
+    },
+    "r_panneaux": {
+      "contraire": "“The signs are wrong.”",
+      "telle": "Follow the signs"
+    },
+    "r_maire": {
+      "contraire": "“You are the mayor.”",
+      "telle": "Write it down as it is"
+    },
+    "r_leonie": {
+      "contraire": "“She is at the baths.”",
+      "telle": "Look anywhere else"
+    },
+    "r_gagner": {
+      "contraire": "“The audience boos plausible.”",
+      "telle": "Write it down as it is"
+    },
+    "curiste": {
+      "heure": "Is that clock right?",
+      "leonie": "Do you know Léonie Balivert?",
+      "eau": "How’s the water?",
+      "cocarde": "Why a blue rosette?"
+    },
+    "r_heure": {
+      "garder": "Keep: “It’s six hours slow.”",
+      "contraire1": "“The clock isn’t on time.”",
+      "contraire2": "“It isn’t six hours slow.”",
+      "telle": "Write it all down, and scratch one’s head"
+    },
+    "r_morte": {
+      "garder": "Keep: “She hires out towels.”",
+      "contraire1": "“She isn’t dead.”",
+      "contraire2": "“She doesn’t hire out towels.”",
+      "telle": "Write it all down, and scratch one’s head"
+    },
+    "r_eau": {
+      "contraire": "“The water isn’t clear.”",
+      "telle": "Write it down as it is"
+    },
+    "cafard": {
+      "retourner": "“You are Léonie.”",
+      "ou": "Where did you hear that?",
+      "seuls": "What else do you hear?"
+    },
+    "guichet": {
+      "non": "No.",
+      "oui": "Yes.",
+      "agent": "I am an agent, third class.",
+      "leonie": "Where can I find Léonie Balivert?",
+      "reglement": "Are there any rules?"
+    },
+    "porte": {
+      "neuf": "It’s nine o’clock. It says so on the clock.",
+      "montre": "My watch has stopped.",
+      "sais_pas": "I don’t know.",
+      "trois": "It’s three o’clock."
+    },
+    "manche1": {
+      "jamais": "I never lie.",
+      "bus": "I came by bus.",
+      "mer": "Tell them about the closed sea",
+      "echo": "Tell them about the lost echo",
+      "valise": "Tell them about the suitcase from carriage 6",
+      "mardi": "Tell them about the village stuck on a Tuesday"
+    },
+    "leonie": {
+      "animaux": "Is that a rabbit, up there?",
+      "vous": "Who are you?",
+      "bain": "I’m here for a bath.",
+      "nom": "You are Léonie Balivert.",
+      "coupe": "I have your cup."
+    },
+    "r_coupe": {
+      "contraire": "“It’s yours.”",
+      "telle": "Write it down as it is"
+    },
+    "leonie2": {
+      "finale": "What happened at your third final?",
+      "savon": "Your soapiest towel, please.",
+      "ruban": "Lay the ribbon on the counter"
+    },
+    "versions": {
+      "crois": "I believe you.",
+      "machine": "Can anybody prove it?"
+    },
+    "soir": {
+      "machine": "The machine was plugged in.",
+      "attendre": "I can wait. I’ve got a towel.",
+      "crois": "I believe you."
+    },
+    "craque2": {
+      "baron": "Where does the baron get it all from?",
+      "machine": "What became of The Sincere?",
+      "venir": "Would you come and say a word to a machine?"
+    },
+    "r_baron": {
+      "contraire": "“You write it all for him.”",
+      "telle": "Write it down as it is"
+    },
+    "r_machine": {
+      "contraire": "“She isn’t broken.”",
+      "telle": "Write it down as it is"
+    },
+    "r_venir": {
+      "contraire": "“You’re coming.”",
+      "telle": "Write it down as it is"
+    },
+    "baron": {
+      "titre": "Baron of what, exactly?",
+      "suite": "And then what, with the volcano?",
+      "coupe": "Give me back that cup.",
+      "lebrun": "Who is G. Lebrun?"
+    },
+    "r_titre": {
+      "contraire": "“You aren’t a baron.”",
+      "telle": "Write it down as it is"
+    },
+    "duel1": {
+      "qui": "With whom?",
+      "volcan": "With the volcano, perhaps?"
+    },
+    "duel2": {
+      "vie": "What do you do for a living?",
+      "soupe": "What kind of soup?",
+      "cape": "And that cape?"
+    },
+    "sincere": {
+      "regler": "What do you need?",
+      "vraie": "Say something true",
+      "fausse": "Say something false",
+      "maire": "To the mayor: “Are you the mayor?”",
+      "ponctuel": "To the mayor: “Are you punctual?”",
+      "dents": "To the mayor: “Are all those teeth yours?”",
+      "finale": "What did you print, at the final?",
+      "coller": "I have all three pieces of the ribbon.",
+      "neuf": "Nine years under a dust sheet…"
+    },
+    "coller": {
+      "titre": "In what order does the ribbon go?",
+      "debuts": "First",
+      "fins": "Last",
+      "coller": "Glue it",
+      "d_a": "“Final, nine years ago…”",
+      "d_b": "“TRUE…”",
+      "d_c": "“Laughter: 11 minutes…”",
+      "f_a": "“… final, nine years ago”",
+      "f_b": "“… TRUE”",
+      "f_c": "“… laughter: 11 minutes”"
+    },
+    "vera": {
+      "concourir": "Are you competing too?",
+      "maitresse": "Nobody believes you?",
+      "montrer": "What is there to see here?",
+      "suivre": "Show me."
+    },
+    "mur": {
+      "pas_moi": "It’s not me.",
+      "main": "Whose hand is that?",
+      "coupe": "And that little cup?",
+      "souviens": "I don’t remember it."
+    },
+    "leonie3": {
+      "condition": "On what condition would you take back the cup?",
+      "peur": "What are you afraid of?",
+      "silence": "Listen: you can’t hear the machine any more."
+    },
+    "demi": {
+      "maire": "Are you the mayor?",
+      "temps": "What’s the weather like?",
+      "paradoxe": "Will you answer this question with a lie?"
+    },
+    "gerard": {
+      "maire": "Has the mayor got a weak spot?",
+      "rires": "Could you cancel some laughter?",
+      "envers": "Which way round does it go back in?"
+    },
+    "sincere3": {
+      "duree": "How long did they laugh, nine years ago?",
+      "exact": "Is this diploma accurate?",
+      "officiel": "Is this diploma official?",
+      "menteur": "I am the greatest liar in the world.",
+      "bien": "Are you all right?"
+    },
+    "guichet3": {
+      "diplome": "I need a diploma.",
+      "photo": "Who cut up the under-tens photo?",
+      "placard": "Who’s putting cushions in the closet?"
+    },
+    "vera3": {
+      "main": "The small hand in the photo…",
+      "croire": "How does one go about believing someone?",
+      "place": "Would you like to sit in the front row?"
+    },
+    "phrase": {
+      "mardi": "One day, a bus dropped me off on a Tuesday.",
+      "onze": "Nine years ago, you laughed for eleven minutes.",
+      "bien": "She is very well.",
+      "malheureuse": "She was unhappy."
+    },
+    "silence": {
+      "expliquer": "Explain",
+      "excuser": "Apologise",
+      "taire": "Say nothing"
+    },
+    "graver": {
+      "menteuse": "“To the best liar in the world.”",
+      "onze": "“For eleven minutes of laughter.”",
+      "vraie": "“To Léonie Balivert, for one true sentence.”"
+    }
+  },
+  "mensonge": {
+    "bain": {
+      "dit": "I’m here for a bath.",
+      "faux": "I washed yesterday. I’d have to really need one.",
+      "vrai": "Thanks to the “clear water” fountain, it was positively urgent."
+    },
+    "oui": {
+      "dit": "Yes.",
+      "faux": "I’m not a liar. It’s a nuisance, here.",
+      "vrai": "I am a liar."
+    },
+    "crois": {
+      "dit": "I believe you.",
+      "faux": "One doesn’t believe people out of politeness. She’d have to say something true.",
+      "vrai": "She said it again. The ribbon is green, and so am I, a little."
+    },
+    "pasmoi": {
+      "dit": "It’s not me.",
+      "faux": "A little boy, a cap, my name. I can’t manage to finish the sentence.",
+      "vrai": "It wasn’t me."
+    },
+    "menteur": {
+      "dit": "I am the greatest liar in the world.",
+      "faux": "I can’t even say the sentence. It would have to be made official.",
+      "vrai": "Signed, dated, stamped. Official, therefore true. Not accurate."
+    },
+    "bien": {
+      "dit": "She is very well.",
+      "faux": "That’s what everybody said.",
+      "vrai": "She’s better."
+    }
+  },
+  "cible": {
+    "palais": "A “Nothing here” door",
+    "arche": "The arch",
+    "mer": "The sea",
+    "horloge": "The clock",
+    "fleche_grand_hotel": "The “Grand Hotel” arrow",
+    "fleche_palais": "The “Palace” arrow",
+    "fleche_sortie": "The “Way out” arrow",
+    "empreintes": "Footprints",
+    "fontaine": "The “Clear water” fountain",
+    "craque": "Mr Craque, not the mayor",
+    "curiste": "A spa guest, blue rosette",
+    "chemin_bains": "To the baths",
+    "sortie_plage": "To the Promenade",
+    "guirlandes": "The garlands",
+    "championne": "The champion’s photos",
+    "petite_photo": "A small photo",
+    "cafard": "Tattle, a parrot",
+    "guichet": "The ticket window",
+    "porte_scene": "The stage door curtain",
+    "placard": "“Way out”",
+    "porte_placard": "The door",
+    "balai": "A broom",
+    "etagere": "A shelf",
+    "chaise": "The chair",
+    "sortie_promenade": "To the Promenade",
+    "cabines": "The cabins",
+    "douche": "The shower",
+    "papier_vert": "A roll of paper",
+    "cygnes": "The folded towels",
+    "leonie": "The towel lady",
+    "sortie_hall": "To the lobby",
+    "sortie_bains": "To the baths",
+    "vera": "Véra",
+    "retour_hall": "To the lobby",
+    "vers_coulisses": "Backstage",
+    "applaudimetre": "The clap-o-meter",
+    "salle": "The audience",
+    "micro": "The microphone",
+    "retour_scene": "To the stage",
+    "porte_loge": "The baron’s dressing room",
+    "cordes": "The ropes",
+    "echelle": "The control room ladder",
+    "chateau": "A castle",
+    "ruban_decor": "A sea-green paper",
+    "housse": "A large dust sheet",
+    "prise": "The plug",
+    "sincere": "The Sincere",
+    "retour_coulisses": "Backstage",
+    "reglement": "The rules",
+    "miroir": "The mirror",
+    "carte_visite": "A business card",
+    "capes": "The capes",
+    "baron": "The baron",
+    "gerard": "Gérard Lebrun",
+    "bilans": "Balance sheets",
+    "descendre": "Back down",
+    "vitre": "The window onto the house",
+    "panneau_public": "The audience sign",
+    "applaudissez": "An “APPLAUD” card",
+    "machine_rires": "The laughter machine"
+  },
+  "verbe": {
+    "palais": {
+      "use": "Go in"
+    },
+    "fleche_grand_hotel": {
+      "use": "Follow it"
+    },
+    "fleche_palais": {
+      "use": "Follow it"
+    },
+    "fleche_sortie": {
+      "use": "Follow it"
+    },
+    "fontaine": {
+      "use": "Drink"
+    },
+    "chemin_bains": {
+      "use": "Go there"
+    },
+    "sortie_plage": {
+      "use": "Go out"
+    },
+    "guirlandes": {
+      "take": "Take down"
+    },
+    "championne": {
+      "take": "Take down"
+    },
+    "petite_photo": {
+      "take": "Take down"
+    },
+    "porte_scene": {
+      "use": "Go in"
+    },
+    "placard": {
+      "use": "Go in"
+    },
+    "porte_placard": {
+      "use": "Go out"
+    },
+    "chaise": {
+      "use": "Sit down",
+      "take": "Look underneath"
+    },
+    "sortie_promenade": {
+      "use": "Go out"
+    },
+    "cabines": {
+      "use": "Open"
+    },
+    "douche": {
+      "use": "Take a shower"
+    },
+    "sortie_hall": {
+      "use": "Go there"
+    },
+    "sortie_bains": {
+      "use": "Go there"
+    },
+    "retour_hall": {
+      "use": "Go there"
+    },
+    "vers_coulisses": {
+      "use": "Go there"
+    },
+    "retour_scene": {
+      "use": "Go there"
+    },
+    "porte_loge": {
+      "use": "Go in"
+    },
+    "retour_coulisses": {
+      "use": "Go there"
+    },
+    "micro": {
+      "use": "Challenge someone"
+    },
+    "cordes": {
+      "use": "Pull"
+    },
+    "echelle": {
+      "use": "Climb up"
+    },
+    "housse": {
+      "take": "Lift it"
+    },
+    "prise": {
+      "use": "Plug it in"
+    },
+    "descendre": {
+      "use": "Climb down"
+    },
+    "machine_rires": {
+      "use": "Set it going",
+      "take": "Take the roll"
+    },
+    "panneau_public": {
+      "take": "Take down"
+    }
+  },
+  "note": {
+    "mission": "Assignment: return to Léonie Balivert the cup she left in a taxi. I’m also a contestant in the lying championship. By mistake.",
+    "s_mardi": "Memory 1: a village stuck on a Tuesday for forty years. I tuned a harp there with an egg slicer, before a goat.",
+    "s_mer": "Memory 2: a sea closed for the holidays, with very polite robots.",
+    "s_echo": "Memory 3: an echo in a jar, to be returned to its owner. At the bottom, a child’s voice was saying: “… not me.”",
+    "s_valise": "Memory 4: a very late suitcase, taken back to carriage number six.",
+    "horloge": "The clock on the Promenade says nine. “On time.”",
+    "empreintes": "Brown footprints, from the fountain to the baths.",
+    "boue": "The clear water is mud. I’m covered in it. I could really do with a bath.",
+    "championne": "Léonie Balivert, three-time champion. Nothing for the last nine years.",
+    "cafard": "Tattle keeps saying: “I’m not Léonie. Towel?” He heard it at the counter.",
+    "heure": "The stage door only opens at three o’clock. They ask you the time.",
+    "cygnes": "At the baths, the towels are folded into animals.",
+    "coupe": "On the cup: “To the best liar in the world”. Four point two kilos.",
+    "regle": "Red: always lies, turn it around. Blue: false, true, false. No rosette: check.",
+    "palais": "My conclusion: the Palace is behind the “Nothing here” door.",
+    "panneaux": "My conclusion: all three signs are wrong.",
+    "pas_aux_bains": "My conclusion: Léonie is at the baths. First witness, the mayor.",
+    "gagner": "My conclusion: the audience boos anything plausible.",
+    "six_heures": "My conclusion: the clock is six hours slow. When it says nine, it’s three o’clock.",
+    "serviettes": "My conclusion: Léonie hires out towels. Second witness, the spa guest.",
+    "vivante": "My conclusion: Léonie isn’t dead.",
+    "inscrit": "I entered without lying. To “Are you a liar?”, I said no. That’s what they all say.",
+    "public": "The microphone, a thousand people. All I have is my memories. The maddest one, perhaps.",
+    "manche1": "First round won, with the plain truth.",
+    "nommee": "The towel lady is Léonie Balivert. She only ever lies sideways.",
+    "micro": "Léonie will only discuss the cup with somebody who’s stood at that microphone.",
+    "acte2": "The baron has the cup, and Léonie says all is well. I need the cup, and some proof.",
+    "versions": "Three versions of the third final: a seal, eight kilos, or nothing. There’s one missing.",
+    "machine": "The Sincere isn’t backstage, under a dust sheet. So she is.",
+    "sincere": "Under the sheet: The Sincere, the machine that judges contestants. Switched off.",
+    "prise": "On the plug: “Whatever you do, plug me in.” The only notice in town without a rosette.",
+    "reveil": "The Sincere was never broken. They just told her so for nine years.",
+    "regler": "To adjust herself, The Sincere wants one true sentence and one false one.",
+    "vraie": "The true sentence: my name is Odilon, and my feet hurt.",
+    "professionnel": "I can’t lie. We need a professional, red rosette, with a sash.",
+    "craque_vient": "The mayor swore he’d never come backstage. He’s there.",
+    "reglee": "The Sincere is adjusted. She can be asked about the final.",
+    "rubans": "The ribbon from the final is in three pieces, on sea-green paper. “It would come in handy.”",
+    "ruban": "The ribbon says: true, then eleven minutes of laughter. The sentence is under a coffee stain.",
+    "manchettes": "The baron raises his arm before each answer. It’s all written on his cuffs.",
+    "baron_ecrit": "My conclusion: it’s the mayor who writes the baron’s cuffs.",
+    "lebrun": "In the baron’s dressing room, a card: “G. Lebrun, accounts”.",
+    "essuye": "The baron’s cuffs are blank. He doesn’t know it yet.",
+    "duel": "The baron’s name is Gérard, he’s an accountant, and he’s given me back the cup.",
+    "sans_coupe": "Léonie really doesn’t want to see the ribbon and the cup together. So she does.",
+    "cru": "“I said I was unhappy. And they laughed.” I believed her.",
+    "vera": "Véra wants to show something to somebody who knows how to believe.",
+    "photo": "Under-tens champion: me. Beside me, a little girl’s hand, and scissors.",
+    "condition": "Léonie will only take back her cup if her sentence is said again, in the final, at the same microphone, and nobody laughs.",
+    "echelle": "Nobody goes up to the control room without winning the semi-final.",
+    "toujours": "“A professional always lies.” And if you ask him whether he’s about to lie?",
+    "demi": "The mayor is stuck. I’m in the final. I need a diploma, an audience that listens, and less laughter.",
+    "cartons": "The control room sign has three cards. The third, “LISTEN”, is missing.",
+    "chaise": "The closet chair doesn’t wobble. Something’s propping it up.",
+    "panneau": "The sign says “LISTEN”. It’s the first time ever.",
+    "machine_rires": "The laughter machine goes off by itself, sign or no sign. Its roll dates from Léonie’s final.",
+    "gerard_rires": "Gérard can cancel things. He wants to see the document: show him the roll.",
+    "duree": "To cancel the laughter, Gérard needs its exact length.",
+    "onze": "Eleven minutes, exactly. The Sincere says so.",
+    "envers": "The roll is backwards. It just needs to go back in the machine.",
+    "silence": "Eleven minutes of laughter, cancelled. Balance: zero.",
+    "diplome": "The diploma needs three signatures: the mayor, the baron, The Sincere.",
+    "refuse": "The Sincere won’t sign what isn’t accurate. “Official” and “accurate” are two different stamps.",
+    "officiel": "The diploma is official. A certain sentence has come true.",
+    "finaliste": "I am, officially, the greatest liar in the world. My father would have been surprised.",
+    "fauteuil": "In the front row, a seat “Reserved for nobody”, empty for nine years.",
+    "vera_place": "Véra will be in the front row. All is ready. All that’s left is to speak at the microphone.",
+    "finale": "A thousand people went quiet. I counted. Well over eleven seconds.",
+    "ligne": "The line engraved on the cup is no longer accurate. Gérard has an engraving tool.",
+    "grave": "On the cup: “To Léonie Balivert, for one true sentence.”",
+    "recu": "“One cup. Returned. Signed: not Léonie Balivert.”"
+  },
+  "but": {
+    "ville": {
+      "titre": "Get into the back-to-front town",
+      "cocardes": {
+        "nom": "Make sense of the rosettes",
+        "fait": "Red, turn it around. Blue, count.",
+        "dos": "A golden card always has a back."
+      },
+      "palais": {
+        "nom": "Find the Palace of Fibs",
+        "fait": "Behind the “Nothing here” door.",
+        "maire": "Ask the gentleman who isn’t the mayor, then turn his sentence around.",
+        "avant": "First, find out who lies, and when."
+      },
+      "inscrire": {
+        "nom": "Enter the contest",
+        "fait": "Entered, without lying.",
+        "guichet": "At the ticket window in the lobby, the truth will do.",
+        "avant": "Entries are taken at the Palace."
+      }
+    },
+    "retrouver": {
+      "titre": "Find Léonie Balivert",
+      "heure": {
+        "nom": "Find out what time it is",
+        "fait": "Three o’clock.",
+        "curiste": "The clock says nine. The spa guest with the blue rosette has an opinion. His second one’s the good one.",
+        "horloge": "There’s a clock on the Promenade."
+      },
+      "manche": {
+        "nom": "Win the first round",
+        "fait": "On their feet, all of them.",
+        "souvenir": "The curtain in the lobby asks the time. At the microphone, pick the maddest memory.",
+        "avant": "One must be on time, so one must know the time."
+      },
+      "trouver": {
+        "nom": "Three witnesses for one Léonie",
+        "fait": "Three opinions, one lady, one counter.",
+        "perroquet": "The parrot in the lobby repeats what he hears.",
+        "curiste": "The spa guest on the Promenade says one true thing in three. The middle one.",
+        "maire": "The mayor knows where she isn’t."
+      },
+      "comptoir": {
+        "nom": "Get served at the baths",
+        "fait": "A spa guest, and it shows.",
+        "redire": "The crossed-out sentence in the notebook has come true. To the baths!",
+        "fontaine": "To come for a bath, one must need one. The fountain water looks effective."
+      },
+      "rendre": {
+        "nom": "Return the cup",
+        "fait": "Almost.",
+        "dire": "Tell Léonie what one has for her, and turn her answer around.",
+        "micro": "She’ll only discuss it with somebody who’s stood at the microphone.",
+        "nom_dit": "Three witnesses are enough: call her by her name.",
+        "avant": "She only talks to spa guests."
+      }
+    },
+    "preuve": {
+      "titre": "Find some proof, and get the cup back",
+      "rallumer": {
+        "nom": "Find out who judged the final",
+        "fait": "The Sincere is back on.",
+        "prise": "The label on the plug is honest. Just do as it says.",
+        "demander": "Léonie will say where the machine isn’t. Under a dust sheet, for instance."
+      },
+      "regler": {
+        "nom": "Adjust The Sincere",
+        "fait": "One true, one false, two lamps.",
+        "interroger": "The mayor’s here. In front of the machine, ask him an awkward question.",
+        "vraie": "The true sentence is my department.",
+        "inviter": "Invite the mayor. He’ll refuse, so he’ll come.",
+        "fausse": "Try a false sentence. At least once.",
+        "parler": "Ask her what she needs.",
+        "avant": "First, she must be switched on."
+      },
+      "ruban": {
+        "nom": "Piece together the ribbon from the final",
+        "fait": "The date, the truth, the laughter.",
+        "coller": "All three pieces are here. The Sincere may remember the order.",
+        "chercher": "Sea-green paper: a party on the ceiling, a roll at the baths, a hole in a castle.",
+        "finale": "Ask The Sincere what she printed.",
+        "avant": "A badly adjusted machine remembers nothing."
+      },
+      "laver": {
+        "nom": "Leave the baron without his answers",
+        "fait": "White as snow.",
+        "front": "He’s hot under that hat. Hand him the towel.",
+        "serviette": "Ink comes off with soap. Léonie has some.",
+        "baron": "Watch him in his dressing room, beyond the wings. His arms in particular."
+      },
+      "duel": {
+        "nom": "Win the duel",
+        "fait": "Gérard won too, in a way.",
+        "micro": "Challenge him at the microphone, and ask very simple questions.",
+        "avant": "As long as he’s got something to read, he’s got an answer to everything."
+      },
+      "montrer": {
+        "nom": "Show Léonie the proof",
+        "fait": "The ribbon is on the counter.",
+        "leonie": "The ribbon and the cup: take her both.",
+        "avant": "It’ll take the whole ribbon, and the cup."
+      }
+    },
+    "croire": {
+      "titre": "Believe somebody",
+      "dire": {
+        "nom": "Be able to say “I believe you”",
+        "fait": "Said, and true.",
+        "crois": "She’s said it again. Now’s the time.",
+        "attendre": "Don’t rush her. Swans take time."
+      },
+      "suivre": {
+        "nom": "See what Véra wants to show",
+        "fait": "Seen.",
+        "vera": "She’s waiting in the lobby, with her satchel.",
+        "avant": "She’ll only show it to somebody who knows how to believe."
+      }
+    },
+    "demi": {
+      "titre": "Win the semi-final",
+      "bloquer": {
+        "nom": "Beat the mayor",
+        "fait": "Speechless.",
+        "question": "On stage, ask him the one question nobody can lie to.",
+        "reglement": "He always lies. Reread the rules, in Gérard’s dressing room."
+      }
+    },
+    "preparer": {
+      "titre": "Prepare the silence",
+      "panneau": {
+        "nom": "Get the audience to listen",
+        "fait": "“LISTEN.”",
+        "poser": "The card goes on the sign, in the control room.",
+        "chaise": "In the control room, a card is missing. In the closet, a chair doesn’t wobble."
+      },
+      "rires": {
+        "nom": "Get the machine to be quiet",
+        "fait": "Balance: zero.",
+        "remettre": "Put the roll back in the machine, backwards.",
+        "gerard": "Eleven minutes: tell Gérard, roll in hand.",
+        "sincere": "Somebody measured that laughter. She has two lamps.",
+        "montrer": "Show the roll to a man who knows how to cancel things.",
+        "rouleau": "The laughter machine is in the control room, up the ladder."
+      },
+      "diplome": {
+        "nom": "Earn the right to speak in the final",
+        "fait": "Officially a liar.",
+        "dire": "There’s a sentence in the notebook that’s no longer crossed out. Say it to The Sincere.",
+        "officiel": "Not accurate, fine. But official?",
+        "sincere": "Only The Sincere is missing. She’s on the stage.",
+        "signer": "Have the diploma signed: by the mayor, then by the man who used to be a baron.",
+        "guichet": "The ticket window in the lobby hands out diplomas."
+      },
+      "temoin": {
+        "nom": "Put a witness in the front row",
+        "fait": "Véra is seated.",
+        "vera": "The seat is “reserved for nobody”. Somebody in the lobby is used to that.",
+        "fauteuil": "From the control room window, look at the front row.",
+        "avant": "Last of all, when everything else is ready."
+      }
+    },
+    "phrase": {
+      "titre": "The final",
+      "dire": {
+        "nom": "Say the sentence",
+        "fait": "Said.",
+        "micro": "At the microphone, on the stage. All is ready."
+      }
+    },
+    "rendre": {
+      "titre": "Return the cup, for good",
+      "graver": {
+        "nom": "Change the line on the base",
+        "fait": "One line, very small, very straight.",
+        "gerard": "Give the cup to Gérard. He has something to engrave with."
+      },
+      "rendre": {
+        "nom": "Return the cup to Léonie",
+        "fait": "Returned.",
+        "leonie": "The line is right. Give it to her.",
+        "avant": "She doesn’t want to read “liar” any more."
+      }
+    }
+  },
+  "lumiere": {
+    "soir": "Léonie has scrubbed. It took three towels, a hose and a spatula. Odilon is clean up to the moustache.",
+    "propre": "You looked much better before.",
+    "volee": "The baron has taken your cup. I’m going to get it back.",
+    "moque": "I couldn’t care less. Nine years, imagine. I never think about it.",
+    "preuve": "I’d like to believe you. But I’d need a true sentence, and you’ve none in stock."
+  },
+  "regler": {
+    "reglee": "One true, one false. I’m adjusted. Ask me anything you like, so long as it fits in two lamps.",
+    "besoin": "I’ve two lamps, two dials, and nine years of silence. I need one true sentence and one false one. To compare.",
+    "vraie": "My name is Odilon Passavant, and my feet hurt.",
+    "vraie2": "True. Both. Thank you, that was refreshing.",
+    "fausse": "I’m t… I’m t… terribly late.",
+    "fausse2": "True. You’ve no gift for this.",
+    "professionnel": "We need a professional. I know one with a sash.",
+    "maire": "Mr Craque, are you the mayor?",
+    "maire_dit": "Never in my life!",
+    "maire_vrai": "True. He was never elected.",
+    "maire_non": "… She’s broken! She’s completely broken!",
+    "ponctuel": "Are you punctual?",
+    "ponctuel_dit": "Always! To the second!",
+    "ponctuel_faux": "False. Oh, how crisp.",
+    "dents": "Are all those teeth yours?",
+    "dents_dit": "All of them! From birth!",
+    "dents_faux": "False. Sixteen times false."
+  },
+  "duel": {
+    "leve": "The audience rises. They weep with laughter. Gérard Lebrun’s eyes go wide: it’s the first time anybody has loved him for real.",
+    "nul": "Gérard! An accountant! He’s hopeless!",
+    "coupe": "I’m giving you back the cup. It wasn’t in my budget.",
+    "reste": "The baron takes off his rosette, then his hat, then his moustache. That leaves a gentleman in grey, much applauded.",
+    "ouvre": "A duel! What a bore! Number thirteen against a beginner with no future!",
+    "manchette": "The baron raises his arm, reads his cuff, and takes the plunge.",
+    "volcan": "I married a thunderstorm. We’ve separated, it kept breaking out.",
+    "egalite": "A draw! Just as I said: no point looking at his sleeves!",
+    "recommencer": "He’s got an answer to everything, so long as it’s written down. And it is written down.",
+    "blanche": "The baron raises his arm and reads his cuff. It is perfectly blank.",
+    "dine": "I… dined last night. With…",
+    "qui": "With whom?",
+    "soupe": "… Nobody. I had some soup. Standing up.",
+    "rire": "A laugh, at the back.",
+    "aider": "With the volcano, perhaps?",
+    "merci": "The volcano! Yes! Thank you! It’s… it’s doing well.",
+    "baille": "Somebody yawns in the front row. Better not to feed him his lines.",
+    "vie": "What do you do for a living?",
+    "comptable": "I’m an accountant. Part-time. My name is Gérard.",
+    "quelle_soupe": "What kind of soup?",
+    "poireaux": "Leek. Just the one. It was for one person.",
+    "rire2": "Laughter, in the middle rows. It’s spreading.",
+    "cape": "And that cape?",
+    "cape2": "It’s hired. I have to return it by six."
+  },
+  "sortie_hall": {
+    "regard": "To the lobby. Going by the beach would save time. Not here."
+  },
+  "sortie_bains": {
+    "regard": "To the baths."
+  },
+  "vera": {
+    "regard": "A little girl, two plaits at right angles, a satchel bigger than she is. No rosette.",
+    "regard2": "Véra Toupin, aged nine, no rosette. She’s waiting to be believed. She’s brought a snack.",
+    "salut": "My name’s Véra. I tell the truth. You won’t believe me.",
+    "salut2": "Why not?",
+    "encore": "You still don’t believe me. It’s allowed, everybody does it.",
+    "coupe": "It belongs to the towel lady. It’s got her name on it. Nobody read it.",
+    "cygne": "It’s a swan. Look, it’s got a neck.",
+    "ruban": "“True.” I can read. I like that word.",
+    "objet": "It’s not mine. That’s true, you know.",
+    "concourir": "They entered me for the under-tens. I refuse. I said I couldn’t lie. I won.",
+    "concourir2": "I know the feeling.",
+    "concourir3": "I know. I listened to you. The goat was true.",
+    "maitresse": "I’ve stopped talking to my teacher. There’s no point. Proof: she hasn’t noticed.",
+    "montrer": "I’ve got something to show. But only to somebody who knows how to believe. Come back when you’ve believed someone.",
+    "je_viens": "I’ve believed someone. Show me.",
+    "matin": "Hello. The towel lady has come. She says she was just passing. She’s put her earrings on.",
+    "ecoutez": "“Listen.” They should have one of those at school.",
+    "diplome": "That’s not true. But it’s a nice ribbon.",
+    "main": "I thought about it all night. It was a hand holding another hand. Proof: the fingers.",
+    "croire": "To believe someone, you have to be quiet for a bit first. Most people skip that part.",
+    "croire2": "I’ll make a note of that.",
+    "place": "I need somebody the audience can see believing. In the front row.",
+    "place2": "The seat where it says “Reserved for nobody”?",
+    "personne": "That one.",
+    "personne2": "All right. At school, I’m nobody. I’m used to it."
+  },
+  "retour_hall": {
+    "regard": "To the lobby."
+  },
+  "vers_coulisses": {
+    "regard": "Backstage. A notice: “There’s nothing behind here.”"
+  },
+  "applaudimetre": {
+    "regard": "The clap-o-meter. It goes from “polite” to “fainting”."
+  },
+  "salle": {
+    "regard": "A thousand people. They don’t go home between rounds. They say they’re there already.",
+    "parler": "We’d given up on you! Boo! Bravo!",
+    "objet": "Throw it! Throw it! Not at me!"
+  },
+  "micro": {
+    "regard": "The microphone. You may challenge whoever you like at it. It looks as though it’s heard a few things.",
+    "regard2": "The microphone. It’s resting. It’s just heard a true sentence, it isn’t used to it.",
+    "gagne": "I’ve won. I’m not going back, I’d end up being popular.",
+    "objet": "It prefers words.",
+    "regard3": "The microphone for the final. The same one as nine years ago.",
+    "temoin": "The sign, the laughter, the diploma: done. I still need somebody the audience can see believing. In the front row.",
+    "pas_pret": "Not yet. I need a diploma to speak in the final, and an audience that knows how to be quiet."
+  },
+  "retour_scene": {
+    "regard": "To the stage."
+  },
+  "porte_loge": {
+    "regard": "Behind that flat: the baron’s dressing room. A star, a lock, and a word: “Out”."
+  },
+  "cordes": {
+    "regard": "Ropes and sandbags. Each one is holding something up. Nobody knows what.",
+    "tirer": "I let go of a rope once, in a belfry. Once.",
+    "objet": "Anything I tie on here will end up in the rafters."
+  },
+  "echelle": {
+    "regard": "A ladder, up to the control room. A notice: “Do not climb, unless you’ve lost.”",
+    "non": "“Do not climb, unless you’ve lost.” The right way round, that means: first win something that matters.",
+    "montez": "Go on up! It’s wide open!",
+    "gagner": "Red rosette: it’s closed. The notice says “unless you’ve lost”. So I must win the semi-final."
+  },
+  "chateau": {
+    "regard": "“Real castle”. One crate, three slats, some glue.",
+    "objet": "It stands because nobody touches it. Like many castles."
+  },
+  "ruban_decor": {
+    "regard": "A bit of sea-green paper is plugging a hole in the castle.",
+    "date": "Sea-green paper. Little lines going up, and “11 minutes”.",
+    "prendre": "I’m not going to strip a castle for no reason.",
+    "pris": "Eleven minutes of laughter. They were using it to stop a draught."
+  },
+  "housse": {
+    "regard": "A dust sheet, a large shape, nine years of dust. A red cable comes out from under it.",
+    "tombe": "The sheet falls. The dust stays up a moment longer, out of habit.",
+    "dessous": "“The Sincere.” A fairground cabinet, two lamps for eyes. Out.",
+    "objet": "I don’t hide things under hidden things."
+  },
+  "prise": {
+    "regard": "A label on the plug: “Whatever you do, plug me in.” Everybody must have taken it the other way round. It has no rosette.",
+    "regard2": "Plugged in. The label was right. Nobody had believed it for nine years.",
+    "quoi": "Plug in what, exactly? There’s a dust sheet on the end of the cable.",
+    "debrancher": "Oh no. Not twice.",
+    "objet": "One puts nothing in a socket. Except a plug."
+  },
+  "reveil": {
+    "lampes": "Two lamps come on, one after the other, the way you wake up in somebody else’s house.",
+    "panne": "Am I broken?",
+    "non": "No.",
+    "ding": "Ding. Green lamp.",
+    "pensais": "That’s what I thought. They told me the opposite for nine years.",
+    "qui": "Who did?",
+    "monde": "Everybody.",
+    "croire": "I’d started to believe them."
+  },
+  "sincere": {
+    "regard": "“The Sincere”, the machine that judges contestants. Or used to. Two lamps, a paper mouth, two cups of cold coffee on top.",
+    "regard2": "She can only say “true” and “false”. That’s already two words more than the others.",
+    "regard3": "They’ve wheeled her on stage. She’s looking at the audience. The audience is looking elsewhere.",
+    "salut": "You came back.",
+    "salut2": "You’re still here. Green.",
+    "eteinte": "Off. She’s very polite, but she’s off.",
+    "ruban": "I wrote that.",
+    "coupe": "It belongs to Léonie Balivert. True. It never gave her any pleasure. Also true.",
+    "serviette": "One doesn’t wipe a machine with suds. She might start talking in bubbles.",
+    "objet": "That isn’t a sentence. I only judge sentences.",
+    "neuf": "Nine years under a dust sheet. I counted the seconds. Would you like the total?",
+    "neuf2": "No, thank you. One can hear it.",
+    "scene": "There are a thousand people, and they’re all looking at me as if I were about to break down.",
+    "rouleau": "That’s their laughter. The laughter Léonie got. Eleven minutes exactly. True. I heard every one of them.",
+    "bien": "Yes. I think so. It’s the first time anyone’s asked."
+  },
+  "retour_coulisses": {
+    "regard": "Backstage."
+  },
+  "reglement": {
+    "regard": "“A professional always lies. Even at dinner. Even asleep.” Hung up right across from the mirror.",
+    "regard3": "“A professional always lies.” Always. Even if he’s asked whether he’s going to lie? I’ve got a question for the mayor.",
+    "diplome": "One frame is enough. This one’s taken."
+  },
+  "miroir": {
+    "regard": "In the mirror, a baron. Question-mark moustache, exclamation-mark hat.",
+    "regard2": "In the mirror, a gentleman in grey. He seems to recognise himself."
+  },
+  "carte_visite": {
+    "regard": "A business card, tucked under the mirror: “G. Lebrun, accounts”. The baron knows an accountant.",
+    "prendre": "“G. Lebrun, accounts.” I’ll take it. One always needs an accountant. I think."
+  },
+  "capes": {
+    "regard": "Three capes: one for the entrance, one for the exit, one for the cleaner’s.",
+    "prendre": "Take them all! I have one for every day! My camel sews them!"
+  },
+  "baron": {
+    "regard": "A cape, a moustache, a red rosette. He raises his arm before each answer. His cuffs are covered in little notes.",
+    "regard2": "The baron, dry brow, white cuffs. He hasn’t noticed yet.",
+    "salut": "You see before you the man who taught fish to swim!",
+    "salut2": "I was just about not to leave by the window!",
+    "salut3": "I’ve nothing to… That is to say I have… What’s the weather like?",
+    "carte": "Lebrun? Never heard of him! A man without talent, no doubt!",
+    "objet": "I’ve a dozen at home, in gold, that sing!",
+    "titre": "I am a baron! From father to son, and vice versa!",
+    "titre_non": "Me, not a baron? I have a castle! It’s… it’s written too small.",
+    "titre_tel": "Baron. I’ll write that down. In pencil.",
+    "suite": "What happened next? What next? The volcano paid, and that’s that!",
+    "suite2": "He turns his cuff over. He looks on the back. There is no back.",
+    "suite3": "I’m never lost for words! Ask me something else!",
+    "coupe": "It’s mine! I won it off a shark!",
+    "coupe2": "There’s a name engraved on it. It isn’t the shark’s.",
+    "lebrun": "Lebrun doesn’t exist! And he does not do my accounts every evening, alone, with a bowl of soup!"
+  },
+  "essuyer": {
+    "front": "You’re hot, baron. Here, for your brow.",
+    "volontiers": "I never perspire! I was born in a glacier!",
+    "manchettes": "He mops his brow, his moustache and his wrists. The suds carry it all away: the volcano, the storm and the camel. The cuffs are white."
+  },
+  "gerard": {
+    "regard": "Gérard Lebrun, part-time accountant. Grey suit, calculator, and the smile of a man trying one on for the first time.",
+    "merci": "They laughed, and I hadn’t written anything down. I don’t know which column to put it in.",
+    "merci2": "The mayor used to write everything for me. Even “Good morning”. Especially “Good morning”.",
+    "carte": "That’s mine. Keep it. I can be reached again.",
+    "objet": "I can write that off over five years for you.",
+    "salle": "I’ve got an act now. I read out a balance sheet. They weep. With joy, I checked.",
+    "salle2": "Can I help? I know how to cancel things out. That’s my whole profession.",
+    "coupe": "It’s still not in my budget. But I’ve got an engraving tool, if there’s ever a line to change.",
+    "maire": "He always lies, even when you ask him the time. It’s posted right here on my wall. Mind the “always”.",
+    "rires": "A roll of laughter? Show it to me. I’m more comfortable with documents.",
+    "envers": "Backwards, in the machine, in the control room. And keep the receipt."
+  },
+  "versions": {
+    "premiere": "My third final? I said I’d married a seal. Triumph.",
+    "deuxieme": "Or else that I weighed eight kilos. Triumph.",
+    "troisieme": "Or else nothing at all, and they slept. There. Three versions, all guaranteed."
+  },
+  "savon": {
+    "propre": "Not the one at the bottom, whatever you do. It’s been thoroughly rinsed.",
+    "mousse": "Odilon takes the one at the bottom. It foams before it’s even wet."
+  },
+  "soir": {
+    "vapeur": "The baths, in the evening. Steam. Odilon lays the green ribbon on the counter.",
+    "faux": "It’s a fake.",
+    "dit": "That night, what did you say?",
+    "phoque": "That I’d married a seal. That I weighed eight kilos.",
+    "rien": "… Nothing.",
+    "sans_coupe": "A ribbon. I couldn’t care less. Almost as little as about my cup. Whatever you do, don’t come back with both.",
+    "machine": "The machine was plugged in.",
+    "machine2": "It was broken. They said so. They said so again and again.",
+    "attendre": "I can wait. I’ve got a towel.",
+    "cygne": "She unfolds a swan. She folds it up again. She talks to the swan.",
+    "malheureuse": "I said I was unhappy. And they laughed. Eleven minutes. I counted.",
+    "crois": "I believe you.",
+    "propre": "She doesn’t answer. She gives him a clean towel. It’s a swan.",
+    "pas_encore": "She hasn’t said anything true yet."
+  },
+  "crois": {
+    "bafouille": "I b… I b… I barely know you.",
+    "rien": "Quite right. I haven’t said anything true yet."
+  },
+  "machine": {
+    "personne": "Proof? Nobody has any. Least of all The Sincere. She never printed a thing.",
+    "ou": "Where can’t she be found?",
+    "housse": "Backstage, under a dust sheet. Don’t go."
+  },
+  "finale": {
+    "imprime": "The final, nine years ago. I judged, I printed. They unplugged me before the ribbon had finished.",
+    "papier": "I only print on sea-green paper. It’s my one vanity.",
+    "ou": "Where is that ribbon?",
+    "trois": "In three pieces. They said it would come in handy.",
+    "mille": "The final. A thousand people. In the control room, the “LAUGH” sign is on the floor. Véra is in the front row. Léonie is standing at the back, near the way out, in her bathrobe.",
+    "derniere": "One sentence! The last! The falsest!",
+    "mardi": "One day, a bus dropped me off on a Tuesday.",
+    "mardi2": "Polite applause. It’s true, and it’s his own. It isn’t what he came for.",
+    "mardi3": "Heard it! Another! One last last one!",
+    "onze": "Nine years ago, you laughed for eleven minutes.",
+    "onze2": "We did have a good laugh, though!",
+    "onze3": "At the back, somebody in a bathrobe is looking at the way out. That isn’t the right sentence yet.",
+    "bien": "She’s very w… very w… very widely missed.",
+    "bien2": "Nobody understood. Neither did he.",
+    "malheureuse": "She was unhappy.",
+    "habitude": "Somebody starts to laugh, out of habit. The sign says “LISTEN”.",
+    "expliquer": "Let me explain. Nine years ago, the machine, the coffee, the ribbon…",
+    "chut": "Shh. You’ve already said it.",
+    "excuser": "I’m sorry, I know that normally…",
+    "chut2": "Not you.",
+    "silence": "He says nothing. A silence settles in. It’s a little awkward, it’s never been here before.",
+    "vrai": "It’s true.",
+    "lampe": "Ding. The lamp is green. It can be seen from the very last row.",
+    "dame": "… I was there. I laughed.",
+    "monsieur": "So did I. I’m sorry, madam.",
+    "allee": "The gentleman takes off his rosette. At the back, Léonie Balivert comes down the aisle. Nobody applauds. It was the right thing to do.",
+    "leonie": "I’m not any more. Well…",
+    "hesite": "The lamp hesitates, then turns green.",
+    "moins": "… less so."
+  },
+  "coller": {
+    "ordre": "I printed it in order. I think. Help me.",
+    "lit": "“Final, nine years ago. Sentence:”, a coffee stain, “TRUE”, then eleven minutes of little lines.",
+    "souviens": "I remember. She didn’t lie. They laughed.",
+    "phrase": "And the sentence?",
+    "cafe": "Somebody put their coffee down on it. Ask the one who said it.",
+    "meme": "That’s the same piece twice. Even I can see that, and I’ve got lamps.",
+    "rire_avant": "They didn’t laugh first. Nobody laughs first.",
+    "date_fin": "I always start with the date. I’m a machine, not a poet.",
+    "date_milieu": "Almost. That isn’t how it ends. It always ends with the audience."
+  },
+  "condition": {
+    "matin": "The next day, backstage. Léonie has come in her bathrobe. She says she was just passing.",
+    "jamais": "My cup? I’ll never take it back. Not on any condition.",
+    "oui": "On what condition?",
+    "phrase": "That nobody says my sentence again. Not at that microphone. Not in the final.",
+    "rire": "And if this time nobody laughed?",
+    "parfait": "It wouldn’t matter to me in the least.",
+    "rappel": "Let nobody say my sentence again. Let everyone laugh good and loud. That is what I wouldn’t not like not to see."
+  },
+  "bilans": {
+    "regard": "Balance sheets, filed by year. The latest is called “Laughter: income”.",
+    "prendre": "I’m performing that one tonight. Don’t tell me the ending."
+  },
+  "rouleau": {
+    "deja": "It’s backwards. Put it back in its machine, and the entry is made.",
+    "onze": "Eleven minutes, exactly.",
+    "ecriture": "Eleven minutes of laughter, debit. They’re cancelled by eleven minutes of silence, credit. You just run the roll backwards.",
+    "envers": "He turns the roll around, very straight, and notes the transaction in the margin.",
+    "solde": "Balance: zero. My favourite figure. It makes no noise.",
+    "duree": "Canned laughter. It can be cancelled, like anything else. But I need the exact length. I don’t make entries by guesswork."
+  },
+  "signer": {
+    "deja": "I’ve signed. Twice would be forgery.",
+    "gerard": "The baron’s signature? There’s no baron any more. May I sign “Gérard Lebrun, ex-baron”?",
+    "gerard2": "He signs very small and very straight. It looks like a sum.",
+    "craque": "A pen is slipped into the mayor’s hand. The hand isn’t stuck. It signs: “Not Craque”.",
+    "craque2": "Red rosette. So it’s definitely him."
+  },
+  "demi": {
+    "ouvre": "A semi-final? With me? I’m terrified! Ask me your questions, I’ve got no answers!",
+    "maire": "Are you the mayor?",
+    "maire2": "Never heard of him! What mayor? What town hall?",
+    "maire3": "False. He is wearing the sash, after all.",
+    "temps": "What’s the weather like?",
+    "temps2": "It’s snowing anvils! Little ones!",
+    "temps3": "The audience is delighted. He can go on all night. He has before.",
+    "question": "Will you answer this question with a lie?",
+    "sourire": "The mayor smiles. The smile stays. Behind it, something can be heard spinning freely.",
+    "non": "Y… E… N… O…",
+    "dent": "A tooth falls out. It was false.",
+    "demain": "… Tomorrow!",
+    "lampes": "Green. Red. Green. Red.",
+    "fumee": "A little smoke.",
+    "agreable": "Oh. That’s nice.",
+    "gagne": "The audience is on its feet. Nobody has ever shut the mayor up. They check: he isn’t saying a thing.",
+    "diplome": "You’re in the final. True. But only the greatest liar in the world may speak there. You need a diploma. The ticket window has them."
+  },
+  "onze": {
+    "minutes": "Eleven minutes. Exactly. I printed them, and I heard them."
+  },
+  "diplome": {
+    "exact_q": "Is this diploma accurate?",
+    "exact": "Accurate? No. I don’t sign what isn’t accurate.",
+    "officiel_q": "And official?",
+    "officiel": "… Two signatures, a stamp, a ribbon. Official: true. That’s a different stamp.",
+    "signe": "She stamps the foot of the parchment, next to the word “official”. She’s left the “accurate” box very blank.",
+    "manque": "Not yet. Signatures are missing: the mayor and the baron.",
+    "deja": "Stamped. Official. Not accurate. I sleep very well.",
+    "trois": "A diploma for the greatest liar in the world. Here’s one. Three signatures: the mayor, the baron, The Sincere. Good luck with the third.",
+    "vide": "Signatures missing. The mayor’s on the stage, the baron’s in his dressing room.",
+    "manque_une": "Two signatures. The third is the machine’s. She’s particular about words."
+  },
+  "menteur": {
+    "bafouille": "I am the gr… the gr… the gravely embarrassed one.",
+    "faux": "False. You’re going red, and I haven’t even lit the lamp.",
+    "dit": "I am the greatest liar in the world.",
+    "hesite": "The Sincere hesitates for a long time.",
+    "officiel": "Official: true. Accurate: I’d rather not.",
+    "non_plus": "Nor would I."
+  },
+  "descendre": {
+    "regard": "The ladder, down to the wings."
+  },
+  "vitre": {
+    "regard": "The whole house, seen from above. In the front row there’s an empty seat with a label: “Reserved for nobody”. It’s been empty for nine years."
+  },
+  "panneau_public": {
+    "regard": "A sign for the audience. It says “LAUGH”, and a thousand people laugh. There are three slots: “LAUGH”, “APPLAUD” and “LISTEN”. The last one is empty.",
+    "regard2": "“LISTEN.” The card is brand new. It had never been used.",
+    "prendre": "If I take it away, they won’t know what to do with their hands.",
+    "pose": "“LAUGH” falls to the floor. “LISTEN” lights up.",
+    "fait": "Down below, a thousand people lean forward slightly. They wonder who spoke.",
+    "objet": "A thousand people would do as it says. I daren’t try."
+  },
+  "applaudissez": {
+    "regard": "“APPLAUD.” The edges are worn down to the wood.",
+    "prendre": "It’s done enough work."
+  },
+  "machine_rires": {
+    "regard": "A laughter machine. It goes off by itself whenever anyone stops talking. On the roll, a label: “Final. The best one.”",
+    "regard2": "Balance: zero. It’s turning, and you can’t hear a thing. It’s a very fine nothing.",
+    "seule": "“HA HA HA.” A thousand people, in a tin, for nine years.",
+    "silence": "Eleven minutes of laughter go by backwards. It sounds like people getting their breath back.",
+    "vide": "With no roll, it goes “click”. And then it laughs anyway, from memory.",
+    "rouleau": "There. With no roll, it ought to be quiet.",
+    "meme": "“HA HA HA”, goes the machine, from memory. It’s not enough to take it out: it would have to be cancelled.",
+    "rien": "I’ve already got the roll. The rest is screwed down.",
+    "annule": "The roll runs backwards. The laughs go back into the people, one by one.",
+    "onze": "Eleven minutes less. They’ve finished at last.",
+    "endroit": "The right way round, it would just start laughing again. This calls for an accountant.",
+    "objet": "It would laugh at that too."
+  },
+  "graver": {
+    "exact": "“To the best liar in the world.” That’s no longer accurate. I can’t take it like that.",
+    "offre": "I’ve got an engraving tool. I write very small and very straight.",
+    "place": "There’s room on the base, for just one line. Hand me the cup.",
+    "ligne": "One line. Not one more. What shall I write?",
+    "menteuse": "She’s just said it’s no longer accurate. I only engrave correct figures.",
+    "onze": "Correct, but I cancelled those earlier. Balance: zero.",
+    "dit": "“To Léonie Balivert, for one true sentence.”",
+    "droit": "He engraves it. It’s very small, very straight, and it fits on one line.",
+    "fini": "It’s engraved. You need a true sentence to claim it. Give it back to her."
+  },
+  "rendre": {
+    "pas_exact": "It still says “liar”. The line needs changing. Gérard has an engraving tool.",
+    "lit": "She reads the line. Twice.",
+    "poids": "It’s lighter than it was. … That’s false. But I mean it.",
+    "recu": "I’ll need a signature.",
+    "signe": "Gladly. Old habits…"
+  },
+  "epilogue": {
+    "coupe": "The cup bears a new line: “To Léonie Balivert, for one true sentence.”",
+    "leonie": "Léonie goes back on stage, on Sundays. She says just one true thing at the end. You never know which, except the machine.",
+    "gerard": "Gérard Lebrun fills theatres with his balance sheets.",
+    "amortissement": "And now, ladies and gentlemen, the depreciation.",
+    "sincere": "The Sincere is plugged in again. She spends her evenings with Véra, who finally has someone to talk to.",
+    "cafard": "Tattle has learned a new sentence. Nobody knows who he got it from.",
+    "crois": "I believe you, I believe you.",
+    "maire": "The mayor has had himself properly elected. He promised to do nothing. People are wondering.",
+    "recu": "The receipt: “One cup. Returned. Signed: not Léonie Balivert.”",
+    "douche": "At the baths, a pneumatic tube comes out of a shower head.",
+    "photos": "Don’t waste your time on the photos.",
+    "cheveux": "In a footnote: “You had a very bad haircut.”",
+    "relit": "Odilon rereads the note. He looks at the cut photo. Then at the note.",
+    "comment": "How does she know…",
+    "deuxieme": "And now, second prize!",
+    "affiche": "He unfolds a poster. A man in a golden suit, missing one shoe and one eyebrow. “Leave before you’ve left.”",
+    "voyage": "A free trip by teleportation, courtesy of the House of Illico! It’s perfectly safe!",
+    "danger": "Perfectly safe. Perfectly safe.",
+    "cocarde": "Odilon looks at the mayor’s rosette. It is red."
+  }
+}

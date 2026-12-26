@@ -1,0 +1,1648 @@
+{
+  "titre": {
+    "serie": "Le Bureau des Objets Perdus",
+    "episode": "Épisode 6",
+    "nom": "Le Grand Prix du bobard",
+    "partie": "En trois actes"
+  },
+  "fin": {
+    "titre": "Fin du Grand Prix du bobard",
+    "texte": "La coupe est rendue, et quelqu’un l’a crue. Le deuxième prix est un voyage en téléportation. C’est sans aucun danger, paraît-il.",
+    "bilan": "Mensonges rendus vrais : {n}"
+  },
+  "acte": {
+    "acte1": {
+      "menu": "Acte 1"
+    },
+    "acte2": {
+      "menu": "Acte 2",
+      "titre": "Acte 2 : La lumière verte",
+      "texte": "Le baron a la coupe. Léonie a trois versions de l’histoire. Et la seule machine de la ville qui ait dit la vérité est débranchée depuis neuf ans."
+    },
+    "acte3": {
+      "menu": "Acte 3",
+      "titre": "Acte 3 : Le silence dans la salle",
+      "texte": "Il faut redire une phrase vraie, au même micro, sans que personne ne rie. Dans la seule ville du monde où l’on rit sur commande."
+    }
+  },
+  "qui": {
+    "o": "Odilon",
+    "k": "Hyacinthe Craque",
+    "l": "Léonie",
+    "b": "Le baron de Calembredaine",
+    "j": "Gérard Lebrun",
+    "v": "Véra",
+    "s": "La Sincère",
+    "c": "Cafard",
+    "g": "Le guichet",
+    "r": "Une voix derrière le rideau",
+    "u": "Un curiste",
+    "p": "Une voix dans la salle",
+    "d": "Une dame",
+    "m": "Un monsieur",
+    "q": "Mme Quittance, par pneumatique",
+    "n": "Narration"
+  },
+  "lieu": {
+    "promenade": "La Promenade",
+    "hall": "Le hall du Palais du Bobard",
+    "placard": "Le placard",
+    "scene": "La scène",
+    "bains": "Les bains",
+    "coulisses": "Les coulisses",
+    "loge": "La loge du baron",
+    "mur": "Le mur des champions",
+    "regie": "La régie",
+    "finale": "La finale"
+  },
+  "panneau": {
+    "quittez": "Vous quittez",
+    "bobard": "Bobard-les-Bains",
+    "heure": "À l’heure",
+    "eau": "Eau claire",
+    "grand_hotel": "Grand Hôtel",
+    "palais": "Le Palais",
+    "sortie": "La sortie",
+    "interet": "Sans intérêt",
+    "echarpe": "PAS LE MAIRE",
+    "sincere": "La Sincère",
+    "championne": "Trois fois championne",
+    "closes": "Inscriptions closes",
+    "honnetes": "Honnêtes gens bienvenus",
+    "grand_prix": "Grand Prix",
+    "du_bobard": "du bobard",
+    "serviette": "Aucune serviette",
+    "objet": "C’est fait pour être lu, pas pour être équipé.",
+    "chateau": "Château vrai",
+    "regle1": "Règlement",
+    "regle2": "Le professionnel",
+    "regle3": "ment toujours.",
+    "regle4": "Même à table.",
+    "regle5": "Même endormi.",
+    "surtout": "Surtout,",
+    "branchez": "branchez-moi.",
+    "lebrun": "G. Lebrun",
+    "bilans": "bilans",
+    "moins_de_dix": "Champion des moins de dix ans : O. Passavant",
+    "phrase": "Phrase gagnante : retirée par le vainqueur",
+    "cassee": "Cassée cette année-là.",
+    "coupable": "Coupable : une petite fille.",
+    "classee": "Affaire classée.",
+    "riez": "RIEZ",
+    "ecoutez": "ÉCOUTEZ",
+    "applaudissez": "APPLAUDISSEZ",
+    "ha": "HA HA HA",
+    "partez": "Partez avant d’être parti.",
+    "illico": "Maison Illico"
+  },
+  "objet": {
+    "coupe": "La coupe de Léonie Balivert",
+    "carton": "Le carton doré, candidat n° 13",
+    "serviette": "Une serviette très savonneuse",
+    "cygne": "Un cygne propre",
+    "carte": "La carte de G. Lebrun",
+    "ruban_a": "Un morceau de ruban : la date",
+    "ruban_b": "Un morceau de ruban : « VRAI »",
+    "ruban_c": "Un morceau de ruban : les rires",
+    "ruban": "Le ruban de la finale",
+    "ecoutez": "Le carton « ÉCOUTEZ »",
+    "rouleau": "Le rouleau de rires",
+    "diplome": "Un diplôme à faire signer"
+  },
+  "intro": {
+    "mission": "Mission : rendre une coupe oubliée dans un taxi à Mme Léonie Balivert, Bobard-les-Bains. Vous êtes également inscrit au Championnat du monde du mensonge. C’est une erreur de guichet. Ne gagnez pas.",
+    "bus": "Le bus dépose Odilon sous une arche qui lui souhaite bon départ. Un monsieur très heureux arrive en courant.",
+    "revoir": "Au revoir ! Nous n’attendions personne, et surtout pas vous !",
+    "erreur": "Bonjour. On m’a inscrit par erreur.",
+    "commence": "Une erreur ! Il commence tout de suite ! Je déteste. Je ne suis pas le maire.",
+    "echarpe": "C’est écrit sur votre écharpe.",
+    "vrai": "Alors ce doit être vrai."
+  },
+  "palais": {
+    "quoi": "« Sans intérêt. » Je n’ouvre pas une porte sans intérêt sans une bonne raison. Et je cherche un Palais.",
+    "regard": "Un dôme, des colonnes, des tentures violettes, une boule dorée. Et une enseigne : « Sans intérêt ».",
+    "regard2": "Le Palais du Bobard. À Bobard, plus c’est grand, moins on l’avoue."
+  },
+  "sortie": {
+    "objet": "Je préfère garder cela et passer les mains libres. Enfin, l’une des deux."
+  },
+  "arche": {
+    "regard": "« Vous quittez Bobard-les-Bains. » Je viens d’y entrer. L’arche souhaite un bon départ à ceux qui arrivent."
+  },
+  "mer": {
+    "regard": "La mer. Elle, au moins, ne porte pas de cocarde.",
+    "objet": "J’ai déjà eu des ennuis avec une mer. Je garde mes distances."
+  },
+  "horloge": {
+    "regard": "Neuf heures. « À l’heure », précise la pancarte. Le soleil, lui, a déjà fait une bonne partie de sa journée."
+  },
+  "fleche": {
+    "non": "J’ai déjà un Palais. Et un placard, si je veux.",
+    "grand_hotel": "Odilon suit la flèche du Grand Hôtel. Un couloir, une porte, puis le noir.",
+    "palais": "Odilon suit la flèche du Palais. Elle tourne trois fois, et finit derrière une porte.",
+    "sortie": "« La sortie. » Odilon ouvre, entre, et la porte se referme avec soin."
+  },
+  "fleche_grand_hotel": {
+    "regard": "Le Grand Hôtel, à droite. À droite, il y a une fontaine."
+  },
+  "fleche_palais": {
+    "regard": "Le Palais, à gauche. À gauche, il y a la mer."
+  },
+  "fleche_sortie": {
+    "regard": "La sortie, par là. C’est aussi par là que l’on entre."
+  },
+  "empreintes": {
+    "regard": "Des empreintes marron. Elles partent de la fontaine « eau claire » et vont vers les bains. Vite.",
+    "objet": "On n’ajoute rien à une empreinte. On perdrait la première."
+  },
+  "fontaine": {
+    "regard": "« Eau claire. » Elle est marron, elle est épaisse, et elle fait « glou » avant qu’on la touche.",
+    "regard2": "Eau claire. J’en ai sur les moustaches.",
+    "prendre": "Je n’ai rien pour la transporter. Elle a l’air de pouvoir marcher seule.",
+    "assez": "J’ai assez bu de cette eau pour toute une carrière.",
+    "gargouille": "Odilon se penche pour goûter. La fontaine prend son élan.",
+    "boue": "De la boue. Sur le manteau, dans les poches, et jusque sous la casquette.",
+    "teint1": "Cela ne se voit pas du tout !",
+    "claire": "C’est très clair, en effet.",
+    "coupe": "On remplit une coupe de champagne. Pas de ce qui sort d’ici.",
+    "objet": "Je tiens à le retrouver de la même couleur."
+  },
+  "craque": {
+    "regard": "Un sourire avec trop de dents, une veste à carreaux, une cocarde rouge. L’écharpe dit « Pas le maire ».",
+    "salut": "Allez-vous-en, cher ami ! Je n’ai pas une minute à vous consacrer !",
+    "salut2": "Encore vous ! Quel ennui !",
+    "coupe": "Je ne l’ai jamais vue.",
+    "coupe2": "Il se recoiffe dedans.",
+    "carton": "Le numéro treize ? Un numéro qui porte chance à tout le monde, sauf aux autres !",
+    "objet": "Magnifique ! J’en veux mille ! Reprenez-le.",
+    "palais": "Le Palais du Bobard ? Il n’est pas derrière la porte « Sans intérêt » ! Surtout pas !",
+    "palais_non": "Il est derrière la porte « Sans intérêt ». Je le note à l’endroit.",
+    "palais_tel": "« Pas derrière la porte “Sans intérêt”. » Bon. Cela fait une porte de moins.",
+    "zut": "Vous n’avez rien compris du tout !",
+    "panneaux": "Nos panneaux sont exacts, tous les trois ! Suivez-les les yeux fermés !",
+    "panneaux_non": "Les panneaux sont faux, tous les trois. Il vaut mieux garder les yeux ouverts.",
+    "panneaux_tel": "Exacts. Très bien. Je suis la première flèche.",
+    "maire": "Moi, le maire ? Jamais de la vie !",
+    "maire_non": "C’est faux ! Je démens ! Appelez-moi n’importe comment, sauf monsieur le maire !",
+    "merci": "Bien, monsieur le maire.",
+    "maire_tel": "Il n’est pas le maire. L’écharpe est d’accord avec lui. Cela fait deux avis.",
+    "leonie": "Léonie Balivert ? Elle n’est pas aux bains ! Cherchez partout ailleurs !",
+    "leonie_non": "Elle est aux bains. Merci. Il me faut d’autres témoins.",
+    "leonie_tel": "Partout ailleurs, donc. Je commence.",
+    "gagner": "Pour gagner ? Soyez vraisemblable ! Le public adore le vraisemblable !",
+    "gagner_non": "Le public siffle tout ce qui est vraisemblable. Je n’ai que des souvenirs. Cela devrait aller.",
+    "gagner_tel": "Vraisemblable. Je suis venu en bus. Voilà.",
+    "cocarde": "Cette cocarde ? Elle ne veut rien dire ! Et ne regardez surtout pas au dos de votre carton !",
+    "bonsoir": "Bonjour ! Le spectacle est fini ! Rentrez chez vous !",
+    "ruban": "Une machine en panne ! Du papier en panne ! Tout cela est parfaitement en panne !",
+    "baron": "Le baron ? Il invente tout lui-même ! Je ne lui écris jamais rien !",
+    "machine": "La Sincère ? Elle est en panne ! Je l’ai vérifié moi-même !",
+    "venir": "Vous suivre dans les coulisses ? Parler à une machine ? Jamais !",
+    "baron_non": "Vous lui écrivez tout. D’où les manchettes.",
+    "baron_tel": "Il invente tout. Voilà un homme de talent. J’ai un doute sur l’homme et sur le talent.",
+    "machine_non": "Elle n’est pas en panne, et personne n’a vérifié. Deux renseignements pour une phrase.",
+    "machine_tel": "En panne. Voilà neuf ans qu’on note cela tel quel.",
+    "venir_oui": "Vous venez. Parfait. C’est au fond à droite.",
+    "arrive_pas": "Je n’arrive pas ! Je n’arrive pas !",
+    "venir_tel": "Jamais, donc. C’est dommage, il a couru jusqu’à la porte pour me le dire.",
+    "bloque": "Le maire. Il sourit depuis la question. On l’a épousseté.",
+    "n_o_n": "N… O… N… O…"
+  },
+  "curiste": {
+    "regard": "Un peignoir, une serviette en turban, une cocarde bleue. Il boit ce qui sort de la fontaine. À petites gorgées, comme un connaisseur.",
+    "coupe1": "C’est à moi !",
+    "coupe2": "Non.",
+    "objet1": "J’ai exactement le même !",
+    "objet2": "Je ne sais pas ce que c’est.",
+    "heure1": "L’horloge ? Elle est parfaitement à l’heure.",
+    "heure2": "Elle a six heures de retard. Avec beaucoup de constance.",
+    "heure3": "C’est moi qui la remonte, le soir, en dansant.",
+    "heure_oui": "Fausse, vraie, fausse : la deuxième est bonne. Six heures de retard. Il est donc trois heures.",
+    "horloge_non": "L’horloge n’est pas à l’heure. C’est juste, mais cela ne me dit pas l’heure.",
+    "neuf_heures": "Elle n’a pas six heures de retard. Donc il est neuf heures. Donc je suis en avance. Donc…",
+    "laquelle": "Trois phrases, et elles ne vont pas ensemble. Il doit y avoir une règle.",
+    "leonie1": "Léonie Balivert ? Morte. Une fin superbe.",
+    "leonie2": "Elle loue des serviettes.",
+    "leonie3": "Uniquement à des phoques.",
+    "leonie_oui": "Elle loue des serviettes. C’est la phrase du milieu : je la garde.",
+    "morte_non": "Elle n’est pas morte. Tant mieux. Cela aurait compliqué le reçu.",
+    "sans_serviettes": "Elle ne loue pas de serviettes. Alors cherchons où il n’y en a pas.",
+    "eau1": "L’eau ? Limpide.",
+    "eau2": "Elle tache.",
+    "eau3": "J’y ai vu une truite. Elle lisait.",
+    "eau_non": "Pas limpide. Cela se voyait, mais c’est plus agréable quand c’est écrit.",
+    "eau_tel": "Limpide. Je le note. L’encre, au moins, l’est.",
+    "cocarde1": "Je l’ai gagnée à la guerre.",
+    "cocarde2": "Je suis amateur.",
+    "cocarde3": "Amateur de guerres."
+  },
+  "chemin_bains": {
+    "regard": "Un chemin de caillebotis. Il en sort de la vapeur et une petite musique à l’endroit."
+  },
+  "placard": {
+    "un": "Un placard. Ce n’est pas ce qui était écrit.",
+    "encore": "Bonjour. Encore moi. Tiens, on a mis une chaise.",
+    "trois": "Bonjour. Encore moi.",
+    "quatre": "Je commence à reconnaître le balai.",
+    "regard": "« La sortie. » Une porte entrouverte, du noir, un balai.",
+    "regard2": "« La sortie. » Mon placard.",
+    "expres": "Cette fois, c’est exprès.",
+    "objet": "Il est déjà bien assez meublé.",
+    "chez_moi": "Bonjour. C’est moi."
+  },
+  "porte_placard": {
+    "regard": "Une porte. Il y a de la lumière dessous. C’est par là que l’on regrette d’être entré."
+  },
+  "balai": {
+    "regard": "Un balai. Sans cocarde.",
+    "parler": "Bonjour. Vous venez souvent ? Il ne ment pas. C’est reposant.",
+    "prendre": "C’est le seul habitant de Bobard qui soit à sa place. Je l’y laisse.",
+    "objet": "Le ménage est fait. Autant qu’il peut l’être dans le noir."
+  },
+  "etagere": {
+    "regard": "Un bocal vide, une boîte, un pain de savon, une pelote. L’inventaire d’une ville qui jure ne rien ranger."
+  },
+  "chaise": {
+    "regard": "Une chaise. Elle n’y était pas la première fois. Quelqu’un pense à moi.",
+    "regard2": "Ma chaise. On y a même ajouté un coussin.",
+    "asseoir": "Odilon Passavant, placard, dites-vous ? Oui. Troisième porte. On s’y fait.",
+    "objet": "Je ne laisse rien ici. J’y reviendrai bien assez.",
+    "stable": "La chaise du placard ne branle pas. Toutes les chaises de Bobard branlent. Quelque chose la cale.",
+    "branle": "Elle branle. Tout est rentré dans l’ordre.",
+    "laisse": "Je la laisse au suivant.",
+    "carton": "Un carton plié sous le pied droit : « ÉCOUTEZ ». Voilà à quoi il servait.",
+    "penche": "La chaise penche. Le coussin fait de son mieux."
+  },
+  "sortie_plage": {
+    "regard": "Vers la Promenade. C’est écrit « Entrée interdite » de ce côté-ci."
+  },
+  "guirlandes": {
+    "regard": "Des guirlandes de papier vert d’eau. De longs rubans imprimés, découpés pour la fête.",
+    "prendre": "On ne décroche pas la fête des autres. Pas sans savoir pourquoi.",
+    "regard2": "Les guirlandes ! Du papier vert d’eau. Ce sont les vieux rubans de La Sincère, un par finale. Celui d’il y a neuf ans a sa date.",
+    "regard3": "Des guirlandes, avec un trou de neuf ans.",
+    "pris": "« Finale, il y a neuf ans. » On a pendu la vérité au plafond pour faire joli.",
+    "assez": "J’ai pris le bon morceau. Le reste peut continuer la fête."
+  },
+  "championne": {
+    "regard": "« Trois fois championne. » Une crinière rousse, des boucles comme des lustres. Léonie Balivert. Les photos s’arrêtent il y a neuf ans.",
+    "regard2": "Trois photos, trois coupes. Sur la troisième, elle ne regarde pas l’appareil. Elle regarde la salle.",
+    "coupe": "C’est bien la même coupe. Sur la photo, elle la tient comme on tient un plat trop chaud."
+  },
+  "mur": {
+    "prendre": "Servez-vous, tout est à vendre. Autrement dit, reposez cela.",
+    "nuit": "Le hall, la nuit. Véra tient une lampe de poche. Un petit garçon à casquette, une coupe dans les bras, l’air de vouloir être ailleurs. À sa droite, la photo s’arrête, coupée aux ciseaux. Il reste une petite main.",
+    "vous": "« Champion des moins de dix ans : O. Passavant. » C’est vous.",
+    "pas_moi": "Ce n’est pas m… pas m…",
+    "arrete": "Il s’arrête.",
+    "entendu": "J’ai déjà entendu quelqu’un ne pas finir cette phrase.",
+    "main": "À qui est cette main ?",
+    "main2": "Je ne sais pas. Quelqu’un a pris des ciseaux. Des bons : c’est très droit au début.",
+    "coupe": "Cette petite coupe est cassée.",
+    "coupe2": "Et recollée. « Coupable : une petite fille. » On dit toujours ça.",
+    "souviens": "Je ne m’en souviens pas.",
+    "sourit": "Il ne sourit pas. D’habitude, les gens qui gagnent sourient.",
+    "quelquun": "Et là, il y avait quelqu’un.",
+    "fin": "La lampe reste un moment sur la petite main. Puis Véra l’éteint, par politesse."
+  },
+  "petite_photo": {
+    "regard": "Un petit cadre, tout en bas, à l’ombre. Une histoire d’enfants. Je n’ai pas mes lunettes de vieux.",
+    "regard2": "Un petit garçon à casquette, dans l’ombre. L’air de vouloir être ailleurs.",
+    "regard3": "Je l’ai vue de près hier soir. Je préfère la voir de loin."
+  },
+  "cafard": {
+    "regard": "Un perroquet vert, vexé. Pas de cocarde : les animaux sont hors concours. Il répète ce que les gens disent quand ils se croient seuls.",
+    "leonie": "Je ne suis pas Léonie. Je ne suis pas Léonie.",
+    "qui": "Personne ne vous l’a demandé. Et vous n’avez pas trouvé cela tout seul.",
+    "leonie2": "Je ne suis pas Léonie. Serviette ? Je ne suis pas Léonie.",
+    "prendre": "À l’aide ! À l’aide ! Serviette ?",
+    "coupe": "Quatre kilos deux cents. Quatre kilos deux cents.",
+    "objet": "Pas de miettes, pas de miettes.",
+    "retourner": "Ne me retournez pas. J’ai le vertige.",
+    "ou": "Au comptoir. Au comptoir. Non, monsieur, elle n’est pas là.",
+    "seuls": "Personne ne m’entend. Personne ne m’entend. Je vote pour moi.",
+    "seuls2": "Celle-là, c’est le maire.",
+    "branchez": "Branchez-moi. Branchez-moi. Personne ne lit.",
+    "manchettes": "Écris-le sur ta manche, Gérard. Écris-le sur ta manche.",
+    "phoque": "Onze minutes. J’ai compté. Onze minutes.",
+    "chaise": "La chaise ne branle pas. La chaise ne branle pas. Curieux.",
+    "oreilles": "Réservé à personne. Réservé à personne. Snif.",
+    "pas_moi": "Comment sait-elle ? Comment sait-elle ? Pardon, trop tôt."
+  },
+  "guichet": {
+    "regard": "« Inscriptions closes. » Il y a un guichetier, un tampon et une affichette : « Honnêtes gens bienvenus. »",
+    "menteur": "Êtes-vous un menteur ?",
+    "encore": "Vous êtes inscrit. Je vous le dis parce que cela ne me fait pas plaisir.",
+    "carton": "Un carton doré. Très bien. Cela ne prouve rien. Je dois poser la question.",
+    "carton2": "Numéro treize, tamponné. Ne le perdez pas, vous seriez libre.",
+    "coupe": "Les coupes, c’est à la fin. Et pour les autres.",
+    "objet": "Il me faudrait cela en trois exemplaires, tous différents.",
+    "non": "Non.",
+    "tamponne": "Le guichet tamponne sans lever les yeux.",
+    "tous": "Ils disent tous cela.",
+    "trois_heures": "Première manche à trois heures précises. L’entrée des artistes est derrière le rideau. On y demande l’heure.",
+    "oui": "Ou… ou… où dois-je signer ?",
+    "nulle_part": "Nulle part. Répondez.",
+    "agent": "Je suis agent de troisième classe.",
+    "agent2": "Cela ne répond pas à la question. Cela y répond même assez bien.",
+    "leonie": "Léonie Balivert ? Disparue. Demandez à ceux qui jurent ne pas savoir. Il faut trois personnes pour faire une vérité, ici.",
+    "reglement": "Le règlement tient en une ligne : on respecte les cocardes. Tout le reste est faux.",
+    "lequel": "Cette phrase-là aussi ?",
+    "lequel2": "… Suivant.",
+    "vol": "Un vol ? Au Palais du Bobard ? Remplissez ce formulaire. Il est faux.",
+    "vol2": "La coupe revient au vainqueur du duel. On défie qui l’on veut, au micro.",
+    "photo": "Celui qui l’a découpée a demandé un reçu. Je n’ai pas gardé le double. Vraiment pas.",
+    "placard": "Le coussin ? Je ne vois pas de quoi vous parlez. Il est bien ?"
+  },
+  "porte_scene": {
+    "regard": "Un rideau rouge. Entrée des artistes, d’après le guichet. Quelqu’un respire derrière.",
+    "regard2": "L’entrée des artistes. On ne me demande plus l’heure. Je suis connu."
+  },
+  "porte": {
+    "fermee": "Vous avez joué ! Allez savourer. Au placard, au bain, où vous voudrez.",
+    "heure": "On n’entre qu’à trois heures. Quelle heure est-il ?",
+    "inscrit": "Candidats seulement. Vous n’êtes pas inscrit. Cela s’entend à vos chaussures.",
+    "carton": "Je suis un rideau, je ne lis pas. Dites-moi l’heure.",
+    "objet": "Ne me donnez rien, je n’ai pas de mains.",
+    "neuf": "L’horloge de la Promenade dit neuf heures.",
+    "neuf2": "Alors vous êtes en avance. Allez attendre par là. C’est confortable.",
+    "montre": "Ma montre s’est arrêtée. Un mardi.",
+    "montre2": "Elle a bien fait. Revenez quand elle aura changé d’avis.",
+    "sais_pas": "Je ne sais pas.",
+    "sais_pas2": "Une réponse honnête ! On n’a pas de case pour ça.",
+    "trois": "Trois heures. L’horloge affiche neuf, et elle a six heures de retard.",
+    "trois2": "… Personne n’avait jamais fait le calcul. Entrez, entrez !"
+  },
+  "sortie_promenade": {
+    "regard": "Vers la Promenade."
+  },
+  "cabines": {
+    "regard": "Deux cabines à rayures. Sur chacune : « Libre ».",
+    "occupee": "Il n’y a personne ! Entrez donc !… Non !",
+    "objet": "On ne glisse rien sous une porte de cabine."
+  },
+  "douche": {
+    "regard": "Une pomme de douche. Elle goutte en mesure.",
+    "use": "Un agent ne se douche pas en service. Même quand il devrait.",
+    "use2": "C’est fait. Trois fois. Elle n’a rien dit, elle a compté les rinçages.",
+    "objet": "Cela ne se lave pas."
+  },
+  "papier_vert": {
+    "regard": "Le papier des bains. Vert d’eau, avec des petits traits imprimés. On dirait un reçu.",
+    "prendre": "Prenez, j’en ai beaucoup trop. C’est mon dernier rouleau.",
+    "date": "Papier vert d’eau, imprimé. Celui-ci porte la date de la finale, et un mot : « VRAI ».",
+    "pris": "Je prends le premier mètre. C’est le seul qui n’ait pas servi."
+  },
+  "cygnes": {
+    "regard": "Des serviettes pliées en forme d’animaux, sous une enseigne « Aucune serviette ». Quelqu’un ici sait raconter.",
+    "prendre": "Ce ne sont pas des animaux. Et ils ne mordent pas."
+  },
+  "leonie": {
+    "regard": "Une crinière rousse immense, une robe à paillettes sous un peignoir de bain. Pas de cocarde.",
+    "regard2": "Une crinière rousse, des boucles comme des lustres. Les photos du hall, avec neuf ans de plus et un peignoir.",
+    "serviette": "Serviette ?",
+    "encore": "Vous ne me dérangez pas du tout.",
+    "coupe": "Je ne vois pas ce que vous avez dans les bras. Et je ne regarde pas. Ici, on ne sert que les curistes.",
+    "objet": "Il ne me manquait plus que cela. J’en rêvais.",
+    "animaux": "Non, ce n’est pas un lapin. C’est une serviette.",
+    "oreilles": "Elle a des oreilles.",
+    "oreilles2": "Cela arrive aux serviettes.",
+    "heureuse": "Je ne suis pas Léonie Balivert. Et je suis très heureuse, merci.",
+    "apres": "Il y a une petite, dans le hall, qui n’a rien à vous montrer. N’y allez pas.",
+    "encore2": "Vous n’êtes jamais là, vous.",
+    "coupe2": "Reprenez-la. Je ne la veux pas. Posez-la loin.",
+    "cygne": "Ce n’est pas un cygne. Gardez-le bien plié.",
+    "regard3": "Léonie Balivert, en peignoir, près de la sortie. Elle a plié trois programmes en cygnes.",
+    "jamais_prete": "Je n’ai pas le trac. Je n’ai jamais eu le trac.",
+    "encore3": "Vous avez tout votre temps. Je ne regarde pas l’heure.",
+    "coupe3": "Non. Il est encore écrit « menteuse » dessus. Et j’ai dit : à aucune condition.",
+    "ecoutez": "« Écoutez. » Ils avaient un carton pour cela. Je ne trouve pas cela drôle du tout.",
+    "diplome": "Le plus grand menteur du monde, vous ? C’est très crédible.",
+    "peur": "Non, ils ne riront pas. Ils ne rient jamais.",
+    "peur2": "Je vais m’en occuper.",
+    "silence": "Je n’entends pas de différence.",
+    "silence2": "C’est du silence. On vient de l’installer.",
+    "regard4": "Léonie Balivert. Pas de cocarde, pas de cygne, et un sourire qui n’a pas répété.",
+    "moins": "Cela fait drôle, le silence. On s’entend penser. J’avais oublié ma voix."
+  },
+  "vue": {
+    "coupe": "« À la meilleure menteuse du monde. Léonie Balivert. » Quatre kilos deux cents, avec le socle. On l’a trouvée dans un taxi, il y a neuf ans.",
+    "carton": "« Championnat du monde du mensonge. Candidat n° 13. » Il y a quelque chose d’imprimé au dos.",
+    "carton_dos": "« Une cocarde se respecte. ROUGE : ment toujours. BLEUE : une phrase fausse, une vraie, une fausse. SANS COCARDE : à vérifier. »",
+    "carton2": "Rouge : toujours faux, on retourne. Bleue : fausse, vraie, fausse. Sans cocarde : à vérifier. Candidat n° 13, hélas.",
+    "serviette": "Elle mousse toute seule. On pourrait effacer un journal avec.",
+    "cygne": "Un cygne propre. Elle dit que ce n’en est pas un. Je le crois volontiers, et je le garde.",
+    "carte": "« G. Lebrun, bilans. » L’écriture est la même que sur la note du pressing. Très petite, très droite.",
+    "ruban_a": "« Finale, il y a neuf ans. Phrase : » et puis une tache de café, juste sur la phrase.",
+    "ruban_b": "« VRAI. » En gros, et tamponné deux fois. Elle insistait.",
+    "ruban_c": "« Rires : 11 minutes. » Et de petits traits, comme un cœur qui court.",
+    "ruban": "« Finale, il y a neuf ans. Phrase : (café). VRAI. Rires : 11 minutes. »",
+    "ecoutez": "« ÉCOUTEZ. » Un peu écrasé par neuf ans de chaise.",
+    "rouleau": "Un rouleau de rires. « Finale. Le meilleur. » Il me faudrait quelqu’un qui sache annuler les choses.",
+    "rouleau2": "Onze minutes de rire, à l’envers. Avec une note de Gérard dans la marge.",
+    "diplome": "« Odilon Passavant, plus grand menteur du monde. » Trois lignes pour signer : le maire, le baron, La Sincère.",
+    "diplome2": "Un diplôme presque signé. On avance dans le mensonge, en toute honnêteté.",
+    "diplome3": "« Odilon Passavant, plus grand menteur du monde. » Signé, daté, tamponné. Officiel."
+  },
+  "combi": {
+    "carton_coupe": "Le carton tient dans la coupe. Cela ne m’avance pas, mais c’est rangé.",
+    "carton": "Un carton de candidat ne sert qu’à être candidat. C’est bien le problème.",
+    "coupe": "Rien d’autre ne va dans la coupe. Elle appartient à quelqu’un.",
+    "recoller": "Il faudrait savoir dans quel ordre. Celle qui l’a imprimé s’en souvient peut-être.",
+    "coupe_cygne": "Le cygne tient dans la coupe. Il a l’air d’avoir gagné.",
+    "serviette": "Non : ce qui est écrit dessus s’en irait.",
+    "cygne": "Le cygne n’aime pas être mêlé à cela.",
+    "carte": "Un comptable ne se mélange pas avec le reste. C’est même son métier.",
+    "ruban": "C’est du papier de neuf ans. Je n’y mets que les yeux.",
+    "ecoutez": "Ce carton-là ne demande qu’une chose.",
+    "rouleau": "Non. Le rire déteint.",
+    "diplome": "Un document officiel ne se mélange pas. Même un faux."
+  },
+  "scene": {
+    "ouverture": "Mesdames, messieurs, rentrez chez vous ! Il ne va rien se passer !",
+    "favori": "Voici un parfait inconnu, que personne n’applaudit jamais : le baron de Calembredaine !",
+    "manchette": "Le baron lève le bras, regarde sa manchette, et se lance.",
+    "volcan": "J’ai dîné hier avec un volcan. Il a payé.",
+    "genie": "Un volcan ! Il a payé !",
+    "treize": "Et maintenant, un vieux renard du métier : le candidat numéro treize !",
+    "tapote": "Un projecteur. Mille chaises. Odilon tapote le micro et s’excuse auprès de lui."
+  },
+  "manche": {
+    "jamais": "Bonsoir. Je ne mens jamais.",
+    "tonnerre": "Tonnerre d’applaudissements.",
+    "matiere": "Quelle entrée en matière ! C’est navrant !",
+    "bus": "Je suis venu en bus.",
+    "vraisemblable": "Vraisemblable ! Hou !",
+    "bus2": "Il était presque à l’heure.",
+    "mer": "J’ai vu une mer fermée pour cause de vacances.",
+    "mer_salle": "On applaudit. Au troisième rang, quelqu’un compare avec la sienne.",
+    "mer_voix": "Ma belle-sœur en a eu une pareille !",
+    "echo": "J’ai rendu un écho à quelqu’un. Il l’a reconnu à la voix.",
+    "echo_salle": "Quelques rires. On en voudrait davantage.",
+    "echo_voix": "Déjà entendue ! Entendue !",
+    "valise": "J’ai rapporté une valise au wagon numéro six. Elle était très en retard.",
+    "valise_salle": "On applaudit. Mais tout le monde, ici, a perdu une valise.",
+    "valise_voix": "Plus fort ! Plus gros !",
+    "mardi": "J’ai passé une semaine dans un village où l’on est mardi depuis quarante ans. J’y ai été accordeur de harpe, sur un coupe-œuf. Mon témoin était une chèvre.",
+    "eventee": "Une dame du premier rang doit être éventée.",
+    "signe": "Et la chèvre a signé, peut-être ?",
+    "sabot": "Du sabot.",
+    "debout": "Debout. Tout le monde. Odilon regarde derrière lui pour voir qui l’on applaudit.",
+    "nul": "Nul ! Éliminé ! Que personne ne retienne son nom !",
+    "rouge": "Cocarde rouge. Je suis donc qualifié. Je n’ai pourtant pas menti.",
+    "qualifie": "Manche gagnée. J’ai l’ordre de ne pas avoir l’air impressionné."
+  },
+  "bain": {
+    "bafouille": "Je viens pour un b… un b… un bon moment de lecture.",
+    "sale": "Vous êtes très sale, cher monsieur. Revenez quand vous le serez moins.",
+    "dit": "Je viens pour un bain.",
+    "incontestable": "Il est couvert de boue jusqu’aux moustaches. C’est incontestable.",
+    "propre": "Vous êtes très propre."
+  },
+  "nom": {
+    "dit": "Et vous êtes Léonie Balivert.",
+    "connais": "Je ne la connais pas. Elle était nulle. Elle n’a jamais gagné trois fois.",
+    "cygne": "Ceci n’est pas un cygne."
+  },
+  "coupe": {
+    "dit": "J’ai votre coupe.",
+    "arrete": "La serviette s’arrête de devenir un cygne.",
+    "poids": "Ce n’est pas à moi. Quatre kilos deux cents, avec le socle. Jamais vue.",
+    "micro": "Je parle volontiers de coupes aux gens qui n’ont jamais tenu ce micro.",
+    "contraire": "Elle ne dit que le contraire. Il faudrait d’abord y monter, à ce micro.",
+    "telle": "Ce n’est pas à elle. Bien. Je vais donc chercher une autre Léonie Balivert de quatre kilos deux cents.",
+    "telle2": "Bonne chance. Elles sont nombreuses."
+  },
+  "vol": {
+    "a_vous": "C’est à vous.",
+    "posez": "… Posez-la là.",
+    "regarde": "Elle la regarde. Longtemps. Elle ne dit rien de faux, et c’est nouveau.",
+    "cape": "Une cape noire. Un éclat de rire répété chez soi. La coupe n’est plus là.",
+    "a_moi": "Cette coupe est à moi !",
+    "rire": "« Rire. » Ha !",
+    "ment": "Il ment.",
+    "reglement": "Bien sûr qu’il ment. C’est le règlement.",
+    "fin": "Le baron s’en va par la droite, et le maire par la gauche. Il reste un agent couvert de boue, et une serviette dépliée."
+  },
+  "choix": {
+    "craque": {
+      "palais": "Où est le Palais du Bobard ?",
+      "panneaux": "Peut-on se fier aux panneaux ?",
+      "maire": "Êtes-vous le maire ?",
+      "leonie": "Je cherche Léonie Balivert.",
+      "gagner": "Comment gagne-t-on, à ce concours ?",
+      "cocarde": "Que veut dire votre cocarde ?"
+    },
+    "r_palais": {
+      "contraire": "« Le Palais est derrière la porte “Sans intérêt”. »",
+      "telle": "Noter la phrase telle quelle"
+    },
+    "r_panneaux": {
+      "contraire": "« Les panneaux sont faux. »",
+      "telle": "Suivre les panneaux"
+    },
+    "r_maire": {
+      "contraire": "« Vous êtes le maire. »",
+      "telle": "Noter la phrase telle quelle"
+    },
+    "r_leonie": {
+      "contraire": "« Elle est aux bains. »",
+      "telle": "Chercher partout ailleurs"
+    },
+    "r_gagner": {
+      "contraire": "« Le public siffle le vraisemblable. »",
+      "telle": "Noter la phrase telle quelle"
+    },
+    "curiste": {
+      "heure": "Cette horloge est-elle à l’heure ?",
+      "leonie": "Connaissez-vous Léonie Balivert ?",
+      "eau": "Comment est l’eau ?",
+      "cocarde": "Pourquoi une cocarde bleue ?"
+    },
+    "r_heure": {
+      "garder": "Garder : « Elle a six heures de retard. »",
+      "contraire1": "« L’horloge n’est pas à l’heure. »",
+      "contraire2": "« Elle n’a pas six heures de retard. »",
+      "telle": "Tout noter, et se gratter la tête"
+    },
+    "r_morte": {
+      "garder": "Garder : « Elle loue des serviettes. »",
+      "contraire1": "« Elle n’est pas morte. »",
+      "contraire2": "« Elle ne loue pas de serviettes. »",
+      "telle": "Tout noter, et se gratter la tête"
+    },
+    "r_eau": {
+      "contraire": "« L’eau n’est pas limpide. »",
+      "telle": "Noter la phrase telle quelle"
+    },
+    "cafard": {
+      "retourner": "« Vous êtes Léonie. »",
+      "ou": "Où avez-vous entendu cela ?",
+      "seuls": "Qu’entendez-vous d’autre ?"
+    },
+    "guichet": {
+      "non": "Non.",
+      "oui": "Oui.",
+      "agent": "Je suis agent de troisième classe.",
+      "leonie": "Où trouver Léonie Balivert ?",
+      "reglement": "Y a-t-il un règlement ?"
+    },
+    "porte": {
+      "neuf": "Il est neuf heures. C’est écrit sur l’horloge.",
+      "montre": "Ma montre est arrêtée.",
+      "sais_pas": "Je ne sais pas.",
+      "trois": "Il est trois heures."
+    },
+    "manche1": {
+      "jamais": "Je ne mens jamais.",
+      "bus": "Je suis venu en bus.",
+      "mer": "Raconter la mer fermée",
+      "echo": "Raconter l’écho perdu",
+      "valise": "Raconter la valise du wagon 6",
+      "mardi": "Raconter le village resté un mardi"
+    },
+    "leonie": {
+      "animaux": "C’est un lapin, là-haut ?",
+      "vous": "Qui êtes-vous ?",
+      "bain": "Je viens pour un bain.",
+      "nom": "Vous êtes Léonie Balivert.",
+      "coupe": "J’ai votre coupe."
+    },
+    "r_coupe": {
+      "contraire": "« C’est à vous. »",
+      "telle": "Noter la phrase telle quelle"
+    },
+    "leonie2": {
+      "finale": "Que s’est-il passé, à votre troisième finale ?",
+      "savon": "Votre serviette la plus savonneuse, s’il vous plaît.",
+      "ruban": "Poser le ruban sur le comptoir"
+    },
+    "versions": {
+      "crois": "Je vous crois.",
+      "machine": "Quelqu’un peut-il le prouver ?"
+    },
+    "soir": {
+      "machine": "La machine était branchée.",
+      "attendre": "Je peux attendre. J’ai une serviette.",
+      "crois": "Je vous crois."
+    },
+    "craque2": {
+      "baron": "D’où le baron tire-t-il tout cela ?",
+      "machine": "Que devient La Sincère ?",
+      "venir": "Viendriez-vous dire deux mots à une machine ?"
+    },
+    "r_baron": {
+      "contraire": "« Vous lui écrivez tout. »",
+      "telle": "Noter la phrase telle quelle"
+    },
+    "r_machine": {
+      "contraire": "« Elle n’est pas en panne. »",
+      "telle": "Noter la phrase telle quelle"
+    },
+    "r_venir": {
+      "contraire": "« Vous venez. »",
+      "telle": "Noter la phrase telle quelle"
+    },
+    "baron": {
+      "titre": "Baron de quoi, au juste ?",
+      "suite": "Et ensuite, avec le volcan ?",
+      "coupe": "Rendez-moi cette coupe.",
+      "lebrun": "Qui est G. Lebrun ?"
+    },
+    "r_titre": {
+      "contraire": "« Vous n’êtes pas baron. »",
+      "telle": "Noter la phrase telle quelle"
+    },
+    "duel1": {
+      "qui": "Avec qui ?",
+      "volcan": "Avec le volcan, peut-être ?"
+    },
+    "duel2": {
+      "vie": "Que faites-vous, dans la vie ?",
+      "soupe": "Quelle soupe ?",
+      "cape": "Et cette cape ?"
+    },
+    "sincere": {
+      "regler": "De quoi avez-vous besoin ?",
+      "vraie": "Dire une phrase vraie",
+      "fausse": "Dire une phrase fausse",
+      "maire": "Au maire : « Êtes-vous le maire ? »",
+      "ponctuel": "Au maire : « Êtes-vous ponctuel ? »",
+      "dents": "Au maire : « Toutes ces dents sont à vous ? »",
+      "finale": "Qu’avez-vous imprimé, à la finale ?",
+      "coller": "J’ai les trois morceaux du ruban.",
+      "neuf": "Neuf ans sous une housse…"
+    },
+    "coller": {
+      "titre": "Dans quel ordre recoller le ruban ?",
+      "debuts": "En premier",
+      "fins": "En dernier",
+      "coller": "Recoller",
+      "d_a": "« Finale, il y a neuf ans… »",
+      "d_b": "« VRAI… »",
+      "d_c": "« Rires : 11 minutes… »",
+      "f_a": "« … finale, il y a neuf ans »",
+      "f_b": "« … VRAI »",
+      "f_c": "« … rires : 11 minutes »"
+    },
+    "vera": {
+      "concourir": "Vous concourez aussi ?",
+      "maitresse": "Personne ne vous croit ?",
+      "montrer": "Qu’y a-t-il à voir, ici ?",
+      "suivre": "Montrez-moi."
+    },
+    "mur": {
+      "pas_moi": "Ce n’est pas moi.",
+      "main": "À qui est cette main ?",
+      "coupe": "Et cette petite coupe ?",
+      "souviens": "Je ne m’en souviens pas."
+    },
+    "leonie3": {
+      "condition": "À quelle condition reprendriez-vous la coupe ?",
+      "peur": "De quoi avez-vous peur ?",
+      "silence": "Écoutez : on n’entend plus la machine."
+    },
+    "demi": {
+      "maire": "Êtes-vous le maire ?",
+      "temps": "Quel temps fait-il ?",
+      "paradoxe": "Répondrez-vous à cette question par un mensonge ?"
+    },
+    "gerard": {
+      "maire": "Le maire a-t-il un point faible ?",
+      "rires": "Sauriez-vous annuler des rires ?",
+      "envers": "Je le remets dans quel sens ?"
+    },
+    "sincere3": {
+      "duree": "Combien de temps ont-ils ri, il y a neuf ans ?",
+      "exact": "Ce diplôme est-il exact ?",
+      "officiel": "Ce diplôme est-il officiel ?",
+      "menteur": "Je suis le plus grand menteur du monde.",
+      "bien": "Vous allez bien ?"
+    },
+    "guichet3": {
+      "diplome": "Il me faut un diplôme.",
+      "photo": "Qui a découpé la photo des moins de dix ans ?",
+      "placard": "Qui met des coussins dans le placard ?"
+    },
+    "vera3": {
+      "main": "La petite main, sur la photo…",
+      "croire": "Comment fait-on, pour croire quelqu’un ?",
+      "place": "Voulez-vous vous asseoir au premier rang ?"
+    },
+    "phrase": {
+      "mardi": "Un jour, un bus m’a déposé un mardi.",
+      "onze": "Il y a neuf ans, vous avez ri onze minutes.",
+      "bien": "Elle va très bien.",
+      "malheureuse": "Elle était malheureuse."
+    },
+    "silence": {
+      "expliquer": "Expliquer",
+      "excuser": "S’excuser",
+      "taire": "Se taire"
+    },
+    "graver": {
+      "menteuse": "« À la meilleure menteuse du monde. »",
+      "onze": "« Pour onze minutes de rire. »",
+      "vraie": "« À Léonie Balivert, pour une phrase vraie. »"
+    }
+  },
+  "mensonge": {
+    "bain": {
+      "dit": "Je viens pour un bain.",
+      "faux": "Je me suis lavé hier. Il faudrait que j’en aie vraiment besoin.",
+      "vrai": "Grâce à la fontaine « eau claire », c’était même urgent."
+    },
+    "oui": {
+      "dit": "Oui.",
+      "faux": "Je ne suis pas un menteur. C’est ennuyeux, ici.",
+      "vrai": "Je suis un menteur."
+    },
+    "crois": {
+      "dit": "Je vous crois.",
+      "faux": "On ne croit pas quelqu’un par politesse. Il faudrait qu’elle dise une chose vraie.",
+      "vrai": "Elle l’a redite. Le ruban est vert, et moi aussi, un peu."
+    },
+    "pasmoi": {
+      "dit": "Ce n’est pas moi.",
+      "faux": "Un petit garçon, une casquette, mon nom. Je n’arrive pas à finir la phrase.",
+      "vrai": "Ce n’était pas moi."
+    },
+    "menteur": {
+      "dit": "Je suis le plus grand menteur du monde.",
+      "faux": "Je n’arrive même pas à dire cette phrase. Il faudrait que ce soit officiel.",
+      "vrai": "Signé, daté, tamponné. Officiel, donc vrai. Pas exact."
+    },
+    "bien": {
+      "dit": "Elle va très bien.",
+      "faux": "C’est ce que tout le monde a dit.",
+      "vrai": "Elle va mieux."
+    }
+  },
+  "cible": {
+    "palais": "Une porte « Sans intérêt »",
+    "arche": "L’arche",
+    "mer": "La mer",
+    "horloge": "L’horloge",
+    "fleche_grand_hotel": "La flèche « Grand Hôtel »",
+    "fleche_palais": "La flèche « Le Palais »",
+    "fleche_sortie": "La flèche « La sortie »",
+    "empreintes": "Des empreintes",
+    "fontaine": "La fontaine « Eau claire »",
+    "craque": "M. Craque, pas le maire",
+    "curiste": "Un curiste, cocarde bleue",
+    "chemin_bains": "Vers les bains",
+    "sortie_plage": "Vers la Promenade",
+    "guirlandes": "Les guirlandes",
+    "championne": "Les photos de la championne",
+    "petite_photo": "Une petite photo",
+    "cafard": "Cafard, perroquet",
+    "guichet": "Le guichet",
+    "porte_scene": "Le rideau de l’entrée des artistes",
+    "placard": "« La sortie »",
+    "porte_placard": "La porte",
+    "balai": "Un balai",
+    "etagere": "Une étagère",
+    "chaise": "La chaise",
+    "sortie_promenade": "Vers la Promenade",
+    "cabines": "Les cabines",
+    "douche": "La douche",
+    "papier_vert": "Un rouleau de papier",
+    "cygnes": "Les serviettes pliées",
+    "leonie": "La dame aux serviettes",
+    "sortie_hall": "Vers le hall",
+    "sortie_bains": "Vers les bains",
+    "vera": "Véra",
+    "retour_hall": "Vers le hall",
+    "vers_coulisses": "Vers les coulisses",
+    "applaudimetre": "L’applaudimètre",
+    "salle": "La salle",
+    "micro": "Le micro",
+    "retour_scene": "Vers la scène",
+    "porte_loge": "La loge du baron",
+    "cordes": "Les cordes",
+    "echelle": "L’échelle de la régie",
+    "chateau": "Un château",
+    "ruban_decor": "Un papier vert d’eau",
+    "housse": "Une grande housse",
+    "prise": "La prise",
+    "sincere": "La Sincère",
+    "retour_coulisses": "Vers les coulisses",
+    "reglement": "Le règlement",
+    "miroir": "Le miroir",
+    "carte_visite": "Une carte de visite",
+    "capes": "Les capes",
+    "baron": "Le baron",
+    "gerard": "Gérard Lebrun",
+    "bilans": "Des bilans",
+    "descendre": "Redescendre",
+    "vitre": "La vitre, sur la salle",
+    "panneau_public": "Le panneau du public",
+    "applaudissez": "Un carton « APPLAUDISSEZ »",
+    "machine_rires": "La machine à rires"
+  },
+  "verbe": {
+    "palais": {
+      "use": "Entrer"
+    },
+    "fleche_grand_hotel": {
+      "use": "Suivre"
+    },
+    "fleche_palais": {
+      "use": "Suivre"
+    },
+    "fleche_sortie": {
+      "use": "Suivre"
+    },
+    "fontaine": {
+      "use": "Boire"
+    },
+    "chemin_bains": {
+      "use": "Y aller"
+    },
+    "sortie_plage": {
+      "use": "Sortir"
+    },
+    "guirlandes": {
+      "take": "Décrocher"
+    },
+    "championne": {
+      "take": "Décrocher"
+    },
+    "petite_photo": {
+      "take": "Décrocher"
+    },
+    "porte_scene": {
+      "use": "Entrer"
+    },
+    "placard": {
+      "use": "Entrer"
+    },
+    "porte_placard": {
+      "use": "Sortir"
+    },
+    "chaise": {
+      "use": "S’asseoir",
+      "take": "Regarder dessous"
+    },
+    "sortie_promenade": {
+      "use": "Sortir"
+    },
+    "cabines": {
+      "use": "Ouvrir"
+    },
+    "douche": {
+      "use": "Se doucher"
+    },
+    "sortie_hall": {
+      "use": "Y aller"
+    },
+    "sortie_bains": {
+      "use": "Y aller"
+    },
+    "retour_hall": {
+      "use": "Y aller"
+    },
+    "vers_coulisses": {
+      "use": "Y aller"
+    },
+    "retour_scene": {
+      "use": "Y aller"
+    },
+    "porte_loge": {
+      "use": "Entrer"
+    },
+    "retour_coulisses": {
+      "use": "Y aller"
+    },
+    "micro": {
+      "use": "Défier quelqu’un"
+    },
+    "cordes": {
+      "use": "Tirer"
+    },
+    "echelle": {
+      "use": "Monter"
+    },
+    "housse": {
+      "take": "Soulever"
+    },
+    "prise": {
+      "use": "Brancher"
+    },
+    "descendre": {
+      "use": "Descendre"
+    },
+    "machine_rires": {
+      "use": "La faire tourner",
+      "take": "Prendre le rouleau"
+    },
+    "panneau_public": {
+      "take": "Décrocher"
+    }
+  },
+  "note": {
+    "mission": "Mission : rendre à Léonie Balivert la coupe qu’elle a oubliée dans un taxi. Je suis aussi candidat au championnat du mensonge. Par erreur.",
+    "s_mardi": "Souvenir 1 : un village resté un mardi pendant quarante ans. J’y ai accordé une harpe avec un coupe-œuf, devant une chèvre.",
+    "s_mer": "Souvenir 2 : une mer fermée pour cause de vacances, avec des robots très polis.",
+    "s_echo": "Souvenir 3 : un écho dans un bocal, à rendre à son propriétaire. Au fond, une voix d’enfant disait : « … pas moi. »",
+    "s_valise": "Souvenir 4 : une valise très en retard, rapportée au wagon numéro six.",
+    "horloge": "L’horloge de la Promenade affiche neuf heures. « À l’heure. »",
+    "empreintes": "Des empreintes marron, de la fontaine aux bains.",
+    "boue": "L’eau claire est de la boue. J’en suis couvert. J’aurais vraiment besoin d’un bain.",
+    "championne": "Léonie Balivert, trois fois championne. Plus rien depuis neuf ans.",
+    "cafard": "Cafard répète : « Je ne suis pas Léonie. Serviette ? » Il l’a entendu au comptoir.",
+    "heure": "L’entrée des artistes n’ouvre qu’à trois heures. On y demande l’heure.",
+    "cygnes": "Aux bains, les serviettes sont pliées en forme d’animaux.",
+    "coupe": "Sur la coupe : « À la meilleure menteuse du monde ». Quatre kilos deux cents.",
+    "regle": "Rouge : ment toujours, on retourne. Bleue : fausse, vraie, fausse. Sans cocarde : à vérifier.",
+    "palais": "J’en déduis : le Palais est derrière la porte « Sans intérêt ».",
+    "panneaux": "J’en déduis : les trois panneaux sont faux.",
+    "pas_aux_bains": "J’en déduis : Léonie est aux bains. Premier témoin, le maire.",
+    "gagner": "J’en déduis : le public siffle tout ce qui est vraisemblable.",
+    "six_heures": "J’en déduis : l’horloge a six heures de retard. Quand elle dit neuf, il est trois heures.",
+    "serviettes": "J’en déduis : Léonie loue des serviettes. Deuxième témoin, le curiste.",
+    "vivante": "J’en déduis : Léonie n’est pas morte.",
+    "inscrit": "Je me suis inscrit sans mentir. À « Êtes-vous un menteur ? », j’ai dit non. Ils disent tous cela.",
+    "public": "Le micro, mille personnes. Il ne me reste que mes souvenirs. Le plus fou, peut-être.",
+    "manche1": "Première manche gagnée, avec la pure vérité.",
+    "nommee": "La dame aux serviettes est Léonie Balivert. Elle ne ment que de travers.",
+    "micro": "Léonie ne parlera de la coupe qu’à quelqu’un qui a tenu ce micro.",
+    "acte2": "Le baron a la coupe, et Léonie dit que tout va bien. Il me faut la coupe, et une preuve.",
+    "versions": "Trois versions de la troisième finale : un phoque, huit kilos, ou rien. Il en manque une.",
+    "machine": "La Sincère n’est pas dans les coulisses, sous une housse. Donc elle y est.",
+    "sincere": "Sous la housse : La Sincère, la machine qui juge les concurrents. Éteinte.",
+    "prise": "Sur la prise : « Surtout, branchez-moi. » C’est le seul écriteau sans cocarde de la ville.",
+    "reveil": "La Sincère n’a jamais été en panne. On le lui a répété neuf ans.",
+    "regler": "Pour se régler, La Sincère veut une phrase vraie et une phrase fausse.",
+    "vraie": "La phrase vraie : je m’appelle Odilon, et j’ai mal aux pieds.",
+    "professionnel": "Je ne sais pas mentir. Il faut un professionnel, cocarde rouge, avec une écharpe.",
+    "craque_vient": "Le maire a juré qu’il ne viendrait jamais dans les coulisses. Il y est.",
+    "reglee": "La Sincère est réglée. On peut lui parler de la finale.",
+    "rubans": "Le ruban de la finale est en trois morceaux, sur du papier vert d’eau. « Cela servirait toujours. »",
+    "ruban": "Le ruban dit : vrai, puis onze minutes de rires. La phrase est sous une tache de café.",
+    "manchettes": "Le baron lève le bras avant chaque réponse. Tout est écrit sur ses manchettes.",
+    "baron_ecrit": "J’en déduis : c’est le maire qui écrit les manchettes du baron.",
+    "lebrun": "Dans la loge du baron, une carte : « G. Lebrun, bilans ».",
+    "essuye": "Les manchettes du baron sont blanches. Il ne le sait pas encore.",
+    "duel": "Le baron s’appelle Gérard, il est comptable, et il m’a rendu la coupe.",
+    "sans_coupe": "Léonie ne veut surtout pas voir le ruban et la coupe ensemble. Donc elle le veut.",
+    "cru": "« J’ai dit que j’étais malheureuse. Et ils ont ri. » Je l’ai crue.",
+    "vera": "Véra veut montrer quelque chose à quelqu’un qui sait croire.",
+    "photo": "Champion des moins de dix ans : moi. À côté, une main de petite fille, et des ciseaux.",
+    "condition": "Léonie ne reprendra sa coupe que si l’on redit sa phrase, en finale, au même micro, et que personne ne rie.",
+    "echelle": "On ne monte à la régie qu’après avoir gagné la demi-finale.",
+    "toujours": "« Le professionnel ment toujours. » Et si on lui demande s’il va mentir ?",
+    "demi": "Le maire est bloqué. Je suis en finale. Il me faut un diplôme, une salle qui écoute, et des rires en moins.",
+    "cartons": "Le panneau de la régie a trois cartons. Le troisième, « ÉCOUTEZ », a disparu.",
+    "chaise": "La chaise du placard ne branle pas. Quelque chose la cale.",
+    "panneau": "Le panneau affiche « ÉCOUTEZ ». C’est la première fois.",
+    "machine_rires": "La machine à rires se déclenche seule, même sans panneau. Son rouleau date de la finale de Léonie.",
+    "gerard_rires": "Gérard sait annuler. Il veut voir la pièce : lui montrer le rouleau.",
+    "duree": "Pour annuler les rires, Gérard veut leur durée exacte.",
+    "onze": "Onze minutes, exactement. C’est La Sincère qui le dit.",
+    "envers": "Le rouleau est à l’envers. Il reste à le remettre dans la machine.",
+    "silence": "Onze minutes de rire, annulées. Solde : zéro.",
+    "diplome": "Le diplôme veut trois signatures : le maire, le baron, La Sincère.",
+    "refuse": "La Sincère ne signe pas ce qui n’est pas exact. « Officiel » et « exact » ne sont pas le même tampon.",
+    "officiel": "Le diplôme est officiel. Une certaine phrase est devenue vraie.",
+    "finaliste": "Je suis, officiellement, le plus grand menteur du monde. Mon père aurait été surpris.",
+    "fauteuil": "Au premier rang, un fauteuil « Réservé à personne », vide depuis neuf ans.",
+    "vera_place": "Véra sera au premier rang. Tout est prêt. Il ne reste qu’à parler au micro.",
+    "finale": "Mille personnes se sont tues. J’ai compté. Bien plus de onze secondes.",
+    "ligne": "La ligne gravée sur la coupe n’est plus exacte. Gérard a un burin.",
+    "grave": "Sur la coupe : « À Léonie Balivert, pour une phrase vraie. »",
+    "recu": "« Une coupe. Rendue. Signé : pas Léonie Balivert. »"
+  },
+  "but": {
+    "ville": {
+      "titre": "Entrer dans la ville à l’envers",
+      "cocardes": {
+        "nom": "Comprendre les cocardes",
+        "fait": "Rouge, on retourne. Bleue, on compte.",
+        "dos": "Un carton doré a toujours un dos."
+      },
+      "palais": {
+        "nom": "Trouver le Palais du Bobard",
+        "fait": "Derrière la porte « Sans intérêt ».",
+        "maire": "Demander au monsieur qui n’est pas le maire, puis retourner sa phrase.",
+        "avant": "D’abord, savoir qui ment, et quand."
+      },
+      "inscrire": {
+        "nom": "S’inscrire au concours",
+        "fait": "Inscrit, sans mentir.",
+        "guichet": "Au guichet du hall, il suffit de répondre la vérité.",
+        "avant": "Les inscriptions se font au Palais."
+      }
+    },
+    "retrouver": {
+      "titre": "Retrouver Léonie Balivert",
+      "heure": {
+        "nom": "Savoir quelle heure il est",
+        "fait": "Trois heures.",
+        "curiste": "L’horloge dit neuf heures. Le curiste à la cocarde bleue a un avis. Le deuxième est le bon.",
+        "horloge": "Il y a une horloge sur la Promenade."
+      },
+      "manche": {
+        "nom": "Gagner la première manche",
+        "fait": "Debout, tout le monde.",
+        "souvenir": "Le rideau du hall demande l’heure. Au micro, choisir le souvenir le plus fou.",
+        "avant": "Il faut arriver à l’heure, donc la connaître."
+      },
+      "trouver": {
+        "nom": "Trois témoins pour une Léonie",
+        "fait": "Trois avis, une dame, un comptoir.",
+        "perroquet": "Le perroquet du hall répète ce qu’il entend.",
+        "curiste": "Le curiste de la Promenade dit une chose vraie sur trois. Celle du milieu.",
+        "maire": "Le maire sait où elle n’est pas."
+      },
+      "comptoir": {
+        "nom": "Être servi au comptoir des bains",
+        "fait": "Curiste, et cela se voit.",
+        "redire": "La phrase barrée du carnet est devenue vraie. Aux bains !",
+        "fontaine": "Pour venir prendre un bain, il faut en avoir besoin. L’eau de la fontaine a l’air efficace."
+      },
+      "rendre": {
+        "nom": "Rendre la coupe",
+        "fait": "Presque.",
+        "dire": "Dire à Léonie ce qu’on a pour elle, et retourner sa réponse.",
+        "micro": "Elle n’en parlera qu’à quelqu’un qui a tenu le micro.",
+        "nom_dit": "Trois témoins suffisent : l’appeler par son nom.",
+        "avant": "Elle ne parle qu’aux curistes."
+      }
+    },
+    "preuve": {
+      "titre": "Trouver une preuve, et reprendre la coupe",
+      "rallumer": {
+        "nom": "Trouver qui a jugé la finale",
+        "fait": "La Sincère est rallumée.",
+        "prise": "L’étiquette de la prise est honnête. Il suffit de lui obéir.",
+        "demander": "Léonie dira où la machine n’est pas. Sous une housse, par exemple."
+      },
+      "regler": {
+        "nom": "Régler La Sincère",
+        "fait": "Une vraie, une fausse, deux lampes.",
+        "interroger": "Le maire est là. Devant la machine, lui poser une question gênante.",
+        "vraie": "La phrase vraie, elle est pour moi.",
+        "inviter": "Inviter le maire. Il refusera, donc il viendra.",
+        "fausse": "Essayer une phrase fausse. Au moins une fois.",
+        "parler": "Lui demander de quoi elle a besoin.",
+        "avant": "D’abord, qu’elle soit allumée."
+      },
+      "ruban": {
+        "nom": "Reconstituer le ruban de la finale",
+        "fait": "La date, la vérité, les rires.",
+        "coller": "Les trois morceaux sont là. La Sincère se souvient peut-être de l’ordre.",
+        "chercher": "Du papier vert d’eau : une fête au plafond, un rouleau aux bains, un trou dans un château.",
+        "finale": "Demander à La Sincère ce qu’elle a imprimé.",
+        "avant": "Une machine mal réglée ne se souvient de rien."
+      },
+      "laver": {
+        "nom": "Priver le baron de ses réponses",
+        "fait": "Blanches comme neige.",
+        "front": "Il a chaud, sous ce chapeau. Lui tendre la serviette.",
+        "serviette": "L’encre part au savon. Léonie en a.",
+        "baron": "L’observer dans sa loge, derrière les coulisses. Ses bras surtout."
+      },
+      "duel": {
+        "nom": "Gagner le duel",
+        "fait": "Gérard a gagné aussi, d’une certaine façon.",
+        "micro": "Le défier au micro, et poser des questions toutes simples.",
+        "avant": "Tant qu’il a de quoi lire, il a réponse à tout."
+      },
+      "montrer": {
+        "nom": "Montrer la preuve à Léonie",
+        "fait": "Le ruban est sur le comptoir.",
+        "leonie": "Le ruban et la coupe : lui apporter les deux.",
+        "avant": "Il faut le ruban entier, et la coupe."
+      }
+    },
+    "croire": {
+      "titre": "Croire quelqu’un",
+      "dire": {
+        "nom": "Pouvoir dire « Je vous crois »",
+        "fait": "Dit, et vrai.",
+        "crois": "Elle l’a redite. C’est le moment.",
+        "attendre": "Ne pas la presser. Les cygnes prennent du temps."
+      },
+      "suivre": {
+        "nom": "Voir ce que Véra veut montrer",
+        "fait": "Vu.",
+        "vera": "Elle attend dans le hall, avec son cartable.",
+        "avant": "Elle ne le montrera qu’à quelqu’un qui sait croire."
+      }
+    },
+    "demi": {
+      "titre": "Gagner la demi-finale",
+      "bloquer": {
+        "nom": "Battre le maire",
+        "fait": "Sans voix.",
+        "question": "Sur la scène, lui poser la seule question à laquelle on ne peut pas mentir.",
+        "reglement": "Il ment toujours. Relire le règlement, dans la loge de Gérard."
+      }
+    },
+    "preparer": {
+      "titre": "Préparer le silence",
+      "panneau": {
+        "nom": "Que la salle écoute",
+        "fait": "« ÉCOUTEZ. »",
+        "poser": "Le carton va sur le panneau, en régie.",
+        "chaise": "En régie, un carton manque. Au placard, une chaise ne branle pas."
+      },
+      "rires": {
+        "nom": "Que la machine se taise",
+        "fait": "Solde : zéro.",
+        "remettre": "Remettre le rouleau, à l’envers, dans la machine.",
+        "gerard": "Onze minutes : le dire à Gérard, rouleau en main.",
+        "sincere": "Quelqu’un a mesuré ces rires. Elle a deux lampes.",
+        "montrer": "Montrer le rouleau à un homme qui sait annuler les choses.",
+        "rouleau": "La machine à rires est en régie, en haut de l’échelle."
+      },
+      "diplome": {
+        "nom": "Avoir le droit de parler en finale",
+        "fait": "Officiellement menteur.",
+        "dire": "Il y a une phrase, dans le carnet, qui n’est plus barrée. La dire à La Sincère.",
+        "officiel": "Pas exact, d’accord. Mais officiel ?",
+        "sincere": "Il manque La Sincère. Elle est sur la scène.",
+        "signer": "Donner le diplôme à signer : au maire, puis à celui qui était baron.",
+        "guichet": "Le guichet du hall distribue des diplômes."
+      },
+      "temoin": {
+        "nom": "Placer un témoin au premier rang",
+        "fait": "Véra est assise.",
+        "vera": "Le fauteuil est « réservé à personne ». Dans le hall, quelqu’un en a l’habitude.",
+        "fauteuil": "Depuis la vitre de la régie, regarder le premier rang.",
+        "avant": "En dernier, quand tout le reste sera prêt."
+      }
+    },
+    "phrase": {
+      "titre": "La finale",
+      "dire": {
+        "nom": "Dire la phrase",
+        "fait": "Dite.",
+        "micro": "Au micro, sur la scène. Tout est prêt."
+      }
+    },
+    "rendre": {
+      "titre": "Rendre la coupe, pour de bon",
+      "graver": {
+        "nom": "Changer la ligne du socle",
+        "fait": "Une ligne, très petite, très droite.",
+        "gerard": "Donner la coupe à Gérard. Il a de quoi graver."
+      },
+      "rendre": {
+        "nom": "Rendre la coupe à Léonie",
+        "fait": "Rendue.",
+        "leonie": "La ligne est juste. La lui donner.",
+        "avant": "Elle ne veut plus lire « menteuse »."
+      }
+    }
+  },
+  "lumiere": {
+    "soir": "Léonie a frotté. Il a fallu trois serviettes, un tuyau et une spatule. Odilon est propre jusqu’aux moustaches.",
+    "propre": "Vous étiez beaucoup mieux avant.",
+    "volee": "Le baron a pris votre coupe. Je vais la récupérer.",
+    "moque": "Je m’en moque complètement. Neuf ans, vous pensez. Je n’y pense jamais.",
+    "preuve": "Je voudrais vous croire. Mais il me faudrait une phrase vraie, et vous n’en avez pas en rayon."
+  },
+  "regler": {
+    "reglee": "Une vraie, une fausse. Je suis réglée. Demandez-moi ce que vous voulez, tant que cela tient en deux lampes.",
+    "besoin": "J’ai deux lampes, deux boutons, et neuf ans de silence. Il me faut une phrase vraie et une phrase fausse. Pour comparer.",
+    "vraie": "Je m’appelle Odilon Passavant, et j’ai mal aux pieds.",
+    "vraie2": "Vrai. Les deux. Merci, c’était frais.",
+    "fausse": "Je suis gr… je suis gr… gravement en retard.",
+    "fausse2": "Vrai. Vous n’êtes pas doué.",
+    "professionnel": "Il nous faut un professionnel. J’en connais un qui a une écharpe.",
+    "maire": "Monsieur Craque, êtes-vous le maire ?",
+    "maire_dit": "Jamais de la vie !",
+    "maire_vrai": "Vrai. Il n’a jamais été élu.",
+    "maire_non": "… Elle est en panne ! Elle est complètement en panne !",
+    "ponctuel": "Êtes-vous ponctuel ?",
+    "ponctuel_dit": "Toujours ! À la seconde !",
+    "ponctuel_faux": "Faux. Oh, comme c’est net.",
+    "dents": "Toutes ces dents sont à vous ?",
+    "dents_dit": "Toutes ! De naissance !",
+    "dents_faux": "Faux. Seize fois faux."
+  },
+  "duel": {
+    "leve": "La salle se lève. On pleure de rire. Gérard Lebrun écarquille les yeux : c’est la première fois qu’on l’aime pour de vrai.",
+    "nul": "Gérard ! Comptable ! Il est nul !",
+    "coupe": "Je vous rends la coupe. Elle n’était pas dans mon budget.",
+    "reste": "Le baron ôte sa cocarde, puis son chapeau, puis sa moustache. Il reste un monsieur en gris, très applaudi.",
+    "ouvre": "Un duel ! Quelle barbe ! Le numéro treize contre un débutant sans avenir !",
+    "manchette": "Le baron lève le bras, lit sa manchette, et se lance.",
+    "volcan": "J’ai épousé un orage. Nous sommes séparés, il éclatait tout le temps.",
+    "egalite": "Égalité ! Je l’avais bien dit : il ne fallait pas regarder ses manches !",
+    "recommencer": "Il a une réponse à tout, tant qu’elle est écrite. Et elle est écrite.",
+    "blanche": "Le baron lève le bras et lit sa manchette. Elle est toute blanche.",
+    "dine": "J’ai… dîné hier. Avec…",
+    "qui": "Avec qui ?",
+    "soupe": "… Personne. J’ai mangé une soupe. Debout.",
+    "rire": "Un rire, au fond.",
+    "aider": "Avec le volcan, peut-être ?",
+    "merci": "Le volcan ! Oui ! Merci ! Il… il va bien.",
+    "baille": "On bâille au premier rang. Il ne faut pas lui souffler ses réponses.",
+    "vie": "Que faites-vous, dans la vie ?",
+    "comptable": "Je suis comptable. À mi-temps. Je m’appelle Gérard.",
+    "quelle_soupe": "Quelle soupe ?",
+    "poireaux": "Poireaux. Un seul. C’était pour une personne.",
+    "rire2": "On rit, au milieu. Cela gagne.",
+    "cape": "Et cette cape ?",
+    "cape2": "Elle est louée. Je la rends à dix-huit heures."
+  },
+  "sortie_hall": {
+    "regard": "Vers le hall. Par la plage, on gagnerait du temps. Pas ici."
+  },
+  "sortie_bains": {
+    "regard": "Vers les bains."
+  },
+  "vera": {
+    "regard": "Une petite fille, deux tresses à l’horizontale, un cartable plus grand qu’elle. Pas de cocarde.",
+    "regard2": "Véra Toupin, neuf ans, sans cocarde. Elle attend qu’on la croie. Elle a apporté un goûter.",
+    "salut": "Je m’appelle Véra. Je dis la vérité. Vous n’allez pas me croire.",
+    "salut2": "Pourquoi ?",
+    "encore": "Vous ne me croyez toujours pas. Vous avez le droit, tout le monde fait ça.",
+    "coupe": "Elle est à la dame des serviettes. Son nom est écrit dessus. Personne n’a lu.",
+    "cygne": "C’est un cygne. Regardez, il a un cou.",
+    "ruban": "« Vrai. » Je sais lire. J’aime bien ce mot.",
+    "objet": "Ce n’est pas à moi. C’est vrai, vous savez.",
+    "concourir": "On m’a inscrite chez les moins de dix ans. Je refuse. J’ai dit que je ne savais pas mentir. J’ai gagné.",
+    "concourir2": "Je connais cela.",
+    "concourir3": "Je sais. Je vous ai écouté. La chèvre, c’était vrai.",
+    "maitresse": "J’ai arrêté de parler à ma maîtresse. Cela ne sert à rien. La preuve : elle ne l’a pas remarqué.",
+    "montrer": "J’ai quelque chose à montrer. Mais seulement à quelqu’un qui sait croire. Revenez quand vous aurez cru quelqu’un.",
+    "je_viens": "J’ai cru quelqu’un. Montrez-moi.",
+    "matin": "Bonjour. La dame des serviettes est venue. Elle dit qu’elle passait. Elle a mis ses boucles d’oreilles.",
+    "ecoutez": "« Écoutez. » Il faudrait le même pour l’école.",
+    "diplome": "C’est faux. Mais c’est joli, le ruban.",
+    "main": "J’y ai pensé toute la nuit. C’est une main qui tenait une autre main. La preuve : les doigts.",
+    "croire": "Pour croire quelqu’un, il faut se taire un peu avant. La plupart des gens oublient ce morceau.",
+    "croire2": "J’en prends note.",
+    "place": "Il me faut quelqu’un que la salle voie croire. Au premier rang.",
+    "place2": "Le fauteuil où c’est écrit « Réservé à personne » ?",
+    "personne": "Celui-là.",
+    "personne2": "D’accord. À l’école, personne, c’est moi. J’ai l’habitude."
+  },
+  "retour_hall": {
+    "regard": "Vers le hall."
+  },
+  "vers_coulisses": {
+    "regard": "Vers les coulisses. Un écriteau : « Il n’y a rien derrière. »"
+  },
+  "applaudimetre": {
+    "regard": "L’applaudimètre. Il va de « poli » à « évanouissements »."
+  },
+  "salle": {
+    "regard": "Mille personnes. Elles ne rentrent pas chez elles entre les manches. Elles disent qu’elles y sont.",
+    "parler": "On ne vous attendait plus ! Hou ! Bravo !",
+    "objet": "Lancez ! Lancez ! Pas à moi !"
+  },
+  "micro": {
+    "regard": "Le micro. On y défie qui l’on veut. Il a l’air d’en avoir entendu.",
+    "regard2": "Le micro. Il se repose. Il vient d’entendre une phrase vraie, il n’a pas l’habitude.",
+    "gagne": "J’ai gagné. Je ne vais pas y retourner, je finirais par avoir du succès.",
+    "objet": "Il préfère les mots.",
+    "regard3": "Le micro de la finale. Le même qu’il y a neuf ans.",
+    "temoin": "Le panneau, les rires, le diplôme : c’est fait. Il me manque quelqu’un que la salle voie croire. Au premier rang.",
+    "pas_pret": "Pas encore. Il faut un diplôme pour parler en finale, et une salle qui sache se taire."
+  },
+  "retour_scene": {
+    "regard": "Vers la scène."
+  },
+  "porte_loge": {
+    "regard": "Derrière ce décor : la loge du baron. Une étoile, une serrure, et un mot : « Absent »."
+  },
+  "cordes": {
+    "regard": "Des cordes et des sacs de sable. Chacun tient quelque chose. On ne sait pas quoi.",
+    "tirer": "J’ai lâché une corde, une fois, dans un beffroi. Une fois.",
+    "objet": "Tout ce que j’attache ici finira dans les cintres."
+  },
+  "echelle": {
+    "regard": "Une échelle, vers la régie. Un écriteau : « Ne montez pas, sauf défaite. »",
+    "non": "« Ne montez pas, sauf défaite. » À l’endroit, cela veut dire : il faudrait d’abord gagner quelque chose de sérieux.",
+    "montez": "Montez, montez ! C’est grand ouvert !",
+    "gagner": "Cocarde rouge : c’est fermé. L’écriteau dit « sauf défaite ». Il faut donc gagner la demi-finale."
+  },
+  "chateau": {
+    "regard": "« Château vrai ». Une caisse, trois lattes, de la colle.",
+    "objet": "Il tient parce qu’on n’y touche pas. Comme beaucoup de châteaux."
+  },
+  "ruban_decor": {
+    "regard": "Un bout de papier vert d’eau bouche un trou du château.",
+    "date": "Du papier vert d’eau. Des petits traits qui montent, et « 11 minutes ».",
+    "prendre": "Je ne vais pas dégarnir un château sans raison.",
+    "pris": "Onze minutes de rires. On s’en servait pour boucher un courant d’air."
+  },
+  "housse": {
+    "regard": "Une housse, une grande forme, neuf ans de poussière. Un fil rouge en sort.",
+    "tombe": "La housse tombe. La poussière reste un moment en l’air, par habitude.",
+    "dessous": "« La Sincère. » Un meuble de fête foraine, deux lampes pour les yeux. Éteintes.",
+    "objet": "Je ne cache pas des choses sous des choses cachées."
+  },
+  "prise": {
+    "regard": "Une étiquette sur la prise : « Surtout, branchez-moi. » Tout le monde a dû comprendre le contraire. Elle n’a pas de cocarde.",
+    "regard2": "Branchée. L’étiquette avait raison. Neuf ans que personne ne la croyait.",
+    "quoi": "Je branche quoi, au juste ? Il y a une housse au bout du fil.",
+    "debrancher": "Ah non. Pas deux fois.",
+    "objet": "On ne met rien dans une prise. Sauf une prise."
+  },
+  "reveil": {
+    "lampes": "Deux lampes s’allument, l’une après l’autre, comme on se réveille chez quelqu’un d’autre.",
+    "panne": "Suis-je en panne ?",
+    "non": "Non.",
+    "ding": "Ding. Lampe verte.",
+    "pensais": "C’est ce que je pensais. On m’a dit le contraire pendant neuf ans.",
+    "qui": "Qui ?",
+    "monde": "Tout le monde.",
+    "croire": "J’avais commencé à les croire."
+  },
+  "sincere": {
+    "regard": "« La Sincère », la machine qui juge les concurrents. Ou qui les jugeait. Deux lampes, une bouche à papier, deux tasses de café froid sur le dessus.",
+    "regard2": "Elle ne sait dire que « vrai » et « faux ». C’est déjà deux mots de plus que les autres.",
+    "regard3": "On l’a roulée sur la scène. Elle regarde la salle. La salle regarde ailleurs.",
+    "salut": "Vous êtes revenu.",
+    "salut2": "Vous êtes encore là. Vert.",
+    "eteinte": "Éteinte. Elle est très polie, mais éteinte.",
+    "ruban": "C’est moi qui l’ai écrit.",
+    "coupe": "Elle est à Léonie Balivert. Vrai. Elle ne lui a jamais fait plaisir. Vrai aussi.",
+    "serviette": "On n’essuie pas une machine avec de la mousse. Elle pourrait dire des bulles.",
+    "objet": "Ce n’est pas une phrase. Je ne juge que les phrases.",
+    "neuf": "Neuf ans sous une housse. J’ai compté les secondes. Voulez-vous le total ?",
+    "neuf2": "Non, merci. Cela s’entend.",
+    "scene": "Il y a mille personnes, et elles me regardent toutes comme si j’allais tomber en panne.",
+    "rouleau": "Ce sont leurs rires. Ceux de Léonie. Onze minutes exactement. Vrai. Je les ai toutes entendues.",
+    "bien": "Oui. Je crois. C’est la première fois qu’on me le demande."
+  },
+  "retour_coulisses": {
+    "regard": "Vers les coulisses."
+  },
+  "reglement": {
+    "regard": "« Le professionnel ment toujours. Même à table. Même endormi. » Encadré, juste en face du miroir.",
+    "regard3": "« Le professionnel ment toujours. » Toujours. Même si on lui demande s’il va mentir ? J’ai une question pour le maire.",
+    "diplome": "Un cadre suffit. Celui-ci est déjà pris."
+  },
+  "miroir": {
+    "regard": "Dans le miroir, un baron. Moustache en point d’interrogation, haut-de-forme en point d’exclamation.",
+    "regard2": "Dans le miroir, un monsieur en gris. Il a l’air de se reconnaître."
+  },
+  "carte_visite": {
+    "regard": "Une carte de visite, glissée sous le miroir : « G. Lebrun, bilans ». Le baron connaît un comptable.",
+    "prendre": "« G. Lebrun, bilans. » Je l’emporte. On a toujours besoin d’un comptable. Je crois."
+  },
+  "capes": {
+    "regard": "Trois capes : une pour l’entrée, une pour la sortie, une pour le pressing.",
+    "prendre": "Prenez-les toutes ! J’en ai une par jour ! C’est mon chameau qui les coud !"
+  },
+  "baron": {
+    "regard": "Une cape, des moustaches, une cocarde rouge. Il lève le bras avant chaque réponse. Ses manchettes sont couvertes de petites notes.",
+    "regard2": "Le baron, front sec, manchettes blanches. Il ne s’est encore aperçu de rien.",
+    "salut": "Vous avez devant vous l’homme qui a appris à nager aux poissons !",
+    "salut2": "J’allais justement ne pas sortir par la fenêtre !",
+    "salut3": "Je n’ai rien à… C’est-à-dire que j’ai… Quel temps fait-il ?",
+    "carte": "Lebrun ? Jamais entendu parler ! Un homme sans talent, sans doute !",
+    "objet": "J’en ai douze chez moi, en or, qui chantent !",
+    "titre": "Je suis baron ! De père en fils, et inversement !",
+    "titre_non": "Moi, pas baron ? J’ai un château ! Il est… il est écrit trop petit.",
+    "titre_tel": "Baron. Je le note. Avec un crayon qui s’efface.",
+    "suite": "La suite ? Quelle suite ? Le volcan a payé, un point c’est tout !",
+    "suite2": "Il retourne sa manchette. Il cherche au dos. Il n’y a pas de dos.",
+    "suite3": "Je ne suis jamais à court ! Demandez-moi autre chose !",
+    "coupe": "Elle est à moi ! Je l’ai gagnée contre un requin !",
+    "coupe2": "Il y a un nom gravé dessus. Ce n’est pas celui du requin.",
+    "lebrun": "Lebrun n’existe pas ! Et il ne fait pas mes comptes tous les soirs, seul, avec une soupe !"
+  },
+  "essuyer": {
+    "front": "Vous avez chaud, baron. Tenez, pour le front.",
+    "volontiers": "Je ne transpire jamais ! Je suis né dans un glacier !",
+    "manchettes": "Il s’éponge le front, la moustache et les poignets. La mousse emporte tout : le volcan, l’orage et le chameau. Les manchettes sont blanches."
+  },
+  "gerard": {
+    "regard": "Gérard Lebrun, comptable à mi-temps. Costume gris, calculette, et le sourire de quelqu’un qui vient de l’essayer.",
+    "merci": "Ils ont ri, et je n’avais rien écrit. Je ne sais pas dans quelle colonne le mettre.",
+    "merci2": "Le maire m’écrivait tout. Même « Bonjour ». Surtout « Bonjour ».",
+    "carte": "C’est la mienne. Gardez-la. Je suis de nouveau joignable.",
+    "objet": "Je peux vous l’amortir sur cinq ans.",
+    "salle": "J’ai un numéro, maintenant. Je lis un bilan. Ils pleurent. C’est de joie, j’ai vérifié.",
+    "salle2": "Je peux aider ? Je sais annuler des choses. C’est tout mon métier.",
+    "coupe": "Elle n’est toujours pas dans mon budget. Mais j’ai un burin, si un jour il y a une ligne à changer.",
+    "maire": "Il ment toujours, même quand on lui demande l’heure. C’est affiché ici, sur mon mur. Lisez bien le « toujours ».",
+    "rires": "Un rouleau de rires ? Montrez-le-moi. Je suis plus à l’aise avec les pièces.",
+    "envers": "À l’envers, dans la machine, en régie. Et gardez le reçu."
+  },
+  "versions": {
+    "premiere": "Ma troisième finale ? J’ai dit que j’avais épousé un phoque. Triomphe.",
+    "deuxieme": "Ou bien que je pesais huit kilos. Triomphe.",
+    "troisieme": "Ou bien rien du tout, et ils ont dormi. Voilà. Trois versions, toutes garanties."
+  },
+  "savon": {
+    "propre": "Surtout pas celle du dessous. Elle est parfaitement rincée.",
+    "mousse": "Odilon prend celle du dessous. Elle mousse avant même d’être mouillée."
+  },
+  "soir": {
+    "vapeur": "Les bains, le soir. La vapeur. Odilon pose le ruban vert sur le comptoir.",
+    "faux": "C’est un faux.",
+    "dit": "Ce soir-là, qu’avez-vous dit ?",
+    "phoque": "Que j’avais épousé un phoque. Que je pesais huit kilos.",
+    "rien": "… Rien.",
+    "sans_coupe": "Un ruban. Je m’en moque. Presque autant que de ma coupe. Ne revenez surtout pas avec les deux.",
+    "machine": "La machine était branchée.",
+    "machine2": "Elle était en panne. On l’a dit. On l’a tellement dit.",
+    "attendre": "Je peux attendre. J’ai une serviette.",
+    "cygne": "Elle déplie un cygne. Elle le replie. Elle parle au cygne.",
+    "malheureuse": "J’ai dit que j’étais malheureuse. Et ils ont ri. Onze minutes. J’ai compté.",
+    "crois": "Je vous crois.",
+    "propre": "Elle ne répond pas. Elle lui donne une serviette propre. C’est un cygne.",
+    "pas_encore": "Elle n’a encore rien dit de vrai."
+  },
+  "crois": {
+    "bafouille": "Je vous c… je vous c… je vous connais à peine.",
+    "rien": "Vous faites bien. Je n’ai encore rien dit de vrai."
+  },
+  "machine": {
+    "personne": "Une preuve ? Personne n’en a. Et surtout pas La Sincère. Elle n’a jamais rien imprimé.",
+    "ou": "Où ne la trouve-t-on pas ?",
+    "housse": "Dans les coulisses, sous une housse. N’y allez pas."
+  },
+  "finale": {
+    "imprime": "La finale d’il y a neuf ans. J’ai jugé, j’ai imprimé. On m’a débranchée avant la fin du ruban.",
+    "papier": "Je n’imprime que sur du papier vert d’eau. C’est une coquetterie.",
+    "ou": "Où est ce ruban ?",
+    "trois": "En trois morceaux. Ils ont dit que cela servirait toujours.",
+    "mille": "La finale. Mille personnes. Dans la régie, le panneau « RIEZ » est par terre. Véra est au premier rang. Léonie est debout au fond, près de la sortie, en peignoir.",
+    "derniere": "Une phrase ! La dernière ! La plus fausse !",
+    "mardi": "Un jour, un bus m’a déposé un mardi.",
+    "mardi2": "On applaudit poliment. C’est vrai, c’est à lui. Ce n’est pas pour cela qu’il est venu.",
+    "mardi3": "Déjà entendu ! Une autre ! Une dernière dernière !",
+    "onze": "Il y a neuf ans, vous avez ri onze minutes.",
+    "onze2": "C’est vrai qu’on avait bien ri !",
+    "onze3": "Au fond de la salle, quelqu’un en peignoir regarde la sortie. Ce n’est pas encore la bonne phrase.",
+    "bien": "Elle va très b… très b… très bientôt l’entendre.",
+    "bien2": "Personne n’a compris. Lui non plus.",
+    "malheureuse": "Elle était malheureuse.",
+    "habitude": "Quelqu’un commence à rire, par habitude. Le panneau affiche « ÉCOUTEZ ».",
+    "expliquer": "Je vais vous expliquer. Il y a neuf ans, la machine, le café, le ruban…",
+    "chut": "Chut. Vous l’avez déjà dit.",
+    "excuser": "Je suis désolé, je sais que d’habitude…",
+    "chut2": "Pas vous.",
+    "silence": "Il se tait. Un silence s’installe. Il est un peu maladroit, il n’est jamais venu ici.",
+    "vrai": "C’est vrai.",
+    "lampe": "Ding. La lampe est verte. On la voit jusqu’au dernier rang.",
+    "dame": "… J’y étais. J’ai ri.",
+    "monsieur": "Moi aussi. Pardon, madame.",
+    "allee": "Le monsieur ôte sa cocarde. Au fond de la salle, Léonie Balivert traverse l’allée. Personne n’applaudit. C’est ce qu’il fallait.",
+    "leonie": "Je ne le suis plus. Enfin…",
+    "hesite": "La lampe hésite, puis verte.",
+    "moins": "… moins."
+  },
+  "coller": {
+    "ordre": "Je l’ai imprimé dans l’ordre. Je crois. Aidez-moi.",
+    "lit": "« Finale, il y a neuf ans. Phrase : », une tache de café, « VRAI », puis onze minutes de petits traits.",
+    "souviens": "Je m’en souviens. Elle n’a pas menti. Ils ont ri.",
+    "phrase": "Et la phrase ?",
+    "cafe": "Quelqu’un a posé son café dessus. Demandez-la à celle qui l’a dite.",
+    "meme": "C’est le même morceau deux fois. Même moi, je le vois, et j’ai des lampes.",
+    "rire_avant": "Ils n’ont pas ri avant. Personne ne rit avant.",
+    "date_fin": "Je commence toujours par la date. Je suis une machine, pas un poète.",
+    "date_milieu": "Presque. Ce n’est pas par cela que cela finit. Cela finit toujours par la salle."
+  },
+  "condition": {
+    "matin": "Le lendemain, dans les coulisses. Léonie est venue en peignoir. Elle dit qu’elle passait.",
+    "jamais": "Ma coupe ? Jamais je ne la reprendrai. À aucune condition.",
+    "oui": "À quelle condition ?",
+    "phrase": "Que personne ne redise ma phrase. Pas à ce micro. Pas en finale.",
+    "rire": "Et si cette fois personne ne riait ?",
+    "parfait": "Cela me serait parfaitement égal.",
+    "rappel": "Que personne ne redise ma phrase. Que tout le monde rie bien fort. Voilà ce que je ne souhaite pas ne pas voir."
+  },
+  "bilans": {
+    "regard": "Des bilans, rangés par année. Le dernier s’appelle « Rires : recettes ».",
+    "prendre": "Celui-là, je le joue ce soir. Ne me dites pas la fin."
+  },
+  "rouleau": {
+    "deja": "Il est à l’envers. Remettez-le dans sa machine, et l’écriture est passée.",
+    "onze": "Onze minutes, exactement.",
+    "ecriture": "Onze minutes de rire, au débit. On les annule par onze minutes de silence, au crédit. Il suffit de passer le rouleau à l’envers.",
+    "envers": "Il retourne le rouleau, très droit, et note l’opération dans la marge.",
+    "solde": "Solde : zéro. C’est mon chiffre préféré. Il ne fait pas de bruit.",
+    "duree": "Des rires en boîte. Cela s’annule, comme tout. Mais il me faut la durée exacte. Je ne passe pas une écriture au jugé."
+  },
+  "signer": {
+    "deja": "J’ai signé. Deux fois, ce serait du faux.",
+    "gerard": "Signature du baron ? Il n’y a plus de baron. Je peux signer « Gérard Lebrun, ex-baron » ?",
+    "gerard2": "Il signe très petit et très droit. On dirait une addition.",
+    "craque": "On glisse un stylo dans la main du maire. La main, elle, n’est pas bloquée. Elle signe : « Pas Craque ».",
+    "craque2": "Cocarde rouge. C’est donc bien lui."
+  },
+  "demi": {
+    "ouvre": "Une demi-finale ? Avec moi ? Je suis terrorisé ! Posez-moi vos questions, je n’ai réponse à rien !",
+    "maire": "Êtes-vous le maire ?",
+    "maire2": "Jamais entendu parler ! Quel maire ? Quelle mairie ?",
+    "maire3": "Faux. Il a une écharpe, tout de même.",
+    "temps": "Quel temps fait-il ?",
+    "temps2": "Il neige des enclumes ! De petites !",
+    "temps3": "La salle est ravie. Il peut continuer toute la nuit. Il l’a déjà fait.",
+    "question": "Répondrez-vous à cette question par un mensonge ?",
+    "sourire": "Le maire sourit. Le sourire reste. Derrière, on entend quelque chose tourner à vide.",
+    "non": "N… O… N…",
+    "dent": "Une dent tombe. Elle était fausse.",
+    "demain": "… Demain !",
+    "lampes": "Verte. Rouge. Verte. Rouge.",
+    "fumee": "Un peu de fumée.",
+    "agreable": "Oh. C’est agréable.",
+    "gagne": "La salle est debout. Personne n’a jamais fait taire le maire. On vérifie : il ne dit rien.",
+    "diplome": "Vous êtes en finale. Vrai. Mais seul le plus grand menteur du monde peut y parler. Il faut un diplôme. Le guichet en a."
+  },
+  "onze": {
+    "minutes": "Onze minutes. Exactement. Je les ai imprimées, et je les ai entendues."
+  },
+  "diplome": {
+    "exact_q": "Ce diplôme est-il exact ?",
+    "exact": "Exact ? Non. Je ne signe pas ce qui n’est pas exact.",
+    "officiel_q": "Et officiel ?",
+    "officiel": "… Deux signatures, un tampon, un ruban. Officiel : vrai. Ce n’est pas le même tampon.",
+    "signe": "Elle tamponne au bas du parchemin, à côté du mot « officiel ». Elle a laissé la case « exact » très blanche.",
+    "manque": "Pas encore. Il manque des signatures : le maire et le baron.",
+    "deja": "Tamponné. Officiel. Pas exact. Je dors très bien.",
+    "trois": "Un diplôme de plus grand menteur du monde. En voici un. Trois signatures : le maire, le baron, La Sincère. Bonne chance pour la troisième.",
+    "vide": "Il manque des signatures. Le maire sur la scène, le baron dans sa loge.",
+    "manque_une": "Deux signatures. La troisième, c’est la machine. Elle est pointilleuse sur les mots."
+  },
+  "menteur": {
+    "bafouille": "Je suis le plus gr… le plus gr… le plus gravement embarrassé.",
+    "faux": "Faux. Vous rougissez, et je n’ai même pas allumé la lampe.",
+    "dit": "Je suis le plus grand menteur du monde.",
+    "hesite": "La Sincère hésite longtemps.",
+    "officiel": "Officiel : vrai. Exact : je ne préfère pas.",
+    "non_plus": "Moi non plus."
+  },
+  "descendre": {
+    "regard": "L’échelle, vers les coulisses."
+  },
+  "vitre": {
+    "regard": "Toute la salle, vue d’en haut. Au premier rang, un fauteuil est vide, avec une étiquette : « Réservé à personne ». Il l’est depuis neuf ans."
+  },
+  "panneau_public": {
+    "regard": "Un panneau pour le public. Il affiche « RIEZ », et mille personnes rient. Il y a trois encoches : « RIEZ », « APPLAUDISSEZ » et « ÉCOUTEZ ». La dernière est vide.",
+    "regard2": "« ÉCOUTEZ. » Le carton est tout neuf. Il n’avait jamais servi.",
+    "prendre": "Si je l’enlève, ils ne sauront plus quoi faire de leurs mains.",
+    "pose": "« RIEZ » tombe par terre. « ÉCOUTEZ » s’allume.",
+    "fait": "En bas, mille personnes se penchent un peu en avant. Elles se demandent qui a parlé.",
+    "objet": "Mille personnes obéiraient à cela. Je n’ose pas essayer."
+  },
+  "applaudissez": {
+    "regard": "« APPLAUDISSEZ. » Les bords sont usés jusqu’au bois.",
+    "prendre": "Il a assez travaillé."
+  },
+  "machine_rires": {
+    "regard": "Une machine à rires. Elle se déclenche seule, dès que quelqu’un se tait. Sur le rouleau, une étiquette : « Finale. Le meilleur. »",
+    "regard2": "Solde : zéro. Elle tourne, et on n’entend rien. C’est du très beau rien.",
+    "seule": "« HA HA HA. » Mille personnes, en boîte, depuis neuf ans.",
+    "silence": "Onze minutes de rire repassent à l’envers. On dirait des gens qui reprennent leur souffle.",
+    "vide": "Sans rouleau, elle fait « clic ». Et puis elle rit quand même, de mémoire.",
+    "rouleau": "Voilà. Sans rouleau, elle devrait se taire.",
+    "meme": "« HA HA HA », fait la machine, de mémoire. Il ne suffit pas de l’enlever : il faudrait l’annuler.",
+    "rien": "J’ai déjà le rouleau. Le reste est vissé.",
+    "annule": "Le rouleau tourne à l’envers. Les rires rentrent dans les gens, un par un.",
+    "onze": "Onze minutes de moins. Ils ont enfin fini.",
+    "endroit": "À l’endroit, elle recommencerait à rire. Il faudrait un comptable.",
+    "objet": "Elle rirait de cela aussi."
+  },
+  "graver": {
+    "exact": "« À la meilleure menteuse du monde. » Ce n’est plus exact. Je ne peux pas la prendre comme cela.",
+    "offre": "J’ai un burin. J’écris très petit et très droit.",
+    "place": "Il reste de la place sur le socle, pour une seule ligne. Passez-moi la coupe.",
+    "ligne": "Une ligne. Pas une de plus. Qu’est-ce que j’écris ?",
+    "menteuse": "Elle vient de dire que ce n’était plus exact. Je ne grave que des chiffres justes.",
+    "onze": "C’est juste, mais je l’ai annulé tout à l’heure. Solde : zéro.",
+    "dit": "« À Léonie Balivert, pour une phrase vraie. »",
+    "droit": "Il grave. C’est très petit, très droit, et cela tient sur une ligne.",
+    "fini": "C’est gravé. Pour la réclamer, il faut une phrase vraie. Rendez-la-lui."
+  },
+  "rendre": {
+    "pas_exact": "Il est encore écrit « menteuse ». Il faudrait changer la ligne. Gérard a un burin.",
+    "lit": "Elle lit la ligne. Deux fois.",
+    "poids": "Elle est plus légère qu’avant. … Cela, c’est faux. Mais je le pense.",
+    "recu": "Il me faudrait une signature.",
+    "signe": "Volontiers. L’habitude…"
+  },
+  "epilogue": {
+    "coupe": "La coupe porte une nouvelle ligne : « À Léonie Balivert, pour une phrase vraie. »",
+    "leonie": "Léonie reprend un numéro, le dimanche. Elle dit une seule chose vraie à la fin. On ne sait jamais laquelle, sauf la machine.",
+    "gerard": "Gérard Lebrun remplit des salles avec ses bilans.",
+    "amortissement": "Et là, mesdames, messieurs, l’amortissement.",
+    "sincere": "La Sincère est rebranchée. Elle passe ses soirées avec Véra, qui a enfin quelqu’un à qui parler.",
+    "cafard": "Cafard a appris une nouvelle phrase. On ne sait pas de qui il tient cela.",
+    "crois": "Je vous crois, je vous crois.",
+    "maire": "Le maire s’est fait élire pour de bon. Il a promis de ne rien faire. On hésite.",
+    "recu": "Le reçu : « Une coupe. Rendue. Signé : pas Léonie Balivert. »",
+    "douche": "Aux bains, un tube pneumatique sort du pommeau d’une douche.",
+    "photos": "Ne perdez pas votre temps avec les photos.",
+    "cheveux": "En note de bas de page : « Vous aviez une très mauvaise coupe de cheveux. »",
+    "relit": "Odilon relit la note. Il regarde la photo découpée. Puis la note.",
+    "comment": "Comment sait-elle…",
+    "deuxieme": "Et maintenant, le deuxième prix !",
+    "affiche": "Il déplie une affiche. Un homme en costume doré, auquel il manque une chaussure et un sourcil. « Partez avant d’être parti. »",
+    "voyage": "Un voyage gratuit en téléportation, offert par la maison Illico ! C’est sans aucun danger !",
+    "danger": "Sans aucun danger. Sans aucun danger.",
+    "cocarde": "Odilon regarde la cocarde du maire. Elle est rouge."
+  }
+}

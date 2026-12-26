@@ -15,6 +15,7 @@ const EPISODES = {
   ep03: { files: ['jeu', 'village', 'acte2', 'acte3', 'ep03/cast', 'ep03/decors'], rigs: ['odilon', 'philomene', 'philomene_crie', 'clotilde', 'placide', 'mirette', 'tintouin', 'fracasse', 'fracasse_assis', 'amorce', 'echo', 'echo_ravi'] },
   ep04: { files: ['jeu', 'village', 'acte2', 'acte3', 'ep04/avant', 'ep02/cast', 'ep04/cast', 'ep04/decors'], rigs: ['odilon', 'valise', 'valise_ouverte', 'aiguillon', 'aiguillon_panique', 'aiguillon_emu', 'aiguillon_sans', 'berthe', 'berthe_gants', 'hortense', 'hortense_peine', 'ficus', 'roupillon', 'sanzavis', 'sanzavis_nu', 'tampon4', 'pingouin', 'pingouin2', 'pingouin3'] },
   ep05: { files: ['jeu', 'village', 'acte2', 'acte3', 'ep05/cast', 'ep05/decors'], rigs: ['odilon', 'theodule', 'theodule_casquette', 'theodule_fier', 'parangon', 'parangon_trouble', 'vrac', 'paulette', 'paulette_sans', 'germaine', 'virgule', 'rat0', 'rat1', 'rat2', 'rat3'] },
+  ep06: { files: ['jeu', 'village', 'acte2', 'acte3', 'ep06/cast', 'ep06/decors'], rigs: ['odilon', 'leonie', 'leonie_triste', 'leonie_emue', 'craque', 'craque_bloque', 'baron', 'gerard', 'vera', 'vera_salle', 'sincere', 'sincere_verte', 'sincere_rouge', 'cafard', 'curiste', 'guichetier'] },
 };
 const episode = args[0] in EPISODES ? args.shift() : 'ep01';
 const { files, rigs: RIGS } = EPISODES[episode];

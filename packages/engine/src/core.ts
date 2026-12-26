@@ -22,6 +22,8 @@ export type Step =
   | { slide: [number, number] }
   | { mood: string }
   | { sfx: string }
+  /** Change l'ambiance sans changer de lieu ; elle tient jusqu'au prochain lieu. */
+  | { music: string }
   /** Écran noir : une nuit passe. Les bulles restent visibles. */
   | { dark: boolean }
   | { talk: string | null }
@@ -109,6 +111,8 @@ export interface SceneSpec {
   music: string;
   /** Gros plan : Odilon est penché dessus, on ne le voit pas et il ne marche pas. C'est le point d'où sort sa bulle. */
   close?: [number, number];
+  /** Un applaudimètre : le pied de son aiguille et sa longueur. Les sons « bravo1 » à « bravo5 » la font monter. */
+  meter?: { at: [number, number]; length: number };
   /** Le fond défile (un train) : unités de scène par seconde. */
   travel?: number;
 }
@@ -124,6 +128,8 @@ export interface Choice {
   quiet?: boolean;
   /** Un morceau de ce que l’autre vient de dire, à relever (`grid: 'morceaux'`). */
   piece?: boolean;
+  /** Le contraire de ce que l’autre vient de dire, déjà écrit dans les textes : « Retourner ». */
+  flip?: boolean;
 }
 /**
  * `grid` range les choix à deux moitiés sur une planchette au lieu d’une liste.
@@ -136,7 +142,7 @@ export interface LieSpec { truth: Cond; }
 /** Un point de départ : le début de l'épisode, ou un chapitre qu'on veut essayer directement. */
 export interface StartSpec { scene: string; items: string[]; script: Step[]; from?: string; flags?: string[]; lies?: string[]; notes?: string[]; said?: string[]; }
 /** L’acteur « sacoche » : une voix qui sort de la sacoche d’Odilon. */
-export interface SpeakerSpec { actors: string[]; color: string; style?: 'pneumatique' | 'recit' | 'ardoise'; }
+export interface SpeakerSpec { actors: string[]; color: string; style?: 'pneumatique' | 'recit' | 'ardoise'; /** Une cocarde se respecte : rouge, il ment toujours ; bleue, une phrase fausse, une vraie, une fausse. Montrée à côté du nom. */ cocarde?: 'rouge' | 'bleue'; }
 export interface Episode {
   id: string;
   /** Une lettre par personnage, celle des répliques « qui:clé ». */
@@ -209,6 +215,7 @@ export type Event =
   | { e: 'slide'; to: [number, number] }
   | { e: 'mood'; name: string }
   | { e: 'sfx'; name: string }
+  | { e: 'music'; name: string }
   | { e: 'dark'; on: boolean }
   | { e: 'act'; act: string }
   | { e: 'toast'; kind: 'item' | 'lie' | 'truth' | 'note'; id: string };
@@ -321,6 +328,7 @@ function run(ep: Episode, state: State, script: Step[]): { state: State; events:
       else if ('anim' in s) events.push({ e: 'anim', actor: s.actor, name: s.anim });
       else if ('mood' in s) events.push({ e: 'mood', name: s.mood });
       else if ('sfx' in s) events.push({ e: 'sfx', name: s.sfx });
+      else if ('music' in s) events.push({ e: 'music', name: s.music });
       else if ('dark' in s) events.push({ e: 'dark', on: s.dark });
       else if ('talk' in s) { state.talk = s.talk; changed(); }
       else if ('act' in s) {
