@@ -1,0 +1,1990 @@
+{
+  "titre": {
+    "serie": "Le Bureau des Objets Perdus",
+    "episode": "Épisode 2",
+    "nom": "La mer est fermée",
+    "partie": "En trois actes"
+  },
+  "fin": {
+    "titre": "Fin de La mer est fermée",
+    "texte": "La bonde est rendue, la mer aussi, et un fils a été prêté. Dans la sacoche d’Odilon, un bocal vide répète la fin des phrases.",
+    "bilan": "Mensonges rendus vrais : {n}",
+    "recu": "Une bonde, avec sa chaîne. Signez ici.",
+    "signe": "« Une bonde. Rendue. Un fils. Prêté. »",
+    "lampe": "Ce soir-là, Rose tourne sa lampe. Elle n’éclaire plus le trou. Elle éclaire l’horizon.",
+    "soir": "À neuf heures, trois courts, un long. Au loin, quelqu’un répond. Puis un tube pneumatique siffle dans le sable.",
+    "tampon": "« Agent Passavant, un certain Tampon-7 m’écrit sans objet. J’ai répondu par retour du tube. Je ne fais jamais cela. »",
+    "boite": "« Par ailleurs, la boîte n° 0 perd un peu de sable depuis ce matin. Ne vous en occupez pas. »",
+    "pied": "« Note de bas de page : avez-vous pensé à vous sécher ? »",
+    "bocal": "Une vague dépose un bocal aux pieds d’Odilon. Il est vide, et bien fermé.",
+    "bonjour": "Bonjour ?",
+    "jour": "« … jour. »"
+  },
+  "acte": {
+    "acte1": {
+      "menu": "Acte 1"
+    },
+    "acte2": {
+      "menu": "Acte 2",
+      "titre": "Acte 2 : La fuite au plafond",
+      "texte": "Sous le fond de la mer, il y a un plafond. Sous le plafond, il pleut depuis douze ans. Odilon arrive par le haut, avec un maquereau et une demi-chaise."
+    },
+    "acte3": {
+      "menu": "Acte 3",
+      "titre": "Acte 3 : Dans l’autre sens",
+      "texte": "La bonde est retrouvée, le trou s’élargit, et l’eau monte. Il reste à renvoyer la mer chez elle, avec un bateau dessus et quelqu’un dedans."
+    }
+  },
+  "qui": {
+    "o": "Odilon",
+    "b": "Barnabé",
+    "g": "Gaétan",
+    "s": "Solange",
+    "r": "Rose",
+    "l": "Loïc",
+    "u": "Nounou Première",
+    "t": "Tampon-7",
+    "v": "Rivet",
+    "k": "La Borne",
+    "f": "Un robot",
+    "q": "Mme Quittance, par pneumatique",
+    "n": "Narration"
+  },
+  "lieu": {
+    "plage": "La plage de Port-Bernique",
+    "mer": "La plage, avec la mer",
+    "friterie": "La friterie",
+    "hall": "Le Grand Hôtel des Flots",
+    "phare": "Le phare",
+    "trou": "Le trou",
+    "place": "La place des Parapluies",
+    "accueil": "L’Accueil",
+    "rivet": "Chez Rivet",
+    "zone": "La Zone Sans Angles",
+    "pont": "Le pont de L’Au revoir"
+  },
+  "panneau": {
+    "hotel": "Grand Hôtel des Flots",
+    "friterie": "Frites",
+    "baignade": "Vert : mer calme\nOrange : reculez\nRouge : trop tard",
+    "ardoise": "La mer revient,\nmoi aussi.\nServez-vous.",
+    "chambre": "Chambre\n12",
+    "accueil": "Accueil",
+    "reglement": "Règlement\n1. Ne pas abîmer l’humain\n2. Obéir, sauf si 1\n3. Sinon, formulaire 3",
+    "article0": "0. Est un robot :\ntout agent qui obéit\nsans demander pourquoi",
+    "bureau": "Bureau des Objets Trouvés",
+    "numero": "On sert le n° 4\nAttente : 110 ans",
+    "aurevoir": "L’Au revoir",
+    "ferme": "FERMÉ",
+    "regard": "« Vert : mer calme. » Ce n’est pas une question de quantité, donc.",
+    "etiquette": "« Panneau, à jour en couleurs, en retard en mer. »",
+    "objet": "Le panneau est complet. Trois couleurs, trois ordres."
+  },
+  "intro": {
+    "trouvee": "Monsieur Passavant ! Je l’ai trouvée ! Enfin, j’ai trouvé l’endroit.",
+    "mer": "Et la mer ?",
+    "mouillee": "Sur la carte, elle était plus mouillée.",
+    "reculez": "Reculez ! Il y a du fond !",
+    "sable": "C’est du sable.",
+    "methode": "Douze ans sans un noyé, monsieur. On ne change pas une méthode qui marche.",
+    "mission": "« Objet : une bonde de baignoire, avec chaîne. Trouvée il y a douze ans. À rendre à Rose Lantier, Port-Bernique. Faire signer le reçu. »",
+    "pied": "« Note de bas de page : il y a un maillot de bain au fond de la sacoche. Ceci n’est pas une permission, c’est une précaution. »"
+  },
+  "drapeau": {
+    "stop": "Drapeau orange ! On ne dépasse pas le drapeau !",
+    "sable": "Il n’y a que du sable, derrière. Mais c’est du sable surveillé.",
+    "vert": "Vert. La mer est calme, c’est officiel.",
+    "orange": "Orange. D’après le panneau, il faut reculer. D’après le sable, il n’y a pas urgence.",
+    "objet": "C’est un drapeau. Il a déjà un avis, je ne vais pas le compliquer.",
+    "haute": "La mer est haut… haut… hautement discrète.",
+    "discrete": "Discrète ? C’est quand elle est discrète qu’il faut s’en méfier.",
+    "quelle": "Quelle mer ?",
+    "provocation": "Pas de provocation sur la plage.",
+    "calme": "Je n’ai jamais vu une mer aussi calme.",
+    "connaisseur": "Ah ! Un connaisseur. Drapeau vert !"
+  },
+  "trou": {
+    "brevet": "Halte ! Le trou, c’est le grand bain. Pas de grand bain sans brevet de natation.",
+    "metres": "Vingt-cinq mètres, dans l’eau. Le règlement est affiché. Enfin, il l’était. Sur un ponton.",
+    "regard": "Un trou parfaitement rond, au milieu de la baie. De loin, on dirait une bonde. Ou plutôt son absence.",
+    "approcher": "Rond contre rond. Allons voir de près.",
+    "loin": "D’ici, je le manquerais. Et je n’aime pas jeter."
+  },
+  "course": {
+    "pret": "J’ai de l’eau, et de quoi parcourir vingt-cinq mètres.",
+    "pedale": "Dans une baignoire ? Tirée par mon pédalo ? Et qui pédale ?",
+    "eau": "Moi. Bien sûr. Le règlement dit « vingt-cinq mètres, dans l’eau ». Il ne dit pas qui avance.",
+    "vaisselle": "La baignoire à pattes, attelée au pédalo à roues, traverse la plage dans un grand bruit de vaisselle.",
+    "compte": "Neuf ! Dix ! Pliez les genoux, on n’est pas au spectacle !",
+    "nage": "Je nage. Je tiens à ce que ce soit noté.",
+    "vingtcinq": "Vingt-trois ! Vingt-quatre ! Vingt-cinq ! Et dans l’eau ! Je n’ai jamais vu ça.",
+    "maitre": "Vous êtes maître-nageur.",
+    "brevet": "Voici votre brevet.",
+    "barnabe": "Vous avez nagé sur la mer ! Enfin, avec. Elle est venue avec vous !"
+  },
+  "chute": {
+    "arretez": "Arrêtez !",
+    "question": "Une question, une seule. Si je vous laisse faire, vous allez le reboucher ?",
+    "nnn": "N… n… notre vocation est le service.",
+    "repete": "Vous allez le reboucher ?",
+    "pourquoi": "Pourquoi ne faudrait-il pas ?",
+    "oui": "Oui.",
+    "non": "Non !",
+    "tire": "Rose tire. Odilon tire. La bonde leur échappe et roule vers le trou.",
+    "cheville": "La chaîne suit, en passant par la cheville d’Odilon.",
+    "attache": "J’ai toujours été très attaché à mon travail.",
+    "disparait": "Il disparaît. Un temps.",
+    "tube": "Un tube pneumatique remonte du trou, s’arrête, et redescend le chercher."
+  },
+  "hotel": {
+    "regard": "Quarante chambres, toutes avec vue sur la mer. C’était vrai à l’impression du prospectus.",
+    "objet": "On ne présente pas ça à une façade. Il y a une réception, pour ces choses-là."
+  },
+  "friterie": {
+    "regard": "Une friterie. Le patron a laissé un mot, et douze ans de friture dans l’air.",
+    "objet": "De loin, la friterie ne prend pas les commandes."
+  },
+  "bateaux": {
+    "regard": "Des bateaux couchés sur le flanc. Ils ont l’air de faire la sieste.",
+    "encore": "Il en manque un. Il y a une place vide, avec la forme d’un bateau.",
+    "etiquette": "« Bateaux, en attente. » Je leur dois bien ça.",
+    "objet": "Ils n’ont pas besoin de ça. Ils ont besoin de deux mètres d’eau."
+  },
+  "phare": {
+    "regard": "Un phare, au bord d’une mer absente. Quelqu’un cire encore la porte.",
+    "personne": "Vent de nord-ouest. Je n’attends personne.",
+    "frappe": "Elle n’ouvre pas. Elle a répondu, notez. C’est le début d’un dossier.",
+    "corne": "Une corne de bateau. Presque.",
+    "ravitaillement": "Le ravitaillement ! Avec douze ans de retard !",
+    "coquillage": "Je le montre à la porte. La porte ne réagit pas. Il lui faudrait du son.",
+    "entonnoir": "J’ai crié dedans. Ça amplifie surtout l’embarras.",
+    "objet": "La porte n’a pas de fente pour ça. Elle n’a pas de fente du tout."
+  },
+  "rose": {
+    "quiest": "Qui est-ce ? Vous n’êtes pas un bateau.",
+    "bureau": "Bureau des Objets Perdus. Je rapporte votre bonde.",
+    "baignoire": "Je n’ai jamais eu de baignoire.",
+    "nuit": "Dehors, il est quatre heures. Dans le phare, il fait toujours nuit : c’est meilleur pour la lampe.",
+    "regard": "Rose Lantier, gardienne du phare. Son ciré tiendrait debout sans elle, mais il n’oserait pas.",
+    "salut": "Faites vite. Le baromètre baisse.",
+    "salut2": "Encore vous. La brume aussi, elle revient toujours.",
+    "salut3": "Parlez. Pas trop fort, la lampe travaille.",
+    "berniques": "Il y a quelque chose d’écrit dessus, mais les berniques le cachent.",
+    "grave": "Il est gravé « Phare de Port-Bernique ».",
+    "beaucoup": "Il y a beaucoup de phares.",
+    "portbernique": "À Port-Bernique ?",
+    "couvre": "Ça se couvre. Rentrez chez vous.",
+    "assez": "Je l’ai assez vue. Rangez ça, vous allez faire tourner le vent.",
+    "recu": "Je ne signe rien. Par ce temps, l’encre ne prend pas.",
+    "brevet": "Vingt-cinq mètres. Mon fils faisait ça avant le petit déjeuner. Il va pleuvoir.",
+    "page": "Je ne connais pas cette page. Elle ne me connaît pas non plus.",
+    "sel": "Gardez votre sel. J’en ai plein les vitres.",
+    "objet": "Ce n’est pas à moi. Rien n’est à moi. Beau temps, non ?",
+    "q_21h": "Dans votre journal, chaque soir, à vingt et une heures. Qui a répondu ?",
+    "meteo": "Avis de grand frais. Mer agitée.",
+    "lampe": "Votre lampe n’éclaire pas l’horizon. Elle éclaire le trou.",
+    "arrache": "Donnez-moi ça. Cette page n’existe pas.",
+    "corbeille": "Rose arrache la page, la roule en boule et la jette. Puis elle la regarde longtemps.",
+    "perdu": "Un objet que l’on jette en le regardant n’est pas jeté. Il est perdu. Je le prends en charge.",
+    "sortez": "Sortez. J’ai une lampe à allumer.",
+    "q_mer": "Que s’est-il passé, avec la mer ?",
+    "r_mer": "Elle est partie. Ça arrive. Brouillard demain matin.",
+    "q_attendre": "Vous attendez quelqu’un ?",
+    "r_attendre": "Un bateau. Je n’ouvre qu’au bateau. Et vous m’avez eue avec un coquillage.",
+    "q_famille": "Vous vivez seule, ici ?",
+    "r_famille": "Avec la lampe. Elle est vive, mais régulière. Vent faible."
+  },
+  "chateau": {
+    "regard": "Un château de sable, avec de la crème solaire sur les tours. Le seau garde l’entrée.",
+    "sans": "Le château tient bon. Le seau était surtout là pour l’ambiance.",
+    "seau": "J’ai une baignoire à remplir. Je réquisitionne le seau, avec reçu moral.",
+    "laisser": "Je pourrais prendre le seau. Mais je n’ai rien à remplir, et ce serait du pillage.",
+    "creme": "Et ne touchez pas aux tours, elles sont protégées jusqu’à dix-huit heures !",
+    "etiquette": "« Château, sable, une pièce. Bien exposé. »",
+    "objet": "Un château pareil a déjà tout ce qu’il lui faut."
+  },
+  "coquillage": {
+    "regard": "Un coquillage énorme. L’ancien locataire a tout laissé propre.",
+    "prendre": "Abandonné, sans adresse. C’est exactement mon rayon.",
+    "ramasser": "Il ferait une bonne corne. Il faudrait d’abord le ramasser.",
+    "objet": "Je ne vais pas le meubler. Il est très bien vide.",
+    "sac": "On y entend la mer. C’est le seul endroit de la ville.",
+    "ecouter": "J’écoute. La mer, au loin. Et quelqu’un qui dit « reculez »."
+  },
+  "bain": {
+    "vide": "Une baignoire à pattes sur une plage. Il ne lui manque que l’eau, comme à tout le monde ici.",
+    "eau": "De l’eau douce. C’est un bain. Pour en faire une mer, il manque encore des choses.",
+    "salee": "De l’eau, du sel. Il manque quelqu’un pour trouver qu’elle est froide.",
+    "mer": "La mer. Un mètre quarante sur soixante-dix, avec des pattes.",
+    "entrer": "Pas comme ça. On ne se baigne pas sans témoin.",
+    "seau_vide": "Je verse un seau vide. C’est exactement ce que la mer a fait ici.",
+    "verser": "Un seau. Il en faudra peut-être un deuxième.",
+    "voyages": "Dix-sept voyages plus tard.",
+    "pleine": "Voilà. Elle est pleine. Moi aussi, un peu, par les chaussures.",
+    "saler": "Je sale. Deux poignées. Trois. Il s’agit d’une mer, tout de même.",
+    "gouter": "Je goûte. C’est affreux. C’est donc réussi.",
+    "sel_avant": "L’eau d’abord, le sel ensuite. C’est comme les pâtes.",
+    "bonde": "Elle a déjà la sienne. Celle-ci est dix fois trop grande.",
+    "vinaigre": "Une mer au vinaigre, ce serait une salade.",
+    "objet": "On ne met pas ça dans le bain. C’est comme ça que commencent les catastrophes et les soupes."
+  },
+  "pedalo": {
+    "regard": "Un pédalo canard, avec des roues. Le métier s’est adapté.",
+    "pieds": "Il avance très bien. Il n’a rien à tirer, voilà tout ce qui lui manque.",
+    "attendre": "Il pourrait tirer la baignoire. Mais pour l’instant, il tirerait un bain, pas une mer.",
+    "atteler": "Un bout de corde, deux nœuds. Le canard ne pose pas de questions.",
+    "pret": "Voilà la mer attelée. Il ne manque que des jambes.",
+    "attele": "Le canard est devant, la mer derrière. C’est dans l’ordre.",
+    "etiquette": "« Canard, à pédales, à roues. » La vie est pleine de compromis.",
+    "objet": "Le canard regarde l’objet. Puis l’horizon. Je crois que c’est non."
+  },
+  "barnabe": {
+    "regard": "Barnabé, garde de Sursis-le-Haut, en congé depuis mercredi. La bouée canard ne remplace pas l’uniforme, mais elle essaie.",
+    "salut": "Halte ! Pardon, c’est l’habitude. Bonjour.",
+    "salut2": "Je la compare avec la carte. Pour l’instant, la carte gagne.",
+    "salut3": "J’ai dit « halte » à l’horizon. Il n’a pas bougé. Il est très bien, cet horizon.",
+    "bonde": "C’est tout petit, pour une mer. Remarquez, chez nous, c’était un tout petit mardi.",
+    "coquillage": "On entend la mer, dedans ! Elle est cachée là ?",
+    "coquillage2": "En quelque sorte.",
+    "corne": "Halte au bateau ! Ah, c’est vous.",
+    "sel": "Du sel ? Je croyais que ça venait avec.",
+    "page": "« Il a répondu. » C’est bien, ça. Moi, on ne m’a répondu qu’au bout de quarante ans.",
+    "brevet": "Un brevet ! Avec un tampon ! Vous êtes un poisson officiel.",
+    "carte": "Vous la tenez à l’endroit ? Bien. Elle se renverse facilement, avec la mer dessus.",
+    "seau": "C’est pour elle ? C’est gentil. Elle doit avoir soif.",
+    "objet": "C’est joli. Ça va dans la mer ? Alors gardez-le au sec, pour plus tard.",
+    "q_mer": "Vous êtes déçu ?",
+    "r_mer": "J’avais peur qu’elle soit petite. Je n’avais pas prévu qu’elle soit absente.",
+    "r_mer2": "Mais j’ai de l’entraînement. Mercredi aussi, il était absent.",
+    "q_sursis": "Comment va Sursis-le-Haut ?",
+    "r_sursis": "On a eu jeudi ! Puis vendredi, le lendemain ! Honorine dit que ça va trop vite.",
+    "q_phare": "La gardienne du phare n’ouvre pas.",
+    "r_phare": "Je sais. J’ai frappé, j’ai sifflé, j’ai chanté. J’ai dit « halte » à la porte. Rien.",
+    "r_phare2": "Elle attend un bateau. Il paraît que ça fait « pouët », un bateau. Mais très gros, et très triste.",
+    "q_carte": "Me prêteriez-vous votre carte postale ? C’est pour une fenêtre.",
+    "r_carte": "La carte ? Prenez-la. J’ai beau la regarder, elle ne coule pas. Mais je la veux revenue.",
+    "q_orteil": "J’ai une mer à vous présenter. Un orteil suffira.",
+    "r_orteil": "C’est elle ? Elle est… Attendez, je retire ma botte.",
+    "cri": "AAAAH ! ELLE EST FROIDE !",
+    "gaetan": "J’ai entendu crier ! C’est de l’eau, c’est salé, et quelqu’un trouve ça froid. C’est la mer. Je note.",
+    "petite": "J’avais raison, elle est petite. Mais elle est vive !",
+    "q_bouee": "Cette bouée est-elle réglementaire ?",
+    "r_bouee": "C’est un canard. Il flotte à ma place. On m’a dit : « La mer, c’est profond. » Alors j’ai pris quelqu’un."
+  },
+  "gaetan": {
+    "regard": "Gaétan Brasse, maître-nageur. Un torse immense, posé sur deux allumettes.",
+    "salut": "Baignade surveillée. Restez où je vous vois.",
+    "orange": "Drapeau orange. Je ne lève le vert que si la mer est calme. Qu’est-ce que vous en pensez, vous ?",
+    "bonde": "Une bonde ? Chez nous, on ne vide pas le bassin tant qu’il y a du monde.",
+    "sel": "Le sel, c’est la moitié du métier. L’autre moitié, c’est le sifflet.",
+    "eau": "De l’eau ! Reculez ! Ah, c’est un seau. Reculez un peu.",
+    "seau": "Le seau du château ! Bon. Mais qu’il soit rentré avant la marée.",
+    "brevet": "Il est en règle. Je le sais, c’est moi qui l’ai tamponné.",
+    "corne": "Pas de bateau dans la zone de baignade !",
+    "vinaigre": "Excellent contre les méduses. Je n’en ai pas eu une seule en douze ans. Vous voyez que ça marche.",
+    "page": "Pas de papiers gras sur la plage.",
+    "objet": "Les objets restent sur la serviette. C’est le règlement.",
+    "nage_faux": "J’ai nagé vingt… vingt… vingt fois moins que ça.",
+    "nage_non": "Moins, ça ne compte pas. Je ne tamponne pas les soustractions.",
+    "q_trou": "J’aimerais aller voir le trou.",
+    "q_reglement": "Que dit exactement le règlement ?",
+    "r_reglement": "« Vingt-cinq mètres, dans l’eau. » C’est tout ce qui est écrit. Le reste, c’est du style.",
+    "q_mer": "Et comment nage-t-on, sans la mer ?",
+    "r_mer": "Apportez-en une ! La mer, c’est de l’eau, du sel et quelqu’un qui crie qu’elle est froide.",
+    "q_metier": "Que surveillez-vous, au juste ?",
+    "r_metier": "Le sable. Il a l’air de rien, comme ça. L’eau aussi avait l’air de rester.",
+    "q_nager": "Et vous, vous nagez beaucoup ?",
+    "r_nager": "Pas de question personnelle à moins de cinquante mètres du bord !"
+  },
+  "sortie": {
+    "plage": "La plage. Par là, c’est tout droit, et c’est sec.",
+    "place": "La place. Il y pleut. Il y pleut toujours.",
+    "objet": "Je le garde. On sort toujours avec un peu plus qu’en arrivant, dans mon métier."
+  },
+  "friteuse": {
+    "regard": "L’huile est froide depuis douze ans. Les frites, elles, ont gardé leur couleur. C’est inquiétant.",
+    "prendre": "Non. Un sandwich, à Sursis-le-Haut, m’a appris la prudence.",
+    "objet": "On ne frit pas une pièce à conviction."
+  },
+  "ardoise": {
+    "regard": "« La mer revient, moi aussi. Servez-vous. » Voilà un commerçant qui a confiance dans les deux.",
+    "etiquette": "Elle est déjà écrite. Je n’étiquette pas les étiquettes.",
+    "objet": "Je pourrais laisser un mot. Mais il ne me doit rien, et c’est réciproque."
+  },
+  "vinaigre": {
+    "regard": "Du vinaigre de frites. Vieilli douze ans en plein soleil.",
+    "prendre": "« Servez-vous. » Je me sers. C’est une consigne.",
+    "prendre_dabord": "Je prends d’abord la bouteille. On ne trempe pas dans la vitrine.",
+    "objet": "Ici, le vinaigre accompagne les frites. Pour le reste, je préfère m’isoler.",
+    "sac": "Du vinaigre. Il décollerait un timbre à travers l’enveloppe.",
+    "gouter": "Ma moustache a frisé, puis défrisé."
+  },
+  "entonnoir": {
+    "regard": "Deux entonnoirs à frites, empilés. Pour les grandes faims, ou les petites bouches.",
+    "prendre": "Je prends celui du dessus. Tiens, l’autre est venu avec.",
+    "objet": "Ça passerait. Mais ça ressortirait de l’autre côté, c’est tout l’intérêt d’un entonnoir.",
+    "sac": "Un entonnoir. Large d’un côté, étroit de l’autre. Comme une administration.",
+    "porter": "Sur la tête, non. J’ai une casquette, et une réputation."
+  },
+  "sel": {
+    "regard": "Du gros sel. Assez pour une marmite, ou une petite mer.",
+    "prendre": "Le sel aussi est en libre-service. Je prends le sac.",
+    "objet": "Je ne sale pas mes dossiers. Ils se conservent très bien.",
+    "sac": "Un sac de gros sel. La mer en contenait. C’est même à ça qu’on la reconnaissait.",
+    "gouter": "C’est salé. Je ne sais pas ce que j’espérais."
+  },
+  "mouette": {
+    "regard": "Une mouette, avec une frite de douze ans. Aucune des deux ne lâchera.",
+    "parler": "Bonjour. Vous avez vu partir la mer ?",
+    "silence": "La mouette sait. Mais si elle ouvre le bec, elle perd la frite.",
+    "prendre": "Je tiens à mes dix doigts, ils sont inventoriés.",
+    "etiquette": "« Mouette, frite comprise. » Elle a mangé l’étiquette. Sans lâcher la frite.",
+    "objet": "Elle compare avec sa frite. Je perds."
+  },
+  "cles": {
+    "regard": "Quarante crochets, trente-neuf clés. Il ne manque que la 12.",
+    "prendre": "Toutes nos chambres sont libres, monsieur, mais aucune n’est disponible.",
+    "objet": "Il y a un crochet libre, mais il est réservé."
+  },
+  "sonnette": {
+    "regard": "Une sonnette de comptoir. Polie comme un miroir, à force d’espérer.",
+    "un": "J’arrive ! Je suis là. J’étais déjà là. Que c’est agréable, d’être sonnée !",
+    "deux": "Encore ! Pardon : oui, monsieur ?",
+    "trois": "C’est la meilleure journée depuis douze ans.",
+    "objet": "La sonnette est très bien comme elle est. Elle fait « ding », et on n’en demande pas plus."
+  },
+  "registre": {
+    "regard": "Le registre. « Mme Paravent, chambre 12. » « Mme Paravent, chambre 12. » « Mme Paravent… » Douze ans.",
+    "regard2": "Une cliente très fidèle. Discrète, propre. Elle me laisse des pourboires.",
+    "etiquette": "Il est à jour, relié, et numéroté. Je n’ai rien à lui apprendre.",
+    "objet": "On n’écrit pas dans le registre des autres. Même quand il reste de la place."
+  },
+  "fenetre": {
+    "regard": "La fenêtre de la chambre 12. Elle donne sur du sable, avec un bateau couché.",
+    "collee": "La mer, encadrée de rideaux. Elle est même un peu plus bleue que l’original.",
+    "coller": "Je la colle là, à hauteur d’oreiller.",
+    "vue": "La chambre 12 a de nouveau vue sur la mer. Elle ne bouge pas, mais elle est ressemblante.",
+    "larmes": "Oh. Elle est exactement comme sur le prospectus. Et elle a réservé, elle ?",
+    "prete": "Prenez la baignoire, monsieur. Je la fais livrer sur la plage. L’eau du robinet est comprise.",
+    "etiquette": "« Vue sur la mer. » Voilà.",
+    "etiquette2": "C’est bien écrit. Mais un client, monsieur, regarde.",
+    "objet": "Ça n’améliorerait pas la vue. Il faudrait la mer, ou quelque chose qui lui ressemble."
+  },
+  "robinet": {
+    "regard": "Un robinet d’hôtel. Chaud à gauche, froid à gauche aussi.",
+    "ouvrir": "Ça coule. C’est donc la dernière eau de Port-Bernique. Je referme.",
+    "remplir": "Un seau d’eau douce. C’est un début de mer.",
+    "eau": "Notre eau est d’époque, monsieur.",
+    "plein": "Il est plein. Au-delà, c’est de la vaisselle.",
+    "bonde": "Elle est faite pour un trou, pas pour un robinet. Beaucoup plus grand, le trou.",
+    "objet": "Je ne vais pas laver ça. C’est peut-être un indice."
+  },
+  "bain_hotel": {
+    "regard": "Une baignoire à pattes. Elle a l’air prête à partir toute seule.",
+    "non": "Cette baignoire n’est pas à emporter, monsieur. Elle est attachée à la chambre. Affectivement.",
+    "vue": "Quand la chambre 12 aura vue sur la mer. Pas avant.",
+    "bonde": "Je l’essaie. Elle est dix fois trop grande. Il me faudrait une baignoire de la taille d’une baie.",
+    "objet": "La baignoire est propre. Restons-en là."
+  },
+  "solange": {
+    "regard": "Solange Paravent, directrice. Deux paires de lunettes de soleil : une pour le soleil, une pour les clients.",
+    "salut": "Bienvenue au Grand Hôtel des Flots ! Toutes nos chambres ont vue sur la mer. La mer est en déplacement.",
+    "salut2": "Monsieur désire ? Nous avons tout. Presque rien ne marche, mais nous l’avons.",
+    "carte": "Mais c’est notre plage ! Avec la mer dessus ! On voit même ma fenêtre.",
+    "carte2": "Votre fenêtre. Voilà une idée.",
+    "bonde": "C’est rustique. Elle irait très bien au salon, avec un petit projecteur.",
+    "recu": "Je signe volontiers, mais ce n’est pas mon nom. Vous n’avez pas une facture ?",
+    "coquillage": "Nous proposons déjà le bruit de la mer. C’est moi qui le fais, derrière la porte.",
+    "sel": "Du sel ? Au petit déjeuner, monsieur, à partir de huit heures.",
+    "etiquettes": "« Bagage. » C’est ravissant. Vous restez donc plusieurs nuits ?",
+    "brevet": "Un nageur ! Je mets une serviette de côté. Elle est d’époque.",
+    "objet": "Vous pouvez laisser ça à la réception. Nous avons douze ans de place.",
+    "q_chambre": "Vos chambres ont vraiment vue sur la mer ?",
+    "r_chambre": "Absolument. Il suffit de ne pas regarder par la fenêtre.",
+    "q_clients": "Vous avez beaucoup de clients ?",
+    "r_clients": "Nous affichons complet, à une chambre près. Enfin, à trente-neuf.",
+    "pourboire": "Et la dame de la chambre 12, c’est vous.",
+    "r_pourboire": "Elle est très satisfaite du service.",
+    "q_baignoire": "Pourrais-je emprunter une baignoire ? C’est pour nager.",
+    "r_baignoire": "La baignoire de la 12 ? C’est la meilleure chambre. Il ne lui manque que ce qui est écrit sur le prospectus.",
+    "r_vue": "Rendez-lui sa vue sur la mer, et je vous prête la baignoire.",
+    "q_laquelle": "Que dit le prospectus, au juste ?",
+    "r_laquelle": "« Vue sur mer », sans préciser laquelle.",
+    "q_rose": "Vous connaissez la gardienne du phare ?",
+    "r_rose": "Rose ? Elle ne descend plus. Depuis que son fils est parti avec son bateau, la même nuit que la mer."
+  },
+  "lampe": {
+    "regard": "La lampe du phare. Elle penche vers le bas. Elle n’éclaire pas l’horizon, elle éclaire le trou.",
+    "toucher": "Pas touche ! Elle est réglée. Au degré près.",
+    "vinaigre": "Du vinaigre sur les vitres ? Vous, vous n’avez jamais tenu un phare.",
+    "objet": "Je ne mets rien devant une lampe. Ça ferait une ombre de trois kilomètres."
+  },
+  "baie": {
+    "regard": "La baie, sous la lune. Le trou brille un peu, comme une pièce au fond d’une poche.",
+    "objet": "Par la fenêtre ? Mme Quittance appelle ça « le classement vertical »."
+  },
+  "anneau": {
+    "regard": "Un gros anneau scellé dans le mur, avec trois maillons d’une chaîne cassée. Ma bonde a la même.",
+    "tirer": "Il tient bon. On a tiré dessus très fort, un jour.",
+    "meteo": "C’est pour le chien. Je n’ai pas de chien. Orages en soirée.",
+    "bonde": "Les maillons sont les mêmes. Cette chaîne partait d’ici.",
+    "objet": "Un anneau attend une chaîne. Je n’ai pas de quoi le consoler."
+  },
+  "tableau": {
+    "regard": "Un bateau rouge. En dessous : « L’Au revoir. Pour Loïc, vingt ans. »",
+    "cadre": "C’est un cadre. Il cache une tache. Averses.",
+    "etiquette": "Je pourrais écrire « à rendre ».",
+    "non": "N’écrivez rien.",
+    "objet": "Le tableau est droit. C’est le seul, dans ce phare, qui le soit."
+  },
+  "journal": {
+    "regard": "Le journal de bord. Des colonnes de vent, de brume. Et une ligne qui revient, tous les soirs, depuis douze ans.",
+    "repondu": "« 21 h, il a répondu. »",
+    "prendre": "C’est un registre officiel ! Vous arracheriez une page à un registre, vous ?",
+    "objet": "On ne pose rien sur le journal. Il est encore frais."
+  },
+  "chaine": {
+    "regard": "Le bout d’une grosse chaîne, cassée net. Ma bonde a l’autre bout.",
+    "tirer": "Je tire. Rien. C’est l’autre côté qui compte.",
+    "bonde": "Les deux bouts se reconnaissent. Reste à boucher le trou.",
+    "objet": "Cette chaîne tenait une bonde. Elle n’acceptera pas de remplaçant."
+  },
+  "gouffre": {
+    "regard": "Il en sort un courant d’air, tiède. Ça sent la pluie et la burette d’huile.",
+    "crier": "Il y a quelqu’un ?",
+    "echo": "Un temps. Puis, très loin, un grincement poli.",
+    "lire": "Avant de reboucher quoi que ce soit, je voudrais lire ce qui est écrit dessous.",
+    "repondu": "Pas encore. On ne rebouche pas un trou sans savoir si quelqu’un s’en sert.",
+    "poser": "Une bonde, un trou, et quelqu’un qui répond au fond. Posons-la au bord, pour voir.",
+    "recu": "Le trou ne signe pas. J’ai demandé.",
+    "etiquette": "« Trou, sans fond connu. » L’étiquette est tombée dedans. Je l’entends encore.",
+    "objet": "Ce qui tombe là-dedans finit dans mon bureau, douze ans plus tard. Gagnons du temps."
+  },
+  "bonde": {
+    "regard": "Une bonde de baignoire, avec sa chaîne. Elle pèse le poids d’une petite faute.",
+    "berniques": "Des berniques cachent l’inscription. Ces bêtes-là tiennent à tout, sauf au vinaigre.",
+    "gratter": "Je gratte. Les berniques se resserrent. Elles ont l’habitude des tempêtes.",
+    "lue": "« Phare de Port-Bernique. Ne pas tirer. » Quelqu’un a donc tiré."
+  },
+  "etiquettes": {
+    "regard": "Mes étiquettes. J’y écris un nom, une adresse, et l’objet sait où aller.",
+    "usage": "« Étiquettes ». Elles l’étaient déjà. Je vérifie, voilà tout."
+  },
+  "recu": {
+    "regard": "Le reçu. « Rendu : une bonde. Signature : Rose Lantier. » Il manque les deux.",
+    "signer": "Pas moi. Elle."
+  },
+  "corne": {
+    "regard": "Une corne de brume, façon fruits de mer. Large, triste et convaincante.",
+    "souffler": "Ça fait « pouët », mais gros et triste. Comme demandé."
+  },
+  "carte": {
+    "regard": "« La mer. Un jour. » La carte postale de Barnabé. Une très belle vue sur mer, d’ailleurs."
+  },
+  "seau": {
+    "regard": "Un seau d’enfant. Il a fait des châteaux, il fera bien une mer.",
+    "plein": "Un seau d’eau douce. Ne pas courir.",
+    "boire": "C’est la mer de quelqu’un. Je ne la bois pas."
+  },
+  "page": {
+    "regard": "La page du journal de bord, défroissée. Trois éclats courts, un long, tous les soirs.",
+    "repondu": "« 21 h, il a répondu. » On n’écrit pas « il » pour un trou."
+  },
+  "brevet": {
+    "regard": "« Brevet de natation, vingt-cinq mètres, dans l’eau. » La mention « tracté » est écrite en tout petit."
+  },
+  "combo": {
+    "vinaigre": "Pardon, mesdames. C’est un contrôle d’identité.",
+    "berniques": "Les berniques lâchent une à une, et s’en vont en marmonnant.",
+    "corne": "L’entonnoir sur le coquillage. Ça s’emboîte comme un aveu.",
+    "corne2": "Un bateau n’aurait pas dit mieux. Enfin, un bateau enrhumé.",
+    "coquillage_vinaigre": "C’est une recette, pas une solution.",
+    "bonde_entonnoir": "La bonde bouche l’entonnoir. Tout le monde y perd.",
+    "seau_sel": "Pas dans le seau. Je sale la mer une fois en place, comme tout le monde.",
+    "sel_vinaigre": "Il ne manque que les frites, et elles ont douze ans.",
+    "bonde": "La bonde ne veut boucher qu’une seule chose au monde. Ce n’est pas celle-là.",
+    "etiquettes": "Je l’étiquetterai au bureau, au calme, avec la bonne plume.",
+    "papier": "On ne plie pas, on n’emballe rien avec, on ne trempe pas. C’est un document.",
+    "liquide": "Je préfère que ce qui est liquide le reste d’un côté, et le reste de l’autre.",
+    "entonnoir": "Ça ne passe pas. Un entonnoir a ses limites, elles sont même en pente.",
+    "coquillage": "Le coquillage préfère rester seul. C’est de famille.",
+    "seau": "Le seau est fait pour l’eau, et pour les châteaux. Pas pour les expériences.",
+    "sel": "Du sel là-dessus ? Mme Quittance le goûterait au retour.",
+    "bulle_sardines": "Des sardines sous bulles. Elles auraient la mer, en quelque sorte.",
+    "bulle_parapluie": "Un parapluie emballé ne s’ouvre plus. C’est un bâton prudent.",
+    "plaque_etiquettes": "« Plaque ». Une étiquette sur une étiquette. J’ai honte, et c’est très satisfaisant.",
+    "fiche_etiquettes": "La fiche est déjà une étiquette, en plus grand. Respectons les hiérarchies.",
+    "plaque_brevet": "Un robot qui nage. Mon dossier devient difficile à classer.",
+    "bulle": "Je l’emballerais volontiers, mais je n’ai qu’une feuille, et elle est promise au bon destinataire.",
+    "parapluie": "Ça le mettrait au sec. Il ne m’a rien demandé.",
+    "plaque": "Je ne visse pas ça là-dessus. Un seul robot à la fois.",
+    "bras_dessins": "Le bras tamponne un bateau : « Vu. » Puis un autre. Je l’arrête au douzième.",
+    "bras_recu": "Il ne peut pas signer pour elle. Il est très déçu.",
+    "bras": "Le bras tamponne dans le vide. Il n’est pas convaincu par le dossier.",
+    "coussins": "Ce serait plus moelleux. Ce n’est pas toujours un progrès, demandez à Loïc."
+  },
+  "note": {
+    "mission": "Rendre la bonde à Rose Lantier et lui faire signer le reçu.",
+    "drapeaux": "Le drapeau vert veut dire « mer calme ». Rien n’oblige la mer à être là.",
+    "vert": "Drapeau vert. On peut marcher sur toute la plage, sous surveillance.",
+    "brevet": "Pour approcher du trou, il faut un brevet : vingt-cinq mètres, dans l’eau.",
+    "reglement": "Le règlement ne dit pas qui avance.",
+    "recette": "Recette de la mer, selon Gaétan : de l’eau, du sel et quelqu’un qui crie qu’elle est froide.",
+    "berniques": "La bonde est couverte de berniques. Elles tiennent à tout, sauf au vinaigre.",
+    "inscription": "Gravé sur la bonde : « Phare de Port-Bernique. Ne pas tirer. »",
+    "phare": "Rose n’ouvre pas. Elle n’attend personne.",
+    "ravitaillement": "Rose n’ouvre qu’à un bateau. Un bateau, ça fait « pouët », gros et triste.",
+    "rose": "Rose dit n’avoir jamais eu de baignoire. C’est sans doute vrai, et ce n’est pas la question.",
+    "grave": "Rose a vu l’inscription. Il s’est mis à pleuvoir dans la conversation.",
+    "lampe": "La lampe du phare n’éclaire pas l’horizon. Elle éclaire le trou.",
+    "anneau": "La chaîne de la bonde était attachée au phare.",
+    "journal": "Journal de bord, chaque soir depuis douze ans : « 21 h, il a répondu. »",
+    "page": "J’ai la page. Quelqu’un répond, au fond du trou.",
+    "vue": "Solange prête sa baignoire à qui rend à la chambre 12 sa vue sur mer. Sans préciser laquelle.",
+    "baignoire": "La baignoire est sur la plage. L’eau du robinet de l’hôtel est comprise.",
+    "sale": "De l’eau, du sel. Reste à trouver quelqu’un de frileux.",
+    "mer": "C’est officiel : la baignoire est la mer.",
+    "attele": "La mer est attelée au pédalo. Gaétan a des jambes. Petites, mais des jambes.",
+    "nage": "J’ai nagé vingt-cinq mètres, et j’ai le papier qui le prouve.",
+    "souffle": "Un air tiède sort du trou. Il y a donc quelque chose en dessous.",
+    "attendre": "Avant de reboucher, savoir qui répond. Rose le sait.",
+    "planete": "Je suis tombé sur une planète de robots. Un humain non emballé n’y circule pas.",
+    "colis": "Les robots obéissent aux étiquettes des colis. Toujours.",
+    "accueil": "À l’Accueil, il y a une borne et un guichet. La bonde est peut-être derrière.",
+    "affiche": "L’article 0 dit ce qu’est un robot, mais la pluie l’a effacé. « L’encre revient par temps sec. »",
+    "article0": "Article 0 : « Est un robot tout agent qui applique une consigne sans demander pourquoi. » C’est mon contrat.",
+    "zone": "La Zone Sans Angles est réservée aux robots. Il y a un humain dedans.",
+    "loic": "Un humain est tombé ici il y a douze ans, avec un bateau.",
+    "fuite": "Les fuites sont très répandues, sur cette planète. Personne ne s’en étonne.",
+    "ticket": "Trois échecs au test donnent un ticket pour le guichet.",
+    "plafond": "Tampon-7 a la bonde, classée « morceau de plafond ». Il ne la remet qu’à un robot.",
+    "pieces": "Pour être un robot : la définition, une plaque, un numéro de série et le contrôle technique.",
+    "controle": "Contrôle technique : boire de l’huile, exécuter un ordre impossible et ne montrer aucune émotion.",
+    "controle_ok": "Contrôle technique réussi. J’ai une fuite, mais c’est très répandu.",
+    "numero": "Matricule 303, troisième classe.",
+    "cadeaux": "Rivet n’a que des choses tombées du ciel. Il rêve d’un objet d’ici.",
+    "echange": "Rivet échange une plaque contre un objet qui ne soit pas tombé du ciel.",
+    "plaque": "J’ai la plaque d’un grille-pain. Elle est vissée bien droit.",
+    "homologue": "Je suis un robot homologué. La Zone m’est ouverte, et je peux réclamer la bonde. Il me manque une phrase, paraît-il.",
+    "fiche": "Fiche de réclamation : un déclarant d’un côté du guichet, un agent des objets perdus de l’autre.",
+    "agent": "Il faut un agent des objets perdus derrière le guichet. C’est rare. J’en connais un.",
+    "deuxcotes": "La bonde a deux côtés : « vidange » et « remplissage ».",
+    "bateau": "L’Au revoir est chez Rivet. La moitié avant, avec sa corne de brume.",
+    "etoile": "Une étoile cligne au plafond : trois éclats courts, un long. J’ai déjà vu ça par écrit.",
+    "dessins": "Loïc note les clignements de l’étoile au dos de quelque chose. Il n’a pas voulu dire quoi.",
+    "armoire": "Quelque chose dépasse derrière l’armoire de Loïc.",
+    "mere": "L’étoile de Loïc est la lampe de sa mère.",
+    "reclamer": "La bonde est à l’Accueil. Sans elle, pas de chemin de retour.",
+    "plan": "Libérer Loïc, boucher les trous du bateau, remettre la bonde côté « remplissage ». La mer remontera, et nous avec.",
+    "preuves": "Trois preuves que l’abri abîme Loïc, et un ordre de sa part : c’est un formulaire 3.",
+    "compteur": "Nounou a un compteur de soupirs. Il affiche zéro. Pour lui prouver qu’il marche, il faut un très gros soupir.",
+    "suivre": "Barnabé vient avec moi. Il m’attend dans la Zone.",
+    "soupirs": "Preuve : le compteur marche. Il ne comptait pas les soupirs cachés.",
+    "bateaux": "Preuve : 4 383 bateaux dessinés, un par jour.",
+    "genou_su": "Le genou de Loïc grince, faute de servir. Il faudrait une expertise.",
+    "ongles": "Loïc a de la peinture bleue sous les ongles. Il ne veut pas qu’on regarde derrière l’armoire.",
+    "bras": "Le septième bras de Tampon-7 délivre les certificats. Il faut lui montrer le genou.",
+    "genou": "Preuve : un genou jamais servi, certifié.",
+    "ordre": "Loïc a donné un ordre. Article 2.",
+    "libre": "Formulaire 3, accepté. Loïc est libre, il m’attend chez Rivet, près du bateau.",
+    "trous": "La coque a trois trous. Il faut trois choses molles.",
+    "coussins": "Loïc a donné ses trois coussins. Il faudrait quelqu’un de doux pour les poser.",
+    "etanche": "L’Au revoir est étanche.",
+    "demander": "Rose demande si son fils lui en veut. Je n’en sais rien. Il faut demander à Loïc.",
+    "colere": "Loïc en veut à sa mère. Elle aurait pu dire « reste ».",
+    "compter": "Loïc se demande ce que sa mère a fait, tous ces soirs. C’est écrit quelque part.",
+    "pardon": "Loïc ne lui en veut plus. Enfin, moins. Le dire à Rose, par la corne.",
+    "sac_su": "Rentre-t-il à la maison ? Son sac le dira.",
+    "sac": "Le sac de Loïc est prêt. Pas de pantoufles : il ne rentre pas, il passe.",
+    "verite": "Rose sait. Elle a fait descendre la chaîne sur la place.",
+    "entonnoir": "D’après Rivet, un parapluie à l’envers est un entonnoir. Il y a beaucoup de parapluies, sur la place.",
+    "retournes": "Tous les parapluies sont à l’envers, prêts à renvoyer la mer.",
+    "accrochee": "La bonde est accrochée à la chaîne, côté « remplissage ».",
+    "epilogue": "La mer est rendue. Il reste un reçu à faire signer."
+  },
+  "mensonge": {
+    "nage": {
+      "dit": "« J’ai nagé vingt-cinq mètres. »",
+      "faux": "Il faudrait de l’eau, et vingt-cinq mètres. Le règlement ne demande rien d’autre.",
+      "vrai": "Devenu vrai. J’étais dans l’eau, et elle avançait."
+    },
+    "robot": {
+      "dit": "« Je suis un robot. »",
+      "faux": "Il me faudrait la définition, une plaque, un numéro et un contrôle technique.",
+      "vrai": "Devenu vrai, d’après l’article 0. J’ai relu deux fois."
+    },
+    "fils": {
+      "dit": "« Votre fils ne vous en veut pas. »",
+      "faux": "C’est à lui de le dire. Pour l’instant, il dit surtout qu’on est très bien ici.",
+      "vrai": "Devenu vrai. Enfin, moins faux."
+    },
+    "haute": {
+      "dit": "« La mer est haute. »",
+      "faux": "Elle est absente.",
+      "vrai": "Elle est revenue."
+    },
+    "reboucher": {
+      "dit": "« Non. »",
+      "faux": "C’est oui.",
+      "vrai": "C’est non."
+    },
+    "poussiere": {
+      "dit": "« J’ai une poussière dans l’œil. »",
+      "faux": "Ce n’est pas une poussière.",
+      "vrai": "C’est une poussière."
+    },
+    "emmener": {
+      "dit": "« Non. »",
+      "faux": "C’est oui.",
+      "vrai": "C’est non."
+    },
+    "rentre": {
+      "dit": "« Oui, il rentre à la maison. »",
+      "faux": "Il ne fait que passer.",
+      "vrai": "Il est rentré."
+    }
+  },
+  "choix": {
+    "drapeau": {
+      "haute": "La mer est haute.",
+      "quelle": "Quelle mer ?",
+      "calme": "Je n’ai jamais vu une mer aussi calme."
+    },
+    "gaetan": {
+      "nage": "J’ai nagé vingt-cinq mètres.",
+      "course": "Je suis prêt pour les vingt-cinq mètres.",
+      "trou": "J’aimerais aller voir le trou.",
+      "reglement": "Que dit exactement le règlement ?",
+      "mer": "Comment nage-t-on, sans la mer ?",
+      "metier": "Que surveillez-vous, au juste ?",
+      "nager": "Et vous, vous nagez beaucoup ?"
+    },
+    "barnabe": {
+      "mer": "Vous êtes déçu ?",
+      "sursis": "Comment va Sursis-le-Haut ?",
+      "phare": "La gardienne du phare n’ouvre pas.",
+      "carte": "Me prêteriez-vous votre carte postale ?",
+      "orteil": "J’ai une mer à vous présenter.",
+      "bouee": "Cette bouée est-elle réglementaire ?"
+    },
+    "solange": {
+      "chambre": "Vos chambres ont vraiment vue sur la mer ?",
+      "clients": "Vous avez beaucoup de clients ?",
+      "baignoire": "Pourrais-je emprunter une baignoire ?",
+      "laquelle": "Que dit le prospectus, au juste ?",
+      "phare": "Vous connaissez la gardienne du phare ?"
+    },
+    "rose": {
+      "vingtetune": "À vingt et une heures, qui a répondu ?",
+      "mer": "Que s’est-il passé, avec la mer ?",
+      "attendre": "Vous attendez quelqu’un ?",
+      "famille": "Vous vivez seule, ici ?"
+    },
+    "reboucher": {
+      "non": "Non.",
+      "pourquoi": "Pourquoi ne faudrait-il pas ?",
+      "oui": "Oui."
+    },
+    "nounou": {
+      "libre": "Pourriez-vous me déballer ?",
+      "humain": "Il y a un autre humain, ici ?",
+      "marche": "Quelle marche ?",
+      "articles": "Vous appliquez l’article 1 ?",
+      "pluie": "Il pleut souvent ?"
+    },
+    "borne": {
+      "pietons": "Il n’y a pas de piétons, sur cette planète.",
+      "toutes": "Toutes.",
+      "humain": "Je suis un être humain.",
+      "robot": "Bip.",
+      "laquelle": "Laquelle est la bonne réponse ?"
+    },
+    "tampon": {
+      "bonde": "Je cherche une bonde, avec une chaîne.",
+      "robot": "Je suis un robot.",
+      "epreuve": "Je viens pour le contrôle technique.",
+      "definition": "Quelle est la définition d’un robot ?",
+      "reclamer": "Je viens réclamer ma bonde.",
+      "formulaire3": "Et le formulaire 3 ?",
+      "metier": "Vous aimez votre métier."
+    },
+    "ordre": {
+      "obeir": "J’obéis.",
+      "refuser": "Je refuse.",
+      "formulaire3": "Formulaire 3."
+    },
+    "joue": {
+      "poussiere": "J’ai une poussière dans l’œil.",
+      "pleure": "Je crois que je pleure.",
+      "fuite": "C’est une fuite."
+    },
+    "rivet": {
+      "bonjour": "Votre bras est coincé ?",
+      "cadeaux": "Tout cela est tombé du ciel ?",
+      "plaque": "Je cherche une plaque de robot.",
+      "parapluie": "Vous n’avez pas de parapluie ?"
+    },
+    "loic": {
+      "ici": "Comment êtes-vous arrivé ici ?",
+      "casque": "Pourquoi ce casque ?",
+      "etoile": "Vous regardez souvent cette étoile ?",
+      "bateau": "Le bateau rouge, chez Rivet, est à vous ?",
+      "partir": "J’ai la bonde. Venez.",
+      "attendre": "Votre mère vous attend."
+    },
+    "emmener": {
+      "non": "Non.",
+      "lui": "C’est à lui qu’il faudrait poser la question.",
+      "oui": "Oui."
+    },
+    "barnabe3": {
+      "suivre": "J’ai besoin de vous, pour un soupir.",
+      "tombe": "Vous n’avez rien de cassé ?",
+      "rose": "Et Rose, là-haut ?",
+      "robots": "Que pensez-vous des robots ?"
+    },
+    "tampon3": {
+      "sortir": "Comment fait-on sortir Loïc de la Zone ?",
+      "genou": "Il me faudrait expertiser un genou.",
+      "troiscents": "Trois cents ans, c’est long.",
+      "quittance": "Vous connaissez Mme Quittance ?"
+    },
+    "loic4": {
+      "ordre": "Vous voulez sortir ? Il faut le dire.",
+      "genou": "Vous boitez un peu.",
+      "ongles": "Vous avez de la peinture sous les ongles.",
+      "ferme": "Nounou va-t-elle rouvrir ?"
+    },
+    "nounou4": {
+      "formulaire": "J’ai trois preuves et un ordre.",
+      "preuves": "Laissez-le sortir.",
+      "vous": "Et vous, que ferez-vous, s’il part ?",
+      "soupe": "Et cette soupe ?"
+    },
+    "rivet3": {
+      "mer": "Comment renvoyer une mer vers le haut ?",
+      "bateau": "Nous vous empruntons le bateau.",
+      "bras": "Toujours coincé ?"
+    },
+    "loic3": {
+      "embarquer": "Tout est prêt. Embarquons.",
+      "coussins": "Il y a trois trous dans votre bateau.",
+      "mere": "Votre mère demande si vous lui en voulez.",
+      "mere2": "Et maintenant ?",
+      "apres": "Et ensuite, où irez-vous ?",
+      "gravite": "Comment vous sentez-vous ?"
+    },
+    "corne3": {
+      "fils": "Non, il ne vous en veut pas.",
+      "meteo": "Il fait quel temps, chez vous ?",
+      "oui": "Oui.",
+      "demande": "Je n’en sais rien.",
+      "passe": "Il passe vous voir."
+    },
+    "cote": {
+      "vidange": "Côté « vidange » vers le haut",
+      "remplissage": "Côté « remplissage » vers le haut"
+    }
+  },
+  "cible": {
+    "hotel": "Le Grand Hôtel des Flots",
+    "friterie": "La friterie",
+    "bateaux": "Les bateaux échoués",
+    "trou": "Le trou, au loin",
+    "phare": "Le phare",
+    "drapeau": "Le drapeau",
+    "panneau": "Le panneau de baignade",
+    "chateau": "Le château de sable",
+    "coquillage": "Un gros coquillage",
+    "baignoire": "La baignoire",
+    "pedalo": "Le pédalo à roues",
+    "barnabe": "Barnabé",
+    "gaetan": "Gaétan, maître-nageur",
+    "sortie_friterie": "La plage",
+    "friteuse": "La friteuse",
+    "ardoise": "L’ardoise",
+    "vinaigre": "Le vinaigre",
+    "entonnoir": "Les entonnoirs à frites",
+    "gros_sel": "Le gros sel",
+    "mouette": "La mouette",
+    "sortie_hall": "La plage",
+    "cles": "Les quarante clés",
+    "sonnette": "La sonnette",
+    "registre": "Le registre",
+    "fenetre": "La fenêtre de la chambre 12",
+    "robinet": "Le robinet",
+    "bain_hotel": "La baignoire à pattes",
+    "solange": "Solange, directrice",
+    "sortie_phare": "La plage",
+    "lampe": "La lampe",
+    "fenetre_phare": "La baie, la nuit",
+    "anneau": "L’anneau scellé",
+    "tableau": "Le tableau",
+    "journal": "Le journal de bord",
+    "rose": "Rose, gardienne du phare",
+    "sortie_trou": "La plage",
+    "chaine": "La chaîne cassée",
+    "gouffre": "Le trou",
+    "rose2": "Rose",
+    "accueil": "L’Accueil",
+    "boutique": "Chez Rivet",
+    "zone": "La Zone Sans Angles",
+    "ciel": "Le trou du ciel",
+    "affiche": "Le règlement",
+    "colis": "Un colis",
+    "sardines": "Une boîte de sardines",
+    "passants": "Un robot sous un parapluie",
+    "nounou": "Nounou Première",
+    "nounou3": "Nounou Première",
+    "nounou2": "Nounou Première",
+    "sortie_accueil": "La place",
+    "porte_parapluies": "Le porte-parapluies",
+    "attente": "La file d’attente",
+    "tableau_attente": "Le tableau d’appel",
+    "seau_accueil": "La fuite",
+    "borne": "La Borne",
+    "tube": "Le tube pneumatique",
+    "rayons": "Les rayonnages",
+    "derriere": "L’autre côté du guichet",
+    "tampon": "Tampon-7, au guichet",
+    "sortie_rivet": "La place",
+    "etagere": "Les cadeaux du ciel",
+    "coque": "Le bateau rouge",
+    "corne_bateau": "La corne de brume",
+    "rivet": "Rivet, brocanteur",
+    "sortie_zone": "La place",
+    "fourchette": "La fourchette",
+    "lit": "Le lit",
+    "hublot": "Le hublot",
+    "armoire": "L’armoire",
+    "loic": "Loïc",
+    "accueil3": "L’Accueil",
+    "boutique3": "Chez Rivet",
+    "zone3": "La Zone Sans Angles",
+    "affiche3": "Le règlement",
+    "eau3": "La mer, aux chevilles",
+    "ciel3": "Le trou du ciel",
+    "chaine3": "La chaîne de Rose",
+    "passants3": "Un robot sous un parapluie",
+    "barnabe3": "Barnabé",
+    "sortie_accueil3": "La place",
+    "attente3": "La file d’attente",
+    "seau3": "La fuite",
+    "tube3": "Le tube pneumatique",
+    "borne3": "La Borne",
+    "tampon3": "Tampon-7, au guichet",
+    "sortie_rivet3": "La place",
+    "coque3": "Le bateau rouge",
+    "corne3": "La corne de brume",
+    "sac3": "Le sac de Loïc",
+    "rivet3": "Rivet, brocanteur",
+    "loic3": "Loïc",
+    "nounou5": "Nounou Première",
+    "sortie_zone3": "La place",
+    "armoire3": "L’armoire",
+    "dessins3": "Les bateaux de Loïc",
+    "compteur": "Le compteur",
+    "loic4": "Loïc",
+    "barnabe4": "Barnabé",
+    "nounou4": "Nounou Première",
+    "mer6": "La mer",
+    "barnabe6": "Barnabé",
+    "solange6": "Solange",
+    "loic6": "Loïc",
+    "gaetan6": "Gaétan",
+    "nounou6": "Nounou Première",
+    "rose6": "Rose"
+  },
+  "verbe": {
+    "hotel": {
+      "use": "Entrer"
+    },
+    "friterie": {
+      "use": "S’approcher du comptoir"
+    },
+    "trou": {
+      "use": "Y aller"
+    },
+    "phare": {
+      "use": "Frapper à la porte"
+    },
+    "chateau": {
+      "take": "Prendre le seau"
+    },
+    "coquillage": {
+      "take": "Ramasser"
+    },
+    "baignoire": {
+      "use": "Entrer dedans"
+    },
+    "pedalo": {
+      "use": "Atteler"
+    },
+    "sortie_friterie": {
+      "use": "Y retourner"
+    },
+    "friteuse": {
+      "take": "Goûter une frite"
+    },
+    "sonnette": {
+      "use": "Sonner"
+    },
+    "robinet": {
+      "use": "Ouvrir"
+    },
+    "bain_hotel": {
+      "take": "Emprunter"
+    },
+    "sortie_hall": {
+      "use": "Sortir"
+    },
+    "sortie_phare": {
+      "use": "Sortir"
+    },
+    "anneau": {
+      "use": "Tirer"
+    },
+    "journal": {
+      "take": "Emporter"
+    },
+    "sortie_trou": {
+      "use": "Y retourner"
+    },
+    "chaine": {
+      "use": "Tirer"
+    },
+    "gouffre": {
+      "use": "Appeler"
+    },
+    "lampe": {
+      "use": "Régler"
+    },
+    "accueil": {
+      "use": "Entrer"
+    },
+    "boutique": {
+      "use": "Entrer"
+    },
+    "zone": {
+      "use": "Entrer"
+    },
+    "ciel": {
+      "use": "Sauter"
+    },
+    "colis": {
+      "take": "Emporter"
+    },
+    "sortie_accueil": {
+      "use": "Sortir"
+    },
+    "porte_parapluies": {
+      "take": "Emprunter"
+    },
+    "tube": {
+      "use": "Écrire à Mme Quittance"
+    },
+    "rayons": {
+      "take": "Se servir"
+    },
+    "derriere": {
+      "use": "Passer derrière"
+    },
+    "sortie_rivet": {
+      "use": "Sortir"
+    },
+    "corne_bateau": {
+      "use": "Souffler"
+    },
+    "sortie_zone": {
+      "use": "Sortir"
+    },
+    "lit": {
+      "use": "S’asseoir"
+    },
+    "armoire": {
+      "use": "Pousser"
+    },
+    "accueil3": {
+      "use": "Entrer"
+    },
+    "boutique3": {
+      "use": "Entrer"
+    },
+    "zone3": {
+      "use": "Entrer"
+    },
+    "eau3": {
+      "use": "Nager"
+    },
+    "chaine3": {
+      "use": "Tirer"
+    },
+    "sortie_accueil3": {
+      "use": "Sortir"
+    },
+    "tube3": {
+      "use": "Écrire à Mme Quittance"
+    },
+    "sortie_rivet3": {
+      "use": "Sortir"
+    },
+    "corne3": {
+      "use": "Souffler"
+    },
+    "sortie_zone3": {
+      "use": "Sortir"
+    },
+    "armoire3": {
+      "use": "Pousser"
+    },
+    "compteur": {
+      "use": "Tapoter"
+    },
+    "mer6": {
+      "use": "Nager"
+    }
+  },
+  "objet": {
+    "bonde": "Bonde couverte de berniques",
+    "bonde_lue": "Bonde du phare",
+    "etiquettes": "Étiquettes",
+    "recu": "Reçu à signer",
+    "vinaigre": "Vinaigre",
+    "entonnoir": "Entonnoir à frites",
+    "coquillage": "Gros coquillage",
+    "corne": "Corne de brume maison",
+    "carte": "Carte postale de Barnabé",
+    "seau": "Seau",
+    "seau_plein": "Seau d’eau",
+    "sel": "Gros sel",
+    "page": "Page du journal de bord",
+    "brevet": "Brevet de natation",
+    "papier_bulle": "Papier bulle",
+    "ticket": "Ticket n° 5",
+    "parapluie": "Parapluie de l’Accueil",
+    "sardines": "Sardines à l’huile",
+    "plaque": "Plaque GP-12",
+    "fiche": "Fiche de réclamation",
+    "fiche_signee": "Fiche à moitié signée",
+    "dessins": "Dessins de bateaux",
+    "bras": "Septième bras",
+    "certificat": "Certificat de genou",
+    "coussins": "Trois coussins"
+  },
+  "usage": {
+    "bonde": "Gratter",
+    "etiquettes": "Étiqueter",
+    "recu": "Signer",
+    "vinaigre": "Goûter",
+    "entonnoir": "Essayer",
+    "coquillage": "Écouter",
+    "corne": "Souffler",
+    "seau_plein": "Boire",
+    "sel": "Goûter",
+    "papier_bulle": "Éclater une bulle",
+    "parapluie": "Ouvrir",
+    "sardines": "Goûter",
+    "fiche": "Signer",
+    "bras": "Serrer la main",
+    "coussins": "S’asseoir dessus"
+  },
+  "but": {
+    "proprio": {
+      "titre": "Rendre la bonde",
+      "drapeau": {
+        "nom": "Faire lever le drapeau vert",
+        "fait": "Le drapeau est vert.",
+        "calme": "Vert, c’est « mer calme ». Demandez-vous si elle ne l’est pas, au fond."
+      },
+      "inscription": {
+        "nom": "Lire ce qui est écrit sur la bonde",
+        "fait": "La bonde vient du phare.",
+        "verser": "J’ai du vinaigre et des berniques. Il suffit de les présenter.",
+        "vinaigre": "Les berniques ne craignent que le vinaigre. Il y en a là où l’on mange des frites."
+      },
+      "phare": {
+        "nom": "Faire ouvrir le phare",
+        "fait": "Rose a ouvert.",
+        "souffler": "J’ai une corne. La porte du phare attend un bateau.",
+        "assembler": "Un coquillage pour le son, un entonnoir pour la force. Les utiliser ensemble.",
+        "bateau": "Rose attend un bateau. Il faudrait en imiter la corne : un gros coquillage sur la plage, un entonnoir à la friterie.",
+        "frapper": "Rose habite le phare. Commencer par frapper."
+      },
+      "aveu": {
+        "nom": "Savoir qui répond",
+        "fait": "J’ai la page : « 21 h, il a répondu. »",
+        "demander": "La lampe éclaire le trou, le journal parle de quelqu’un. Demander qui à Rose.",
+        "regarder": "Rose change de sujet. La lampe et le journal de bord, eux, ne parlent pas de la météo.",
+        "montrer": "Montrer à Rose ce qui est gravé sur la bonde.",
+        "ouvrir": "Entrer au phare avec une bonde lisible."
+      }
+    },
+    "brevet": {
+      "titre": "Avoir le brevet",
+      "baignoire": {
+        "nom": "Trouver de quoi nager",
+        "fait": "Solange prête sa baignoire.",
+        "coller": "J’ai une très belle vue sur mer dans la sacoche. La fenêtre de la chambre 12 n’en a pas.",
+        "carte": "« Vue sur mer, sans préciser laquelle. » Barnabé en a une, petite, avec un timbre.",
+        "hotel": "Il y a une baignoire au Grand Hôtel. En parler à la directrice."
+      },
+      "mer": {
+        "nom": "Fabriquer la mer",
+        "fait": "La mer est prête. Elle a des pattes.",
+        "crier": "De l’eau, du sel. Barnabé rêve de tremper un orteil.",
+        "saler": "C’est encore de l’eau douce. La friterie a du gros sel.",
+        "verser": "Le seau est plein, la baignoire est vide. Cela devrait s’arranger.",
+        "remplir": "Il y a un robinet dans la chambre 12.",
+        "seau": "Pour remplir la baignoire, il me faut un seau. Un château en garde un.",
+        "recette": "D’après Gaétan : de l’eau, du sel et quelqu’un qui crie. Et d’abord, de quoi la mettre."
+      },
+      "metres": {
+        "nom": "Nager vingt-cinq mètres",
+        "fait": "J’ai le brevet.",
+        "gaetan": "Tout est attelé. Dire à Gaétan que je suis prêt.",
+        "atteler": "Le règlement ne dit pas qui avance. Le pédalo a des roues.",
+        "reglement": "D’abord la mer, ensuite les mètres."
+      }
+    },
+    "guichet": {
+      "titre": "Retrouver la bonde",
+      "sortir": {
+        "nom": "Sortir de l’emballage",
+        "fait": "J’ai été livré, puis déballé.",
+        "colis": "Les robots obéissent aux étiquettes des colis. J’en suis un, et j’ai des étiquettes."
+      },
+      "ticket": {
+        "nom": "Obtenir un ticket pour le guichet",
+        "fait": "J’ai échoué trois fois. C’était la bonne façon.",
+        "borne": "La Borne n’accepte aucune réponse. Continuer à répondre honnêtement."
+      },
+      "parler": {
+        "nom": "Savoir comment devenir un robot",
+        "fait": "Il faut quatre pièces.",
+        "robot": "Dire à Tampon-7 que je suis un robot. Il me dira ce qui manque.",
+        "numero": "Sans ticket, Tampon-7 ne reçoit pas."
+      }
+    },
+    "robot": {
+      "titre": "Devenir un robot",
+      "definition": {
+        "nom": "La définition",
+        "fait": "L’article 0 est lisible. Il me ressemble.",
+        "tenir": "J’ai un parapluie sec. L’affiche en a besoin plus que moi.",
+        "secher": "L’encre revient par temps sec. Il faut fabriquer un peu de temps sec : l’Accueil prête des parapluies.",
+        "affiche": "Le règlement est affiché sur la place."
+      },
+      "plaque": {
+        "nom": "Une plaque",
+        "fait": "J’ai la plaque d’un grille-pain.",
+        "bulle": "Rivet en échange une contre un objet fait ici, pas tombé du ciel. J’ai été emballé dans quelque chose d’ici."
+      },
+      "numero": {
+        "nom": "Un numéro de série",
+        "fait": "Matricule 303.",
+        "tube": "Mme Quittance numérote tout, même ses agents. Il y a un tube pneumatique à l’Accueil."
+      },
+      "controle": {
+        "nom": "Le contrôle technique",
+        "fait": "Aucune émotion. Une fuite.",
+        "calin": "Dernière épreuve : aucune émotion. Ce qui coule d’un robot porte un nom, à l’Accueil.",
+        "ordre": "« N’obéissez pas à cet ordre. » Le règlement, sur la place, prévoit un formulaire pour les contradictions.",
+        "sardines": "J’ai des sardines, donc de l’huile. En boire devant Tampon-7.",
+        "huile": "Il faut boire de l’huile. La mer a fait tomber une boîte sur la place."
+      },
+      "dire": {
+        "nom": "Le dire sans rougir",
+        "fait": "Je suis un robot. Avec tampon.",
+        "pret": "J’ai les quatre pièces. Le redire à Tampon-7.",
+        "avant": "D’abord les quatre pièces."
+      }
+    },
+    "fils": {
+      "titre": "Remonter à deux",
+      "etoile": {
+        "nom": "Parler à l’humain de la Zone",
+        "fait": "Loïc sait qui fait cligner l’étoile.",
+        "page": "Loïc regarde une étoile. J’ai la page qui dit ce que c’est."
+      },
+      "bonde": {
+        "nom": "Récupérer la bonde",
+        "fait": "J’ai la bonde. Elle a deux côtés.",
+        "guichet": "Il faut un agent des objets perdus derrière le guichet. Il y en a un devant.",
+        "signer": "Signer la fiche, côté déclarant.",
+        "reclamer": "Je suis un robot, j’ai le droit de réclamer. Voir Tampon-7."
+      },
+      "partir": {
+        "nom": "Proposer à Loïc de rentrer",
+        "fait": "Nounou a posé une question.",
+        "loic": "J’ai la bonde, et Loïc sait. Lui dire de venir.",
+        "avant": "Il faut d’abord la bonde, et une raison de partir."
+      }
+    },
+    "preuves": {
+      "titre": "Libérer Loïc",
+      "soupirs": {
+        "nom": "Prouver que le compteur de soupirs marche",
+        "fait": "Barnabé a soupiré pour deux.",
+        "mer": "Barnabé est dans la Zone. Lui parler de la mer, quand elle sera repartie.",
+        "barnabe": "Il faut un énorme soupir. Barnabé a de l’expérience : lui en parler, sur la place.",
+        "compteur": "Nounou porte un compteur sur le ventre. L’examiner."
+      },
+      "dessins": {
+        "nom": "Trouver ce que Loïc cache",
+        "fait": "Un bateau par jour.",
+        "pousser": "Il y a quelque chose derrière l’armoire."
+      },
+      "genou": {
+        "nom": "Faire constater ce qui s’abîme",
+        "fait": "Un genou, jamais servi.",
+        "bras": "Montrer le genou de Loïc au bras de Tampon-7.",
+        "tampon": "Pour un certificat, voir Tampon-7.",
+        "loic": "Loïc boite un peu. Lui en parler."
+      },
+      "ordre": {
+        "nom": "Obtenir un ordre de Loïc",
+        "fait": "Il l’a dit. Poliment.",
+        "demander": "J’ai vu ses bateaux. Lui demander s’il veut sortir.",
+        "avant": "Il répète qu’il est très bien. Ce qu’il cache dit le contraire."
+      },
+      "formulaire": {
+        "nom": "Remplir un formulaire 3",
+        "fait": "Accepté.",
+        "nounou": "J’ai trois preuves et un ordre. Parler à Nounou.",
+        "avant": "Article 1 contre article 2. Il faut trois preuves et un ordre."
+      }
+    },
+    "retour": {
+      "titre": "Renvoyer la mer",
+      "coque": {
+        "nom": "Réparer le bateau",
+        "fait": "Trois trous, trois coussins.",
+        "nounou": "Les coussins ne tiennent pas avec moi. Quelqu’un ici sait border.",
+        "coussins": "Trois trous. Loïc porte encore quelque chose de mou.",
+        "coque": "Examiner la coque, chez Rivet."
+      },
+      "pardon": {
+        "nom": "Répondre à Rose : lui en veut-il ?",
+        "fait": "Moins.",
+        "redire": "Loïc a répondu. Le dire à Rose, par la corne.",
+        "page": "Loïc voudrait savoir ce que sa mère a fait tous ces soirs. J’ai une page là-dessus.",
+        "loic": "C’est à Loïc qu’il faut poser la question.",
+        "corne": "La corne du bateau s’entend de là-haut."
+      },
+      "verite": {
+        "nom": "Répondre à Rose : rentre-t-il ?",
+        "fait": "Il passe. Elle le sait.",
+        "dire": "J’ai vu le sac. Dire la vérité à Rose, par la corne.",
+        "sac": "On voit tout de suite, à un sac. Celui de Loïc est près du bateau.",
+        "avant": "Une question à la fois."
+      },
+      "bonde": {
+        "nom": "Remettre la bonde",
+        "fait": "Elle est accrochée, du bon côté.",
+        "cote": "Une chaîne pend du ciel, sur la place. La bonde a deux côtés.",
+        "avant": "C’est trop haut pour moi. Il faudrait que Rose envoie sa chaîne."
+      },
+      "parapluies": {
+        "nom": "Faire remonter l’eau",
+        "fait": "Un parapluie à l’envers est un entonnoir.",
+        "etiquettes": "Un parapluie à l’envers est un entonnoir. Les robots obéissent aux étiquettes.",
+        "avant": "Rivet s’y connaît en choses qui tombent. Et il faudra que quelqu’un tire, là-haut."
+      }
+    }
+  },
+  "ciel": {
+    "tombe": "Odilon tombe du ciel, entre un maquereau et une demi-chaise.",
+    "humain": "Un humain ! Ne bougez pas. Ne respirez pas trop fort. Vous avez touché le sol avec le corps.",
+    "proche": "C’est ce que j’avais de plus proche.",
+    "emballez": "Il parle en étant tombé ! Emballez-le.",
+    "emballe": "Me voilà emballé. C’est la première fois qu’un colis m’expédie.",
+    "regard": "Un trou dans le ciel, et la mer qui en tombe. Vu d’ici, c’est une fuite au plafond.",
+    "sauter": "Je saute. Il manque trois kilomètres.",
+    "objet": "Le ciel m’en a déjà rendu assez pour aujourd’hui."
+  },
+  "emballe": {
+    "coince": "Je suis emballé jusqu’au menton. Les robots ne laissent pas circuler un colis sans adresse.",
+    "colle": "« Fragile. À livrer à l’Accueil. » Je me la colle sur le ventre.",
+    "porte": "Quatre robots s’arrêtent, lisent, se mettent au garde-à-vous, et emportent Odilon à bout de bras.",
+    "pose": "On le pose devant le guichet. On signe pour lui. On le déballe.",
+    "garde": "Je garde le papier bulle. Un bon emballage n’a jamais fini de servir."
+  },
+  "accueil": {
+    "regard": "L’Accueil. La porte est ouverte. C’est la queue qui est fermée."
+  },
+  "porte": {
+    "objet": "On ne glisse pas ça sous la porte. Surtout sans savoir qui balaie."
+  },
+  "boutique": {
+    "regard": "« Chez Rivet, cadeaux du ciel. » Un drôle de nom pour une brocante."
+  },
+  "zone": {
+    "regard": "Une porte ronde et molle. « Zone Sans Angles. Humain à l’intérieur. Ne pas secouer. »",
+    "robots": "Entrée réservée aux robots, mon petit. Les humains, là-dedans, sont déjà au complet.",
+    "robots2": "Au complet. Il y en a donc un.",
+    "plaque": "Une plaque ne suffit pas. Il faut que l’Accueil le croie aussi."
+  },
+  "affiche": {
+    "regard": "Le règlement. Article 1 : ne pas abîmer l’humain. Article 2 : lui obéir, sauf si cela l’abîme. Article 3 : si 1 et 2 se contredisent, remplir le formulaire 3.",
+    "effacee": "En bas, il y a un article 0. La pluie l’a effacé. « L’encre revient par temps sec », dit une note. Ici, il n’y a pas de temps sec.",
+    "tenir": "Je tiens le parapluie au-dessus de l’affiche. Et j’attends. J’ai été formé pour ça.",
+    "seche": "Le papier sèche. L’encre remonte.",
+    "article0": "« Est un robot tout agent qui applique une consigne sans demander pourquoi. »",
+    "assis": "Il relit. Il s’assoit un moment.",
+    "contrat": "C’est mon contrat. Mot pour mot. Il y a même la faute.",
+    "lue": "Article 0. « Sans demander pourquoi. » Je n’ai pas demandé pourquoi.",
+    "bulle": "Ça protégerait du choc, pas de l’eau. Il faudrait quelque chose de plus haut, avec un manche.",
+    "etiquette": "Un règlement qu’il faudrait étiqueter serait un mauvais règlement.",
+    "objet": "Je n’accroche rien sur un règlement. C’est l’article que je connais le mieux."
+  },
+  "colis": {
+    "regard": "Un colis, étiqueté « Haut », avec une flèche.",
+    "retourne": "Un robot passe, voit la flèche de travers, et le retourne avec un soin infini. Puis il salue l’étiquette.",
+    "prendre": "Il est adressé à quelqu’un d’autre. Je ne prends que ce qui est perdu.",
+    "etiquette": "Il en a déjà une, et ici on les lit. Je devrais plutôt penser à moi.",
+    "objet": "Il est fermé, étiqueté, à l’endroit. C’est un colis heureux."
+  },
+  "sardines": {
+    "sol": "Une boîte de sardines à l’huile, tombée de la mer. Avec beaucoup d’huile.",
+    "prendre": "Perdue, sans propriétaire, dans sa propre boîte. Un dossier idéal.",
+    "objet": "Je préfère ne pas la réveiller avec ça.",
+    "regard": "Des sardines à l’huile. Elles sont tombées de la mer, et elles ont l’air vexées.",
+    "manger": "Non. Et l’huile pourrait servir."
+  },
+  "passants": {
+    "regard": "Des robots sous des parapluies. Ils attendent la fin de la pluie depuis douze ans, sans se plaindre.",
+    "un": "Il pleut. C’est noté.",
+    "deux": "Avant, il ne pleuvait pas. Nous n’avions pas de sujet de conversation.",
+    "trois": "Le ciel fuit. Nous avons rempli une demande. Elle est mouillée.",
+    "etiquette": "« Robot. » Il salue l’étiquette, puis se salue.",
+    "objet": "Il me remercie, pose l’objet par terre, et me le rapporte. Je crois que c’est un jeu."
+  },
+  "nounou": {
+    "regard": "Une énorme machine douce, avec quatre bras, un tablier et un parapluie. Sur son ventre, un compteur reste à zéro.",
+    "salut": "Restez bien au chaud dans votre papier. Tout va très bien. Tout est très dangereux.",
+    "deballe": "Déballé ! Sans surveillance ! Attention à la marche. Il n’y a pas de marche. Attention quand même.",
+    "robot": "Bonjour, collègue. Vous avez l’air d’un humain, mais c’est écrit que non. Je suis rassurée.",
+    "page": "Du papier. Cela coupe. Rangez-le, s’il vous plaît, la tranche vers vous. Non, vers personne.",
+    "sardines": "Des arêtes ! Vous, les sardines, je vous ai à l’œil.",
+    "parapluie": "C’est bien, de se couvrir. Mais la pointe, mon petit. La pointe.",
+    "bulle": "C’est votre papier ! Il en manque. Vous avez éclaté des bulles sans casque.",
+    "brevet": "« Dans l’eau. » Dans. L’eau. Asseyez-vous, je vais vous sécher.",
+    "plaque": "Les coins sont pointus. Je peux vous les arrondir.",
+    "etiquettes": "« Fragile. » Tout le monde l’est. C’est très bien vu.",
+    "objet": "Vous, l’objet, je vous ai vu. Pas de gestes brusques.",
+    "q_libre": "Pourriez-vous me déballer ? J’ai un objet à retrouver.",
+    "r_libre": "Il en est hors de question. Un humain qui circule est un humain qui trébuche.",
+    "r_libre2": "Ne vous inquiétez de rien. Ici, tout ce qui est emballé arrive à destination, du moment que c’est écrit dessus.",
+    "q_humain": "Il y a un autre humain, ici ?",
+    "r_humain": "Le mien ! Il est tombé il y a douze ans, avec un bateau. Il n’a pas eu un seul bleu depuis. Pas un.",
+    "q_marche": "Quelle marche ?",
+    "r_marche": "Celle qu’on n’a pas construite. J’ai refusé le permis.",
+    "q_articles": "Vous appliquez l’article 1 ?",
+    "r_articles": "« Un humain ne doit pas s’abîmer. » Je l’applique le matin, le soir et pendant la sieste.",
+    "q_pluie": "Il pleut souvent ?",
+    "r_pluie": "Une seule fois. Mais depuis douze ans."
+  },
+  "rangement": {
+    "regard": "Des parapluies, laissés à l’entrée. Ils sont là depuis si longtemps qu’ils ont séché.",
+    "prendre": "« Empruntez, rapportez. » J’emprunte. C’est écrit.",
+    "assez": "J’en ai déjà pris un. Deux parapluies, c’est une collection.",
+    "objet": "C’est réservé à ce qui goutte."
+  },
+  "attente": {
+    "regard": "Un robot qui attend, avec un numéro et des toiles d’araignée. L’araignée aussi a un numéro.",
+    "demande": "Vous attendez depuis longtemps ?",
+    "un": "Cent dix ans. J’ai le numéro 4. On m’appelle, mais je vérifie que c’est bien moi.",
+    "deux": "Passez, passez. Je ne voudrais pas aller trop vite.",
+    "trois": "J’ai oublié ce que je venais demander. J’espère que c’était important.",
+    "ticket": "Un ticket neuf ! Qu’est-ce qu’il est blanc.",
+    "objet": "Est-ce mon tour ? Non ? Tant mieux."
+  },
+  "numero": {
+    "regard": "« On sert le n° 4. » Le 4 a des toiles d’araignée. Le 5 n’est pas encore imprimé.",
+    "objet": "Je ne vais pas ajouter une information. Il a déjà mis cent dix ans à digérer la première."
+  },
+  "fuite": {
+    "regard": "Une fuite au plafond, avec un seau dessous. Une étiquette : « Fuite n° 1. Signalée. » C’est très répandu, apparemment.",
+    "objet": "Le seau a une seule mission. Ne le distrayons pas."
+  },
+  "borne": {
+    "regard": "Une borne d’accueil, fixée au sol. « Prouvez que vous n’êtes pas un robot. » Dans une ville de robots.",
+    "un": "Prouvez que vous n’êtes pas un robot. Sélectionnez les cases contenant un passage piéton.",
+    "deux": "Question suivante. Dites quelque chose qu’un robot ne dirait pas.",
+    "trois": "Dernière question. Choisissez la bonne réponse. Prenez votre temps. J’ai le mien.",
+    "encore": "Bonjour ! Encore vous ! Vous n’êtes toujours pas un humain ? Merveilleux.",
+    "ticket": "C’est mon ticket. Il est joli, hein ? Je n’en avais jamais donné.",
+    "plaque": "Une plaque ! C’est exactement ce qu’un robot aurait.",
+    "objet": "Cet objet n’est pas un passage piéton. Test échoué. Recommencez ?",
+    "pietons": "Il n’y en a pas. Il n’y a pas de piétons, sur cette planète.",
+    "pietons2": "C’est exactement ce que dirait un robot. Test échoué.",
+    "toutes": "Toutes.",
+    "toutes2": "Vous n’avez pas regardé. J’ai mis du temps à les dessiner. Recommencez.",
+    "humain": "Je suis un être humain. J’ai un genou qui prévoit la pluie.",
+    "humain2": "Il pleut depuis douze ans. Test échoué. Voulez-vous recommencer ? Vous pouvez recommencer. J’ai toute la journée.",
+    "robot": "Bip.",
+    "robot2": "C’est vexant. Et mal imité.",
+    "laquelle": "Laquelle est la bonne réponse ?",
+    "avoue": "Il n’y en a pas. Il n’y en a jamais eu.",
+    "ennui": "Quand quelqu’un réussit, il s’en va. Quand il échoue, il recommence. On bavarde. Vous comprenez ?",
+    "revenir": "Très bien. Je repasserai échouer.",
+    "ticket_donne": "C’est vrai ? Tenez. Trois échecs, un ticket pour le guichet. C’est le règlement, je ne le disais à personne."
+  },
+  "tube": {
+    "regard": "Un tube pneumatique. La même marque que chez nous. Elle a donc des succursales partout.",
+    "rien": "J’écrirais bien à Mme Quittance. Mais elle déteste les lettres sans objet.",
+    "demande": "« Chère Madame, ai-je un numéro ? Bien à vous, Passavant. »",
+    "matricule": "« Agent Passavant, matricule 303, troisième classe. En service depuis onze mille trois cent douze jours. Jamais en retard. Une fois en avance. »",
+    "pied": "« Note de bas de page : on m’informe que vous êtes tombé d’un plafond. Mettez un chapeau. »",
+    "trois": "303. J’ai toujours su que j’étais quelqu’un. J’ignorais que c’était trois cent troisième.",
+    "deja": "J’ai mon numéro. Une deuxième question, et elle croirait que je m’attache.",
+    "etiquette": "Les étiquettes viennent de là-bas. Elles ont l’air contentes de revoir le tube.",
+    "objet": "Mme Quittance me le renverrait, avec un formulaire autour."
+  },
+  "rayons": {
+    "regard": "Des milliers d’objets, étiquetés, classés, dépoussiérés. J’ai un peu chaud.",
+    "classe": "Par ordre de chute, puis par ordre de regret.",
+    "prendre": "Pas sans fiche. Vous seriez déçu si je disais oui.",
+    "objet": "Je ne vais pas mélanger mes affaires aux siennes. Un jour, peut-être."
+  },
+  "derriere": {
+    "regard": "L’autre côté du guichet. Il y a une chaise vide, une plume, et une vue imprenable sur moi.",
+    "passer": "Je n’ai rien à traiter. On ne s’assoit pas derrière un guichet pour le plaisir. Pas devant témoins.",
+    "vide": "Le déclarant n’a pas rempli sa partie. Le déclarant, c’est moi. Je vais me renvoyer.",
+    "passe": "Odilon passe derrière le guichet, s’assoit, et regarde la chaise d’en face.",
+    "bonjour": "Bonjour, monsieur. Que puis-je pour vous ? Une bonde, dites-vous.",
+    "bonjour2": "Avec une chaîne. Et de l’attachement.",
+    "preuve": "Avez-vous une preuve ? Elle est gravée. Vous m’avez l’air honnête.",
+    "confiance": "Merci. On ne me l’avait jamais dit de ce côté-ci.",
+    "double": "Rempli des deux côtés. Signé par les deux parties. C’est la plus belle fiche de ma carrière.",
+    "deuxcotes": "La voilà. Propre, sans berniques. Tiens : d’un côté « vidange », de l’autre « remplissage ».",
+    "objet": "Derrière un guichet, on ne reçoit que des fiches."
+  },
+  "tampon": {
+    "regard": "Un bureau à roulettes avec un visage d’horloge et sept bras à tampons. Je n’ai jamais rien vu d’aussi bien rangé.",
+    "numero": "Pas de numéro, pas de guichet. Votre visite est refusée. Merci d’être venu, c’était très agréable.",
+    "salut": "Bureau des Objets Trouvés, Tampon-7. Je vous écoute, dans l’ordre alphabétique.",
+    "salut2": "C’est à vous. C’est encore à vous. J’aime beaucoup dire ça.",
+    "ticket": "Je le valide. Je le valide encore. Pardon, c’est nerveux.",
+    "sardines": "De l’huile de première pression. Je n’ai pas le droit d’accepter de cadeaux. Reposez-la lentement.",
+    "fiche_vide": "Votre partie est vide. Signez d’abord, côté déclarant.",
+    "fiche_agent": "Il manque la signature d’un agent des objets perdus, de l’autre côté du guichet. Il en faudrait un. C’est rare.",
+    "brevet": "Un tampon rond ! À l’encre bleue ! Pardon. J’ai besoin d’un instant.",
+    "recu": "Il n’est pas signé. Gardez espoir. Moi, j’attends un formulaire depuis trois cents ans.",
+    "plaque": "« GP-12 ». Elle est authentique. Elle a servi à griller du pain, mais avec sérieux.",
+    "page": "Un registre arraché. J’ai de la peine pour le registre.",
+    "etiquettes": "Vous avez les vôtres ? Reliées par vingt ? Avec le petit trou renforcé ?",
+    "etiquettes2": "Le petit trou renforcé.",
+    "objet": "Ce n’est pas un formulaire. Votre demande est refusée. Merci de l’avoir faite.",
+    "q_bonde": "Je cherche une bonde, avec une chaîne. Tombée ce matin.",
+    "r_bonde": "Je l’ai. Classée « morceau de plafond ». Je ne peux la remettre qu’à un robot : un humain se pincerait.",
+    "q_controle": "Je viens pour le contrôle technique.",
+    "r_controle": "Trois épreuves. Boire de l’huile, exécuter un ordre et n’avoir aucune émotion.",
+    "q_definition": "Quelle est la définition d’un robot ?",
+    "r_definition": "Article 0 du règlement. Il est affiché sur la place. Il a pris l’eau. Il faudrait le faire sécher.",
+    "q_reclamer": "Je suis un robot, et je viens réclamer ma bonde.",
+    "r_reclamer": "Voici la fiche. Le déclarant la remplit d’un côté du guichet. Un agent des objets perdus la signe de l’autre. Il faudrait un agent. C’est rare.",
+    "q_formulaire3": "Et le formulaire 3 ?",
+    "r_formulaire3": "Quand l’article 1 et l’article 2 se contredisent. Cela n’est jamais arrivé. Je l’attends depuis trois cents ans.",
+    "r_formulaire3b": "J’ai le tampon « Accepté » dans une petite boîte. Je l’ouvre le dimanche.",
+    "q_metier": "Vous aimez votre métier.",
+    "r_metier": "Chaque chose a une place. Quand on la trouve, il se passe un petit silence. Vous connaissez ?",
+    "metier2": "Je connais."
+  },
+  "robot": {
+    "faux": "Je suis un r… un r… un rapporteur d’objets.",
+    "refus": "Cela existe, mais ce n’est pas un robot. Refusé. Merci, c’était très agréable.",
+    "pieces": "Pour être un robot, il faut quatre choses : répondre à la définition, porter une plaque, avoir un numéro de série, si vous en avez un, et passer le contrôle technique.",
+    "vrai": "Je suis un robot.",
+    "verifie": "Article 0, conforme. Plaque, vissée. Numéro 303. Contrôle, réussi. Reçu.",
+    "homologue": "Vous êtes un robot. La Zone vous est ouverte. Vous pouvez réclamer, classer et rouiller librement.",
+    "piece": "Une remarque. Il vous manque une pièce. Une phrase. Usagée. Déposée.",
+    "sans": "Peut-on vivre sans ?",
+    "deja": "Vous le faites déjà."
+  },
+  "controle": {
+    "huile_test": "Première épreuve : boire de l’huile. Vous devez apporter la vôtre.",
+    "huile": "Je bois l’huile des sardines. Elles me regardent.",
+    "gout": "Mes articulations vous remercient. Mon estomac rédige une plainte.",
+    "recu": "Bu. Reçu.",
+    "assez": "Vous avez bu. Un robot ne se ressert pas.",
+    "ordre": "Deuxième épreuve. Exécutez cet ordre : « N’obéissez pas à cet ordre. »",
+    "emotion": "Dernière épreuve. Aucune émotion.",
+    "courageux": "Vous avez été très courageux, dans votre emballage. Quelqu’un vous l’a-t-il déjà dit ?",
+    "non": "Non.",
+    "joue": "Quelque chose coule sur votre joue."
+  },
+  "ordre": {
+    "obeir": "J’obéis.",
+    "obeir2": "Donc vous n’obéissez pas. Donc vous obéissez. Je commence à chauffer. Recommencez.",
+    "refuser": "Je refuse.",
+    "refuser2": "Alors vous venez d’obéir. Un robot aurait trouvé le bon formulaire. Recommencez.",
+    "formulaire3": "Deux consignes qui se contredisent ? Formulaire 3.",
+    "beau": "C’est… c’est la plus belle réponse que l’on m’ait faite. Reçu."
+  },
+  "joue": {
+    "poussiere": "J’ai une pou… une pou… une poussée de quelque chose.",
+    "poussiere2": "De quoi ? Précisez. La case est petite.",
+    "pleure": "Je crois que je pleure.",
+    "pleure2": "Une émotion ! Je n’ai pas entendu. Je règle l’heure. Reprenons.",
+    "fuite": "C’est une fuite.",
+    "repandu": "C’est très répandu, ici. Reçu.",
+    "sage": "Voilà un robot bien sage."
+  },
+  "etagere": {
+    "regard": "Une demi-chaise, des poissons, une lampe, une bouée. Tout ce que la mer a perdu, rangé avec amour.",
+    "prendre": "Pas touche, chef, c’est ma collection ! Vingt ans de garantie et zéro remboursement !",
+    "etiquette": "Pas d’étiquettes ! Ça casse la magie du cadeau !",
+    "objet": "Sur cette étagère, on ne pose que ce qui est tombé."
+  },
+  "coque": {
+    "regard": "L’avant d’un bateau rouge. « L’Au revoir ». Une petite plaque : « Port-Bernique ».",
+    "cadeau": "Mon plus gros cadeau ! Tombé il y a douze ans, avec un jeune homme dedans. Le jeune homme, Nounou l’a gardé.",
+    "objet": "Ça ne tiendrait pas la mer. Déjà que le bateau ne la tient plus."
+  },
+  "corne_bateau": {
+    "regard": "Une corne de brume. Une vraie. Le cuivre est usé à l’endroit de la main.",
+    "non": "Seulement à neuf heures du soir, et seulement le petit gars de Nounou. C’est sacré.",
+    "objet": "Je ne bouche pas une corne. Quelqu’un compte peut-être dessus."
+  },
+  "rivet": {
+    "regard": "Un petit robot rouillé, le bras en l’air. Il dit bonjour, et il est coincé dans cette position.",
+    "salut": "Approchez, approchez ! Tout tombe du ciel, tout doit rester !",
+    "salut2": "Le ciel m’a encore gâté. Il m’a envoyé une demi-chaise !",
+    "bulle": "Du papier bulle. Fabriqué ici, sur votre planète, par des robots.",
+    "fabrique": "Pas tombé ? Du tout ? Quelqu’un l’a fait EXPRÈS ?",
+    "emu": "C’est le premier cadeau qu’on me tend à la main. Attendez, je ne peux pas baisser le bras. Voilà. Je pleure de la rouille.",
+    "plaque": "Tenez, prenez ma plaque du dimanche. « GP-12 ». Elle vient d’un grille-pain formidable.",
+    "grillepain": "Je la porterai comme lui. Au chaud, et sans rien brûler.",
+    "tombe": "C’est joli, mais c’est tombé d’en haut, avec vous. Tout ce que j’ai vient d’en haut. J’en ai plein les bras. Enfin, plein le bras.",
+    "etiquettes": "Des prix ? Malheureux ! On n’affiche pas le prix d’un cadeau.",
+    "parapluie": "Je vous vois venir. C’est un parapluie de l’Accueil, il faut le rendre.",
+    "ticket": "La Borne vous a donné ça ? À vous ? Et moi qui la salue tous les jours !",
+    "rends": "Ah non, gardez-la ! Un cadeau, ça ne remonte pas.",
+    "objet": "Ça tombe de haut ? Alors j’ai déjà.",
+    "q_bonjour": "Votre bras est coincé ?",
+    "r_bonjour": "Depuis neuf ans ! Je disais bonjour à un nuage. Depuis, tout le monde me répond. Je ne changerais pour rien au monde.",
+    "q_cadeaux": "Tout cela est tombé du ciel ?",
+    "r_cadeaux": "Des cadeaux ! Le ciel pense à moi. Il vise mal, mais il pense à moi.",
+    "r_cadeaux2": "Tout ce que j’ai vient d’en haut. Une fois, une seule, j’aimerais quelque chose d’ici.",
+    "q_plaque": "Je cherche une plaque de robot.",
+    "r_plaque": "J’ai celle d’un grille-pain ! Mais je ne vends pas, j’échange. Contre un objet qui ne soit PAS tombé du ciel.",
+    "q_parapluie": "Vous n’avez pas de parapluie ?",
+    "r_parapluie": "Pour rater un cadeau ? Jamais de la vie."
+  },
+  "fourchette": {
+    "regard": "Une fourchette sous cloche. « Danger. » Elle a l’air d’avoir compris.",
+    "prendre": "Je tends la main. Une sirène commence à réfléchir. Je retire la main.",
+    "objet": "Elle est au régime sec. Laissons-la purger sa peine."
+  },
+  "lit": {
+    "regard": "Un lit si mou qu’il faut sans doute une corde pour en sortir. Il y a une corde.",
+    "asseoir": "Je m’assois. Le lit me borde. Je me relève avec difficulté, et un peu de regret.",
+    "objet": "Ça disparaîtrait dans l’édredon. J’ouvrirais un dossier dans mon propre dossier."
+  },
+  "hublot": {
+    "regard": "Un hublot au plafond. Une étoile y cligne : trois éclats courts, un long.",
+    "page": "Trois éclats courts, un long. C’est la même chose. Il faut que Loïc voie cette page.",
+    "objet": "Trop haut. Et trop rond pour y poser quoi que ce soit."
+  },
+  "armoire": {
+    "regard": "Une armoire molle. Des papiers dépassent derrière. Du bleu, du rouge.",
+    "rien": "Rien ! Il n’y a rien derrière. Surtout pas un par jour.",
+    "non": "Pas maintenant, hein. Elle est… elle dort.",
+    "objet": "Elle est si molle que ça rebondit."
+  },
+  "loic": {
+    "regard": "Loïc Lantier. Un casque matelassé, un pull marin, trois coussins. Et de la peinture bleue sous les ongles.",
+    "salut": "Un visiteur ! Un vrai ! Avec des coudes ! Asseyez-vous, c’est mou partout.",
+    "salut2": "On est très bien, ici. On est très, très bien.",
+    "salut3": "Ne marchez pas trop vite, elle l’entend.",
+    "relire": "« 21 h, il a répondu. » Je la connais par cœur, maintenant.",
+    "bonde": "C’est ça qui bouchait la mer ? C’est petit, pour douze ans.",
+    "bonde0": "C’est un bout de plafond, non ? Il en tombe, des fois.",
+    "sardines": "Des sardines ! Avec des arêtes ! Cachez ça, elle me les passe à la presse.",
+    "brevet": "Vingt-cinq mètres. Moi, c’était la baie, aller-retour. Enfin, avant.",
+    "etiquettes": "J’en ai une dans le dos, non ? « Ne pas empiler. » On s’y fait.",
+    "recu": "Rose Lantier. Ça fait drôle, de lire son nom.",
+    "objet": "C’est dur, ça. Je veux dire, c’est dur au toucher. J’avais oublié comment c’est.",
+    "q_ici": "Comment êtes-vous arrivé ici ?",
+    "r_ici": "Je dormais à bord, la veille du départ. J’ai cru à une grosse vague. C’était une grosse chute. Depuis, on est très bien.",
+    "q_casque": "Pourquoi ce casque ?",
+    "r_casque": "Au cas où le plafond tomberait. Ou le sol. Elle a pensé à tout.",
+    "q_etoile": "Vous regardez souvent cette étoile ?",
+    "r_etoile": "Je note les clignements au dos de mes… au dos de papiers. C’est sûrement un défaut du plafond.",
+    "q_bateau": "Le bateau rouge, chez Rivet, est à vous ?",
+    "r_bateau": "L’Au revoir. Il était neuf. On devait faire le tour de tout, lui et moi. On est tombés dessous.",
+    "q_partir": "J’ai la bonde. Il y a un chemin de retour. Venez.",
+    "r_partir": "Là, maintenant ? Avec les pieds ? Attendez, elle arrive.",
+    "q_attendre": "Votre mère vous attend.",
+    "r_attendre": "Et comment on remonte ? Il faudrait savoir ce qui a bouché la mer. À l’Accueil, ils gardent tout ce qui tombe."
+  },
+  "etoile": {
+    "cligne": "Trois courts, un long. Tiens, c’est mon étoile, ça.",
+    "lire": "« 21 h, il a répondu. » C’est écrit chaque soir, depuis douze ans.",
+    "heures": "Elle cligne tous les soirs à neuf heures. Je réponds avec la corne du bateau. C’est idiot, on ne répond pas à une étoile.",
+    "mere": "Ce n’est pas une étoile. C’est votre mère.",
+    "vabien": "Elle va bien ? Non. Ne me dites pas. Si. Elle m’a cherché ?",
+    "savait": "Elle n’a pas eu à chercher. Elle savait.",
+    "coussin": "Loïc défait un coussin, tout doucement, et le pose par terre."
+  },
+  "emmener": {
+    "entre": "Coucou ! C’est l’heure de la soupe. Je l’ai goûtée, refroidie, goûtée, puis supprimée. On peut s’étouffer.",
+    "question": "Dites-moi, collègue. Allez-vous emmener l’humain ?",
+    "question2": "Vous grincez. Je répète : allez-vous emmener l’humain ?",
+    "nnn": "N… n… nous verrons cela en temps utile.",
+    "lui": "C’est à lui qu’il faudrait poser la question.",
+    "lui2": "Il me dit toujours qu’il est très bien. C’est à vous que je demande.",
+    "oui": "Oui.",
+    "article": "Article 1. Un humain ne doit pas s’abîmer. Dehors, on s’abîme.",
+    "ferme": "La Zone est fermée. Pour son bien. Pour son très, très bien.",
+    "bien": "On est très bien, ici…",
+    "trou": "Le trou du plafond craque et s’élargit. L’eau monte aux chevilles des robots.",
+    "canard": "Puis quelqu’un tombe du ciel, assis dans une bouée canard."
+  },
+  "papier_bulle": {
+    "regard": "Du papier bulle, fabriqué sur cette planète. Je l’ai porté, il est à ma taille.",
+    "eclater": "Une seule. Pour vérifier. Deux, pour confirmer."
+  },
+  "ticket": {
+    "regard": "Un ticket avec un numéro 5. Encore tiède."
+  },
+  "parapluie": {
+    "regard": "Un parapluie. Sec. Sur cette planète, c’est une antiquité.",
+    "ouvrir": "À l’intérieur, ça porte malheur. À l’extérieur aussi, vu le ciel."
+  },
+  "plaque": {
+    "regard": "« GP-12. » La plaque d’un grille-pain. Elle me va. C’est un peu inquiétant."
+  },
+  "fiche": {
+    "regard": "« Fiche de réclamation. » Côté déclarant : vide. Côté agent : vide. C’est une page pleine de promesses.",
+    "signer": "« Passavant, Odilon. Une bonde. Oui, j’y tiens. »",
+    "signee": "Côté déclarant, c’est signé. Il manque l’agent, de l’autre côté du guichet."
+  },
+  "retour": {
+    "trouvee": "Monsieur Passavant ! Je l’ai trouvée ! Elle m’est tombée dessus !",
+    "barnabe": "Barnabé. Vous deviez surveiller la plage.",
+    "salee": "Je l’ai surveillée jusqu’au bout. Elle est salée, monsieur Passavant. Elle est salée partout !",
+    "plan": "La mer tombe, le trou grandit, et Loïc est enfermé. Il faut le sortir de la Zone, réparer son bateau, et renvoyer tout le monde là-haut.",
+    "cotes": "La bonde a un côté « remplissage ». Il suffirait de la remettre à l’envers. À trois kilomètres du sol.",
+    "quittance": "« Agent Passavant, on me signale une mer dans vos bureaux. Ce n’est pas un objet. Rendez-la. »"
+  },
+  "zone3": {
+    "ouverte": "La Zone Sans Angles est ouverte. Quelqu’un a barré « Ne pas secouer ».",
+    "fermee": "« Fermé. » Pour les humains. J’ai une plaque.",
+    "vide": "Il n’y a plus personne. Juste une fourchette, qui respire enfin."
+  },
+  "eau3": {
+    "regard": "La mer, aux chevilles. Les robots font la queue pour la traverser.",
+    "nager": "J’ai mon brevet. Mais ici, je racle.",
+    "bonde": "Il n’y a pas de trou au sol. Le trou est en haut. C’est tout le problème, avec cette planète.",
+    "objet": "Si je le lâche, il flottera, et je devrai m’ouvrir un dossier."
+  },
+  "ciel3": {
+    "regard": "Le trou s’est élargi. Vu d’en bas, une mer qui tombe, c’est surtout un bruit.",
+    "chaine": "D’ici, je ne peux que viser. La chaîne, elle, y va.",
+    "loin": "Trois kilomètres. Il faudrait que quelqu’un tire de l’autre côté. Quelqu’un qui a de la chaîne."
+  },
+  "chaine3": {
+    "pret": "La bonde est accrochée, dans le bon sens. Il n’y a plus qu’à attendre qu’on tire.",
+    "regard": "La chaîne de Rose. Elle pend du ciel jusqu’ici. Au bout, un petit anneau vide.",
+    "tirer": "Non. La dernière fois que quelqu’un a tiré, cela a duré douze ans.",
+    "cote": "La bonde s’accroche à l’anneau. Reste à savoir de quel côté."
+  },
+  "passants3": {
+    "retournes": "Tous les parapluies sont à l’envers. Personne n’a demandé pourquoi. J’ai un petit pincement.",
+    "regard": "Des robots sous des parapluies, les pieds dans la mer. Ils ont l’air satisfaits : il y a du nouveau.",
+    "un": "L’eau monte. C’est noté. En bas, maintenant, aussi.",
+    "deux": "Si l’on nous disait dans quel sens tenir la mer, nous la tiendrions.",
+    "haut": "Une étiquette « Haut » sur chaque parapluie. Côté manche.",
+    "tournent": "Les robots lisent. D’un seul geste, toute la place se retourne. Un parapluie à l’envers, c’est un entonnoir qui a compris.",
+    "pasencore": "Je pourrais leur faire faire n’importe quoi. Attendons de savoir quoi. Tant que personne ne tire là-haut, un entonnoir ne remonte rien."
+  },
+  "barnabe3": {
+    "regard": "Barnabé, assis dans son canard, trempé jusqu’au képi. Je ne l’ai jamais vu aussi heureux.",
+    "salut": "Elle est plus grande que sur la carte. Et là, ce n’est que ce qui a débordé !",
+    "bonde": "C’est donc ça qui la tenait. Un petit bouchon, et derrière, tout ça.",
+    "plaque": "« GP-12 ». C’est votre grade ? Félicitations.",
+    "q_suivre": "Barnabé, j’ai besoin de vous. Il y a là-bas un appareil qui compte les soupirs.",
+    "r_suivre": "Les soupirs ? J’en ai un de quarante ans d’âge. Je vous suis.",
+    "q_tombe": "Vous n’avez rien de cassé ?",
+    "r_tombe": "Le canard a pris le choc. J’ai dit « halte » au sol. Il s’est arrêté.",
+    "q_rose": "Et Rose, là-haut ?",
+    "r_rose": "Elle est au bord du trou, avec sa chaîne. Elle dit que le temps se lève. Il ne se lève pas du tout.",
+    "q_robots": "Que pensez-vous des robots ?",
+    "r_robots": "Très polis. J’ai dit « halte » à quatre d’entre eux. Ils y sont encore."
+  },
+  "attente3": {
+    "parle": "J’ai les pieds mouillés. Il se passe enfin quelque chose. Je vais attendre de voir quoi."
+  },
+  "seau3": {
+    "regard": "Le seau déborde. « Fuite n° 1 » est devenue « Mer n° 1 ». Quelqu’un a mis l’étiquette à jour."
+  },
+  "tube3": {
+    "demande": "« Chère Madame, comment sort-on un humain d’un endroit où il est en sécurité ? »",
+    "reponse": "« Cher agent, avec des preuves. J’ai essayé avec de la patience : c’est plus long. »"
+  },
+  "borne3": {
+    "parle": "Vous revenez ! Alors que vous n’avez plus rien à me demander ?",
+    "repond": "J’avais promis d’échouer.",
+    "fin": "Test échoué. Oh, que ça fait du bien."
+  },
+  "tampon3": {
+    "apres": "« Accepté. » J’entends encore le bruit. Que puis-je vous refuser d’autre ?",
+    "salut": "Il y a de l’eau sous les formulaires. Je les ai classés par étanchéité.",
+    "dessins": "Un bateau par jour, daté au dos, trié. Je n’ai rien à ajouter. C’est rare.",
+    "certificat": "Un certificat en règle. Présentez-le à Nounou. Je viendrai s’il le faut. J’ai mes roulettes.",
+    "bras": "Gardez-le. J’en ai six autres, et le septième vous va bien.",
+    "bonde": "« Remplissage. » J’avais classé cela dans les plafonds. Je vais devoir tout reclasser. Quelle bonne semaine.",
+    "q_sortir": "Comment fait-on sortir Loïc de la Zone ?",
+    "r_sortir": "L’article 1 le garde à l’abri. Il faudrait montrer que l’abri l’abîme. Et qu’il donne un ordre, un vrai, pour l’article 2.",
+    "r_preuves": "Trois preuves et un ordre. Alors, seulement alors, ce serait… un formulaire 3. Ne me donnez pas de faux espoirs.",
+    "q_genou": "Il me faudrait expertiser un genou.",
+    "r_genou": "Prenez mon septième bras. C’est celui des certificats. Il tamponne tout seul s’il est convaincu.",
+    "q_300": "Trois cents ans, c’est long.",
+    "r_300": "Je n’ai pas attendu. J’étais prêt. C’est très différent, sauf vu de l’extérieur.",
+    "q_quittance": "Vous connaissez Mme Quittance ?",
+    "r_quittance": "De signature. Elle a de très belles marges. Pensez-vous que l’on puisse lui écrire sans objet ?"
+  },
+  "coque3": {
+    "etanche": "Trois trous, trois coussins. L’Au revoir est étanche, et un peu moelleux.",
+    "trous": "Trois trous dans la coque. Ronds. Il faudrait trois choses molles, de la bonne taille.",
+    "poser": "Je pose un coussin. Il tombe. Je le repose. Il retombe. J’ai l’habitude des étagères.",
+    "debutant": "Donnez, mon petit. On ne coince pas un coussin, on le rassure.",
+    "etiquette": "« Trou. » C’est exact, et cela ne bouche rien."
+  },
+  "corne3": {
+    "encore": "C’est encore vous ? J’écoute. Il fait… j’écoute.",
+    "monte": "La corne sonne, passe par le trou, et sort au bord d’une mer presque vide. Là-haut, quelqu’un se penche.",
+    "loic": "Il n’est pas neuf heures. Loïc ne sonne jamais en avance. Qui est là ?",
+    "odilon": "Passavant, Objets Perdus. J’ai retrouvé autre chose que votre bonde.",
+    "attend": "La chaîne est descendue. Dites-moi quand tirer. Je ne tirerai pas avant.",
+    "rentre": "Est-ce qu’il rentre à la maison ?",
+    "enveut": "Est-ce qu’il m’en veut ?",
+    "avant": "Seulement le petit gars de Nounou, j’ai dit ! Amenez-le, et on souffle tant qu’on veut.",
+    "vrai": "Non.",
+    "moins": "Non ? Après douze ans ?",
+    "moins2": "Enfin, moins.",
+    "faux": "N… n… nous captons mal.",
+    "vent": "Le vent tourne, monsieur Passavant. Demandez-lui.",
+    "meteo": "Il fait quel temps, chez vous ?",
+    "meteo2": "Dégagé. On voit jusqu’au fond. Je n’aime pas ça.",
+    "ououou": "Ou… ou… où sont les mouchoirs ?",
+    "question": "Vous avez répondu à côté. J’ai fait ça douze ans, je connais.",
+    "demande": "Je n’en sais rien. Je vais regarder s’il a fait son sac.",
+    "demande2": "C’est ça. Regardez le sac. On voit tout de suite, à un sac.",
+    "passe": "Il passe vous voir.",
+    "apres": "Et après ?",
+    "sen_va": "Après, il s’en va.",
+    "silence": "Rose regarde la chaîne. Le vent tombe. Pour la première fois, elle ne parle pas de la météo.",
+    "chaine": "Je vous envoie le bout. Accrochez-la dans le bon sens. Moi, je m’étais trompée de sens.",
+    "descend": "Sur la place, une chaîne descend du ciel, lentement, maille après maille."
+  },
+  "sac3": {
+    "regard": "Un sac de marin, tout neuf. Un ciré, une boussole, des pinceaux. Et un billet pour nulle part en particulier.",
+    "maison": "Pas de pantoufles. On n’oublie pas ses pantoufles quand on rentre à la maison. Il ne rentre pas. Il passe.",
+    "etiquette": "« Loïc Lantier, en voyage. » L’étiquette tient du premier coup.",
+    "objet": "Ce sac est plein de ce qu’il a choisi. Je n’y ajoute rien."
+  },
+  "rivet3": {
+    "salut": "Vous avez vu l’arrivage ? Une MER ! Pour moi !",
+    "bonde": "Le bouchon du ciel ! Remettez-le doucement. Et laissez un petit trou, pour les cadeaux.",
+    "dessins": "Il a fait tout ça avec ses mains ? D’ici ? Gardez-les au sec, chef. C’est du fait maison.",
+    "q_mer": "Comment renvoyer une mer vers le haut ?",
+    "r_mer": "Un parapluie, ça chasse l’eau vers le bas. Retournez-le. Un parapluie à l’envers, c’est un entonnoir qui a compris. Il faut juste que ça aspire, là-haut.",
+    "q_bateau": "Nous vous empruntons le bateau.",
+    "r_bateau": "Mon plus gros cadeau… Bon. Le petit gars d’abord. Mais je ferai au revoir. J’ai déjà le bras levé.",
+    "q_bras": "Toujours coincé ?",
+    "r_bras": "Un coup d’huile, et c’est réparé, il paraît. Et après, qui dirait bonjour ?"
+  },
+  "loic3": {
+    "regard": "Loïc, sans casque. Il touche tout : le bois, les clous, la rouille. Il a déjà un petit bleu, et il le montre à tout le monde.",
+    "pret": "La coque tient, la chaîne est tendue, les parapluies sont prêts. Je n’ai plus d’excuse.",
+    "salut": "Je me suis cogné. Deux fois. C’est formidable.",
+    "garde": "Gardez-la. Je sais ce qu’il y a dessus. Et je sais compter.",
+    "coussins": "Gardez-les. Je suis assis sur du bois. C’est affreux. J’adore.",
+    "q_embarquer": "Tout est prêt. Embarquons.",
+    "q_coussins": "Il y a trois trous dans votre bateau.",
+    "r_coussins": "Trois ? Attendez. Ventre, dos, coude. Tenez. Je n’en ai plus besoin.",
+    "q_mere": "Votre mère demande si vous lui en voulez.",
+    "r_mere": "Elle a tiré le bouchon. La veille. Elle savait que je partais, et elle a vidé la mer.",
+    "r_mere2": "Douze ans, monsieur Passavant. Elle aurait pu dire « reste ». J’aurais dit non, mais elle aurait pu le dire.",
+    "q_mere2": "Et maintenant ?",
+    "r_mere3": "Je ne sais pas. Elle a fait quoi, tous ces soirs, à part changer l’ampoule ? Il faudrait que je compte.",
+    "q_apres": "Et ensuite, où irez-vous ?",
+    "r_apres": "Dire bonjour à maman. Puis au revoir, correctement. C’est le nom du bateau, après tout.",
+    "q_libre": "Comment vous sentez-vous ?",
+    "r_libre": "Pointu. J’ai des coudes. J’avais oublié à quoi ça servait."
+  },
+  "pardon": {
+    "page": "Votre mère a écrit une ligne par soir. Celle-ci est la mienne, mais il y en a quatre mille trois cent quatre-vingt-trois.",
+    "compte": "Le même nombre que mes bateaux. On faisait la même chose, à trois kilomètres l’un de l’autre.",
+    "moins": "Dites-lui que je ne lui en veux pas. Enfin, moins."
+  },
+  "nounou5": {
+    "regard": "Nounou, hors de la Zone, un peu perdue. Son compteur est à zéro. Elle le regarde toutes les minutes.",
+    "fini": "Un bateau bien rembourré est un bateau bien élevé. Vous lui direz de mettre un pull.",
+    "salut": "Il s’est cogné deux fois. Je n’ai rien dit. J’ai mordu mon parapluie."
+  },
+  "coussins": {
+    "donner": "Ces coussins ne lui servent plus. Il y a trois trous, là, qui auraient besoin de quelqu’un de très doux.",
+    "pose": "Trois petits trous, tout seuls, dans le froid ! Donnez-moi ça.",
+    "embrasse": "Nounou pose les trois coussins, les borde, et embrasse chaque trou. Plus une goutte ne passe.",
+    "eux": "Eux, au moins, ils ne partiront pas. Enfin, si. Avec lui. C’est très bien.",
+    "regard": "Trois coussins. Un pour le ventre, un pour le dos, un pour le coude. Ils ont gardé la forme de douze ans.",
+    "asseoir": "Pas le temps. Si je m’assois là-dessus, on est très bien, et on reste."
+  },
+  "armoire3": {
+    "regard": "L’armoire a bougé avec l’eau. Derrière, il y a du papier. Beaucoup de papier.",
+    "pousser": "Je pousse. Elle est si molle qu’elle s’excuse.",
+    "bateaux": "Des bateaux. Dessinés, peints, datés. Du sol au plafond.",
+    "jour": "Ah. Vous les avez vus. J’en fais un par jour. C’est rien. C’est pour m’occuper les mains.",
+    "compte": "Quatre mille trois cent quatre-vingt-trois bateaux. On n’en dessine pas autant quand on est très, très bien."
+  },
+  "dessins3": {
+    "regard": "Quatre mille trois cent quatre-vingt-trois bateaux. Tous rouges. Tous de dos.",
+    "objet": "Je n’accroche rien ici. L’exposition est complète."
+  },
+  "dessins": {
+    "regard": "Les bateaux de Loïc, datés au dos. Le plus récent est encore humide."
+  },
+  "compteur": {
+    "regard": "Un compteur, sur le ventre de Nounou. « Bleus : 0. Soupirs : 0. » Le deuxième chiffre a de la poussière dessus.",
+    "panne": "Aucun soupir en douze ans ! Il ne s’est jamais déclenché. C’est vous dire s’il est heureux.",
+    "marche": "« Soupirs : 1. » Barnabé en a fait un seul, mais il est exemplaire. Donc l’appareil marche. Donc il ne marchait pas avec Loïc.",
+    "toucher": "On ne tapote pas le ventre d’une nounou. J’ai essayé une fois, à quatre ans.",
+    "etiquette": "« En panne. » Elle la retirerait. Il me faut une démonstration.",
+    "objet": "Il ne compte pas les objets. C’est dommage, j’aurais de quoi l’occuper."
+  },
+  "loic4": {
+    "regard": "Loïc, assis au bord du lit. Il soupire toutes les vingt minutes et ne s’en rend pas compte.",
+    "salut": "Elle a fermé. C’est pour mon bien. On est… Il y a de l’eau, non ?",
+    "dessins": "Vous n’allez pas les montrer, hein ? Bon. Si. Montrez-les.",
+    "q_ordre": "Loïc, vous voulez sortir ? Il faut le dire. C’est l’article 2.",
+    "r_ordre": "Sortir, c’est un grand mot. On est très bien, ici. On est très, très…",
+    "ordre": "Vous venez de soupirer.",
+    "ordre2": "Moi ? Non. Ah. Nounou, ouvre la porte. S’il te plaît. C’est un ordre.",
+    "ordre3": "Un ordre ! Son premier ! Je dois obéir. Je ne peux pas obéir. J’ai très chaud, tout à coup.",
+    "q_genou": "Vous boitez un peu.",
+    "r_genou": "Mon genou grince. Je n’ai pas marché plus de six mètres d’affilée depuis douze ans. Après, il y a le mur.",
+    "q_ongles": "Vous avez de la peinture sous les ongles.",
+    "r_ongles": "C’est du… c’est de la soupe. Bleue. Ne regardez pas derrière l’armoire.",
+    "q_ferme": "Nounou va-t-elle rouvrir ?",
+    "r_ferme": "Quand il n’y aura plus de danger. Elle dit ça depuis le premier jour."
+  },
+  "genou": {
+    "expertise": "Expertise d’un genou. Pliez. Encore. Merci.",
+    "chatouille": "Ça chatouille ! Ça grince et ça chatouille !",
+    "verdict": "Le bras réfléchit, puis tamponne tout seul : « Pièce d’origine, jamais servie. À cet âge, c’est un défaut d’entretien. »",
+    "mien": "Je ne lui fais pas voir le mien. Il prévoit la pluie, il a son utilité."
+  },
+  "bras": {
+    "regard": "Le septième bras de Tampon-7. Il cherche un document à approuver.",
+    "serrer": "Je lui serre la main. Il me tamponne : « Conforme. » Cela fait plaisir."
+  },
+  "certificat": {
+    "regard": "« Pièce d’origine, jamais servie. Défaut d’entretien. » Un certificat de genou. Je n’en avais pas dans ma collection."
+  },
+  "barnabe4": {
+    "regard": "Barnabé regarde le hublot. Il y a un bout de mer dedans.",
+    "apres": "Ça m’a fait du bien. Je n’avais pas soupiré comme ça depuis mercredi."
+  },
+  "soupir": {
+    "mer": "Barnabé, regardez le hublot. Quand la mer sera remontée, elle sera loin.",
+    "loin": "Loin… Je l’ai attendue quarante ans. Je l’ai eue dix minutes.",
+    "pousse": "Barnabé pousse un soupir. Un vrai. Il commence aux bottes et finit au képi.",
+    "avance": "Sur le ventre de Nounou, le compteur avance d’un cran.",
+    "panne": "Un ! Il a compté ! Il est en panne, il a compté !",
+    "marche": "Il marche très bien. Il n’est réglé que sur les soupirs qu’on ne cache pas."
+  },
+  "nounou4": {
+    "regard": "Nounou Première, devant la porte. Elle tremble un peu. Elle appelle ça « vibrer ».",
+    "salut": "N’approchez pas de la porte, mon petit. Elle est ouvrante.",
+    "dessins": "Des bateaux. Il m’a dit que c’était des fers à repasser. Il en a fait quatre mille…",
+    "certificat": "« Jamais servie. » Mais c’était pour la garder neuve !",
+    "bras": "Un bras sans propriétaire ! Est-ce qu’il a mangé ?",
+    "bonde": "Rebouchez, rebouchez ! Des choses pourraient tomber. Des gens pourraient monter.",
+    "q_preuves": "Laissez-le sortir.",
+    "r_preuves": "Dehors, on s’abîme. Ici, il n’a pas une égratignure. Prouvez-moi que quelque chose ne va pas. Allez-y. Je vous écoute, et je ferme la fenêtre.",
+    "q_vous": "Et vous, que ferez-vous, s’il part ?",
+    "r_vous": "Ce que je faisais avant. J’attendais quelqu’un à protéger. J’ai protégé un banc, une fois. Pendant quatre-vingts ans.",
+    "q_soupe": "Et cette soupe ?",
+    "r_soupe": "Annulée. Elle contenait un vermicelle. Le vermicelle a un bout."
+  },
+  "formulaire": {
+    "demande": "J’ai trois preuves, et il a donné un ordre. Regardez.",
+    "protege": "Je l’ai protégé de tout. Des marches. Des fourchettes. Du vent.",
+    "soupirs": "Il a soupiré deux cent mille fois.",
+    "panne": "Le compteur est en panne.",
+    "clic": "Barnabé soupire. Clic. Loïc soupire. Clic.",
+    "quoi": "… De quoi ne l’ai-je pas protégé ?",
+    "vous": "De vous. C’est très bien fait, notez. C’est même le problème.",
+    "article": "Article 1 contre article 2. Mesdames, messieurs, un formulaire 3.",
+    "boite": "Il ouvre une petite boîte. Le tampon « Accepté » n’a jamais servi. Il souffle dessus.",
+    "accepte": "Accepté.",
+    "marche": "Bon. Attention à la marche, mon petit. Il y en a une, cette fois. Je l’ai fait construire pour toi.",
+    "marche2": "Une marche ! Une vraie ! Je vous retrouve chez Rivet, près du bateau. Je vais la descendre deux fois."
+  },
+  "cote": {
+    "vidange": "Côté « vidange » vers le haut ?",
+    "vidange2": "Non. C’est ainsi que tout a commencé. Je ne vais pas perdre une mer deux fois.",
+    "remplissage": "Côté « remplissage » vers le haut.",
+    "accrochee": "Clic. La chaîne est tendue. Je n’ai jamais rien rendu d’aussi grand avec quelque chose d’aussi petit."
+  },
+  "pont": {
+    "larguez": "Tout le monde à bord ! Larguez les amarres ! Enfin, il n’y en a pas. Larguez Nounou !",
+    "porte": "Nounou prend le bateau dans ses quatre bras, le porte jusqu’à la place, le pose sur l’eau. Puis elle monte, pour vérifier.",
+    "rivet": "Bonjour ! Bonjour ! Ah non, attendez. D’en haut, c’est au revoir !",
+    "chaine": "Tout en haut, la chaîne passe par le trou et arrive entre les mains de Rose. C’est la même chaîne. C’est le même geste.",
+    "derniere": "La dernière fois, j’ai tiré pour qu’il reste.",
+    "meteo": "Elle ne dit rien du vent. En bas, le bateau donne un coup de corne : trois courts, un long.",
+    "tire": "Elle tire.",
+    "monte": "Quatre mille parapluies se remplissent. La mer remonte par où elle était tombée, avec un bateau rouge dessus."
+  },
+  "mer": {
+    "baignoire": "J’ai nagé vingt-cinq mètres. Pas un de plus.",
+    "petite": "Elle n’est pas petite.",
+    "col": "Rose rajuste le col de Loïc. Loïc soupire. Ce n’est pas le même soupir."
+  },
+  "mer6": {
+    "regard": "La mer. Elle est revenue à sa place, et elle fait comme si de rien n’était.",
+    "nager": "J’ai mon compte de mètres. Je la regarde, c’est gratuit.",
+    "etiquette": "« Mer. Rendue. » L’étiquette part avec la vague. C’est bon signe.",
+    "objet": "Je viens de la rendre complète. Je n’ajoute rien."
+  },
+  "barnabe6": {
+    "regard": "Barnabé, les pieds dans l’eau. Il n’a pas dit « halte » une seule fois.",
+    "un": "Elle fait un bruit, vous entendez ? Et après, elle le refait !",
+    "deux": "Je vais écrire à Honorine. « Elle est grande, elle est froide, je reste jusqu’à mardi. »",
+    "trois": "J’ai rendu sa plage à la carte postale. Elles se ressemblent, finalement."
+  },
+  "solange6": {
+    "regard": "Solange Paravent. Elle a remis des serviettes neuves, d’il y a douze ans.",
+    "un": "Madame la Mer ! Vous aviez réservé ?",
+    "deux": "Toutes nos chambres ont vue sur la mer. Et c’est vrai ! Il va falloir que je m’y fasse."
+  },
+  "loic6": {
+    "regard": "Loïc a du sable dans les cheveux, un bleu au genou, et l’air d’avoir trente-deux ans.",
+    "un": "Je pars demain. Je l’ai dit à maman. Elle a dit : « Prends un pull. » C’est tout. C’est énorme.",
+    "deux": "Je sonnerai à neuf heures. Trois courts, un long. De plus en plus loin."
+  },
+  "gaetan6": {
+    "regard": "Gaétan, avec trois coussins attachés autour de lui. Il regarde l’eau dans les yeux.",
+    "un": "Je révise. Le bras droit, puis l’autre bras droit. C’est ça ?",
+    "deux": "J’ai mis un orteil. J’ai crié. D’après le règlement, c’est donc bien la mer.",
+    "brevet": "Gardez-le. Dans quelques semaines, il y en aura peut-être un à mon nom."
+  },
+  "nounou6": {
+    "regard": "Nounou Première, maître-nageuse. Quatre bras, un parapluie, et enfin un vrai danger à surveiller.",
+    "un": "La mer est très dangereuse. C’est merveilleux. J’en ai pour trois siècles.",
+    "deux": "Monsieur Gaétan est mon premier élève. Je le lâche un tout petit peu. Regardez. Un doigt."
+  },
+  "rose6": {
+    "regard": "Rose Lantier, sur la plage. Il fait beau, et elle n’en a pas dit un mot.",
+    "un": "Il part demain. J’ai rangé la chaîne. Tout au fond du placard.",
+    "deux": "Vous aviez un papier à me faire signer, je crois. L’encre prendra, aujourd’hui.",
+    "etiquettes": "Ne mettez rien sur la bonde. Je sais où elle va.",
+    "page": "Gardez-la, monsieur Passavant. J’en commence une autre. Celle-là dira où il est.",
+    "objet": "Ça non plus, ce n’est pas à moi. Mais merci de demander."
+  }
+}

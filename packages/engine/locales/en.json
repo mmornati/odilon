@@ -5,6 +5,6 @@
   "mensonges": "Lies to make true", "observations": "Observations", "vide": "Nothing to declare. For now.",
   "toast_item": "In the satchel: {nom}", "toast_lie": "In the notebook: a lie to make true", "toast_truth": "Now true: {nom}", "toast_note": "Noted in the notebook",
   "tourner": "Turn your phone sideways: the village is wider than it is tall.", "chargement": "The bus is coming. One day.", "recommencer": "Erase the current game?",
-  "actes": "Replay an act", "piste": "A hint?", "exporter": "Save a copy", "importer": "Load a copy", "importe": "Game found. Close this, then continue.", "importe_non": "This file is not a copy of this game.", "sans_sauvegarde": "This browser refuses to save the game.",
+  "episodes": "Choose an episode", "suivant": "Continue with {nom}", "actes": "Replay an act", "piste": "A hint?", "exporter": "Save a copy", "importer": "Load a copy", "importe": "Game found. Close this, then continue.", "importe_non": "This file is not a copy of this game.", "sans_sauvegarde": "This browser refuses to save the game.",
   "oui": "Yes, start over", "non": "No, keep playing", "erreur": "The game’s picture could not be displayed in this browser."
 } }

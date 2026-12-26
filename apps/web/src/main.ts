@@ -4,10 +4,23 @@ import '@fontsource/caveat/600.css';
 import '@fontsource/atkinson-hyperlegible/latin-400.css';
 import '@fontsource/atkinson-hyperlegible/latin-700.css';
 import '@odilon/engine/style.css';
-import { Game, I18n, type Locales, type Texts } from '@odilon/engine';
-import { assets, episode, locales } from '@odilon/ep01';
+import { type Episode, type EpisodeAssets, Game, I18n, type Library, type Locales, type Texts } from '@odilon/engine';
 
+/** Les épisodes, dans l'ordre. Seul celui que l'on joue est chargé. */
+const catalogue: (Library['episodes'][number] & { load(): Promise<{ assets: EpisodeAssets; episode: Episode; locales: Locales }> })[] = [
+  { id: 'ep01', name: { fr: '1. Le Mardi sans fin', en: '1. The Endless Tuesday' }, load: () => import('@odilon/ep01') },
+  { id: 'ep02', name: { fr: '2. La mer est fermée', en: '2. The Sea Is Closed' }, load: () => import('@odilon/ep02') },
+];
+
+const KEY = 'odilon.episode';
+const asked = new URLSearchParams(location.search).get('episode');
+const last = (() => { try { return localStorage.getItem(KEY); } catch { return null; } })();
+const chosen = catalogue.find((e) => e.id === asked) ?? catalogue.find((e) => e.id === last) ?? catalogue[0]!;
+try { localStorage.setItem(KEY, chosen.id); } catch { /* On joue alors sans mémoire. */ }
+
+const { assets, episode, locales } = await chosen.load();
 const ui = import.meta.glob<Texts>('../../../packages/engine/locales/*.json', { import: 'default', eager: true });
 const all: Locales = Object.fromEntries(Object.entries(locales).map(([lang, texts]) => [lang, { ...ui[`../../../packages/engine/locales/${lang}.json`], ...texts }]));
 const i18n = new I18n(all, 'fr', navigator.languages);
-void new Game(document.getElementById('jeu')!, episode, assets, i18n).start();
+const library: Library = { episodes: catalogue, open: (id) => { location.search = `?episode=${id}`; } };
+void new Game(document.getElementById('jeu')!, episode, assets, i18n, library).start();

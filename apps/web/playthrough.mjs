@@ -1,14 +1,15 @@
 // Joue la partie entière dans un vrai navigateur, avec les clics du joueur, en suivant la solution trouvée par le testeur.
-// Avant : npm run build. Options : --acte=acte2 (cet acte seulement), --mobile, --canvas (sans WebGL), --shots=dossier, --browser=firefox|webkit, --langue=en (français sinon)
+// Avant : npm run build. Options : --episode=ep02 (ep01 sinon), --acte=acte2 (cet acte seulement), --mobile, --canvas (sans WebGL), --shots=dossier, --browser=firefox|webkit, --langue=en (français sinon)
 import { mkdirSync } from 'node:fs';
 import * as playwright from 'playwright';
 import { preview } from 'vite';
 import { VERBS, choices, hotspots } from '../../packages/engine/src/core.ts';
 import { explore } from '../../packages/engine/src/solver.ts';
-import { episode } from '../../episodes/ep01/src/episode.ts';
 
 const has = (f) => process.argv.includes(f);
 const opt = (f) => process.argv.find((a) => a.startsWith(f + '='))?.slice(f.length + 1);
+const id = opt('--episode') ?? 'ep01';
+const { episode } = await import(`../../episodes/${id}/src/episode.ts`);
 const shots = opt('--shots');
 if (shots) mkdirSync(shots, { recursive: true });
 const server = await preview({ root: new URL('.', import.meta.url).pathname, preview: { port: 0, host: '127.0.0.1' }, logLevel: 'error' });
@@ -24,7 +25,7 @@ page.on('requestfailed', (r) => errors.push(`requête : ${r.url()}`));
 
 let n = 0;
 const shot = async (name) => { if (shots) await page.screenshot({ path: `${shots}/${String(n++).padStart(2, '0')}-${name}.jpg`, type: 'jpeg', quality: 80 }); };
-const saved = () => page.evaluate(() => JSON.parse(localStorage.getItem('odilon.save.ep01')).state);
+const saved = () => page.evaluate((key) => JSON.parse(localStorage.getItem(key)).state, `odilon.save.${id}`);
 /** Passe les répliques jusqu'à ce que la main revienne au joueur. */
 const settle = async () => {
   for (let i = 0; i < 400; i++) {
@@ -36,7 +37,7 @@ const settle = async () => {
   throw new Error('La main ne revient jamais au joueur.');
 };
 const bag = async () => { if (!(await page.locator('.od-items').count())) await page.locator('.od-bag').click(); };
-const zone = async (id) => {
+const zone = async (id, retry = true) => {
   const box = await page.locator(`[data-id=${id}]`).boundingBox();
   // Une autre zone ou la barre peut recouvrir le centre : on vise un point réellement cliquable, comme un joueur.
   const p = await page.evaluate(([id, b]) => {
@@ -46,13 +47,15 @@ const zone = async (id) => {
     }
     return null;
   }, [id, box]);
+  // La sacoche ouverte cache le bas de l'image : comme un joueur, on la referme.
+  if (!p && retry && await page.locator('.od-items').count()) { await page.locator('.od-bag').click(); return zone(id, false); }
   if (!p) throw new Error(`Zone inaccessible : ${id}`);
   await page.mouse.click(...p);
 };
 
 const act = opt('--acte');
 const solution = act ? explore(episode, act).solution : episode.acts.flatMap((a, i) => explore(episode, i ? a : undefined).solution);
-await page.goto(act ? `${url}?chapitre=${act}` : url);
+await page.goto(`${url}?episode=${id}${act ? `&chapitre=${act}` : ''}`);
 await page.waitForSelector('[data-ready]');
 await page.waitForTimeout(400);
 await shot('titre');

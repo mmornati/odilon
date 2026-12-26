@@ -10,6 +10,7 @@ export class Rig extends Container {
   private parts = new Map<string, Container>();
   private body = new Container();
   private clock = Math.random() * 10;
+  private arms: string[] = [];
   private blink = 2;
   private phase = 0;
   private act: { name: string; t: number; len: number; done: () => void } | null = null;
@@ -43,6 +44,7 @@ export class Rig extends Container {
       }
     };
     build(data.tree, this.body);
+    this.arms = [...this.parts.keys()].filter((n) => n.startsWith('bras-') && !['bras-tampon', 'bras-lettre', 'bras-bougie', 'bras-contrat'].includes(n));
     this.setMood('poli');
   }
 
@@ -132,6 +134,13 @@ export class Rig extends Container {
       turn('contrat', wave(0.9, 0.02));
       turn('bonnet-pan', wave(1.2, 0.05) + speech * 0.04);
       turn('cles', wave(2.1, 0.07));
+      turn('aiguilles', this.talking ? wave(3, 0.35) : wave(0.5, 0.06));
+      turn('bouee', wave(1.3, 0.05));
+      // Les visages sur écran : un seul est visible, tous clignent et parlent.
+      for (const face of ['alerte', 'triste']) { this.parts.get(`yeux-${face}`)?.scale.set(1, lid); this.parts.get(`bouche-${face}`)?.scale.set(1, 1 + speech * 0.5); }
+      // Un bras sans geste à lui se balance à peine, chacun à son rythme.
+      this.arms.forEach((arm, i) => turn(arm, wave(1 + i * 0.13, 0.018, i) + speech * (i % 2 ? 0.04 : -0.04)));
+      this.body.y = this.act ? -Math.sin(Math.min(1, this.act.t / this.act.len) * Math.PI) * 36 : 0;
       this.parts.get('bougies')?.scale.set(1, 1 + wave(9, 0.018));
       const steam = this.parts.get('vapeur');
       if (steam) { steam.skew.x = wave(1.6, 0.12); steam.alpha = 0.75 + wave(1.1, 0.25); }

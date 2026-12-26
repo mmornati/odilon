@@ -1,0 +1,1990 @@
+{
+  "titre": {
+    "serie": "The Lost Property Office",
+    "episode": "Episode 2",
+    "nom": "The Sea Is Closed",
+    "partie": "In three acts"
+  },
+  "fin": {
+    "titre": "The end of The Sea Is Closed",
+    "texte": "The plug has been returned, so has the sea, and a son has been lent. In Odilon’s satchel, an empty jar repeats the ends of sentences.",
+    "bilan": "Lies made true: {n}",
+    "recu": "One plug, with chain. Sign here.",
+    "signe": "“One plug. Returned. One son. Lent.”",
+    "lampe": "That evening, Rose turns her lamp. It no longer lights the hole. It lights the horizon.",
+    "soir": "At nine o’clock, three short, one long. Far away, somebody answers. Then a pneumatic tube whistles in the sand.",
+    "tampon": "“Agent Passavant, a certain Stamp-7 has written to me without a subject. I replied by return of tube. I never do that.”",
+    "boite": "“Incidentally, box no. 0 has been losing a little sand since this morning. Do not concern yourself with it.”",
+    "pied": "“Footnote: have you remembered to dry yourself?”",
+    "bocal": "A wave leaves a jar at Odilon’s feet. It is empty, and tightly closed.",
+    "bonjour": "Good day?",
+    "jour": "“… day.”"
+  },
+  "acte": {
+    "acte1": {
+      "menu": "Act 1"
+    },
+    "acte2": {
+      "menu": "Act 2",
+      "titre": "Act 2: The Leak in the Ceiling",
+      "texte": "Under the bottom of the sea, there is a ceiling. Under the ceiling, it has been raining for twelve years. Odilon arrives from above, with a mackerel and half a chair."
+    },
+    "acte3": {
+      "menu": "Act 3",
+      "titre": "Act 3: The Other Way Round",
+      "texte": "The plug has been found, the hole is widening and the water is rising. What remains is to send the sea home, with a boat on top and somebody inside."
+    }
+  },
+  "qui": {
+    "o": "Odilon",
+    "b": "Barnabé",
+    "g": "Gaétan",
+    "s": "Solange",
+    "r": "Rose",
+    "l": "Loïc",
+    "u": "Nanny Prime",
+    "t": "Stamp-7",
+    "v": "Rivet",
+    "k": "The Kiosk",
+    "f": "A robot",
+    "q": "Mrs Quittance, by pneumatic post",
+    "n": "Narrator"
+  },
+  "lieu": {
+    "plage": "The beach at Port-Bernique",
+    "mer": "The beach, with the sea",
+    "friterie": "The chip stand",
+    "hall": "The Grand Hôtel des Flots",
+    "phare": "The lighthouse",
+    "trou": "The hole",
+    "place": "Umbrella Square",
+    "accueil": "Reception",
+    "rivet": "Rivet’s shop",
+    "zone": "The No-Corners Zone",
+    "pont": "The deck of the Au Revoir"
+  },
+  "panneau": {
+    "hotel": "Grand Hôtel des Flots",
+    "friterie": "Chips",
+    "baignade": "Green: calm sea\nOrange: step back\nRed: too late",
+    "ardoise": "Back when\nthe sea is.\nHelp yourself.",
+    "chambre": "Room\n12",
+    "accueil": "Reception",
+    "reglement": "Regulations\n1. Do not damage the human\n2. Obey, except if 1\n3. Otherwise, form 3",
+    "article0": "0. A robot is:\nany agent who obeys\nwithout asking why",
+    "bureau": "Found Property Office",
+    "numero": "Now serving: no. 4\nWaiting time: 110 years",
+    "aurevoir": "Au Revoir",
+    "ferme": "CLOSED",
+    "regard": "“Green: calm sea.” So it is not a question of quantity.",
+    "etiquette": "“Sign, up to date on colours, behind on sea.”",
+    "objet": "The sign is full. Three colours, three orders."
+  },
+  "intro": {
+    "trouvee": "Mr Passavant! I’ve found it! Well, I’ve found the place.",
+    "mer": "And the sea?",
+    "mouillee": "On the postcard, it was wetter.",
+    "reculez": "Step back! It’s deep out there!",
+    "sable": "It’s sand.",
+    "methode": "Twelve years without a drowning, sir. You don’t change a method that works.",
+    "mission": "“Item: one bath plug, with chain. Found twelve years ago. To be returned to Rose Lantier, Port-Bernique. Have the receipt signed.”",
+    "pied": "“Footnote: there is a bathing suit at the bottom of the satchel. This is not a permission, it is a precaution.”"
+  },
+  "drapeau": {
+    "stop": "Orange flag! Nobody goes past the flag!",
+    "sable": "There is only sand beyond it. But it is supervised sand.",
+    "vert": "Green. The sea is calm, and that is official.",
+    "orange": "Orange. According to the sign, one must step back. According to the sand, there is no hurry.",
+    "objet": "It is a flag. It already has an opinion, I am not going to complicate it.",
+    "haute": "The tide is hi… hi… highly discreet.",
+    "discrete": "Discreet? That’s when you have to watch it.",
+    "quelle": "What sea?",
+    "provocation": "No provocation on the beach.",
+    "calme": "I have never seen a sea so calm.",
+    "connaisseur": "Ah! A connoisseur. Green flag!"
+  },
+  "trou": {
+    "brevet": "Stop! The hole is the deep end. Nobody goes to the deep end without a swimming certificate.",
+    "metres": "Twenty-five metres, in water. The rules are posted. Well, they were. On a pier.",
+    "regard": "A perfectly round hole, in the middle of the bay. From here it looks like a plughole. Which would explain the plug.",
+    "approcher": "Round for round. Let us have a closer look.",
+    "loin": "From here, I would miss. And I do not like throwing things."
+  },
+  "course": {
+    "pret": "I have water, and the means to cover twenty-five metres.",
+    "pedale": "In a bath? Pulled by my pedalo? And who does the pedalling?",
+    "eau": "Me. Of course. The rules say “twenty-five metres, in water”. They don’t say who does the moving.",
+    "vaisselle": "The claw-foot bath, hitched to the wheeled pedalo, crosses the beach with a great clatter of crockery.",
+    "compte": "Nine! Ten! Bend your knees, this isn’t a show!",
+    "nage": "I am swimming. I would like that to be noted.",
+    "vingtcinq": "Twenty-three! Twenty-four! Twenty-five! And in water! I’ve never seen anything like it.",
+    "maitre": "You are a swimming instructor.",
+    "brevet": "Here is your certificate.",
+    "barnabe": "You swam in the sea! Well, with it. It came along!"
+  },
+  "chute": {
+    "arretez": "Stop!",
+    "question": "One question, just one. If I let you, are you going to plug it?",
+    "nnn": "N… n… nothing matters more to us than service.",
+    "repete": "Are you going to plug it?",
+    "pourquoi": "Why shouldn’t I?",
+    "oui": "Yes.",
+    "non": "No!",
+    "tire": "Rose pulls. Odilon pulls. The plug slips from their hands and rolls towards the hole.",
+    "cheville": "The chain follows, by way of Odilon’s ankle.",
+    "attache": "I have always been very attached to my work.",
+    "disparait": "He vanishes. A pause.",
+    "tube": "A pneumatic tube shoots up out of the hole, stops, and goes back down to fetch him."
+  },
+  "hotel": {
+    "regard": "Forty rooms, all with a view of the sea. It was true when the brochure was printed.",
+    "objet": "One does not present that to a façade. There is a front desk for such things."
+  },
+  "friterie": {
+    "regard": "A chip stand. The owner has left a note, and twelve years of frying in the air.",
+    "objet": "From a distance, the chip stand is not taking orders."
+  },
+  "bateaux": {
+    "regard": "Boats lying on their sides. They look as if they were taking a nap.",
+    "encore": "One is missing. There is an empty space, in the shape of a boat.",
+    "etiquette": "“Boats, waiting.” I owe them that much.",
+    "objet": "They do not need that. They need two metres of water."
+  },
+  "phare": {
+    "regard": "A lighthouse, on the edge of a missing sea. Somebody still polishes the door.",
+    "personne": "North-westerly wind. I’m not expecting anybody.",
+    "frappe": "She will not open. She did answer, mind you. That is the beginning of a file.",
+    "corne": "A ship’s horn. Almost.",
+    "ravitaillement": "The supply boat! Twelve years late!",
+    "coquillage": "I show it to the door. The door does not react. It would need a sound.",
+    "entonnoir": "I shouted into it. It mostly amplifies the embarrassment.",
+    "objet": "The door has no slot for that. It has no slot at all."
+  },
+  "rose": {
+    "quiest": "Who is it? You’re not a boat.",
+    "bureau": "Lost Property Office. I am returning your plug.",
+    "baignoire": "I have never owned a bath.",
+    "nuit": "Outside, it is four o’clock. Inside the lighthouse, it is always night: it is better for the lamp.",
+    "regard": "Rose Lantier, lighthouse keeper. Her oilskin could stand up without her, but it would not dare.",
+    "salut": "Be quick. The barometer’s falling.",
+    "salut2": "You again. The fog keeps coming back too.",
+    "salut3": "Speak. Not too loud, the lamp is working.",
+    "berniques": "There is something written on it, but the limpets are hiding it.",
+    "grave": "It is engraved “Port-Bernique Lighthouse”.",
+    "beaucoup": "There are a lot of lighthouses.",
+    "portbernique": "In Port-Bernique?",
+    "couvre": "It’s clouding over. Go home.",
+    "assez": "I’ve seen enough of it. Put that away, you’ll turn the wind.",
+    "recu": "I’m not signing anything. In this weather, ink won’t take.",
+    "brevet": "Twenty-five metres. My son did that before breakfast. It’s going to rain.",
+    "page": "I don’t know that page. It doesn’t know me either.",
+    "sel": "Keep your salt. My windows are covered in it.",
+    "objet": "That isn’t mine. Nothing is mine. Nice weather, isn’t it?",
+    "q_21h": "In your logbook, every evening, at nine o’clock. Who answered?",
+    "meteo": "Strong breeze warning. Rough sea.",
+    "lampe": "Your lamp does not light the horizon. It lights the hole.",
+    "arrache": "Give me that. This page does not exist.",
+    "corbeille": "Rose tears out the page, crumples it up and throws it away. Then she looks at it for a long time.",
+    "perdu": "A thing one keeps looking at after throwing it away is not thrown away. It is lost. I shall take charge of it.",
+    "sortez": "Get out. I have a lamp to light.",
+    "q_mer": "What happened to the sea?",
+    "r_mer": "It left. These things happen. Fog tomorrow morning.",
+    "q_attendre": "Are you expecting somebody?",
+    "r_attendre": "A boat. I only open for the boat. And you got me with a seashell.",
+    "q_famille": "Do you live here alone?",
+    "r_famille": "With the lamp. She’s bright, but regular. Light wind."
+  },
+  "chateau": {
+    "regard": "A sandcastle, with sun cream on its towers. The bucket guards the gate.",
+    "sans": "The castle is holding up. The bucket was mostly there for atmosphere.",
+    "seau": "I have a bath to fill. I am requisitioning the bucket, with a moral receipt.",
+    "laisser": "I could take the bucket. But I have nothing to fill, so it would be looting.",
+    "creme": "And don’t touch the towers, they’re protected until six o’clock!",
+    "etiquette": "“Castle, sand, one room. South-facing.”",
+    "objet": "A castle like that already has all it needs."
+  },
+  "coquillage": {
+    "regard": "An enormous seashell. The last tenant left it spotless.",
+    "prendre": "Abandoned, no address. Exactly my department.",
+    "ramasser": "It would make a good horn. I should pick it up first.",
+    "objet": "I am not going to furnish it. It is very nice empty.",
+    "sac": "You can hear the sea in it. It is the only place in town where you can.",
+    "ecouter": "I listen. The sea, far away. And somebody saying “step back”."
+  },
+  "bain": {
+    "vide": "A claw-foot bath on a beach. All it lacks is water, like everybody else here.",
+    "eau": "Fresh water. It is a bath. To make it a sea, a few things are missing.",
+    "salee": "Water, salt. Now it needs somebody to say it is cold.",
+    "mer": "The sea. One metre forty by seventy, with claw feet.",
+    "entrer": "Not like this. One does not bathe without a witness.",
+    "seau_vide": "I pour an empty bucket. That is exactly what the sea did here.",
+    "verser": "One bucket. I may need a second.",
+    "voyages": "Seventeen trips later.",
+    "pleine": "There. It is full. So am I, a little, in the shoe area.",
+    "saler": "I add salt. Two handfuls. Three. It is a sea, after all.",
+    "gouter": "I taste it. It is dreadful. So it is a success.",
+    "sel_avant": "Water first, salt second. It is the same with pasta.",
+    "bonde": "It already has its own. This one is ten times too big.",
+    "vinaigre": "A sea with vinegar would be a salad.",
+    "objet": "That does not go in the bath. This is how disasters begin, and soups."
+  },
+  "pedalo": {
+    "regard": "A duck pedalo, on wheels. The trade has adapted.",
+    "pieds": "It rolls very well. All it lacks is something to pull.",
+    "attendre": "It could pull the bath. But for now it would be pulling a bath, not a sea.",
+    "atteler": "A bit of rope, two knots. The duck asks no questions.",
+    "pret": "The sea is hitched up. Now it needs legs.",
+    "attele": "The duck is in front, the sea behind. Everything is in order.",
+    "etiquette": "“Duck, pedal-powered, wheeled.” Life is full of compromises.",
+    "objet": "The duck looks at the object. Then at the horizon. I believe that is a no."
+  },
+  "barnabe": {
+    "regard": "Barnabé, guard of Sursis-le-Haut, on leave since Wednesday. The duck ring does not replace the uniform, but it tries.",
+    "salut": "Halt! Sorry, force of habit. Good morning.",
+    "salut2": "I’m comparing it with the postcard. So far, the postcard is winning.",
+    "salut3": "I said “halt” to the horizon. It hasn’t moved. Very good horizon, that.",
+    "bonde": "That’s tiny, for a sea. Mind you, ours was a tiny Tuesday.",
+    "coquillage": "You can hear the sea in there! Is that where it’s hiding?",
+    "coquillage2": "In a manner of speaking.",
+    "corne": "Halt, boat! Oh, it’s you.",
+    "sel": "Salt? I thought it came with.",
+    "page": "“He answered.” That’s nice. I had to wait forty years for my reply.",
+    "brevet": "A certificate! With a stamp! You’re an official fish.",
+    "carte": "Are you holding it the right way up? Good. It spills easily, with the sea on it.",
+    "seau": "Is that for her? That’s kind. She must be thirsty.",
+    "objet": "That’s pretty. Does it go in the sea? Then keep it dry, for later.",
+    "q_mer": "Are you disappointed?",
+    "r_mer": "I was afraid it would be small. I hadn’t planned on it being absent.",
+    "r_mer2": "But I’ve had practice. Wednesday was absent too.",
+    "q_sursis": "How are things in Sursis-le-Haut?",
+    "r_sursis": "We’ve had Thursday! Then Friday, the very next day! Honorine says it’s all going too fast.",
+    "q_phare": "The lighthouse keeper will not open.",
+    "r_phare": "I know. I knocked, I whistled, I sang. I said “halt” to the door. Nothing.",
+    "r_phare2": "She’s waiting for a boat. Apparently a boat goes “honk”. But very big, and very sad.",
+    "q_carte": "Would you lend me your postcard? It is for a window.",
+    "r_carte": "The postcard? Take it. I’ve been staring at it for days, and it doesn’t leak. But I want it back.",
+    "q_orteil": "I have a sea to introduce to you. One toe will do.",
+    "r_orteil": "Is that it? It’s… Hang on, let me take my boot off.",
+    "cri": "AAAAH! IT’S COLD!",
+    "gaetan": "I heard a scream! It’s water, it’s salty, and somebody thinks it’s cold. That’s the sea. I’m writing it down.",
+    "petite": "I was right, it is small. But it’s lively!",
+    "q_bouee": "Is that ring regulation issue?",
+    "r_bouee": "It’s a duck. It does the floating for me. They told me the sea was deep. So I brought somebody."
+  },
+  "gaetan": {
+    "regard": "Gaétan Brasse, swimming instructor. An immense chest, resting on two matchsticks.",
+    "salut": "Supervised bathing. Stay where I can see you.",
+    "orange": "Orange flag. I only raise the green one if the sea is calm. What do you make of it?",
+    "bonde": "A plug? We don’t drain the pool while there are people in it.",
+    "sel": "Salt is half the job. The other half is the whistle.",
+    "eau": "Water! Step back! Oh, it’s a bucket. Step back a bit.",
+    "seau": "The bucket from the castle! All right. But have it back before the tide.",
+    "brevet": "It’s in order. I should know, I stamped it myself.",
+    "corne": "No boats in the bathing area!",
+    "vinaigre": "Excellent against jellyfish. I haven’t had a single one in twelve years. Proof that it works.",
+    "page": "No litter on the beach.",
+    "objet": "Personal items stay on the towel. Those are the rules.",
+    "nage_faux": "I have swum twenty… twenty… twenty times less than that.",
+    "nage_non": "Less doesn’t count. I don’t stamp subtractions.",
+    "q_trou": "I should like to go and see the hole.",
+    "q_reglement": "What do the rules say, exactly?",
+    "r_reglement": "“Twenty-five metres, in water.” That’s all it says. The rest is style.",
+    "q_mer": "And how does one swim without a sea?",
+    "r_mer": "Bring one! The sea is water, salt and somebody shouting that it’s cold.",
+    "q_metier": "What are you watching, exactly?",
+    "r_metier": "The sand. It looks harmless enough. Then again, the water looked like it was staying.",
+    "q_nager": "And you, do you swim a lot?",
+    "r_nager": "No personal questions within fifty metres of the shore!"
+  },
+  "sortie": {
+    "plage": "The beach. It is straight on, and it is dry.",
+    "place": "The square. It is raining out there. It always is.",
+    "objet": "I shall keep it. In my line of work, one always leaves with a little more than one came with."
+  },
+  "friteuse": {
+    "regard": "The oil has been cold for twelve years. The chips have kept their colour. That is worrying.",
+    "prendre": "No. A sandwich, in Sursis-le-Haut, taught me caution.",
+    "objet": "One does not fry evidence."
+  },
+  "ardoise": {
+    "regard": "“Back when the sea is. Help yourself.” A shopkeeper with faith in both.",
+    "etiquette": "It is already written on. I do not label labels.",
+    "objet": "I could leave a note. But he owes me nothing, and it is mutual."
+  },
+  "vinaigre": {
+    "regard": "Chip-shop vinegar. Aged for twelve years in full sun.",
+    "prendre": "“Help yourself.” I am helping myself. It is an instruction.",
+    "prendre_dabord": "I shall take the bottle first. One does not dip things in the display.",
+    "objet": "Here, vinegar goes with chips. For anything else, I would rather have some privacy.",
+    "sac": "Vinegar. It could peel off a stamp through the envelope.",
+    "gouter": "My moustache curled, then uncurled."
+  },
+  "entonnoir": {
+    "regard": "Two chip funnels, stacked. For large appetites, or small mouths.",
+    "prendre": "I shall take the top one. Oh, the other one came along.",
+    "objet": "It would go in. But it would come out the other side, that is the whole point of a funnel.",
+    "sac": "A funnel. Wide at one end, narrow at the other. Like an administration.",
+    "porter": "On my head, no. I have a cap, and a reputation."
+  },
+  "sel": {
+    "regard": "Coarse salt. Enough for a cauldron, or a small sea.",
+    "prendre": "The salt is help-yourself too. I shall take the bag.",
+    "objet": "I do not salt my files. They keep very well.",
+    "sac": "A bag of coarse salt. The sea had some in it. It is how you could tell.",
+    "gouter": "It is salty. I do not know what I was hoping for."
+  },
+  "mouette": {
+    "regard": "A seagull, with a twelve-year-old chip. Neither of them will let go.",
+    "parler": "Good morning. Did you see the sea leave?",
+    "silence": "The seagull knows. But if it opens its beak, it loses the chip.",
+    "prendre": "I am fond of my ten fingers. They have been inventoried.",
+    "etiquette": "“Seagull, chip included.” It ate the label. Without letting go of the chip.",
+    "objet": "It compares it with its chip. I lose."
+  },
+  "cles": {
+    "regard": "Forty hooks, thirty-nine keys. Only number 12 is missing.",
+    "prendre": "All our rooms are free, sir, but none are available.",
+    "objet": "There is one free hook, but it is reserved."
+  },
+  "sonnette": {
+    "regard": "A counter bell. Polished like a mirror, by dint of hoping.",
+    "un": "Coming! Here I am. I was already here. How lovely to be rung for!",
+    "deux": "Again! I beg your pardon: yes, sir?",
+    "trois": "This is the best day in twelve years.",
+    "objet": "The bell is very good as it is. It goes “ding”, and one asks no more of it."
+  },
+  "registre": {
+    "regard": "The guest book. “Mrs Paravent, room 12.” “Mrs Paravent, room 12.” “Mrs Paravent…” Twelve years of it.",
+    "regard2": "A very loyal guest. Discreet, clean. She leaves me tips.",
+    "etiquette": "It is up to date, bound, and numbered. I have nothing to teach it.",
+    "objet": "One does not write in other people’s registers. Even when there is room."
+  },
+  "fenetre": {
+    "regard": "The window of room 12. It looks out on sand, with a boat lying down.",
+    "collee": "The sea, framed by curtains. It is even a little bluer than the original.",
+    "coller": "I shall stick it here, at pillow height.",
+    "vue": "Room 12 has a sea view again. It does not move, but it is a good likeness.",
+    "larmes": "Oh. It’s exactly like the brochure. And did it make a reservation?",
+    "prete": "Take the bath, sir. I shall have it delivered to the beach. Tap water is included.",
+    "etiquette": "“Sea view.” There.",
+    "etiquette2": "Nicely written. But guests, sir, do look.",
+    "objet": "That would not improve the view. It would take the sea, or something that looks like it."
+  },
+  "robinet": {
+    "regard": "A hotel tap. Hot on the left, cold on the left as well.",
+    "ouvrir": "It runs. So this is the last water in Port-Bernique. I shall turn it off.",
+    "remplir": "A bucket of fresh water. It is the beginning of a sea.",
+    "eau": "Our water is a period feature, sir.",
+    "plein": "It is full. Any more and it is washing-up.",
+    "bonde": "It is made for a hole, not a tap. A much bigger hole.",
+    "objet": "I am not going to wash that. It may be a clue."
+  },
+  "bain_hotel": {
+    "regard": "A claw-foot bath. It looks ready to leave on its own.",
+    "non": "This bath is not for taking away, sir. It is attached to the room. Emotionally.",
+    "vue": "When room 12 has a sea view. Not before.",
+    "bonde": "I try it. It is ten times too big. I would need a bath the size of a bay.",
+    "objet": "The bath is clean. Let us leave it at that."
+  },
+  "solange": {
+    "regard": "Solange Paravent, manager. Two pairs of sunglasses: one for the sun, one for the guests.",
+    "salut": "Welcome to the Grand Hôtel des Flots! All our rooms have a sea view. The sea is away on business.",
+    "salut2": "What would sir like? We have everything. Hardly any of it works, but we have it.",
+    "carte": "But that’s our beach! With the sea on it! You can even see my window.",
+    "carte2": "Your window. Now there is an idea.",
+    "bonde": "How rustic. It would look lovely in the lounge, with a little spotlight.",
+    "recu": "I’d gladly sign, but that isn’t my name. Don’t you have an invoice?",
+    "coquillage": "We already offer the sound of the sea. I do it myself, behind the door.",
+    "sel": "Salt? At breakfast, sir, from eight o’clock.",
+    "etiquettes": "“Luggage.” How charming. So you are staying several nights?",
+    "brevet": "A swimmer! I’ll put a towel aside. It’s a period feature.",
+    "objet": "You may leave that at the front desk. We have twelve years’ worth of room.",
+    "q_chambre": "Do your rooms really have a sea view?",
+    "r_chambre": "Absolutely. You just have to avoid looking out of the window.",
+    "q_clients": "Do you have many guests?",
+    "r_clients": "We are fully booked, give or take one room. Well, thirty-nine.",
+    "pourboire": "And the lady in room 12 is you.",
+    "r_pourboire": "She is very satisfied with the service.",
+    "q_baignoire": "Could I borrow a bath? It is for swimming.",
+    "r_baignoire": "The bath in room 12? That is our best room. All it lacks is what it says in the brochure.",
+    "r_vue": "Give it back its sea view, and I’ll lend you the bath.",
+    "q_laquelle": "What does the brochure say, exactly?",
+    "r_laquelle": "“Sea view.” It doesn’t specify which sea.",
+    "q_rose": "Do you know the lighthouse keeper?",
+    "r_rose": "Rose? She doesn’t come down any more. Not since her son left with his boat, the same night as the sea."
+  },
+  "lampe": {
+    "regard": "The lighthouse lamp. It tilts downwards. It does not light the horizon, it lights the hole.",
+    "toucher": "Hands off! She’s set. To the exact degree.",
+    "vinaigre": "Vinegar on the glass? You’ve never kept a lighthouse, have you.",
+    "objet": "I do not put things in front of a lamp. It would cast a shadow three kilometres long."
+  },
+  "baie": {
+    "regard": "The bay, by moonlight. The hole gleams a little, like a coin at the bottom of a pocket.",
+    "objet": "Out of the window? Mrs Quittance calls that “vertical filing”."
+  },
+  "anneau": {
+    "regard": "A big ring set into the wall, with three links of a broken chain. My plug has the same one.",
+    "tirer": "It holds. Somebody pulled on it very hard, once.",
+    "meteo": "It’s for the dog. I don’t have a dog. Storms this evening.",
+    "bonde": "The links match. This chain started here.",
+    "objet": "A ring wants a chain. I have nothing to console it with."
+  },
+  "tableau": {
+    "regard": "A red boat. Underneath: “Au Revoir. For Loïc, aged twenty.”",
+    "cadre": "It’s a frame. It’s hiding a stain. Showers.",
+    "etiquette": "I could write “to be returned”.",
+    "non": "Don’t write anything.",
+    "objet": "The picture is straight. It is the only thing in this lighthouse that is."
+  },
+  "journal": {
+    "regard": "The logbook. Columns of wind, of fog. And one line that comes back, every evening, for twelve years.",
+    "repondu": "“9 pm, he answered.”",
+    "prendre": "That’s an official register! Would you tear a page out of a register?",
+    "objet": "Nothing goes on the logbook. It’s still wet."
+  },
+  "chaine": {
+    "regard": "The end of a heavy chain, snapped clean. My plug has the other end.",
+    "tirer": "I pull. Nothing. It is the other end that matters.",
+    "bonde": "The two ends recognise each other. Now for the hole.",
+    "objet": "This chain held a plug. It will not accept a stand-in."
+  },
+  "gouffre": {
+    "regard": "A draught is coming out of it, and it is warm. It smells of rain and oil cans.",
+    "crier": "Is anybody there?",
+    "echo": "A pause. Then, very far away, a polite creak.",
+    "lire": "Before plugging anything, I would like to read what is written on this.",
+    "repondu": "Not yet. One does not plug a hole without knowing whether somebody is using it.",
+    "poser": "One plug, one hole, and somebody answering at the bottom. Let us set it on the edge, just to see.",
+    "recu": "The hole will not sign. I asked.",
+    "etiquette": "“Hole, no known bottom.” The label fell in. I can still hear it.",
+    "objet": "Whatever falls in there ends up in my office twelve years later. Let us save time."
+  },
+  "bonde": {
+    "regard": "A bath plug, with its chain. It weighs about as much as a small sin.",
+    "berniques": "Limpets are hiding the inscription. Those creatures cling to everything, except vinegar.",
+    "gratter": "I scratch. The limpets tighten their grip. They are used to storms.",
+    "lue": "“Port-Bernique Lighthouse. Do not pull.” So somebody pulled."
+  },
+  "etiquettes": {
+    "regard": "My labels. I write a name and an address on them, and the object knows where to go.",
+    "usage": "“Labels.” They already were. I am checking, that is all."
+  },
+  "recu": {
+    "regard": "The receipt. “Returned: one plug. Signed: Rose Lantier.” Neither has happened yet.",
+    "signer": "Not me. Her."
+  },
+  "corne": {
+    "regard": "A foghorn, seafood style. Wide, sad and convincing.",
+    "souffler": "It goes “honk”, but big and sad. As ordered."
+  },
+  "carte": {
+    "regard": "“The sea. One day.” Barnabé’s postcard. A very fine sea view, as it happens."
+  },
+  "seau": {
+    "regard": "A child’s bucket. It has made castles, it can make a sea.",
+    "plein": "A bucket of fresh water. No running.",
+    "boire": "This is somebody’s sea. I am not drinking it."
+  },
+  "page": {
+    "regard": "The page from the logbook, smoothed out. Three short flashes, one long, every evening.",
+    "repondu": "“9 pm, he answered.” One does not write “he” about a hole."
+  },
+  "brevet": {
+    "regard": "“Swimming certificate, twenty-five metres, in water.” The word “towed” is in very small print."
+  },
+  "combo": {
+    "vinaigre": "Excuse me, ladies. This is an identity check.",
+    "berniques": "One by one the limpets let go, and leave muttering.",
+    "corne": "The funnel on the seashell. They fit together like a confession.",
+    "corne2": "A boat could not have put it better. Well, a boat with a cold.",
+    "coquillage_vinaigre": "That is a recipe, not a solution.",
+    "bonde_entonnoir": "The plug plugs the funnel. Everybody loses.",
+    "seau_sel": "Not in the bucket. I salt a sea once it is in place, like everybody else.",
+    "sel_vinaigre": "All that is missing is the chips, and they are twelve years old.",
+    "bonde": "The plug wants to plug one thing only in this world. This is not it.",
+    "etiquettes": "I shall label it at the office, in peace, with the proper pen.",
+    "papier": "One does not fold it, wrap things in it, or dip it. It is a document.",
+    "liquide": "I prefer to keep the liquid things on one side, and the other things on the other.",
+    "entonnoir": "It will not go through. A funnel has its limits, and they slope.",
+    "coquillage": "The shell would rather be alone. It runs in the family.",
+    "seau": "The bucket is for water, and for castles. Not for experiments.",
+    "sel": "Salt on that? Mrs Quittance would taste it when I got back.",
+    "bulle_sardines": "Sardines in bubbles. It would be a little like the sea.",
+    "bulle_parapluie": "A wrapped umbrella will not open. It is a cautious stick.",
+    "plaque_etiquettes": "“Plate.” A label on a label. I am ashamed, and it is very satisfying.",
+    "fiche_etiquettes": "The slip is already a label, only bigger. Let us respect the hierarchy.",
+    "plaque_brevet": "A robot that can swim. My file is getting hard to file.",
+    "bulle": "I would gladly wrap it, but I have only one sheet, and it should go to the right person.",
+    "parapluie": "That would keep it dry. It did not ask.",
+    "plaque": "I am not screwing that onto this. One robot at a time.",
+    "bras_dessins": "The arm stamps a boat: “Seen.” Then another. I stop it at the twelfth.",
+    "bras_recu": "It cannot sign for her. It is most disappointed.",
+    "bras": "The arm stamps thin air. It is not convinced by the file.",
+    "coussins": "It would be softer. That is not always an improvement, ask Loïc."
+  },
+  "note": {
+    "mission": "Return the plug to Rose Lantier and have her sign the receipt.",
+    "drapeaux": "The green flag means “calm sea”. Nothing says the sea has to be there.",
+    "vert": "Green flag. The whole beach is open, under supervision.",
+    "brevet": "To go near the hole, I need a certificate: twenty-five metres, in water.",
+    "reglement": "The rules do not say who does the moving.",
+    "recette": "Recipe for a sea, according to Gaétan: water, salt and somebody shouting that it is cold.",
+    "berniques": "The plug is covered in limpets. They cling to everything, except vinegar.",
+    "inscription": "Engraved on the plug: “Port-Bernique Lighthouse. Do not pull.”",
+    "phare": "Rose will not open. She is not expecting anybody.",
+    "ravitaillement": "Rose only opens to a boat. A boat goes “honk”, big and sad.",
+    "rose": "Rose says she has never owned a bath. That is probably true, and it is beside the point.",
+    "grave": "Rose has seen the inscription. It began to rain in the conversation.",
+    "lampe": "The lighthouse lamp does not light the horizon. It lights the hole.",
+    "anneau": "The plug’s chain used to be fixed to the lighthouse.",
+    "journal": "Logbook, every evening for twelve years: “9 pm, he answered.”",
+    "page": "I have the page. Somebody is answering, at the bottom of the hole.",
+    "vue": "Solange will lend her bath to whoever gives room 12 its sea view back. It need not be any particular sea.",
+    "baignoire": "The bath is on the beach. The hotel’s tap water is included.",
+    "sale": "Water, salt. Now I need somebody who feels the cold.",
+    "mer": "It is official: the bath is the sea.",
+    "attele": "The sea is hitched to the pedalo. Gaétan has legs. Small ones, but legs.",
+    "nage": "I have swum twenty-five metres, and I have the paper to prove it.",
+    "souffle": "Warm air is coming out of the hole. So there is something underneath.",
+    "attendre": "Before plugging it, find out who is answering. Rose knows.",
+    "planete": "I have fallen onto a planet of robots. A human may not walk around here unwrapped.",
+    "colis": "The robots obey the labels on parcels. Always.",
+    "accueil": "At Reception, there is a kiosk and a counter. The plug may be behind it.",
+    "affiche": "Article 0 says what a robot is, but the rain has washed it out. “The ink returns in dry weather.”",
+    "article0": "Article 0: “A robot is any agent who applies an instruction without asking why.” That is my contract.",
+    "zone": "The No-Corners Zone is for robots only. There is a human inside.",
+    "loic": "A human fell here twelve years ago, with a boat.",
+    "fuite": "Leaks are very common on this planet. Nobody is surprised by them.",
+    "ticket": "Failing the test three times earns a ticket for the counter.",
+    "plafond": "Stamp-7 has the plug, filed under “piece of ceiling”. He will only give it to a robot.",
+    "pieces": "To be a robot: the definition, a plate, a serial number and the technical inspection.",
+    "controle": "Technical inspection: drink oil, carry out an impossible order and show no emotion.",
+    "controle_ok": "Technical inspection passed. I have a leak, but they are very common.",
+    "numero": "Number 303, third class.",
+    "cadeaux": "Rivet only has things that fell from the sky. He dreams of something from down here.",
+    "echange": "Rivet will swap a plate for something that did not fall from the sky.",
+    "plaque": "I have the plate from a toaster. It is on nice and straight.",
+    "homologue": "I am a certified robot. The Zone is open to me, and I can claim the plug. I am missing a sentence, it seems.",
+    "fiche": "Claim slip: a claimant on one side of the counter, a lost property agent on the other.",
+    "agent": "A lost property agent is needed behind the counter. They are rare. I know one.",
+    "deuxcotes": "The plug has two sides: “empty” and “fill”.",
+    "bateau": "The Au Revoir is at Rivet’s. The front half, with its foghorn.",
+    "etoile": "A star is blinking in the ceiling: three short flashes, one long. I have seen that in writing.",
+    "dessins": "Loïc writes down the star’s blinks on the back of something. He would not say what.",
+    "armoire": "Something is poking out from behind Loïc’s wardrobe.",
+    "mere": "Loïc’s star is his mother’s lamp.",
+    "reclamer": "The plug is at Reception. Without it, there is no way back.",
+    "plan": "Free Loïc, plug the holes in the boat, put the plug back on its “fill” side. The sea will go up, and so will we.",
+    "preuves": "Three pieces of evidence that the shelter is damaging Loïc, and an order from him: that makes a form 3.",
+    "compteur": "Nanny has a sigh counter. It shows zero. To prove that it works, I need a very big sigh.",
+    "suivre": "Barnabé is coming with me. He is waiting in the Zone.",
+    "soupirs": "Evidence: the counter works. It did not count the hidden sighs.",
+    "bateaux": "Evidence: 4,383 boats drawn, one a day.",
+    "genou_su": "Loïc’s knee squeaks from lack of use. It needs an expert assessment.",
+    "ongles": "Loïc has blue paint under his fingernails. He does not want anybody looking behind the wardrobe.",
+    "bras": "Stamp-7’s seventh arm issues certificates. It needs to be shown the knee.",
+    "genou": "Evidence: one knee, never used, certified.",
+    "ordre": "Loïc has given an order. Article 2.",
+    "libre": "Form 3, accepted. Loïc is free, he is waiting at Rivet’s, by the boat.",
+    "trous": "The hull has three holes. I need three soft things.",
+    "coussins": "Loïc has given up his three cushions. I need somebody gentle to fit them.",
+    "etanche": "The Au Revoir is watertight.",
+    "demander": "Rose is asking whether her son is angry with her. I do not know. I must ask Loïc.",
+    "colere": "Loïc is angry with his mother. She could have said “stay”.",
+    "compter": "Loïc wonders what his mother did, all those evenings. It is written down somewhere.",
+    "pardon": "Loïc is no longer angry with her. Well, less. Tell Rose, through the horn.",
+    "sac_su": "Is he going home? His bag will tell.",
+    "sac": "Loïc’s bag is packed. No slippers: he is not going home, he is stopping by.",
+    "verite": "Rose knows. She has lowered the chain onto the square.",
+    "entonnoir": "According to Rivet, an upside-down umbrella is a funnel. There are a lot of umbrellas on the square.",
+    "retournes": "All the umbrellas are upside down, ready to send the sea back.",
+    "accrochee": "The plug is hooked onto the chain, “fill” side up.",
+    "epilogue": "The sea has been returned. There is still a receipt to sign."
+  },
+  "mensonge": {
+    "nage": {
+      "dit": "“I have swum twenty-five metres.”",
+      "faux": "I would need water, and twenty-five metres. The rules ask for nothing else.",
+      "vrai": "Now true. I was in the water, and it was moving."
+    },
+    "robot": {
+      "dit": "“I am a robot.”",
+      "faux": "I would need the definition, a plate, a number and a technical inspection.",
+      "vrai": "Now true, according to article 0. I read it twice."
+    },
+    "fils": {
+      "dit": "“Your son is not angry with you.”",
+      "faux": "That is for him to say. For now, he mostly says it is very nice here.",
+      "vrai": "Now true. Well, less false."
+    },
+    "haute": {
+      "dit": "“The tide is high.”",
+      "faux": "It is absent.",
+      "vrai": "It is back."
+    },
+    "reboucher": {
+      "dit": "“No.”",
+      "faux": "It is yes.",
+      "vrai": "It is no."
+    },
+    "poussiere": {
+      "dit": "“I have something in my eye.”",
+      "faux": "It is not something in my eye.",
+      "vrai": "It is something in my eye."
+    },
+    "emmener": {
+      "dit": "“No.”",
+      "faux": "It is yes.",
+      "vrai": "It is no."
+    },
+    "rentre": {
+      "dit": "“Yes, he is coming home.”",
+      "faux": "He is only passing through.",
+      "vrai": "He came home."
+    }
+  },
+  "choix": {
+    "drapeau": {
+      "haute": "The tide is high.",
+      "quelle": "What sea?",
+      "calme": "I have never seen a sea so calm."
+    },
+    "gaetan": {
+      "nage": "I have swum twenty-five metres.",
+      "course": "I am ready for the twenty-five metres.",
+      "trou": "I should like to go and see the hole.",
+      "reglement": "What do the rules say, exactly?",
+      "mer": "How does one swim without a sea?",
+      "metier": "What are you watching, exactly?",
+      "nager": "And you, do you swim a lot?"
+    },
+    "barnabe": {
+      "mer": "Are you disappointed?",
+      "sursis": "How are things in Sursis-le-Haut?",
+      "phare": "The lighthouse keeper will not open.",
+      "carte": "Would you lend me your postcard?",
+      "orteil": "I have a sea to introduce to you.",
+      "bouee": "Is that ring regulation issue?"
+    },
+    "solange": {
+      "chambre": "Do your rooms really have a sea view?",
+      "clients": "Do you have many guests?",
+      "baignoire": "Could I borrow a bath?",
+      "laquelle": "What does the brochure say, exactly?",
+      "phare": "Do you know the lighthouse keeper?"
+    },
+    "rose": {
+      "vingtetune": "At nine o’clock, who answered?",
+      "mer": "What happened to the sea?",
+      "attendre": "Are you expecting somebody?",
+      "famille": "Do you live here alone?"
+    },
+    "reboucher": {
+      "non": "No.",
+      "pourquoi": "Why shouldn’t I?",
+      "oui": "Yes."
+    },
+    "nounou": {
+      "libre": "Could you unwrap me?",
+      "humain": "Is there another human here?",
+      "marche": "What step?",
+      "articles": "Do you apply article 1?",
+      "pluie": "Does it rain often?"
+    },
+    "borne": {
+      "pietons": "There are no pedestrians on this planet.",
+      "toutes": "All of them.",
+      "humain": "I am a human being.",
+      "robot": "Beep.",
+      "laquelle": "Which one is the right answer?"
+    },
+    "tampon": {
+      "bonde": "I am looking for a plug, with a chain.",
+      "robot": "I am a robot.",
+      "epreuve": "I am here for the technical inspection.",
+      "definition": "What is the definition of a robot?",
+      "reclamer": "I have come to claim my plug.",
+      "formulaire3": "What about form 3?",
+      "metier": "You like your job."
+    },
+    "ordre": {
+      "obeir": "I obey.",
+      "refuser": "I refuse.",
+      "formulaire3": "Form 3."
+    },
+    "joue": {
+      "poussiere": "I have something in my eye.",
+      "pleure": "I believe I am crying.",
+      "fuite": "It is a leak."
+    },
+    "rivet": {
+      "bonjour": "Is your arm stuck?",
+      "cadeaux": "All this fell from the sky?",
+      "plaque": "I am looking for a robot plate.",
+      "parapluie": "Don’t you have an umbrella?"
+    },
+    "loic": {
+      "ici": "How did you get here?",
+      "casque": "Why the helmet?",
+      "etoile": "Do you often look at that star?",
+      "bateau": "The red boat at Rivet’s, is it yours?",
+      "partir": "I have the plug. Come along.",
+      "attendre": "Your mother is waiting for you."
+    },
+    "emmener": {
+      "non": "No.",
+      "lui": "You should be asking him.",
+      "oui": "Yes."
+    },
+    "barnabe3": {
+      "suivre": "I need you, for a sigh.",
+      "tombe": "Nothing broken?",
+      "rose": "And Rose, up there?",
+      "robots": "What do you make of the robots?"
+    },
+    "tampon3": {
+      "sortir": "How do we get Loïc out of the Zone?",
+      "genou": "I need to have a knee assessed.",
+      "troiscents": "Three hundred years is a long time.",
+      "quittance": "Do you know Mrs Quittance?"
+    },
+    "loic4": {
+      "ordre": "Do you want to get out? You have to say it.",
+      "genou": "You have a slight limp.",
+      "ongles": "You have paint under your fingernails.",
+      "ferme": "Will Nanny open up again?"
+    },
+    "nounou4": {
+      "formulaire": "I have three pieces of evidence and an order.",
+      "preuves": "Let him out.",
+      "vous": "And you, what will you do, if he leaves?",
+      "soupe": "What about that soup?"
+    },
+    "rivet3": {
+      "mer": "How does one send a sea upwards?",
+      "bateau": "We are borrowing your boat.",
+      "bras": "Still stuck?"
+    },
+    "loic3": {
+      "embarquer": "Everything is ready. All aboard.",
+      "coussins": "There are three holes in your boat.",
+      "mere": "Your mother is asking if you are angry with her.",
+      "mere2": "And now?",
+      "apres": "And where will you go next?",
+      "gravite": "How do you feel?"
+    },
+    "corne3": {
+      "fils": "No, he is not angry with you.",
+      "meteo": "How is the weather up there?",
+      "oui": "Yes.",
+      "demande": "I do not know.",
+      "passe": "He is coming to see you."
+    },
+    "cote": {
+      "vidange": "“Empty” side up",
+      "remplissage": "“Fill” side up"
+    }
+  },
+  "cible": {
+    "hotel": "The Grand Hôtel des Flots",
+    "friterie": "The chip stand",
+    "bateaux": "The stranded boats",
+    "trou": "The hole, in the distance",
+    "phare": "The lighthouse",
+    "drapeau": "The flag",
+    "panneau": "The bathing sign",
+    "chateau": "The sandcastle",
+    "coquillage": "A big seashell",
+    "baignoire": "The bath",
+    "pedalo": "The wheeled pedalo",
+    "barnabe": "Barnabé",
+    "gaetan": "Gaétan, swimming instructor",
+    "sortie_friterie": "The beach",
+    "friteuse": "The fryer",
+    "ardoise": "The slate",
+    "vinaigre": "The vinegar",
+    "entonnoir": "The chip funnels",
+    "gros_sel": "The coarse salt",
+    "mouette": "The seagull",
+    "sortie_hall": "The beach",
+    "cles": "The forty keys",
+    "sonnette": "The bell",
+    "registre": "The guest book",
+    "fenetre": "The window of room 12",
+    "robinet": "The tap",
+    "bain_hotel": "The claw-foot bath",
+    "solange": "Solange, manager",
+    "sortie_phare": "The beach",
+    "lampe": "The lamp",
+    "fenetre_phare": "The bay, by night",
+    "anneau": "The ring in the wall",
+    "tableau": "The picture",
+    "journal": "The logbook",
+    "rose": "Rose, lighthouse keeper",
+    "sortie_trou": "The beach",
+    "chaine": "The broken chain",
+    "gouffre": "The hole",
+    "rose2": "Rose",
+    "accueil": "Reception",
+    "boutique": "Rivet’s shop",
+    "zone": "The No-Corners Zone",
+    "ciel": "The hole in the sky",
+    "affiche": "The regulations",
+    "colis": "A parcel",
+    "sardines": "A tin of sardines",
+    "passants": "A robot under an umbrella",
+    "nounou": "Nanny Prime",
+    "nounou3": "Nanny Prime",
+    "nounou2": "Nanny Prime",
+    "sortie_accueil": "The square",
+    "porte_parapluies": "The umbrella stand",
+    "attente": "The queue",
+    "tableau_attente": "The call board",
+    "seau_accueil": "The leak",
+    "borne": "The Kiosk",
+    "tube": "The pneumatic tube",
+    "rayons": "The shelves",
+    "derriere": "The other side of the counter",
+    "tampon": "Stamp-7, at the counter",
+    "sortie_rivet": "The square",
+    "etagere": "The gifts from the sky",
+    "coque": "The red boat",
+    "corne_bateau": "The foghorn",
+    "rivet": "Rivet, junk dealer",
+    "sortie_zone": "The square",
+    "fourchette": "The fork",
+    "lit": "The bed",
+    "hublot": "The porthole",
+    "armoire": "The wardrobe",
+    "loic": "Loïc",
+    "accueil3": "Reception",
+    "boutique3": "Rivet’s shop",
+    "zone3": "The No-Corners Zone",
+    "affiche3": "The regulations",
+    "eau3": "The sea, ankle-deep",
+    "ciel3": "The hole in the sky",
+    "chaine3": "Rose’s chain",
+    "passants3": "A robot under an umbrella",
+    "barnabe3": "Barnabé",
+    "sortie_accueil3": "The square",
+    "attente3": "The queue",
+    "seau3": "The leak",
+    "tube3": "The pneumatic tube",
+    "borne3": "The Kiosk",
+    "tampon3": "Stamp-7, at the counter",
+    "sortie_rivet3": "The square",
+    "coque3": "The red boat",
+    "corne3": "The foghorn",
+    "sac3": "Loïc’s bag",
+    "rivet3": "Rivet, junk dealer",
+    "loic3": "Loïc",
+    "nounou5": "Nanny Prime",
+    "sortie_zone3": "The square",
+    "armoire3": "The wardrobe",
+    "dessins3": "Loïc’s boats",
+    "compteur": "The counter",
+    "loic4": "Loïc",
+    "barnabe4": "Barnabé",
+    "nounou4": "Nanny Prime",
+    "mer6": "The sea",
+    "barnabe6": "Barnabé",
+    "solange6": "Solange",
+    "loic6": "Loïc",
+    "gaetan6": "Gaétan",
+    "nounou6": "Nanny Prime",
+    "rose6": "Rose"
+  },
+  "verbe": {
+    "hotel": {
+      "use": "Go in"
+    },
+    "friterie": {
+      "use": "Go up to the counter"
+    },
+    "trou": {
+      "use": "Go there"
+    },
+    "phare": {
+      "use": "Knock on the door"
+    },
+    "chateau": {
+      "take": "Take the bucket"
+    },
+    "coquillage": {
+      "take": "Pick up"
+    },
+    "baignoire": {
+      "use": "Get in"
+    },
+    "pedalo": {
+      "use": "Hitch up"
+    },
+    "sortie_friterie": {
+      "use": "Go back"
+    },
+    "friteuse": {
+      "take": "Try a chip"
+    },
+    "sonnette": {
+      "use": "Ring"
+    },
+    "robinet": {
+      "use": "Turn on"
+    },
+    "bain_hotel": {
+      "take": "Borrow"
+    },
+    "sortie_hall": {
+      "use": "Go out"
+    },
+    "sortie_phare": {
+      "use": "Go out"
+    },
+    "anneau": {
+      "use": "Pull"
+    },
+    "journal": {
+      "take": "Take away"
+    },
+    "sortie_trou": {
+      "use": "Go back"
+    },
+    "chaine": {
+      "use": "Pull"
+    },
+    "gouffre": {
+      "use": "Call out"
+    },
+    "lampe": {
+      "use": "Adjust"
+    },
+    "accueil": {
+      "use": "Go in"
+    },
+    "boutique": {
+      "use": "Go in"
+    },
+    "zone": {
+      "use": "Go in"
+    },
+    "ciel": {
+      "use": "Jump"
+    },
+    "colis": {
+      "take": "Take away"
+    },
+    "sortie_accueil": {
+      "use": "Go out"
+    },
+    "porte_parapluies": {
+      "take": "Borrow"
+    },
+    "tube": {
+      "use": "Write to Mrs Quittance"
+    },
+    "rayons": {
+      "take": "Help yourself"
+    },
+    "derriere": {
+      "use": "Go behind it"
+    },
+    "sortie_rivet": {
+      "use": "Go out"
+    },
+    "corne_bateau": {
+      "use": "Blow"
+    },
+    "sortie_zone": {
+      "use": "Go out"
+    },
+    "lit": {
+      "use": "Sit down"
+    },
+    "armoire": {
+      "use": "Push"
+    },
+    "accueil3": {
+      "use": "Go in"
+    },
+    "boutique3": {
+      "use": "Go in"
+    },
+    "zone3": {
+      "use": "Go in"
+    },
+    "eau3": {
+      "use": "Swim"
+    },
+    "chaine3": {
+      "use": "Pull"
+    },
+    "sortie_accueil3": {
+      "use": "Go out"
+    },
+    "tube3": {
+      "use": "Write to Mrs Quittance"
+    },
+    "sortie_rivet3": {
+      "use": "Go out"
+    },
+    "corne3": {
+      "use": "Blow"
+    },
+    "sortie_zone3": {
+      "use": "Go out"
+    },
+    "armoire3": {
+      "use": "Push"
+    },
+    "compteur": {
+      "use": "Tap"
+    },
+    "mer6": {
+      "use": "Swim"
+    }
+  },
+  "objet": {
+    "bonde": "Limpet-covered plug",
+    "bonde_lue": "Lighthouse plug",
+    "etiquettes": "Labels",
+    "recu": "Receipt to be signed",
+    "vinaigre": "Vinegar",
+    "entonnoir": "Chip funnel",
+    "coquillage": "Big seashell",
+    "corne": "Home-made foghorn",
+    "carte": "Barnabé’s postcard",
+    "seau": "Bucket",
+    "seau_plein": "Bucket of water",
+    "sel": "Coarse salt",
+    "page": "Page from the logbook",
+    "brevet": "Swimming certificate",
+    "papier_bulle": "Bubble wrap",
+    "ticket": "Ticket no. 5",
+    "parapluie": "Reception umbrella",
+    "sardines": "Sardines in oil",
+    "plaque": "GP-12 plate",
+    "fiche": "Claim slip",
+    "fiche_signee": "Half-signed claim slip",
+    "dessins": "Drawings of boats",
+    "bras": "Seventh arm",
+    "certificat": "Knee certificate",
+    "coussins": "Three cushions"
+  },
+  "usage": {
+    "bonde": "Scrape",
+    "etiquettes": "Label",
+    "recu": "Sign",
+    "vinaigre": "Taste",
+    "entonnoir": "Try on",
+    "coquillage": "Listen",
+    "corne": "Blow",
+    "seau_plein": "Drink",
+    "sel": "Taste",
+    "papier_bulle": "Pop a bubble",
+    "parapluie": "Open",
+    "sardines": "Taste",
+    "fiche": "Sign",
+    "bras": "Shake hands",
+    "coussins": "Sit on them"
+  },
+  "but": {
+    "proprio": {
+      "titre": "Return the plug",
+      "drapeau": {
+        "nom": "Get the green flag raised",
+        "fait": "The flag is green.",
+        "calme": "Green means “calm sea”. Ask yourself whether it isn’t, really."
+      },
+      "inscription": {
+        "nom": "Read what is written on the plug",
+        "fait": "The plug comes from the lighthouse.",
+        "verser": "I have vinegar and limpets. They only need to be introduced.",
+        "vinaigre": "Limpets fear nothing but vinegar. You find it where people eat chips."
+      },
+      "phare": {
+        "nom": "Get the lighthouse opened",
+        "fait": "Rose opened the door.",
+        "souffler": "I have a horn. The lighthouse door is waiting for a boat.",
+        "assembler": "A shell for the sound, a funnel for the power. Use them together.",
+        "bateau": "Rose is waiting for a boat. I could imitate its horn: there is a big seashell on the beach, and a funnel at the chip stand.",
+        "frapper": "Rose lives in the lighthouse. Start by knocking."
+      },
+      "aveu": {
+        "nom": "Find out who is answering",
+        "fait": "I have the page: “9 pm, he answered.”",
+        "demander": "The lamp lights the hole, the logbook mentions somebody. Ask Rose who.",
+        "regarder": "Rose keeps changing the subject. The lamp and the logbook do not talk about the weather.",
+        "montrer": "Show Rose what is engraved on the plug.",
+        "ouvrir": "Get into the lighthouse with a readable plug."
+      }
+    },
+    "brevet": {
+      "titre": "Get the certificate",
+      "baignoire": {
+        "nom": "Find somewhere to swim",
+        "fait": "Solange is lending her bath.",
+        "coller": "I have a very fine sea view in my satchel. The window of room 12 has none.",
+        "carte": "“Sea view.” Any sea. Barnabé has one, a small one, with a stamp.",
+        "hotel": "There is a bath at the Grand Hôtel. Speak to the manager."
+      },
+      "mer": {
+        "nom": "Make a sea",
+        "fait": "The sea is ready. It has feet.",
+        "crier": "Water, salt. Barnabé dreams of dipping a toe.",
+        "saler": "It is still fresh water. The chip stand has coarse salt.",
+        "verser": "The bucket is full, the bath is empty. That can be arranged.",
+        "remplir": "There is a tap in room 12.",
+        "seau": "To fill the bath, I need a bucket. A castle is guarding one.",
+        "recette": "According to Gaétan: water, salt and somebody shouting. But first, something to put it in."
+      },
+      "metres": {
+        "nom": "Swim twenty-five metres",
+        "fait": "I have the certificate.",
+        "gaetan": "Everything is hitched up. Tell Gaétan I am ready.",
+        "atteler": "The rules do not say who does the moving. The pedalo has wheels.",
+        "reglement": "First the sea, then the metres."
+      }
+    },
+    "guichet": {
+      "titre": "Find the plug",
+      "sortir": {
+        "nom": "Get out of the wrapping",
+        "fait": "I was delivered, then unwrapped.",
+        "colis": "The robots obey parcel labels. I am a parcel, and I have labels."
+      },
+      "ticket": {
+        "nom": "Get a ticket for the counter",
+        "fait": "I failed three times. That was the right way.",
+        "borne": "The Kiosk accepts no answers. Keep answering honestly."
+      },
+      "parler": {
+        "nom": "Find out how to become a robot",
+        "fait": "It takes four things.",
+        "robot": "Tell Stamp-7 that I am a robot. He will tell me what is missing.",
+        "numero": "Without a ticket, Stamp-7 sees nobody."
+      }
+    },
+    "robot": {
+      "titre": "Become a robot",
+      "definition": {
+        "nom": "The definition",
+        "fait": "Article 0 is readable. It sounds like me.",
+        "tenir": "I have a dry umbrella. The poster needs it more than I do.",
+        "secher": "The ink returns in dry weather. I have to make some: Reception lends umbrellas.",
+        "affiche": "The regulations are posted on the square."
+      },
+      "plaque": {
+        "nom": "A plate",
+        "fait": "I have the plate from a toaster.",
+        "bulle": "Rivet will swap one for something made here, not fallen from the sky. I was wrapped in something from here."
+      },
+      "numero": {
+        "nom": "A serial number",
+        "fait": "Number 303.",
+        "tube": "Mrs Quittance numbers everything, even her agents. There is a pneumatic tube at Reception."
+      },
+      "controle": {
+        "nom": "The technical inspection",
+        "fait": "No emotions. One leak.",
+        "calin": "Last test: no emotions. There is a word at Reception for things that drip.",
+        "ordre": "“Do not obey this order.” The regulations, on the square, provide a form for contradictions.",
+        "sardines": "I have sardines, therefore oil. Drink some in front of Stamp-7.",
+        "huile": "I have to drink oil. The sea dropped a tin on the square."
+      },
+      "dire": {
+        "nom": "Say it without blushing",
+        "fait": "I am a robot. With a stamp.",
+        "pret": "I have all four things. Tell Stamp-7 again.",
+        "avant": "First, the four things."
+      }
+    },
+    "fils": {
+      "titre": "Go back up, both of us",
+      "etoile": {
+        "nom": "Talk to the human in the Zone",
+        "fait": "Loïc knows who makes the star blink.",
+        "page": "Loïc is watching a star. I have the page that says what it is."
+      },
+      "bonde": {
+        "nom": "Get the plug back",
+        "fait": "I have the plug. It has two sides.",
+        "guichet": "A lost property agent is needed behind the counter. There is one in front of it.",
+        "signer": "Sign the slip, on the claimant’s side.",
+        "reclamer": "I am a robot, I have the right to make a claim. See Stamp-7."
+      },
+      "partir": {
+        "nom": "Offer Loïc a way home",
+        "fait": "Nanny asked a question.",
+        "loic": "I have the plug, and Loïc knows. Tell him to come.",
+        "avant": "First I need the plug, and he needs a reason to leave."
+      }
+    },
+    "preuves": {
+      "titre": "Free Loïc",
+      "soupirs": {
+        "nom": "Prove that the sigh counter works",
+        "fait": "Barnabé sighed enough for two.",
+        "mer": "Barnabé is in the Zone. Talk to him about the sea, once it has gone.",
+        "barnabe": "I need an enormous sigh. Barnabé has experience: speak to him, on the square.",
+        "compteur": "Nanny has a counter on her front. Take a look at it."
+      },
+      "dessins": {
+        "nom": "Find what Loïc is hiding",
+        "fait": "One boat a day.",
+        "pousser": "There is something behind the wardrobe."
+      },
+      "genou": {
+        "nom": "Get the damage certified",
+        "fait": "One knee, never used.",
+        "bras": "Show Loïc’s knee to Stamp-7’s arm.",
+        "tampon": "For a certificate, see Stamp-7.",
+        "loic": "Loïc has a slight limp. Ask him about it."
+      },
+      "ordre": {
+        "nom": "Get an order from Loïc",
+        "fait": "He said it. Politely.",
+        "demander": "I have seen his boats. Ask him if he wants to get out.",
+        "avant": "He keeps saying it is very nice. What he is hiding says otherwise."
+      },
+      "formulaire": {
+        "nom": "Fill in a form 3",
+        "fait": "Accepted.",
+        "nounou": "I have three pieces of evidence and an order. Speak to Nanny.",
+        "avant": "Article 1 versus article 2. I need three pieces of evidence and one order."
+      }
+    },
+    "retour": {
+      "titre": "Send the sea back",
+      "coque": {
+        "nom": "Mend the boat",
+        "fait": "Three holes, three cushions.",
+        "nounou": "The cushions will not stay put for me. Somebody here knows how to tuck things in.",
+        "coussins": "Three holes. Loïc is still wearing something soft.",
+        "coque": "Take a look at the hull, at Rivet’s."
+      },
+      "pardon": {
+        "nom": "Answer Rose: is he angry with her?",
+        "fait": "Less.",
+        "redire": "Loïc has answered. Tell Rose, through the horn.",
+        "page": "Loïc would like to know what his mother did all those evenings. I have a page about that.",
+        "loic": "Loïc is the one to ask.",
+        "corne": "The boat’s horn can be heard up there."
+      },
+      "verite": {
+        "nom": "Answer Rose: is he coming home?",
+        "fait": "He is stopping by. She knows.",
+        "dire": "I have seen the bag. Tell Rose the truth, through the horn.",
+        "sac": "You can always tell from a bag. Loïc’s is by the boat.",
+        "avant": "One question at a time."
+      },
+      "bonde": {
+        "nom": "Put the plug back",
+        "fait": "It is hooked on, the right way round.",
+        "cote": "A chain is hanging from the sky, over the square. The plug has two sides.",
+        "avant": "It is too high for me. I would need Rose to send her chain."
+      },
+      "parapluies": {
+        "nom": "Make the water go up",
+        "fait": "An upside-down umbrella is a funnel.",
+        "etiquettes": "An upside-down umbrella is a funnel. The robots obey labels.",
+        "avant": "Rivet knows all about falling things. And somebody will have to pull, up there."
+      }
+    }
+  },
+  "ciel": {
+    "tombe": "Odilon falls from the sky, between a mackerel and half a chair.",
+    "humain": "A human! Don’t move. Don’t breathe too hard. You touched the ground with your body.",
+    "proche": "It was the nearest thing I had.",
+    "emballez": "He’s talking after a fall! Wrap him up.",
+    "emballe": "And now I am wrapped. I have never been on this side of a parcel.",
+    "regard": "A hole in the sky, and the sea falling out of it. From here, it is a leak in the ceiling.",
+    "sauter": "I jump. I am three kilometres short.",
+    "objet": "The sky has returned enough to me for one day."
+  },
+  "emballe": {
+    "coince": "I am wrapped up to the chin. The robots do not let a parcel wander around without an address.",
+    "colle": "“Fragile. Deliver to Reception.” I stick it on my stomach.",
+    "porte": "Four robots stop, read, stand to attention, and carry Odilon off at arm’s length.",
+    "pose": "They set him down at the counter. They sign for him. They unwrap him.",
+    "garde": "I shall keep the bubble wrap. Good packaging is never finished."
+  },
+  "accueil": {
+    "regard": "Reception. The door is open. It is the queue that is closed."
+  },
+  "porte": {
+    "objet": "One does not slide that under a door. Especially without knowing who sweeps."
+  },
+  "boutique": {
+    "regard": "“Rivet’s, gifts from the sky.” An odd name for a junk shop."
+  },
+  "zone": {
+    "regard": "A round, soft door. “No-Corners Zone. Human inside. Do not shake.”",
+    "robots": "Robots only, dear. We already have our full set of humans in there.",
+    "robots2": "A full set. So there is one.",
+    "plaque": "A plate is not enough. Reception has to believe it too."
+  },
+  "affiche": {
+    "regard": "The regulations. Article 1: do not damage the human. Article 2: obey the human, unless it damages them. Article 3: if 1 and 2 contradict each other, fill in form 3.",
+    "effacee": "At the bottom there is an article 0. The rain has washed it out. “The ink returns in dry weather”, says a note. There is no dry weather here.",
+    "tenir": "I hold the umbrella over the poster. And I wait. I was trained for this.",
+    "seche": "The paper dries. The ink rises.",
+    "article0": "“A robot is any agent who applies an instruction without asking why.”",
+    "assis": "He reads it again. He sits down for a moment.",
+    "contrat": "That is my contract. Word for word. It even has the same mistake.",
+    "lue": "Article 0. “Without asking why.” I did not ask why.",
+    "bulle": "It would protect against knocks, not water. I need something higher up, with a handle.",
+    "etiquette": "Regulations that need a label are poor regulations.",
+    "objet": "I do not pin things on regulations. That is the article I know best."
+  },
+  "colis": {
+    "regard": "A parcel, labelled “This way up”, with an arrow.",
+    "retourne": "A robot walks by, sees the arrow pointing sideways, and turns it over with infinite care. Then it salutes the label.",
+    "prendre": "It is addressed to somebody else. I only take what is lost.",
+    "etiquette": "It already has one, and here people read them. I should be thinking of myself instead.",
+    "objet": "It is closed, labelled, right side up. A happy parcel."
+  },
+  "sardines": {
+    "sol": "A tin of sardines in oil, fallen from the sea. With a great deal of oil.",
+    "prendre": "Lost, with no owner, in its own box. The ideal file.",
+    "objet": "I would rather not wake it up with that.",
+    "regard": "Sardines in oil. They fell from the sea, and they look offended.",
+    "manger": "No. And the oil might come in handy."
+  },
+  "passants": {
+    "regard": "Robots under umbrellas. They have been waiting for the rain to stop for twelve years, without complaining.",
+    "un": "It is raining. That has been noted.",
+    "deux": "It did not rain, before. We had no topic of conversation.",
+    "trois": "The sky leaks. We filed a request. It is wet.",
+    "etiquette": "“Robot.” It salutes the label, then salutes itself.",
+    "objet": "It thanks me, puts the object on the ground, and brings it back to me. I think it is a game."
+  },
+  "nounou": {
+    "regard": "An enormous gentle machine, with four arms, an apron and an umbrella. On her front, a counter stays at zero.",
+    "salut": "Stay nice and warm in your wrapping. Everything is fine. Everything is very dangerous.",
+    "deballe": "Unwrapped! Unsupervised! Mind the step. There is no step. Mind it anyway.",
+    "robot": "Good morning, colleague. You look like a human, but it says you aren’t. What a relief.",
+    "page": "Paper. It cuts. Put it away, please, with the edge towards you. No, towards nobody.",
+    "sardines": "Bones! You there, sardines, I’ve got my eye on you.",
+    "parapluie": "Good, you’re covering up. But the tip, dear. The tip.",
+    "bulle": "That’s your wrapping! Some of it is missing. You’ve been popping bubbles without a helmet.",
+    "brevet": "“In water.” In. Water. Sit down, I’ll dry you off.",
+    "plaque": "The corners are sharp. I can round them off for you.",
+    "etiquettes": "“Fragile.” Everybody is. Very perceptive.",
+    "objet": "You, the object, I’ve seen you. No sudden movements.",
+    "q_libre": "Could you unwrap me? I have an object to find.",
+    "r_libre": "Out of the question. A human who walks about is a human who trips.",
+    "r_libre2": "Don’t you worry. Here, everything that’s wrapped gets where it’s going, as long as it’s written on it.",
+    "q_humain": "Is there another human here?",
+    "r_humain": "Mine! He fell twelve years ago, with a boat. He hasn’t had a single bruise since. Not one.",
+    "q_marche": "What step?",
+    "r_marche": "The one that wasn’t built. I refused the permit.",
+    "q_articles": "Do you apply article 1?",
+    "r_articles": "“A human must not be damaged.” I apply it in the morning, in the evening and during the nap.",
+    "q_pluie": "Does it rain often?",
+    "r_pluie": "Only once. But for twelve years."
+  },
+  "rangement": {
+    "regard": "Umbrellas, left by the entrance. They have been here so long that they have dried.",
+    "prendre": "“Borrow and return.” I am borrowing. It says so.",
+    "assez": "I have already taken one. Two umbrellas is a collection.",
+    "objet": "This is for things that drip."
+  },
+  "attente": {
+    "regard": "A robot, waiting, with a number and some cobwebs. The spider has a number too.",
+    "demande": "Have you been waiting long?",
+    "un": "One hundred and ten years. I am number 4. They keep calling me, but I am checking that it is really me.",
+    "deux": "After you, after you. I would not want to rush.",
+    "trois": "I have forgotten what I came to ask. I hope it was important.",
+    "ticket": "A brand new ticket! Look how white it is.",
+    "objet": "Is it my turn? No? Good."
+  },
+  "numero": {
+    "regard": "“Now serving: no. 4.” The 4 has cobwebs on it. The 5 has not been printed yet.",
+    "objet": "I am not going to add information. It has taken a hundred and ten years to digest the first one."
+  },
+  "fuite": {
+    "regard": "A leak in the ceiling, with a bucket under it. A label: “Leak no. 1. Reported.” Apparently they are very common.",
+    "objet": "The bucket has one mission. Let us not distract it."
+  },
+  "borne": {
+    "regard": "A reception kiosk, bolted to the floor. “Prove that you are not a robot.” In a city of robots.",
+    "un": "Prove that you are not a robot. Select all squares containing a pedestrian crossing.",
+    "deux": "Next question. Say something a robot would not say.",
+    "trois": "Last question. Choose the right answer. Take your time. I have mine.",
+    "encore": "Hello! You again! Still not a human? Wonderful.",
+    "ticket": "That is my ticket. Pretty, isn’t it? I had never given one away.",
+    "plaque": "A plate! Exactly what a robot would have.",
+    "objet": "This object is not a pedestrian crossing. Test failed. Try again?",
+    "pietons": "There are none. There are no pedestrians on this planet.",
+    "pietons2": "That is exactly what a robot would say. Test failed.",
+    "toutes": "All of them.",
+    "toutes2": "You did not look. It took me ages to draw those. Try again.",
+    "humain": "I am a human being. I have a knee that predicts rain.",
+    "humain2": "It has been raining for twelve years. Test failed. Would you like to try again? You may try again. I have all day.",
+    "robot": "Beep.",
+    "robot2": "That is hurtful. And a poor impression.",
+    "laquelle": "Which one is the right answer?",
+    "avoue": "There isn’t one. There never was.",
+    "ennui": "When people pass, they leave. When they fail, they try again. We chat. Do you see?",
+    "revenir": "Perfectly. I shall come back and fail again.",
+    "ticket_donne": "Really? Here. Three failures, one ticket for the counter. It’s in the rules, I just never told anybody."
+  },
+  "tube": {
+    "regard": "A pneumatic tube. Same make as ours. So they have branches everywhere.",
+    "rien": "I would gladly write to Mrs Quittance. But she hates letters without a subject.",
+    "demande": "“Dear Madam, do I have a number? Yours sincerely, Passavant.”",
+    "matricule": "“Agent Passavant, number 303, third class. In service for eleven thousand three hundred and twelve days. Never late. Early once.”",
+    "pied": "“Footnote: I am told that you fell from a ceiling. Wear a hat.”",
+    "trois": "303. I always knew I was somebody. I did not know I was the three hundred and third.",
+    "deja": "I have my number. A second question, and she would think I was getting attached.",
+    "etiquette": "The labels came from there. They look pleased to see the tube again.",
+    "objet": "Mrs Quittance would send it back, with a form around it."
+  },
+  "rayons": {
+    "regard": "Thousands of objects, labelled, filed, dusted. I feel a little warm.",
+    "classe": "In order of falling, then in order of regret.",
+    "prendre": "Not without a slip. You’d be disappointed if I said yes.",
+    "objet": "I am not going to mix my things with his. One day, perhaps."
+  },
+  "derriere": {
+    "regard": "The other side of the counter. There is an empty chair, a pen, and an unobstructed view of me.",
+    "passer": "I have nothing to process. One does not sit behind a counter for pleasure. Not in front of witnesses.",
+    "vide": "The claimant has not filled in his part. The claimant is me. I shall have to send myself away.",
+    "passe": "Odilon goes round the counter, sits down, and looks at the empty chair opposite.",
+    "bonjour": "Good morning, sir. What can I do for you? A plug, you say.",
+    "bonjour2": "With a chain. And some attachment.",
+    "preuve": "Do you have proof? It is engraved. You seem honest to me.",
+    "confiance": "Thank you. Nobody had ever told me that from this side.",
+    "double": "Filled in on both sides. Signed by both parties. It is the most beautiful slip of my career.",
+    "deuxcotes": "Here it is. Clean, no limpets. Well now: one side says “empty”, the other says “fill”.",
+    "objet": "Behind a counter, one only accepts slips."
+  },
+  "tampon": {
+    "regard": "A desk on wheels, with a clock for a face and seven stamping arms. I have never seen anything so tidy.",
+    "numero": "No number, no counter. Your visit is refused. Thank you for coming, it was very pleasant.",
+    "salut": "Found Property Office, Stamp-7. I am listening, in alphabetical order.",
+    "salut2": "Your turn. Your turn again. I do love saying that.",
+    "ticket": "I validate it. I validate it again. Sorry, it’s nerves.",
+    "sardines": "First-pressing oil. I am not allowed to accept gifts. Put it down slowly.",
+    "fiche_vide": "Your part is empty. Sign first, on the claimant’s side.",
+    "fiche_agent": "It still needs the signature of a lost property agent, on the other side of the counter. We’d need one. They are rare.",
+    "brevet": "A round stamp! In blue ink! Sorry. I need a moment.",
+    "recu": "It isn’t signed. Don’t give up. I’ve been waiting for a form for three hundred years.",
+    "plaque": "“GP-12.” It is genuine. It was used to make toast, but in earnest.",
+    "page": "A page torn from a register. I feel for the register.",
+    "etiquettes": "You have your own? Bound in twenties? With the little reinforced hole?",
+    "etiquettes2": "The little reinforced hole.",
+    "objet": "That is not a form. Your request is refused. Thank you for making it.",
+    "q_bonde": "I am looking for a plug, with a chain. It fell this morning.",
+    "r_bonde": "I have it. Filed under “piece of ceiling”. I can only hand it over to a robot: a human would pinch himself.",
+    "q_controle": "I am here for the technical inspection.",
+    "r_controle": "Three tests. Drink some oil, carry out an order, and have no emotions.",
+    "q_definition": "What is the definition of a robot?",
+    "r_definition": "Article 0 of the regulations. It’s posted on the square. It got wet. Somebody ought to dry it.",
+    "q_reclamer": "I am a robot, and I have come to claim my plug.",
+    "r_reclamer": "Here is the slip. The claimant fills it in on one side of the counter. A lost property agent signs it on the other. We’d need an agent. They are rare.",
+    "q_formulaire3": "What about form 3?",
+    "r_formulaire3": "For when article 1 and article 2 contradict each other. It has never happened. I’ve been waiting for it for three hundred years.",
+    "r_formulaire3b": "I have the “Accepted” stamp in a little box. I open it on Sundays.",
+    "q_metier": "You like your job.",
+    "r_metier": "Everything has its place. When you find it, there is a little silence. Do you know it?",
+    "metier2": "I know it."
+  },
+  "robot": {
+    "faux": "I am a ro… a ro… a roving returner of objects.",
+    "refus": "That exists, but it isn’t a robot. Refused. Thank you, it was very pleasant.",
+    "pieces": "To be a robot, you need four things: match the definition, wear a plate, have a serial number, if you have one, and pass the technical inspection.",
+    "vrai": "I am a robot.",
+    "verifie": "Article 0, compliant. Plate, screwed on. Number 303. Inspection, passed. Received.",
+    "homologue": "You are a robot. The Zone is open to you. You may claim, file and rust freely.",
+    "piece": "One remark. You have a part missing. A sentence. Used. Handed in.",
+    "sans": "Can one live without it?",
+    "deja": "You already do."
+  },
+  "controle": {
+    "huile_test": "First test: drink some oil. You must bring your own.",
+    "huile": "I drink the oil from the sardines. They are watching me.",
+    "gout": "My joints thank you. My stomach is drafting a complaint.",
+    "recu": "Drunk. Received.",
+    "assez": "You have drunk. A robot does not have seconds.",
+    "ordre": "Second test. Carry out this order: “Do not obey this order.”",
+    "emotion": "Last test. No emotions.",
+    "courageux": "You were very brave, in your wrapping. Has anybody ever told you that?",
+    "non": "No.",
+    "joue": "Something is running down your cheek."
+  },
+  "ordre": {
+    "obeir": "I obey.",
+    "obeir2": "Then you don’t obey. So you do. I’m starting to overheat. Try again.",
+    "refuser": "I refuse.",
+    "refuser2": "Then you have just obeyed. A robot would have found the right form. Try again.",
+    "formulaire3": "Two instructions that contradict each other? Form 3.",
+    "beau": "That is… that is the most beautiful answer anybody has ever given me. Received."
+  },
+  "joue": {
+    "poussiere": "I have a spe… a spe… a special moment going on.",
+    "poussiere2": "Meaning what? Be specific. It’s a small box.",
+    "pleure": "I believe I am crying.",
+    "pleure2": "An emotion! I didn’t hear that. I was setting the time. Let’s start again.",
+    "fuite": "It is a leak.",
+    "repandu": "They are very common here. Received.",
+    "sage": "What a good little robot."
+  },
+  "etagere": {
+    "regard": "Half a chair, some fish, a lamp, a lifebelt. Everything the sea has lost, lovingly arranged.",
+    "prendre": "Hands off, guv, that’s my collection! Twenty-year guarantee and no refunds!",
+    "etiquette": "No labels! It ruins the magic of a gift!",
+    "objet": "This shelf is for fallen things only."
+  },
+  "coque": {
+    "regard": "The front half of a red boat. The “Au Revoir”. A little plate says “Port-Bernique”.",
+    "cadeau": "My biggest gift! Fell twelve years ago, with a young man inside. Nanny kept the young man.",
+    "objet": "That is not seaworthy. Then again, neither is the boat."
+  },
+  "corne_bateau": {
+    "regard": "A foghorn. A real one. The brass is worn where the hand goes.",
+    "non": "Only at nine in the evening, and only Nanny’s lad. It’s sacred.",
+    "objet": "I do not block horns. Somebody may be counting on it."
+  },
+  "rivet": {
+    "regard": "A small rusty robot, one arm in the air. He is saying hello, and he is stuck that way.",
+    "salut": "Step right up! It all falls from the sky, and it’s all staying here!",
+    "salut2": "The sky’s been spoiling me again. It sent me half a chair!",
+    "bulle": "Bubble wrap. Made here, on your planet, by robots.",
+    "fabrique": "It didn’t fall? Not at all? Somebody made it ON PURPOSE?",
+    "emu": "First gift anybody’s ever handed me. Hang on, I can’t lower my arm. There. I’m crying rust.",
+    "plaque": "Here, take my Sunday plate. “GP-12.” Came off a tremendous toaster.",
+    "grillepain": "I shall wear it as it did. Warmly, and without burning anything.",
+    "tombe": "Pretty, but it fell from up there, with you. Everything I’ve got comes from up there. I’ve got my arms full. Well, my arm.",
+    "etiquettes": "Price tags? Heavens, no! You don’t put a price on a gift.",
+    "parapluie": "I see what you’re up to. That’s one of Reception’s umbrellas, it has to go back.",
+    "ticket": "The Kiosk gave you that? You? And there’s me waving to her every day!",
+    "rends": "Oh no, you keep it! Gifts don’t go back up.",
+    "objet": "Did it fall from a height? Then I’ve already got one.",
+    "q_bonjour": "Is your arm stuck?",
+    "r_bonjour": "Nine years now! I was waving at a cloud. Ever since, everybody waves back. I wouldn’t change it for the world.",
+    "q_cadeaux": "All this fell from the sky?",
+    "r_cadeaux": "Gifts! The sky’s thinking of me. Its aim’s bad, but it’s thinking of me.",
+    "r_cadeaux2": "Everything I’ve got comes from up there. Just once, I’d like something from down here.",
+    "q_plaque": "I am looking for a robot plate.",
+    "r_plaque": "I’ve got one off a toaster! But I don’t sell, I swap. For something that did NOT fall from the sky.",
+    "q_parapluie": "Don’t you have an umbrella?",
+    "r_parapluie": "And miss a gift? Not on your life."
+  },
+  "fourchette": {
+    "regard": "A fork under a glass dome. “Danger.” It seems to have got the message.",
+    "prendre": "I reach out. A siren begins to think about it. I withdraw my hand.",
+    "objet": "It is in solitary. Let it serve its time."
+  },
+  "lit": {
+    "regard": "A bed so soft you would probably need a rope to get out of it. There is a rope.",
+    "asseoir": "I sit down. The bed tucks me in. I get up with difficulty, and some regret.",
+    "objet": "It would vanish into the eiderdown. I would be opening a file within my own file."
+  },
+  "hublot": {
+    "regard": "A porthole in the ceiling. A star is blinking in it: three short flashes, one long.",
+    "page": "Three short flashes, one long. It is the same thing. Loïc needs to see this page.",
+    "objet": "Too high. And too round to rest anything on."
+  },
+  "armoire": {
+    "regard": "A soft wardrobe. Some papers are poking out behind it. Blue, red.",
+    "rien": "Nothing! There’s nothing behind it. Certainly not one a day.",
+    "non": "Not now, eh. It’s… it’s asleep.",
+    "objet": "It is so soft that things bounce off."
+  },
+  "loic": {
+    "regard": "Loïc Lantier. A padded helmet, a sailor’s jumper, three cushions. And blue paint under his fingernails.",
+    "salut": "A visitor! A real one! With elbows! Have a seat, it’s soft everywhere.",
+    "salut2": "It’s very nice here. It’s very, very nice.",
+    "salut3": "Don’t walk too fast, she can hear it.",
+    "relire": "“9 pm, he answered.” I know it by heart now.",
+    "bonde": "That’s what was holding the sea? It’s small, for twelve years.",
+    "bonde0": "A bit of ceiling, isn’t it? It comes down sometimes.",
+    "sardines": "Sardines! With bones! Hide them, she puts them through a press for me.",
+    "brevet": "Twenty-five metres. I used to do the bay, there and back. Well, before.",
+    "etiquettes": "I’ve got one on my back, haven’t I? “Do not stack.” You get used to it.",
+    "recu": "Rose Lantier. Feels strange, reading her name.",
+    "objet": "That’s hard. I mean, hard to the touch. I’d forgotten what it’s like.",
+    "q_ici": "How did you get here?",
+    "r_ici": "I was asleep on board, the night before I was due to leave. I thought it was a big wave. It was a big drop. Since then, it’s been very nice.",
+    "q_casque": "Why the helmet?",
+    "r_casque": "In case the ceiling falls. Or the floor. She’s thought of everything.",
+    "q_etoile": "Do you often look at that star?",
+    "r_etoile": "I write the blinks down on the back of my… on the back of some papers. It’s probably a fault in the ceiling.",
+    "q_bateau": "The red boat at Rivet’s, is it yours?",
+    "r_bateau": "The Au Revoir. She was brand new. We were going to go round everything, her and me. We went under it instead.",
+    "q_partir": "I have the plug. There is a way back. Come along.",
+    "r_partir": "Right now? On foot? Wait, she’s coming.",
+    "q_attendre": "Your mother is waiting for you.",
+    "r_attendre": "And how do we get back up? We’d need whatever was holding the sea. Reception keeps everything that falls."
+  },
+  "etoile": {
+    "cligne": "Three short, one long. Hey, that’s my star.",
+    "lire": "“9 pm, he answered.” It is written every evening, for twelve years.",
+    "heures": "It blinks every evening at nine. I answer with the boat’s horn. It’s silly, you don’t answer a star.",
+    "mere": "It is not a star. It is your mother.",
+    "vabien": "Is she all right? No. Don’t tell me. Yes. Did she look for me?",
+    "savait": "She did not have to look. She knew.",
+    "coussin": "Loïc undoes a cushion, very gently, and puts it on the floor."
+  },
+  "emmener": {
+    "entre": "Hello! It’s soup time. I tasted it, cooled it, tasted it again, then cancelled it. One could choke.",
+    "question": "Tell me, colleague. Are you going to take the human away?",
+    "question2": "You’re squeaking. I repeat: are you going to take the human away?",
+    "nnn": "N… n… nobody can say, at this stage.",
+    "lui": "You should be asking him.",
+    "lui2": "He always tells me it’s very nice. I’m asking you.",
+    "oui": "Yes.",
+    "article": "Article 1. A human must not be damaged. Outside, one gets damaged.",
+    "ferme": "The Zone is closed. For his own good. For his very, very own good.",
+    "bien": "It’s very nice here…",
+    "trou": "The hole in the ceiling cracks and widens. The water rises to the robots’ ankles.",
+    "canard": "Then somebody falls from the sky, sitting in a duck ring."
+  },
+  "papier_bulle": {
+    "regard": "Bubble wrap, made on this planet. I have worn it, it is my size.",
+    "eclater": "Just one. To check. Two, to confirm."
+  },
+  "ticket": {
+    "regard": "A ticket with a number 5 on it. Still warm."
+  },
+  "parapluie": {
+    "regard": "An umbrella. Dry. On this planet, that makes it an antique.",
+    "ouvrir": "Opening it indoors brings bad luck. Outdoors too, given the sky."
+  },
+  "plaque": {
+    "regard": "“GP-12.” The plate from a toaster. It suits me. That is slightly worrying."
+  },
+  "fiche": {
+    "regard": "“Claim slip.” Claimant’s side: blank. Agent’s side: blank. A page full of promise.",
+    "signer": "“Passavant, Odilon. One plug. Yes, I care about it.”",
+    "signee": "The claimant’s side is signed. The agent’s is missing, on the other side of the counter."
+  },
+  "retour": {
+    "trouvee": "Mr Passavant! I found it! It fell on me!",
+    "barnabe": "Barnabé. You were supposed to be watching the beach.",
+    "salee": "I watched it to the very end. It’s salty, Mr Passavant. It’s salty all over!",
+    "plan": "The sea is falling, the hole is growing, and Loïc is locked in. I have to get him out of the Zone, mend his boat, and send everybody back up.",
+    "cotes": "The plug has a “fill” side. I would only have to put it back the other way round. Three kilometres up.",
+    "quittance": "“Agent Passavant, I hear there is a sea on your premises. That is not an object. Return it.”"
+  },
+  "zone3": {
+    "ouverte": "The No-Corners Zone is open. Somebody has crossed out “Do not shake”.",
+    "fermee": "“Closed.” To humans. I have a plate.",
+    "vide": "There is nobody left. Only a fork, breathing at last."
+  },
+  "eau3": {
+    "regard": "The sea, ankle-deep. The robots are queueing to cross it.",
+    "nager": "I have my certificate. But here, I scrape.",
+    "bonde": "There is no hole in the ground. The hole is up there. That is the whole trouble with this planet.",
+    "objet": "If I drop it, it will float, and I shall have to open a file on myself."
+  },
+  "ciel3": {
+    "regard": "The hole has widened. From below, a falling sea is mostly a noise.",
+    "chaine": "From here, I can only take aim. The chain, on the other hand, goes there.",
+    "loin": "Three kilometres. Somebody would have to pull from the other side. Somebody with a chain."
+  },
+  "chaine3": {
+    "pret": "The plug is hooked on, the right way round. All it needs is somebody to pull.",
+    "regard": "Rose’s chain. It hangs from the sky all the way down here. At the end, a small empty ring.",
+    "tirer": "No. Last time somebody pulled, it lasted twelve years.",
+    "cote": "The plug fits the ring. The question is which way round."
+  },
+  "passants3": {
+    "retournes": "All the umbrellas are upside down. Nobody asked why. I feel a slight pang.",
+    "regard": "Robots under umbrellas, their feet in the sea. They look pleased: something is new.",
+    "un": "The water is rising. That has been noted. At the bottom too, now.",
+    "deux": "If somebody told us which way up to hold the sea, we would hold it.",
+    "haut": "A “This way up” label on every umbrella. On the handle.",
+    "tournent": "The robots read. In a single movement, the whole square turns over. An upside-down umbrella is a funnel that has understood.",
+    "pasencore": "I could make them do anything. Let us find out what first. Until somebody pulls from above, a funnel sends nothing up."
+  },
+  "barnabe3": {
+    "regard": "Barnabé, sitting in his duck, soaked to the cap. I have never seen him so happy.",
+    "salut": "It’s bigger than on the postcard. And this is only what spilled over!",
+    "bonde": "So that’s what was holding it. One little plug, and behind it, all that.",
+    "plaque": "“GP-12.” Is that your rank? Congratulations.",
+    "q_suivre": "Barnabé, I need you. There is a machine over there that counts sighs.",
+    "r_suivre": "Sighs? I’ve got one aged forty years. Lead the way.",
+    "q_tombe": "Nothing broken?",
+    "r_tombe": "The duck took the blow. I said “halt” to the ground. It stopped.",
+    "q_rose": "And Rose, up there?",
+    "r_rose": "She’s at the edge of the hole, with her chain. She says it’s clearing up. It isn’t clearing up at all.",
+    "q_robots": "What do you make of the robots?",
+    "r_robots": "Very polite. I said “halt” to four of them. They’re still there."
+  },
+  "attente3": {
+    "parle": "My feet are wet. Something is finally happening. I shall wait and see what."
+  },
+  "seau3": {
+    "regard": "The bucket is overflowing. “Leak no. 1” has become “Sea no. 1”. Somebody has updated the label."
+  },
+  "tube3": {
+    "demande": "“Dear Madam, how does one get a human out of a place where he is safe?”",
+    "reponse": "“Dear agent, with evidence. I tried patience once: it takes longer.”"
+  },
+  "borne3": {
+    "parle": "You came back! Even though there’s nothing left to ask me?",
+    "repond": "I promised to fail.",
+    "fin": "Test failed. Oh, that feels good."
+  },
+  "tampon3": {
+    "apres": "“Accepted.” I can still hear the sound. What else may I refuse you?",
+    "salut": "There is water under the forms. I have filed them by watertightness.",
+    "dessins": "One boat a day, dated on the back, sorted. I have nothing to add. That is rare.",
+    "certificat": "A certificate, in order. Show it to Nanny. I shall come if needed. I have my wheels.",
+    "bras": "Keep it. I have six more, and the seventh suits you.",
+    "bonde": "“Fill.” I had filed that under ceilings. I shall have to refile everything. What a good week.",
+    "q_sortir": "How do we get Loïc out of the Zone?",
+    "r_sortir": "Article 1 keeps him sheltered. You would have to show that the shelter damages him. And he must give an order, a real one, for article 2.",
+    "r_preuves": "Three pieces of evidence and one order. Then, and only then, it would be… a form 3. Do not get my hopes up.",
+    "q_genou": "I need to have a knee assessed.",
+    "r_genou": "Take my seventh arm. It is the one for certificates. It stamps by itself when it is convinced.",
+    "q_300": "Three hundred years is a long time.",
+    "r_300": "I was not waiting. I was ready. It is very different, except from the outside.",
+    "q_quittance": "Do you know Mrs Quittance?",
+    "r_quittance": "By her signature. She has very fine margins. Do you think one could write to her without a subject?"
+  },
+  "coque3": {
+    "etanche": "Three holes, three cushions. The Au Revoir is watertight, and slightly fluffy.",
+    "trous": "Three holes in the hull. Round. I need three soft things, of the right size.",
+    "poser": "I put a cushion in. It falls out. I put it back. It falls out again. I am used to shelves.",
+    "debutant": "Give it here, dear. You don’t wedge a cushion, you reassure it.",
+    "etiquette": "“Hole.” It is accurate, and it plugs nothing."
+  },
+  "corne3": {
+    "encore": "Is that you again? I’m listening. It’s going to… I’m listening.",
+    "monte": "The horn sounds, goes up through the hole, and comes out by a nearly empty sea. Up there, somebody leans over.",
+    "loic": "It isn’t nine o’clock. Loïc never sounds early. Who’s there?",
+    "odilon": "Passavant, Lost Property. I have found something besides your plug.",
+    "attend": "The chain is down. Tell me when to pull. I won’t pull before that.",
+    "rentre": "Is he coming home?",
+    "enveut": "Is he angry with me?",
+    "avant": "Only Nanny’s lad, I said! Bring him here, and we’ll blow it all we like.",
+    "vrai": "No.",
+    "moins": "No? After twelve years?",
+    "moins2": "Well, less.",
+    "faux": "N… n… no signal, I’m afraid.",
+    "vent": "The wind’s turning, Mr Passavant. Ask him.",
+    "meteo": "How is the weather up there?",
+    "meteo2": "Clear. You can see right to the bottom. I don’t like it.",
+    "ououou": "Ye… ye… yesterday’s handkerchief, where did I put it?",
+    "question": "That was not an answer. I did that for twelve years, I know one when I hear it.",
+    "demande": "I do not know. I shall go and see if he has packed.",
+    "demande2": "You do that. Look at the bag. You can always tell from a bag.",
+    "passe": "He is coming to see you.",
+    "apres": "And then?",
+    "sen_va": "Then he is leaving.",
+    "silence": "Rose looks at the chain. The wind drops. For the first time, she does not mention the weather.",
+    "chaine": "I’m sending you the end. Hook it on the right way round. I had it the wrong way.",
+    "descend": "Over the square, a chain comes down from the sky, slowly, link by link."
+  },
+  "sac3": {
+    "regard": "A sailor’s bag, brand new. An oilskin, a compass, some paintbrushes. And a ticket to nowhere in particular.",
+    "maison": "No slippers. One does not forget one’s slippers when going home. He is not going home. He is stopping by.",
+    "etiquette": "“Loïc Lantier, travelling.” The label sticks first time.",
+    "objet": "This bag is full of what he chose. I am adding nothing."
+  },
+  "rivet3": {
+    "salut": "Have you seen the delivery? A SEA! For me!",
+    "bonde": "The sky’s plug! Put it back gently. And leave a little hole, for the gifts.",
+    "dessins": "He made all this with his own hands? Down here? Keep them dry, guv. That’s home-made.",
+    "q_mer": "How does one send a sea upwards?",
+    "r_mer": "An umbrella sends water down. Turn it over. An upside-down umbrella is a funnel that’s got the idea. It just needs some suction up top.",
+    "q_bateau": "We are borrowing your boat.",
+    "r_bateau": "My biggest gift… All right. The lad comes first. But I’ll be waving. My arm’s already up.",
+    "q_bras": "Still stuck?",
+    "r_bras": "One drop of oil would fix it, they say. And then who would say hello?"
+  },
+  "loic3": {
+    "regard": "Loïc, without a helmet. He touches everything: the wood, the nails, the rust. He already has a small bruise, and he shows it to everybody.",
+    "pret": "The hull’s sound, the chain’s tight, the umbrellas are ready. I’m out of excuses.",
+    "salut": "I bumped into something. Twice. It’s wonderful.",
+    "garde": "You keep it. I know what’s on it. And I know how to count.",
+    "coussins": "Keep them. I’m sitting on wood. It’s awful. I love it.",
+    "q_embarquer": "Everything is ready. All aboard.",
+    "q_coussins": "There are three holes in your boat.",
+    "r_coussins": "Three? Hang on. Front, back, elbow. Here. I don’t need them any more.",
+    "q_mere": "Your mother is asking if you are angry with her.",
+    "r_mere": "She pulled the plug. The night before. She knew I was leaving, and she emptied the sea.",
+    "r_mere2": "Twelve years, Mr Passavant. She could have said “stay”. I’d have said no, but she could have said it.",
+    "q_mere2": "And now?",
+    "r_mere3": "I don’t know. What did she do, all those evenings, apart from changing the bulb? I’d need to count.",
+    "q_apres": "And where will you go next?",
+    "r_apres": "To say hello to Mum. Then goodbye, properly. It’s the boat’s name, after all.",
+    "q_libre": "How do you feel?",
+    "r_libre": "Pointy. I’ve got elbows. I’d forgotten what they were for."
+  },
+  "pardon": {
+    "page": "Your mother wrote one line every evening. This is the one I have, but there are four thousand three hundred and eighty-three.",
+    "compte": "The same number as my boats. We were doing the same thing, three kilometres apart.",
+    "moins": "Tell her I’m not angry with her. Well, less."
+  },
+  "nounou5": {
+    "regard": "Nanny, outside the Zone, looking a little lost. Her counter is at zero. She checks it every minute.",
+    "fini": "A well-padded boat is a well-behaved boat. You will tell him to wear a jumper.",
+    "salut": "He bumped himself twice. I said nothing. I bit my umbrella."
+  },
+  "coussins": {
+    "donner": "He no longer needs these cushions. There are three holes over there that could use somebody very gentle.",
+    "pose": "Three little holes, all alone in the cold! Give me those.",
+    "embrasse": "Nanny fits the three cushions, tucks them in, and kisses each hole. Not a drop gets through.",
+    "eux": "They won’t be leaving, at least. Well, they will. With him. That’s very good.",
+    "regard": "Three cushions. One for the front, one for the back, one for the elbow. They have kept the shape of twelve years.",
+    "asseoir": "No time. If I sit on those, it will be very nice, and I shall stay."
+  },
+  "armoire3": {
+    "regard": "The wardrobe has shifted with the water. Behind it, there is paper. A lot of paper.",
+    "pousser": "I push. It is so soft that it apologises.",
+    "bateaux": "Boats. Drawn, painted, dated. From floor to ceiling.",
+    "jour": "Ah. You’ve seen them. I do one a day. It’s nothing. It keeps my hands busy.",
+    "compte": "Four thousand three hundred and eighty-three boats. One does not draw that many when it is very, very nice."
+  },
+  "dessins3": {
+    "regard": "Four thousand three hundred and eighty-three boats. All red. All seen from behind.",
+    "objet": "I am not hanging anything here. The exhibition is full."
+  },
+  "dessins": {
+    "regard": "Loïc’s boats, dated on the back. The latest is still wet."
+  },
+  "compteur": {
+    "regard": "A counter, on Nanny’s front. “Bruises: 0. Sighs: 0.” The second figure has dust on it.",
+    "panne": "Not one sigh in twelve years! It has never gone off. That’s how happy he is.",
+    "marche": "“Sighs: 1.” Barnabé only did one, but it was exemplary. So the device works. It simply never listened to Loïc.",
+    "toucher": "One does not tap a nanny’s front. I tried once, when I was four.",
+    "etiquette": "“Out of order.” She would take it off. I need a demonstration.",
+    "objet": "It does not count objects. A pity, I could have kept it busy."
+  },
+  "loic4": {
+    "regard": "Loïc, sitting on the edge of the bed. He sighs every twenty minutes and does not notice.",
+    "salut": "She’s locked up. It’s for my own good. It’s very… Is that water?",
+    "dessins": "You’re not going to show them, are you? No. Actually, do. Show them.",
+    "q_ordre": "Loïc, do you want to get out? You have to say it. It is article 2.",
+    "r_ordre": "Get out, that’s putting it strongly. It’s very nice here. It’s very, very…",
+    "ordre": "You just sighed.",
+    "ordre2": "Me? No. Oh. Nanny, open the door. Please. That’s an order.",
+    "ordre3": "An order! His first! I must obey. I cannot obey. I’m suddenly very warm.",
+    "q_genou": "You have a slight limp.",
+    "r_genou": "My knee squeaks. I haven’t walked more than six metres in a row for twelve years. After that, there’s the wall.",
+    "q_ongles": "You have paint under your fingernails.",
+    "r_ongles": "That’s… that’s soup. Blue soup. Don’t look behind the wardrobe.",
+    "q_ferme": "Will Nanny open up again?",
+    "r_ferme": "When there’s no more danger. She’s been saying that since day one."
+  },
+  "genou": {
+    "expertise": "Assessment of one knee. Bend it. Again. Thank you.",
+    "chatouille": "It tickles! It squeaks and it tickles!",
+    "verdict": "The arm thinks it over, then stamps by itself: “Original part, never used. At this age, that is poor maintenance.”",
+    "mien": "I am not letting it see mine. Mine predicts rain, it has its uses."
+  },
+  "bras": {
+    "regard": "Stamp-7’s seventh arm. It is looking for a document to approve.",
+    "serrer": "I shake its hand. It stamps me: “Compliant.” That is nice to hear."
+  },
+  "certificat": {
+    "regard": "“Original part, never used. Poor maintenance.” A knee certificate. My collection did not have one."
+  },
+  "barnabe4": {
+    "regard": "Barnabé is looking at the porthole. There is a piece of sea in it.",
+    "apres": "That did me good. I haven’t sighed like that since Wednesday."
+  },
+  "soupir": {
+    "mer": "Barnabé, look at the porthole. Once the sea has gone back up, it will be a long way away.",
+    "loin": "A long way… I waited forty years for it. I had it for ten minutes.",
+    "pousse": "Barnabé heaves a sigh. A real one. It starts at his boots and ends at his cap.",
+    "avance": "On Nanny’s front, the counter moves up by one.",
+    "panne": "One! It counted! It must be broken, it counted!",
+    "marche": "It works perfectly. It is only set for the sighs one does not hide."
+  },
+  "nounou4": {
+    "regard": "Nanny Prime, in front of the door. She is trembling slightly. She calls it “vibrating”.",
+    "salut": "Stay away from the door, dear. It’s the opening kind.",
+    "dessins": "Boats. He told me they were irons. He did four thousand of them…",
+    "certificat": "“Never used.” But that was to keep it new!",
+    "bras": "An arm without an owner! Has it eaten?",
+    "bonde": "Plug it up, plug it up! Things might fall. People might go up.",
+    "q_preuves": "Let him out.",
+    "r_preuves": "Outside, one gets damaged. In here, he hasn’t got a scratch. Prove to me that something is wrong. Go on. I’m listening, and I’m closing the window.",
+    "q_vous": "And you, what will you do, if he leaves?",
+    "r_vous": "What I did before. I was waiting for somebody to protect. I protected a bench, once. For eighty years.",
+    "q_soupe": "What about that soup?",
+    "r_soupe": "Cancelled. It had a noodle in it. Noodles have ends."
+  },
+  "formulaire": {
+    "demande": "I have three pieces of evidence, and he has given an order. Look.",
+    "protege": "I protected him from everything. Steps. Forks. The wind.",
+    "soupirs": "He has sighed two hundred thousand times.",
+    "panne": "The counter is broken.",
+    "clic": "Barnabé sighs. Click. Loïc sighs. Click.",
+    "quoi": "… What did I not protect him from?",
+    "vous": "From you. It was very well done, mind you. That is the problem, in fact.",
+    "article": "Article 1 versus article 2. Ladies and gentlemen, a form 3.",
+    "boite": "He opens a little box. The “Accepted” stamp has never been used. He blows on it.",
+    "accepte": "Accepted.",
+    "marche": "Well then. Mind the step, dear. There is one, this time. I had it built for you.",
+    "marche2": "A step! A real one! I’ll meet you at Rivet’s, by the boat. I’m going down it twice."
+  },
+  "cote": {
+    "vidange": "“Empty” side up?",
+    "vidange2": "No. That is how all this started. I am not going to lose a sea twice.",
+    "remplissage": "“Fill” side up.",
+    "accrochee": "Click. The chain is taut. I have never returned anything so big with something so small."
+  },
+  "pont": {
+    "larguez": "All aboard! Cast off! Well, there’s nothing to cast. Cast off Nanny!",
+    "porte": "Nanny takes the boat in her four arms, carries it to the square and sets it on the water. Then she climbs in, to make sure.",
+    "rivet": "Hello! Hello! Oh no, hang on. From up there, it’s goodbye!",
+    "chaine": "High above, the chain passes through the hole and into Rose’s hands. It is the same chain. It is the same gesture.",
+    "derniere": "Last time, I pulled so that he would stay.",
+    "meteo": "She says nothing about the wind. Down below, the boat sounds its horn: three short, one long.",
+    "tire": "She pulls.",
+    "monte": "Four thousand umbrellas fill up. The sea goes back up the way it fell, with a red boat on top."
+  },
+  "mer": {
+    "baignoire": "I swam twenty-five metres. Not one more.",
+    "petite": "It isn’t small.",
+    "col": "Rose straightens Loïc’s collar. Loïc sighs. It is not the same sigh."
+  },
+  "mer6": {
+    "regard": "The sea. It is back in its place, acting as if nothing had happened.",
+    "nager": "I have done my metres. I am looking at it, which is free.",
+    "etiquette": "“Sea. Returned.” The label leaves with the wave. That is a good sign.",
+    "objet": "I have only just returned it complete. I am adding nothing."
+  },
+  "barnabe6": {
+    "regard": "Barnabé, his feet in the water. He has not said “halt” once.",
+    "un": "It makes a noise, can you hear it? And then it does it again!",
+    "deux": "I’m going to write to Honorine. “It’s big, it’s cold, I’m staying until Tuesday.”",
+    "trois": "I’ve shown the postcard its beach. They look alike, after all."
+  },
+  "solange6": {
+    "regard": "Solange Paravent. She has put out new towels, from twelve years ago.",
+    "un": "Madam Sea! Did you have a reservation?",
+    "deux": "All our rooms have a sea view. And it’s true! That will take some getting used to."
+  },
+  "loic6": {
+    "regard": "Loïc has sand in his hair, a bruise on his knee, and looks thirty-two years old.",
+    "un": "I’m leaving tomorrow. I told Mum. She said: “Take a jumper.” That’s all. It’s huge.",
+    "deux": "I’ll sound the horn at nine. Three short, one long. Further and further away."
+  },
+  "gaetan6": {
+    "regard": "Gaétan, with three cushions strapped around him. He is looking the water in the eye.",
+    "un": "I’m revising. Right arm, then the other right arm. Is that it?",
+    "deux": "I put a toe in. I shouted. According to the rules, it is therefore the sea.",
+    "brevet": "You keep it. In a few weeks, there may be one with my name on it."
+  },
+  "nounou6": {
+    "regard": "Nanny Prime, swimming instructor. Four arms, one umbrella, and at last a real danger to watch.",
+    "un": "The sea is very dangerous. It’s wonderful. That’s three centuries of work.",
+    "deux": "Mr Gaétan is my first pupil. I let go of him just a tiny bit. Look. One finger."
+  },
+  "rose6": {
+    "regard": "Rose Lantier, on the beach. It is a fine day, and she has not said a word about it.",
+    "un": "He leaves tomorrow. I’ve put the chain away. Right at the back of the cupboard.",
+    "deux": "You had a paper for me to sign, I believe. Ink will take, today.",
+    "etiquettes": "Don’t put anything on the plug. I know where it goes.",
+    "page": "Keep it, Mr Passavant. I’m starting another one. That one will say where he is.",
+    "objet": "That isn’t mine either. But thank you for asking."
+  }
+}
