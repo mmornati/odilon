@@ -35,7 +35,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        episode: [ep01, ep02]
+        episode: [ep01, ep02, ep03]
         acte: [acte1, acte2, acte3]
         navigateur: [chromium, firefox, webkit]
     steps:

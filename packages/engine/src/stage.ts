@@ -27,7 +27,7 @@ export class Stage {
   private dusk = 0;
   private people = new Container();
   private actors = new Map<string, Rig>();
-  private props: { sprite: Sprite; when?: string }[] = [];
+  private props: { sprite: Sprite; when?: string; shake?: string; shaking: boolean; at: [number, number] }[] = [];
   private labels: { text: Sprite; when?: string }[] = [];
   private spec!: SceneSpec;
   private sceneId = '';
@@ -108,7 +108,7 @@ export class Stage {
       const sprite = new Sprite(Assets.get<Texture>(`props/${p.image}`));
       sprite.position.set(...this.assets.props[p.image]!);
       (p.top ? top : over).addChild(sprite);
-      return { sprite, when: p.when };
+      return { sprite, when: p.when, shake: p.shake, shaking: false, at: this.assets.props[p.image]! };
     });
     this.labels = this.spec.labels.map((l) => {
       const text = new Sprite(this.paint(l));
@@ -121,7 +121,9 @@ export class Stage {
     });
     this.actors.clear();
     for (const [name, a] of Object.entries(this.spec.actors)) {
-      const r = this.rig(a.rig, a.shadow);
+      const r = this.rig(a.rig, a.upside ? 0 : a.shadow);
+      if (a.mirror) r.facing = -1;
+      if (a.upside) r.flip = -1;
       r.position.set(...a.at);
       r.size = a.scale;
       r.zIndex = a.at[1];
@@ -143,7 +145,11 @@ export class Stage {
   sync(state: State) {
     if (state.scene !== this.sceneId) return;
     this.dusk = this.spec.night && check(state, this.spec.night) ? this.spec.dusk ?? 1 : 0;
-    for (const p of this.props) p.sprite.visible = check(state, p.when);
+    for (const p of this.props) {
+      p.sprite.visible = check(state, p.when);
+      p.shaking = !!p.shake && check(state, p.shake);
+      p.sprite.position.set(...p.at);
+    }
     for (const l of this.labels) l.text.visible = check(state, l.when);
     for (const d of this.ep.hero ?? []) this.hero.dress(d.piece, check(state, d.when), d);
     for (const [name, a] of Object.entries(this.spec.actors)) {
@@ -186,15 +192,18 @@ export class Stage {
   look(x: number) { if (Math.abs(x - this.hero.x) > 20) this.hero.facing = x > this.hero.x ? 1 : -1; }
   mood(name: string) { this.hero.setMood(name); }
   anim(actor: string, name: string) { return this.actors.get(actor)?.play(name) ?? Promise.resolve(); }
-  talk(actor: string | null) { for (const [n, r] of this.actors) r.talking = n === actor; }
+  talk(actor: string | null) { for (const [n, r] of this.actors) r.talking = n === actor; this.hero.chatter = actor === 'sacoche'; }
 
   /** Où placer la bulle d'un personnage (unités de scène). */
   mouth(actor: string): [number, number] {
     if (actor === 'odilon') return [this.hero.x, this.hero.y - 960 * this.hero.size];
+    if (actor === 'sacoche') return [this.hero.x + this.hero.facing * 190 * this.hero.size, this.hero.y - 560 * this.hero.size];
     const a = this.spec.actors[actor];
-    return a ? [a.at[0], a.at[1] - a.head] : [W / 2, 300];
+    return a ? [a.at[0], a.at[1] + (a.upside ? a.head : -a.head)] : [W / 2, 300];
   }
-  visibleActor(names: string[], state: State) { return names.find((n) => this.spec.actors[n] && check(state, this.spec.actors[n]!.when)) ?? null; }
+  /** Celui-là parle la tête en bas : sa bulle se place dessous. */
+  upside(actor: string) { return !!this.spec.actors[actor]?.upside; }
+  visibleActor(names: string[], state: State) { return names.find((n) => n === 'sacoche' || this.spec.actors[n] && check(state, this.spec.actors[n]!.when)) ?? null; }
 
   private paint(l: LabelSpec) { return Texture.from(paintLabel(this.t(l.key), l), true); }
   /** Une police n'est chargée que pour les alphabets utilisés : on attend celui des panneaux avant de peindre. */
@@ -234,6 +243,7 @@ export class Stage {
       }
     }
     for (const r of this.actors.values()) if (r.visible) r.update(dt);
+    if (!this.calm) for (const p of this.props) if (p.shaking && p.sprite.visible) p.sprite.position.set(p.at[0] + (Math.random() - 0.5) * 7, p.at[1] + (Math.random() - 0.5) * 7);
     const { fond, avant, nuit } = this.planes;
     if (nuit) { nuit.alpha += (this.dusk - nuit.alpha) * Math.min(1, dt * 2.5); nuit.visible = nuit.alpha > 0.01; }
     if (!this.calm) {

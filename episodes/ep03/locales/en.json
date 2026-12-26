@@ -1,0 +1,1746 @@
+{
+  "titre": {
+    "serie": "The Lost Property Office",
+    "episode": "Episode 3",
+    "nom": "Nobody’s Echo",
+    "partie": "In three acts"
+  },
+  "fin": {
+    "titre": "The end of Nobody’s Echo",
+    "texte": "The echo has been returned, to two people. In Odilon’s pocket, a ticket for the night train, in the name of a suitcase.",
+    "bilan": "Lies made true: {n}",
+    "recu": "The receipt: “One echo. Returned to nobody.” Philomène crosses out “nobody” and writes: “to two people”.",
+    "placide": "Placide gives back all the fines. He keeps one, the last, in a frame: “One scream. Price: none.”",
+    "fracasse": "Fracasse is learning to read music. He is starting with the rests, because they are shorter.",
+    "enfants": "Mirette and Tintouin meet in the middle. He whispers, she yells. They are both very happy.",
+    "amorce": "Amorce and the Echo hire themselves out for speeches. Between them, they have never yet finished late.",
+    "billet": "“The sea has gone back down, with your bathtub. Please find enclosed a ticket for the night train. There is only one, in the name of a suitcase.”",
+    "pied": "“Footnote: do not ask me why. Ask carriage 6.”",
+    "quai": "A platform, at night, between two moons and nothing. The echo has given everything back, the jar should be empty. Odilon turns it over to check.",
+    "vide": "“One jar. Empty.”",
+    "pasmoi": "(a child’s voice, tiny) … not me.",
+    "pardon": "I beg your pardon?",
+    "attend": "He waits. The jar does not answer again.",
+    "train": "In the distance, a train sounds its horn. Odilon takes out a label, picks up his pencil, and for the first time he does not know what to write on it."
+  },
+  "acte": {
+    "acte1": {
+      "menu": "Act 1"
+    },
+    "acte2": {
+      "menu": "Act 2",
+      "titre": "Act 2: The Moon That Never Listens",
+      "texte": "On the other moon, the band has been playing for thirty years without taking a breath. Odilon arrives through a roof, with a hummed tune and two slices of bread."
+    },
+    "acte3": {
+      "menu": "Act 3",
+      "titre": "Act 3: In Between",
+      "texte": "The two moons are drifting apart, the echo has gone, and Odilon has something to be forgiven for. Between the two villages, an old stage is still floating."
+    }
+  },
+  "qui": {
+    "o": "Odilon",
+    "e": "The echo",
+    "l": "Placide",
+    "m": "Mirette",
+    "p": "Philomène, in chalk",
+    "v": "Philomène",
+    "f": "Fracasse",
+    "t": "Tintouin",
+    "c": "Clotilde",
+    "a": "Amorce",
+    "g": "The crowd",
+    "j": "The jar",
+    "q": "Mrs Quittance, by pneumatic post",
+    "n": "Narrator"
+  },
+  "lieu": {
+    "quai": "Tide Quay",
+    "place": "Felt Square",
+    "belvedere": "The lookout",
+    "conservatoire": "The conservatoire",
+    "tintamarre": "Hullabaloo Square",
+    "toit": "Clotilde’s roof",
+    "clotilde": "Clotilde’s house",
+    "milieu": "The Middle Stage",
+    "quai_nuit": "The night train platform"
+  },
+  "echo": {
+    "ferme": "I have just spoken to a pickle jar. I would rather report it myself.",
+    "ferme2": "Closed, it listens very well. That is all it does.",
+    "bien": "It only keeps the end. That is the most optimistic part.",
+    "tresbien": "Half a turn, and I get two pieces. Yet I did not say twice as much."
+  },
+  "choix": {
+    "echo_ici": {
+      "bien": "Everything is |quite |fine."
+    },
+    "echo_belvedere": {
+      "bien": "Everything is |quite |fine.",
+      "pas": "I am not |the in|spector!",
+      "suis": "I am the inspector."
+    },
+    "echo_place": {
+      "bien": "Everything is |quite |fine.",
+      "vous": "Nobody will say |it was |you."
+    },
+    "echo_tintamarre": {
+      "bien": "Everything is |quite |fine.",
+      "applaudir": "You really must not |app|laud!"
+    },
+    "echo_clotilde": {
+      "bien": "Everything is |quite |fine.",
+      "pardon": "I cannot say that |your sister |begs your pardon."
+    },
+    "echo_mirette": {
+      "jour": "Good ||morning."
+    },
+    "dedans": {
+      "cornichons": "Pickles.",
+      "echo": "An echo.",
+      "vous": "You."
+    },
+    "mirette": {
+      "metier": "What do you keep in those boxes?",
+      "vide": "One of your boxes is empty.",
+      "ardoise": "I am looking for a slate.",
+      "avions": "And those scissors in your pocket?",
+      "contreut": "Who lives in the conservatoire?",
+      "nuit": "What happens at nine o’clock?",
+      "hic": "Did you give Placide a present?"
+    },
+    "placide3": {
+      "faire": "What are you doing up here?",
+      "discours": "Have you prepared anything?",
+      "cordon": "May I go past the rope?",
+      "comment": "How will you know he is coming?"
+    },
+    "placide2": {
+      "inspection": "And your inspector?",
+      "hoquet": "Are you still after that hiccup?",
+      "contreut": "Tell me about Mrs Contre-Ut.",
+      "nuit": "I should like to visit the lookout at night.",
+      "boite": "What have you got in your hand?"
+    },
+    "mot": {
+      "attendu": "Mrs Contre-Ut is expecting me.",
+      "perdu": "I have found something of yours.",
+      "bureau": "Lost Property Office.",
+      "instant": "One moment, please."
+    },
+    "philomene": {
+      "clotilde": "Who is Clotilde?",
+      "seule": "Do you live alone?",
+      "volets": "Why one minute to nine?",
+      "piano": "Do you still play?",
+      "pile": "Your slates are worn in the middle."
+    },
+    "faute": {
+      "non": "No."
+    },
+    "fracasse": {
+      "clotilde": "How does one talk to Mrs Clotilde?",
+      "place": "Have you got a place for me?",
+      "silence": "Why have you never played this line?",
+      "trente": "Thirty years without a break?",
+      "moustache": "Is your moustache an oboe?",
+      "main": "That door with the golden hand…"
+    },
+    "instrument": {
+      "soliste": "I am a soloist.",
+      "rien": "Nothing.",
+      "modeste": "Nothing. But very well."
+    },
+    "tintouin": {
+      "mirette": "I know who sends you those planes.",
+      "avions": "Does it often rain planes here?",
+      "metier": "Do you play in the band?",
+      "neige": "Have you ever heard silence?",
+      "clotilde": "Do you know Mrs Clotilde?",
+      "main": "What about that golden hand on the door?"
+    },
+    "clotilde": {
+      "pardon": "Your sister begs your pardon.",
+      "commencer": "You could go first.",
+      "signer": "Would you sign for the echo?",
+      "soeur": "You listen to your sister every evening.",
+      "couverts": "You have laid two places.",
+      "cornets": "That is a fine collection of ear trumpets.",
+      "echo": "I am returning an echo."
+    },
+    "mirette3": {
+      "echelle": "Is that bit of ladder yours?",
+      "tintouin": "Have you met Tintouin?",
+      "echo": "Where is the echo?"
+    },
+    "tintouin3": {
+      "echelle": "Is this half-ladder yours?",
+      "milieu": "What is there between the two moons?",
+      "mirette": "What about Mirette, up there?"
+    },
+    "fracasse3": {
+      "taire": "Philomène is asking for silence.",
+      "milieu": "Did you ever play on the Middle Stage?",
+      "genoux": "How are your knees?"
+    },
+    "clotilde3": {
+      "venir": "Your sister never said that. Do come.",
+      "desole": "I have come to apologise.",
+      "dispute": "What happened on the last night?"
+    },
+    "amorce1": {
+      "inquieter": "To worry?",
+      "poussiere": "To gather dust.",
+      "faim": "To get hungry?"
+    },
+    "amorce2": {
+      "applaudis": "… applauding.",
+      "finisse": "… waiting for somebody to finish.",
+      "dors": "… asleep."
+    },
+    "amorce3": {
+      "fromage": "… a good cheese.",
+      "finie": "… a properly finished sentence.",
+      "courant": "… a draught."
+    },
+    "appel": {
+      "bonjour": "Good morning?",
+      "sors": "You can come out.",
+      "la": "Nobody knows that I’m here."
+    },
+    "excuse": {
+      "longue": "I should like you to know that I regret…",
+      "raisons": "I am sorry, even though…",
+      "faute": "It was not my fault.",
+      "pardon": "Sorry."
+    },
+    "recoller": {
+      "titre": "Put the sentences back together",
+      "debuts": "Amorce’s beginnings",
+      "fins": "The echo’s ends",
+      "coller": "Put together",
+      "partir": "I shall let you think.",
+      "dit": "I never said…",
+      "croire": "Don’t go thinking…",
+      "public": "The audience is requested…",
+      "entracte": "At the next interval…",
+      "voir": "… I didn’t want to see you again!",
+      "mieux": "… I’m better off without you!",
+      "tenor": "… not to feed the tenor.",
+      "soupe": "… soup will be served."
+    },
+    "placide4": {
+      "bruit": "I need a noise.",
+      "petit": "A very small noise.",
+      "prix": "How much for a noise somebody has awaited for thirty years?",
+      "amende": "How much for Philomène’s scream?",
+      "boite": "What have you got in your hand?"
+    },
+    "philomene3": {
+      "venir": "Your sister only heard the end. Do come.",
+      "cri": "You have a very beautiful voice.",
+      "dispute": "What happened on the last night?"
+    },
+    "soeurs": {
+      "embrasser": "There. You may hug now.",
+      "commencer": "One of you two should go first.",
+      "taire1": "Say nothing.",
+      "taire2": "Say nothing.",
+      "taire3": "Say nothing.",
+      "note": "It was about a note, I believe.",
+      "raison": "You are both right.",
+      "pardon": "Your sister begs your pardon.",
+      "train": "The thing is, I have a train to catch."
+    },
+    "signer": {
+      "choisir": "Which of you is signing?",
+      "deux": "Both of you, sign.",
+      "moitie": "One complete signature. Half each."
+    }
+  },
+  "intro": {
+    "mer": "Port-Bernique, at night. The sea is rising. It keeps on rising. A bathtub with feet floats up above the roofs, then above the clouds. Odilon is sitting in it, the jar on his knees.",
+    "plage": "I believe we have gone past the beach.",
+    "plage2": "… the beach.",
+    "moment": "Yes. Some time ago.",
+    "quai": "The bathtub bumps into a quay. A small man in giant slippers pricks up an ear.",
+    "choc": "One bump. Forty pence.",
+    "bonsoir": "Good evening, I’m from the Lost…",
+    "mots": "Six words. I’ll do you a price. Hic. And one hiccup, ten pence.",
+    "pasmoi": "That was not me.",
+    "toujours": "They always say that.",
+    "mission": "“Item: one echo, in a jar. Found thirty years ago. To be returned to its owner, on the moon. Which one, the register does not say. Have the receipt signed.”"
+  },
+  "note": {
+    "mission": "Return an echo to its owner. The jar only repeats the ends of sentences.",
+    "semelles": "“Soft soles compulsory.” I need something very soft under my feet.",
+    "compteur": "The unknown hiccup is Placide. He does not know. They say a good fright cures it.",
+    "cordon": "Half the village is behind a rope, “until the inspector has been”. I need to know when he is coming.",
+    "registre": "Register, “Echo” entry: “Owner: opposite.” Underneath, a trace of rubbed-out chalk.",
+    "proprio": "The echo comes from the conservatoire. Somebody rubbed out the address.",
+    "volets": "The conservatoire shutters close at one minute to nine. So what happens at nine?",
+    "porte": "Mrs Contre-Ut receives only the people she is expecting. She is expecting nobody.",
+    "boites": "Mirette collects noises. She is missing one: “Somebody who answers”.",
+    "enface": "The lookout is within shouting distance of the other moon. What is said here seems to come from over there.",
+    "air": "At nine o’clock, somebody hums. The jar could keep that tune: it keeps voices, after all.",
+    "trous": "I have the hummed tune in the jar. It is written for two voices: at every hole, somebody is missing.",
+    "pile": "Philomène’s old slates are all worn in the same place. The same word, rubbed out ten thousand times.",
+    "clotilde": "Under the rubbed-out chalk, a name: Clotilde. And yet Philomène says she is alone.",
+    "mou": "My sandwich is officially “Very soft”. Especially the bread.",
+    "recu": "The receipt has only one line, and it demands a “complete signature”.",
+    "creux": "There are letters in the groove of the slate. A bit of steam would bring them up.",
+    "montee": "Bread tied under my shoes: Placide is letting me up to the village.",
+    "ardoise": "I have a slate. One can talk to Placide in writing, free of charge. And the echo returns as much as the lid lets out.",
+    "inspecteur": "I said: “I am not the inspector.” The echo only kept the end. The rope is down, and I did not lie. I think.",
+    "hoquet": "Placide has lost his hiccups. He lent me the key to the lookout, for going there at night.",
+    "echange": "Mirette will swap her slate for a noise she has not got.",
+    "attente": "Placide has been waiting for an inspector for thirty years. If he is announced, the rope comes down.",
+    "annonce": "The inspector will be announced by a shout from the moon opposite. Placide only hears what reaches him.",
+    "promesse": "Placide is afraid somebody will say out loud who has the hiccups. I can promise him the opposite. In front of an open jar.",
+    "salon": "Mrs Contre-Ut says the echo belongs “to the one opposite”. The chalk snapped when I asked who.",
+    "preuve": "Philomène assures me that she does not hum. I had not asked.",
+    "unique": "Philomène has been an only child “for the past thirty years”. People usually start earlier.",
+    "soliste": "I am playing the silence. The tune from the ceiling can be heard at last, holes and all. I have the same one in the jar.",
+    "trois_bruits": "To play silence, I must first quieten whatever is shaking: the weathercock, the kettle, Fracasse’s knees.",
+    "clotilde_chante": "Clotilde knows the tune. She sang the missing note, then went home.",
+    "blanc": "The solo is full of holes, and so is the tune. One would finish the other nicely.",
+    "fanfare": "On this moon, the band drowns out everything. If it were not for the cymbals, one might hear something.",
+    "main": "Clotilde’s door has a golden hand for a lock. It takes two hands to make that sound, or a great many.",
+    "pouf": "Bread between the cymbals: one can talk between two poofs.",
+    "mur": "All of Clotilde’s ear trumpets point at the same window. Except one, on a stand, which is looking the other way.",
+    "couverts": "Clotilde lays two places every evening. Only one is ever used.",
+    "cornet": "Through the ear trumpet, one can hear Philomène humming. Clotilde listens to her.",
+    "pages": "10,957 pages: every evening, Clotilde writes down the voice that is missing from her sister’s tune.",
+    "condition": "Clotilde will sign if her sister begs her pardon. I cannot say it for her. I can say that I cannot say it.",
+    "avion": "The planes are folded from pages of the register of noises. On the other moon, only one person has scissors in her pocket: Mirette.",
+    "partition": "My solo: thirty bars of silence. Meanwhile, everything on the square must be quiet.",
+    "jouer": "Clotilde only listens to the band. I need a place in it.",
+    "applaudir": "Clotilde’s door opens to applause. The crowd would clap if a voice told them to. I do not give orders.",
+    "reglement": "Rules of the band: “During a solo, everything that shakes shuts up.” And Tintouin gave me his best spoon.",
+    "porte_ouverte": "The crowd applauded, Clotilde’s door is open. A true sentence, well cut, opens nearly anything. That worries me a little.",
+    "aveu": "Clotilde listens to her sister every evening. “She said nothing about hearing her.”",
+    "loin": "The two moons are drifting apart. The echo is hiding in between, on the old Middle Stage. It is my fault.",
+    "croise": "Mirette’s and Tintouin’s planes cross right between the two halves of the ladder.",
+    "echelle": "The two halves of the ladder are tied together. It leads to the Middle Stage.",
+    "moities": "There is half a ladder on each moon. A plane and a good string could bring them together.",
+    "silence": "Fracasse is playing his thirty bars. The noisy moon is silent, and Philomène is going to the stage.",
+    "partition2": "Fracasse will be quiet if it is written down. I still have the score of the solo.",
+    "cond_c": "Clotilde will only come if the silent moon makes a real noise, on purpose. Placide has a bell. A knitted one.",
+    "dispute": "On the last night, Philomène shouted something, and Clotilde only heard the end of it.",
+    "affiche": "The poster for the last night: the two sisters were very fond of each other. The quarrel must have been misheard.",
+    "resiste": "The echo cannot resist a properly finished sentence. I must shout a true one, from the stage.",
+    "trouve": "The echo is behind the curtain. I owe it an apology.",
+    "pardonne": "One word, whole. The echo is back in the jar, with no lid. It still holds the ends of the quarrel.",
+    "recolle": "“I never said I didn’t want to see you again!” and “Don’t go thinking I’m better off without you!” Each of them only heard the end. They must both be brought here.",
+    "sonne": "Placide rang the bell, on purpose. Clotilde is going to the Middle Stage.",
+    "cond_p": "Philomène will only come if the noisy moon goes quiet. Fracasse has never dared to play silence.",
+    "pardon": "They have spoken to each other. I said nothing. There is one signature left to get: a single line, two owners."
+  },
+  "ut": {
+    "question": "WHAT IS IN IT?",
+    "cornichons": "Some pick… some pick… some particularly old voices.",
+    "echo": "An echo. Yours, I believe.",
+    "dequi": "AN ECHO OF WHOM?",
+    "vous": "You.",
+    "ouvre": "She opens the jar wide. A young voice, clear and furious, fills the room. It is her own.",
+    "voix": "… I didn’t want to see you again!",
+    "ardoise": "Philomène puts down the slate. She breathes in. The curtains lean towards her, then the piano, then Odilon.",
+    "cri": "AAAAAAAAAAAH!",
+    "vol": "The padded shutters burst open. Thirty years of wool take flight. Odilon and the jar leave the moon by the window, at a speed that is legal nowhere. Halfway across they slow down, hesitate, and start falling the other way.",
+    "prix": "I don’t even know what that comes to."
+  },
+  "nuit": {
+    "attend": "Odilon sits down on a woollen step and waits for nine o’clock. At one minute to nine, some shutters close behind him.",
+    "enface": "The other moon sleeps with the lights on. Only one window has turned its lamp down.",
+    "ecouter": "Nine o’clock. Somebody is humming, very softly, on this side. A very pretty tune, full of holes.",
+    "prendre": "I have never picked up a tune. I would need a container.",
+    "bocal": "I open the jar, and I say nothing. For once, it does the taking.",
+    "garde": "The tune goes into the jar, one hole after another. The echo holds it, cheeks bulging.",
+    "trous": "It is a tune for two voices, and there is only one. She is leaving room for the other.",
+    "fini": "The tune is in the jar. It can only keep one at a time, and I am not going to spoil it.",
+    "objet": "One does not catch a song with that. I once tried with a memo."
+  },
+  "cle": {
+    "heure": "The lookout, at night. All I need is the time. Somebody around here must have habits.",
+    "regard": "The key to the lookout, for the night. It has a pompom, so that it will not clink."
+  },
+  "panneau": {
+    "semelles": "Soft soles",
+    "semelles2": "compulsory",
+    "tronc": "Fines",
+    "quai": "Quay",
+    "belvedere": "Lookout",
+    "amendes": "Fines",
+    "registre": "Register of noises",
+    "personne": "I am expecting nobody.",
+    "place": "Village",
+    "regard": "“Soft soles compulsory.” My shoes squeak. They have squeaked since 1911, it is almost a signature.",
+    "objet": "The sign says it all. In fact it is the only loud thing here.",
+    "milieu": "The Middle",
+    "duo": "Contre-Ut Duo",
+    "duo2": "Last night, tonight",
+    "train": "Night train"
+  },
+  "cible": {
+    "plafond": "The other moon",
+    "terre": "The Earth",
+    "mer": "The sea",
+    "baignoire": "The bathtub",
+    "panneau": "The sign",
+    "tronc": "The fines box",
+    "echelle": "The ladder to the village",
+    "placide": "Placide",
+    "vers_quai": "To the quay",
+    "vers_belvedere": "To the lookout",
+    "compteur": "The tally of fines",
+    "cloche": "The bell",
+    "cordon": "The rope",
+    "registre": "The register of noises",
+    "volets": "The conservatoire shutters",
+    "attente": "The slate outside the door",
+    "porte": "The conservatoire door",
+    "boites": "The matchboxes",
+    "mirette": "Mirette",
+    "placide2": "Placide",
+    "enface": "The village opposite",
+    "cornet": "The giant ear trumpet",
+    "retour": "Back to the village",
+    "placide3": "Placide",
+    "enface_nuit": "The village opposite, at night",
+    "air": "Somebody humming",
+    "retour_nuit": "Back to the village",
+    "fenetre": "The window",
+    "piano": "The piano",
+    "chat": "The cat",
+    "sortie_conservatoire": "The way out",
+    "pile": "The old slates",
+    "theiere": "The teapot",
+    "philomene": "Philomène",
+    "plafond2": "The silent moon",
+    "kiosque": "The bandstand",
+    "girouette": "The weathercock",
+    "bouilloire": "The kettle",
+    "bouilloire_posee": "The kettle",
+    "chaise": "The conductor’s chair",
+    "pupitres": "The music stands",
+    "echelle_toit": "The ladder to the roof",
+    "porte_doree": "The door with the golden hand",
+    "fracasse": "Fracasse",
+    "tintouin": "Tintouin",
+    "clotilde": "Clotilde",
+    "plafond_solo": "The tune from the ceiling",
+    "fracasse_solo": "Fracasse",
+    "tintouin_solo": "Tintouin",
+    "clotilde_solo": "Clotilde",
+    "enface2": "The silent moon",
+    "demi_haut": "The upper half-ladder",
+    "demi_bas": "The lower half-ladder",
+    "avions": "Paper planes",
+    "cheminee": "The chimney",
+    "trappe": "The hatch",
+    "mur": "The wall of ear trumpets",
+    "fenetre2": "The window",
+    "sortie_clotilde": "The way out",
+    "table": "The table",
+    "cornet2": "The big ear trumpet on a stand",
+    "pages": "The stack of pages",
+    "clotilde2": "Clotilde",
+    "vide": "The gap between the two halves",
+    "monter": "The ladder, in one piece",
+    "mirette3": "Mirette",
+    "tintouin3": "Tintouin",
+    "porte_doree3": "Clotilde’s door",
+    "fracasse3": "Fracasse",
+    "clotilde3": "Clotilde",
+    "salle": "The empty house",
+    "affiche": "The poster",
+    "vers_place": "Up to Felt Square",
+    "vers_toit": "Down to Clotilde’s roof",
+    "rideau": "The curtain",
+    "echo": "The echo",
+    "amorce": "The prompter",
+    "philomene4": "Philomène",
+    "clotilde4": "Clotilde",
+    "vers_milieu": "To the Middle Stage",
+    "registre3": "The register of noises",
+    "porte3": "The conservatoire door",
+    "placide4": "Placide",
+    "philomene3": "Philomène"
+  },
+  "verbe": {
+    "baignoire": {
+      "use": "Sail home"
+    },
+    "echelle": {
+      "use": "Climb"
+    },
+    "vers_quai": {
+      "use": "Go"
+    },
+    "vers_belvedere": {
+      "use": "Go"
+    },
+    "cloche": {
+      "use": "Ring"
+    },
+    "cordon": {
+      "use": "Duck under"
+    },
+    "registre": {
+      "use": "Tilt the page"
+    },
+    "porte": {
+      "use": "Knock"
+    },
+    "cornet": {
+      "use": "Listen"
+    },
+    "retour": {
+      "use": "Go"
+    },
+    "air": {
+      "take": "Take the tune away"
+    },
+    "retour_nuit": {
+      "use": "Go"
+    },
+    "fenetre": {
+      "use": "Open"
+    },
+    "piano": {
+      "use": "Play a note"
+    },
+    "chat": {
+      "use": "Stroke"
+    },
+    "sortie_conservatoire": {
+      "use": "Leave"
+    },
+    "pile": {
+      "take": "Take one"
+    },
+    "theiere": {
+      "take": "Pour some tea"
+    },
+    "bouilloire": {
+      "take": "Take off the fire"
+    },
+    "chaise": {
+      "take": "Borrow"
+    },
+    "echelle_toit": {
+      "use": "Climb"
+    },
+    "porte_doree": {
+      "use": "Go in"
+    },
+    "demi_bas": {
+      "use": "Climb"
+    },
+    "avions": {
+      "take": "Pick one up"
+    },
+    "trappe": {
+      "use": "Go down"
+    },
+    "sortie_clotilde": {
+      "use": "Leave"
+    },
+    "cornet2": {
+      "use": "Turn it the right way round"
+    },
+    "pages": {
+      "take": "Take one"
+    },
+    "monter": {
+      "use": "Climb to the stage"
+    },
+    "porte_doree3": {
+      "use": "Go in"
+    },
+    "vers_place": {
+      "use": "Climb"
+    },
+    "vers_toit": {
+      "use": "Climb down"
+    },
+    "salle": {
+      "talk": "Call the echo"
+    },
+    "vers_milieu": {
+      "use": "Go"
+    },
+    "porte3": {
+      "use": "Knock"
+    }
+  },
+  "objet": {
+    "bocal": "The jar, with the echo",
+    "bocal_air": "The jar, with the hummed tune",
+    "sandwich": "A “Very soft” sandwich",
+    "pain": "Two slices of bread",
+    "etiquettes": "Labels, with their string",
+    "recu": "The receipt to be signed",
+    "ardoise": "A slate",
+    "ardoise_creuse": "A worn old slate",
+    "cle": "The key to the lookout",
+    "avion": "A paper plane",
+    "cuillere": "A band spoon",
+    "chaise": "The conductor’s chair",
+    "partition": "The score of the solo",
+    "bocal_vide": "The jar, empty",
+    "avion_ficelle": "A plane on a string"
+  },
+  "usage": {
+    "bocal": "Tell the echo",
+    "bocal_air": "Open",
+    "sandwich": "Take apart",
+    "pain": "Eat",
+    "etiquettes": "Label",
+    "recu": "Sign",
+    "ardoise": "Write",
+    "ardoise_creuse": "Rub",
+    "cle": "Wait for night at the lookout",
+    "avion": "Throw",
+    "cuillere": "Tap",
+    "chaise": "Sit down",
+    "partition": "Play my thirty bars",
+    "bocal_vide": "Call",
+    "avion_ficelle": "Throw"
+  },
+  "plafond": {
+    "regard": "A village, upside down, right overhead. Or perhaps that is us. I did not ask.",
+    "regard2": "There are people up there, and nobody is falling. It is very well organised.",
+    "objet": "Too high, and it would be rude to the people below. Or above.",
+    "loin": "The other moon is backing away, roofs and all. It seems to be waiting for somebody to stop it."
+  },
+  "terre": {
+    "regard": "The Earth. You cannot see my desk from here. It is very restful.",
+    "regard2": "The Earth, perfectly round. I have a “Fragile” label that would suit it."
+  },
+  "mer": {
+    "regard": "The sea. It came all the way up here with me. It will leave without warning, as usual.",
+    "objet": "Not in the water. Whatever falls from here falls for a long time."
+  },
+  "baignoire": {
+    "regard": "Our boat. It has four feet and handles waves beautifully.",
+    "non": "I am not leaving with an unreturned echo. And I have no oar.",
+    "etiquette": "“Bathtub. Return expected.” I prefer to be optimistic in writing."
+  },
+  "tronc": {
+    "regard": "The fines box, padded. The coins drop in without a sound, and without a receipt.",
+    "recu": "A receipt rustles. Twenty pence.",
+    "objet": "It only takes coins. I checked my pockets: it will take nothing."
+  },
+  "echelle": {
+    "regard": "A padded ladder. It goes up to the village.",
+    "grince": "Odilon puts one foot on the ladder. His shoe screams like a door.",
+    "amende": "One squeak. Thirty pence. Get down.",
+    "amende2": "The same squeak. Thirty pence, and five for doing it again.",
+    "amende3": "There is a sign, sir. It is in large letters so that nobody has to say it."
+  },
+  "sortie": {
+    "objet": "I shall keep it. One never knows what is on the other side.",
+    "quai": "Tide Quay, and my bathtub.",
+    "belvedere": "The lookout. You get a close view of the other moon.",
+    "place": "Felt Square. You cannot hear it from here. You cannot hear it from close up either.",
+    "toit": "A ladder to the roof. From up there, one must see the other moon close up.",
+    "trappe": "The hatch leads back down to the square, and to the noise.",
+    "tintamarre": "Hullabaloo Square. One would know it with eyes closed.",
+    "milieu": "Beyond the sign, a ladder goes down upwards. The Middle Stage."
+  },
+  "placide": {
+    "regard": "A village constable in slippers. He listens through a horn and speaks with a finger to his lips.",
+    "bonjour": "I should like to go up to the village, please.",
+    "sous": "Ten words. Fifty pence. The commas are free.",
+    "combien": "How much do I owe you?",
+    "sous2": "Six more words. And that hiccup again. Hic. I will find out who it is in the end.",
+    "semelles": "Soft soles only. It is the moon that has sore ears.",
+    "sandwich": "Very soft. It says so. I congratulate you.",
+    "pain": "Bread. Nothing to say. That is the nicest thing I say.",
+    "bocal": "There is something in there that wants to talk. Be warned: it is five pence a word, even half a word.",
+    "etiquettes": "Paper, all right. String, very much all right.",
+    "recu": "I sign nothing. My pen scratches.",
+    "objet": "Show me without shaking it."
+  },
+  "compteur": {
+    "regard": "The tally of fines. One line per noise, thirty years of lines.",
+    "parle": "Nearly all of them give the same reason: “Hiccup, culprit unknown”.",
+    "barre": "Behind Odilon, Placide clears his throat. One more line is added.",
+    "compris": "One “hiccup” fine every time he speaks. He has been chasing himself for thirty years, and he is not catching up.",
+    "objet": "I do not want a line in my name."
+  },
+  "cloche": {
+    "regard": "A knitted bell. At noon it must go “purl”.",
+    "non": "A real bell, here? I cannot afford it.",
+    "objet": "It already has everything it needs: a jumper.",
+    "nue": "A real bell, without its jumper. It looks quite astonished at its own voice."
+  },
+  "cordon": {
+    "regard": "A padded rope. “Area awaiting inspection. No entry until the inspector has been.”",
+    "non": "I never duck under a rope. I know myself, I would trip over it loudly.",
+    "objet": "The rope needs nothing. It is waiting for the inspector, like everybody else."
+  },
+  "registre": {
+    "regard": "The register of noises. “12 March, one sneeze. 13 March, one regret about the sneeze.” Some pages are missing, cut out neatly.",
+    "ligne": "Under E: “Echo. One. Very fine. Owner: opposite.” Underneath, something has been rubbed out.",
+    "dabord": "Before tilting a page, it is customary to read it straight.",
+    "pencher": "If I tilt the page towards the light…",
+    "trace": "The chalk is gone, but the groove is still there. It reads: “Conservatoire.”",
+    "conservatoire": "Somebody rubbed out the right owner and wrote “opposite”. Somebody with chalk.",
+    "etiquette": "A register labelled “Register”. I want to. I am resisting.",
+    "ardoise": "Chalk in a register? Somebody has already done that, and look where it got us.",
+    "objet": "That has no business in a register. Not even this one.",
+    "apres": "A new entry: “One top C. Very fine. Conservatoire window. Price: to be discussed.”"
+  },
+  "volets": {
+    "regard": "The conservatoire shutters. A tiny notice: “Closing at one minute to nine.” Not nine. One minute to."
+  },
+  "attente": {
+    "regard": "A slate on an easel: “I am expecting nobody.” On the door, a plate: “Mrs Contre-Ut. Receives only the people she is expecting.”",
+    "ardoise": "One slate next to another slate is an argument."
+  },
+  "porte": {
+    "regard": "A padded door. There is a gap underneath, just big enough for a draught, or a slate.",
+    "frappe": "I knocked. She did not hear it, and neither did I.",
+    "attend": "She is already expecting me. Let us not overdo it.",
+    "glisse": "I slide the slate under the door. I write…",
+    "lire": "Before writing to her, let us read what she has already written.",
+    "pourquoi": "Writing to a stranger without knowing why is called correspondence. I am looking for an owner first.",
+    "bocal": "It would say the end, she would ask for the beginning. I need something one can write on.",
+    "objet": "There is no point in waving that at a closed house.",
+    "fermee": "The house is open to the four winds, and the door is locked. That is her all over."
+  },
+  "boites": {
+    "regard": "Matchboxes, without matches. “Rain on wool.” “Postman’s sigh.” “Cat changing its mind.”",
+    "vide": "Only one is empty. The label is already written: “Somebody who answers”.",
+    "non": "(whispering) Don’t touch. They get out."
+  },
+  "mirette": {
+    "regard": "A little girl, a crate of matchboxes and the look of a smuggler.",
+    "salut": "(whispering) You’ve got bread on your shoes. It’s a lovely noise. It’s almost nothing.",
+    "salut2": "(whispering) You again. I knew you by the crust.",
+    "encore": "(whispering) I’ve already boxed your “morning”. It’s very happy in there.",
+    "bocal": "(whispering) What’s that? Is somebody in there?",
+    "ardoise": "(whispering) Keep it. I’ve got another, for complaints.",
+    "etiquettes": "(whispering) I have my own. They’re smaller, for small noises.",
+    "cle": "(whispering) The key to the lookout! Go at nine. There’s a noise I’m not allowed to fetch.",
+    "objet": "(whispering) That’s not noisy enough for me. Or too noisy.",
+    "q_metier": "What do you keep in those matchboxes?",
+    "r_metier": "(whispering) Noises. People drop them and Placide makes them pay. I keep them.",
+    "q_vide": "“Somebody who answers.” That one is empty.",
+    "r_vide": "(whispering) I say “hello” to the other moon every evening. I’ve never had anything to put in it.",
+    "q_ardoise": "Would you lend me your slate?",
+    "r_ardoise": "(whispering) I’ll swap it. For a noise I haven’t got.",
+    "q_avions": "And those scissors in your pocket?",
+    "r_avions": "(whispering) I make planes. I send them over there, onto the roofs. The paper comes from… it’s paper.",
+    "q_contreut": "Who lives in the conservatoire?",
+    "r_contreut": "(whispering) Mrs Contre-Ut. She only sees you if she’s expecting you. Nobody knows how that starts.",
+    "q_nuit": "What happens here at nine o’clock?",
+    "r_nuit": "(whispering) Somebody hums. It comes from the shutters and goes off to the other moon. You’d hear it better from the lookout, but it’s locked.",
+    "q_hic": "I hear you gave Placide a present.",
+    "r_hic": "(whispering) A box. I wrote “Hic” on it. He opens it just a crack, in the evenings."
+  },
+  "placide2": {
+    "gueri": "He no longer hiccups. He turns to every silence as if somebody were about to step out of it.",
+    "salut": "Hic. Did you hear that? Him again.",
+    "calme": "(listening) Nothing. Still nothing. It takes some getting used to.",
+    "bocal": "Open that in front of somebody else. I am on duty.",
+    "ardoise": "Chalk is tolerated. So are spelling mistakes.",
+    "cle": "Bring it back before dawn. And no jingling.",
+    "q_inspection": "Still no inspector?",
+    "r_inspection": "He must be very good. One cannot hear him at all.",
+    "q_hoquet": "That unknown hiccup, are you still after it?",
+    "r_hoquet": "Hic. If I knew who it was, I would die of shame for him. But they are hiding it from me. Promise me nobody will say anything too loudly.",
+    "q_contreut": "Does Mrs Contre-Ut ever make a noise?",
+    "r_contreut": "Never. Thirty years without a word. She is our finest citizen.",
+    "q_nuit": "Can one visit the lookout at night?",
+    "r_nuit": "It is locked, and I have the key. Hic. Find me the hiccuper, and we shall discuss it.",
+    "q_boite": "What have you got in your hand?",
+    "r_boite": "A matchbox. Mirette wrote “Hic” on it. I shake it a little, in the evening. (a pause) Do not write that down."
+  },
+  "enface": {
+    "regard": "The other moon, within shouting distance. Somebody is playing a drum. If I can hear their drum, they could hear my jar."
+  },
+  "cornet": {
+    "regard": "A giant ear trumpet, for listening to the moon opposite. It is worn smooth at ear height. One ear only.",
+    "jour": "Drums, saucepans, and a gentleman counting to four. By day, that is all there is.",
+    "objet": "I never put anything in other people’s ears."
+  },
+  "placide3": {
+    "regard": "Placide is watching the other moon, a paper in his hand. He is mouthing words. He seems to be rehearsing.",
+    "bonsoir": "Mr Placide, may I ask you…",
+    "tarif": "Six words. Thirty pence. Writing is free. Find yourself a slate, like everybody else.",
+    "ecrit": "A slate! At last, somebody with manners. I am listening. I mean, I am reading.",
+    "ecrit2": "You have lovely handwriting. One can hardly hear it.",
+    "q_faire": "What are you doing up here, Mr Placide?",
+    "r_faire": "I am waiting for the inspector. He is to come and see whether the moon is quiet. I have been waiting for thirty years.",
+    "r_faire2": "The day he is announced, the rope comes down and everything opens.",
+    "q_discours": "And that paper, is it for him?",
+    "r_discours": "My speech. “Mr Inspector, sir…” (he stops) Hic.",
+    "r_discours2": "That is always where somebody hiccups. I have never been able to read the rest.",
+    "q_cordon": "May I go past the rope? Just for a minute.",
+    "r_cordon": "After the inspector. The ground is clean. It has been combed.",
+    "q_comment": "How will you know he is coming?",
+    "r_comment": "Somebody will shout “the inspector!” from the moon opposite. They shout everything over there. I listen."
+  },
+  "fenetre": {
+    "regard": "The other moon fills the window. The armchair faces it. The rug is worn under the armchair.",
+    "non": "LEAVE IT. THERE IS NOISE BEHIND IT.",
+    "objet": "A window is for looking through, especially when one will not say why."
+  },
+  "piano": {
+    "regard": "A piano with bandaged keys. A stool for two.",
+    "jouer": "A “poof”. In B flat, I believe.",
+    "objet": "Nothing on the piano. It looks as though it is recovering from something."
+  },
+  "chat": {
+    "regard": "A padded cat. It may be purring. Nobody will ever know.",
+    "caresser": "Very soft. It sinks a little.",
+    "objet": "It looked at the object, then at me. It kept its opinion to itself."
+  },
+  "pile": {
+    "regard": "Thirty years of slates. She wears them out one after another.",
+    "creux": "In the middle of each one, a groove. She always presses in the same place, on the same letters.",
+    "pourquoi": "I do not take a slate without knowing what is special about it.",
+    "prendre": "I am borrowing one, madam. It is already finished.",
+    "assez": "One worn slate is enough. I do not collect sorrows.",
+    "ardoise": "Mine is new. It has nothing to hide yet.",
+    "objet": "The pile stands out of habit. Let us not add to it."
+  },
+  "theiere": {
+    "regard": "A teapot in a cosy, steaming in silence. A lot of steam, very little tea.",
+    "non": "THERE IS ONLY ENOUGH FOR ONE. THERE IS ALWAYS ONLY ENOUGH FOR ONE.",
+    "vapeur": "Steam brings back what has been rubbed out. Mrs Quittance opens letters that way. That is to say, other ladies do.",
+    "lettres": "The slate mists over, except in the grooves. A name appears, written ten thousand times: “CLOTILDE”.",
+    "clotilde": "For somebody who is expecting nobody, that is a lot of times the same name.",
+    "ardoise": "My slate over the steam: it is clean. That is all it will confess.",
+    "bocal": "A steamed echo would only cough the end of a cough.",
+    "objet": "I do not steam just anything. I have a reputation, and one teapot."
+  },
+  "philomene": {
+    "regard": "Mrs Contre-Ut. A tuning fork in her bun, a slate in her fist. She has the voice of somebody who does not use it.",
+    "salut": "BE BRIEF. CHALK IS EXPENSIVE.",
+    "salut2": "AGAIN? I HAD STOPPED EXPECTING YOU.",
+    "salut3": "(she underlines what was already written)",
+    "bocal": "TAKE THAT AWAY. IT BELONGS TO THE ONE OPPOSITE.",
+    "recu": "I DO NOT SIGN FOR WHAT IS NOT MINE.",
+    "ardoise": "YOU HOLD YOUR CHALK LIKE A TOURIST.",
+    "creuse": "PUT THAT BACK. IT IS WORN OUT, THAT IS ALL.",
+    "etiquettes": "I KNOW WHAT MY NAME IS.",
+    "objet": "NO.",
+    "q_clotilde": "Who is Clotilde?",
+    "casse": "Philomène writes. The chalk snaps. She takes another, and that one snaps too. She says nothing, and it can be heard.",
+    "preuve": "A NAME PROVES NOTHING. I NO LONGER SING. I DO NOT HUM.",
+    "q_seule": "Do you live alone? The piano has a stool for two.",
+    "r_seule": "I AM AN ONLY CHILD. FOR THE PAST THIRTY YEARS.",
+    "q_volets": "Why close at one minute to nine?",
+    "r_volets": "BECAUSE OF THE WIND. IT SINGS OUT OF TUNE.",
+    "q_piano": "Do you still play?",
+    "r_piano": "EVERY DAY. NOBODY HAS COMPLAINED.",
+    "q_pile": "Your slates are all worn in the same place.",
+    "r_pile": "IT IS THE CHALK. IT HAS ITS HABITS."
+  },
+  "bocal": {
+    "regard": "An old pickle jar. There is a label left, a little vinegar, and somebody.",
+    "fermer": "… somebody."
+  },
+  "bocal_air": {
+    "regard": "The echo is holding the hummed tune, cheeks full. It looks very proud, and eager to give it back.",
+    "garder": "It can only keep one at a time. If I open it now, I waste a tune."
+  },
+  "sandwich": {
+    "regard": "My sandwich. It has an Office label on it: “Very soft”. That is an observation, not a recipe.",
+    "defaire": "Ham on one side, bread on the other. I shall deal with the ham.",
+    "pain": "Two slices of bread. They look like two little soles."
+  },
+  "pain": {
+    "regard": "Two slices of white bread, roughly my shoe size.",
+    "manger": "Not now. It will be more use to me outside than in."
+  },
+  "etiquettes": {
+    "regard": "My labels, and their string. People always underestimate the string.",
+    "usage": "I label the air. It was mine, and nobody says thank you."
+  },
+  "recu": {
+    "regard": "The receipt: “One echo. Returned to:” and a single line. In small print: “Complete signature required.”",
+    "signer": "I do not sign for other people. That is the whole trouble with my job."
+  },
+  "ardoise": {
+    "regard": "Mirette’s slate. Talking costs five pence a word, writing costs nothing.",
+    "usage": "I write “Good morning”. Nobody wants it. I rub it out."
+  },
+  "creuse": {
+    "regard": "A worn slate, with a groove in the middle. There are letters in there. Something should bring them up.",
+    "frotter": "Rubbing erases. That is exactly what she did ten thousand times."
+  },
+  "combo": {
+    "semelles": "One slice under each shoe, string around it, a label for the knot.",
+    "ficelle": "Odilon takes three steps. Nothing can be heard, except a seagull coming closer.",
+    "placide": "(puts an ear to the ground) White bread. You are a very quiet person, sir.",
+    "monte": "Up you go. I must get back to the lookout. I am expecting somebody.",
+    "pain_deja": "My shoes can squeak all they like here. They are the only ones who will know.",
+    "sandwich": "Not with the ham in. The sandwich needs taking apart first.",
+    "bocal_etiquette": "“Echo.” It repeats “… cho”. We are getting nowhere.",
+    "ardoise_bocal": "One writes, the other repeats. Between them, they could replace me.",
+    "ardoises": "One new, one worn. It is the same slate, thirty years apart.",
+    "bocal": "I am not putting anything else in there. It is at home.",
+    "pain": "That would make a sandwich, and not a good one.",
+    "etiquettes": "I shall label it when I get back, with the proper pen.",
+    "papier": "Office paper does not mix. It gets filed.",
+    "ardoise": "I might scratch it. Around here, a scratch is twenty pence.",
+    "cle": "A key opens one thing at a time. This one opens the night.",
+    "lester": "A label on the tail, and all the string behind. It will fly straight, with an address.",
+    "avion_etiquette": "Weigh down a plane with my string? Why not. On the day there is something to tie.",
+    "cuillere": "Ding. No, nothing. I was only trying.",
+    "chaise": "I am not putting anything on that chair. It is reserved for knees.",
+    "vide_etiquette": "“Empty.” I write it, I look at it, I rub it out.",
+    "vide": "This jar is not for storage. It belongs to somebody."
+  },
+  "jour": {
+    "repond": "(whispering) It answered.",
+    "repete": "It repeated the end. That is not quite the same thing.",
+    "jamais": "(whispering) Nobody ever answers here. The end is a lot already.",
+    "ardoise": "(whispering) Here, take my slate. With this, Placide will talk to you. It’s free when it makes no noise."
+  },
+  "inspecteur": {
+    "spectre": "A spectre? Has it got a permit?",
+    "spectre2": "That was cut too short. The lid needs opening further.",
+    "enface": "The inspector! He’s coming from over there!",
+    "entrez": "Hic. I’ll take down the rope! Come in, come in, act as if it were peaceful!",
+    "contraire": "And yet I said exactly the opposite.",
+    "fin": "I only heard the end.",
+    "probleme": "Yes. I am beginning to see the problem.",
+    "faux": "I am the insp… the insp… the inspired admirer of this view."
+  },
+  "hoquet": {
+    "moi": "Me? What about me?",
+    "general": "It is speaking in general.",
+    "place": "The whole square turns round. Placide opens his mouth. Nothing comes out. Not even a hiccup.",
+    "parti": "It’s gone.",
+    "effet": "How does it feel?",
+    "calme": "It’s very quiet. (a pause) It’s dreadful.",
+    "cle": "I owe you thirty years of fines. Take the key to the lookout instead. At night, there is nobody to hear it."
+  },
+  "mot": {
+    "faux": "“Mrs Contre-Ut is exp… is exp… is exceptional.” Even the chalk cannot manage it.",
+    "rien": "The slate comes straight back. She has corrected the spelling.",
+    "perdu": "“I have found something of yours.”",
+    "perdu2": "The slate comes back: “I HAVE LOST NOTHING.”",
+    "bureau": "“Lost Property Office.”",
+    "bureau2": "The slate comes back: “NO VACANCIES.”",
+    "instant": "“One moment, please.”",
+    "silence": "The slate does not come back. Behind the door, a chair is drawn up. Somebody sits down. Somebody is waiting."
+  },
+  "salon": {
+    "entree": "A drawing room where everything is padded, including the cat. Philomène is facing the door, slate in hand. She is waiting.",
+    "attendre": "YOU KEPT ME WAITING.",
+    "merci": "Yes. Thank you for that.",
+    "perdu": "I HAVE LOST NOTHING.",
+    "echo": "It is an echo. It belongs to your moon.",
+    "enface": "TO THE ONE OPPOSITE.",
+    "quelquun": "So there is somebody opposite.",
+    "casse": "The chalk snaps."
+  },
+  "mensonge": {
+    "attendu": {
+      "dit": "“Mrs Contre-Ut is expecting me.”",
+      "faux": "She is expecting nobody. Somebody would only have to ask her to wait.",
+      "vrai": "Now true. She even found it rather long."
+    },
+    "soliste": {
+      "dit": "“I am a soloist.”",
+      "faux": "I would need a solo. And to be able to play something.",
+      "vrai": "Now true. Thirty bars of silence, without one wrong note."
+    },
+    "pardon": {
+      "dit": "“Your sister begs your pardon.”",
+      "faux": "Only she can say it. I learned that too late.",
+      "vrai": "Now true. It was none of my doing. I kept quiet."
+    },
+    "inspecteur": {
+      "dit": "“I am the inspector.”",
+      "faux": "I only inspect labels.",
+      "vrai": "I have been promoted."
+    },
+    "cornichons": {
+      "dit": "“Pickles.”",
+      "faux": "Only the smell is left.",
+      "vrai": "They are pickles."
+    },
+    "faute": {
+      "dit": "“It was not my fault.”",
+      "faux": "It was my fault.",
+      "vrai": "It was not my fault."
+    }
+  },
+  "but": {
+    "proprio": {
+      "titre": "Find out whose echo it is",
+      "monter": {
+        "nom": "Get up to the village without squeaking",
+        "fait": "I am walking on bread. Nobody can hear me.",
+        "ficeler": "I have very soft bread, and label string. Use them together.",
+        "mou": "Soft soles are required. Something in my satchel is officially “Very soft”: take it apart."
+      },
+      "ardoise": {
+        "nom": "Find something to write on",
+        "fait": "Mirette gave me her slate.",
+        "bonjour": "Mirette is missing “somebody who answers”. Say good morning to the jar in front of her, with the lid ajar.",
+        "boites": "On the square, a little girl has a slate and some matchboxes. Look at the boxes.",
+        "monter": "Talking gets you nowhere here. Somebody in the village may have a slate."
+      },
+      "inspection": {
+        "nom": "Get the rope taken down",
+        "fait": "The inspector has been announced. The rope is down.",
+        "crier": "Placide is waiting for somebody to shout “the inspector!” from the other moon. At the lookout, tell the echo a true sentence that ends that way. Half a turn.",
+        "ecrire": "Placide is at the lookout. With the slate, I can ask him what he is waiting for.",
+        "cordon": "The rope is waiting for an inspector. Placide must know which one, but he charges for every word."
+      },
+      "registre": {
+        "nom": "Find the owner of the echo",
+        "fait": "The echo comes from the conservatoire.",
+        "pencher": "Something has been rubbed out of the register. Tilt the page.",
+        "lire": "The register of noises is open on the square. Have a look at it.",
+        "ferme": "There is a register of noises on the square, on the other side of the rope."
+      }
+    },
+    "philomene": {
+      "titre": "Return the echo to Mrs Contre-Ut",
+      "attendue": {
+        "nom": "Be expected",
+        "fait": "She was expecting me.",
+        "mot": "Slide a note under the door, with the slate. What does one say to make somebody wait?",
+        "plaque": "Read what is written outside the conservatoire door.",
+        "registre": "First find out where the owner lives. The register of noises knows."
+      },
+      "hoquet": {
+        "nom": "Find the unknown hiccup",
+        "fait": "The hiccup is gone, and Placide misses it.",
+        "promettre": "It is Placide himself. A fright cures hiccups: make him a reassuring promise, with the jar open half a turn.",
+        "compteur": "Look at the tally of fines while Placide is on the square."
+      },
+      "nuit": {
+        "nom": "Listen to the night",
+        "fait": "The hummed tune is in the jar.",
+        "bocal": "Wait for nine o’clock at the lookout, with the key. Then use the jar on whoever is humming.",
+        "volets": "I have the key to the lookout, but not the time. The conservatoire shutters give one.",
+        "cle": "The lookout is locked at night, and Placide has the key. He would give it to whoever rid him of the hiccup."
+      },
+      "soeur": {
+        "nom": "Find out what Philomène is hiding",
+        "fait": "One name, ten thousand times: Clotilde.",
+        "vapeur": "The worn slate has letters in its groove. Hold it over the steam from the teapot.",
+        "prendre": "The old slates are all worn in the same place. Take one.",
+        "pile": "She says she is alone. Take a close look at her old slates.",
+        "entrer": "I would have to get into the conservatoire first."
+      },
+      "rendre": {
+        "nom": "Give her the jar",
+        "fait": "She opened the jar.",
+        "montrer": "I have the name, and the tune in the jar. Ask her who Clotilde is.",
+        "avant": "She says the echo is not hers. I need the name she rubs out, and what she hums in the evening."
+      }
+    },
+    "bruyante": {
+      "titre": "Talk to Clotilde",
+      "entendre": {
+        "nom": "Make myself heard",
+        "fait": "The cymbals go “poof”.",
+        "pain": "The bread silenced my shoes for a whole moon. It would fit nicely between two cymbals."
+      },
+      "tintouin": {
+        "nom": "Win Tintouin over",
+        "fait": "Tintouin gave me a spoon and the rules.",
+        "dire": "Tintouin wants to know who sends him planes. Now I know.",
+        "lire": "I have a paper plane. Look closely at what it is folded from.",
+        "toit": "Paper planes keep landing on the roof. Pick one up."
+      },
+      "place": {
+        "nom": "Find a place in the band",
+        "fait": "I have a solo: thirty bars of silence.",
+        "fracasse": "Ask Fracasse for a place. He will want to know what I play: be modest, but not too modest.",
+        "avant": "Fracasse cannot hear me yet. Start with his cymbals."
+      },
+      "solo": {
+        "nom": "Play my solo",
+        "fait": "Thirty bars of silence, warmly applauded by nobody.",
+        "jouer": "Nothing is shaking any more. Use the score, on the square.",
+        "taire": "Three things are shaking: the weathercock, to be jammed with something thin; the kettle, to be taken off the fire; and Fracasse’s knees, to be seated.",
+        "avant": "First I need a place in the band."
+      },
+      "air": {
+        "nom": "Give back the hummed tune",
+        "fait": "Clotilde sang the missing note.",
+        "ouvrir": "This is my solo. The tune from the ceiling stops on a gap: open the jar now.",
+        "avant": "The tune in the jar is very soft. It will need a real silence."
+      }
+    },
+    "signature": {
+      "titre": "Get Clotilde to sign",
+      "entrer": {
+        "nom": "Get into her house",
+        "fait": "The door opened to applause.",
+        "applaudir": "The square must be made to applaud, without my giving orders. Tell the echo a true sentence that ends well, half a turn.",
+        "porte": "Look at Clotilde’s lock, on the square."
+      },
+      "ecouter": {
+        "nom": "Find out what she listens to",
+        "fait": "She listens to her sister, every evening.",
+        "demander": "I have heard the trumpet and counted the pages. Talk to her about her sister.",
+        "pages": "Next to the trumpet, there is a stack of pages. Look at it.",
+        "cornet": "All the trumpets point at the window, except one. Turn it the right way round.",
+        "avant": "The answer is in her house, behind the door."
+      },
+      "signer": {
+        "nom": "Get her signature",
+        "fait": "She was about to sign.",
+        "echo": "I cannot say that her sister begs her pardon. To the echo, I can say exactly that. Half a turn.",
+        "demander": "Ask her to sign for the echo.",
+        "avant": "She will not sign for a stranger. First understand what she listens to."
+      }
+    },
+    "echo": {
+      "titre": "Find the echo",
+      "echelle": {
+        "nom": "Reach the Middle Stage",
+        "fait": "The ladder is whole.",
+        "lancer": "The plane has its string. Throw it between the two halves of the ladder.",
+        "lester": "A string must get from one moon to the other. I have labels, and there are planes lying about on the roof.",
+        "moities": "Half a ladder above, half below. Ask both children whose they are."
+      },
+      "souffleur": {
+        "nom": "Understand the prompter",
+        "fait": "Amorce told me what the echo cannot help repeating.",
+        "yeux": "Amorce only ever says beginnings. The end is always whatever he is looking at.",
+        "monter": "They say somebody is waiting, on the old stage."
+      },
+      "trouver": {
+        "nom": "Get the echo out of hiding",
+        "fait": "It is behind the curtain.",
+        "phrase": "The echo cannot resist a properly finished sentence. Call out, facing the house, a true sentence whose end will give it away.",
+        "souffleur": "It will not answer. Somebody on the stage knows it better than I do."
+      },
+      "pardon": {
+        "nom": "Tell it I am sorry",
+        "fait": "One word, whole.",
+        "court": "The echo only returns the end. An apology that is too long comes back ridiculous. Find the shortest one.",
+        "avant": "I must find it first."
+      },
+      "recoller": {
+        "nom": "Put the quarrel back together",
+        "fait": "The two whole sentences said the opposite.",
+        "reste": "One sentence is whole again. The other sister shouted one too.",
+        "coller": "Amorce has the beginnings, the echo has the ends. Go back to Amorce with the jar, and think of the poster: they were fond of each other.",
+        "avant": "The echo holds the ends of the quarrel. It would have to be speaking to me."
+      }
+    },
+    "soeurs": {
+      "titre": "Bring the two sisters together",
+      "clotilde": {
+        "nom": "Get Clotilde to come",
+        "fait": "The bell rang, and Clotilde came.",
+        "tarif": "Placide has no rate for a noise made on purpose. Perhaps that is the question to ask him.",
+        "cloche": "Clotilde wants a real noise from the other moon. Placide, on Felt Square, has a knitted bell.",
+        "demander": "Clotilde is on Hullabaloo Square. Tell her the sentence has been found."
+      },
+      "philomene": {
+        "nom": "Get Philomène to come",
+        "fait": "Fracasse went quiet, and Philomène came.",
+        "partition": "Philomène wants the other moon to go quiet. Fracasse plays what is written, and I still have the score of the silence.",
+        "demander": "Philomène is on Felt Square. Tell her the beginning has been found."
+      },
+      "taire": {
+        "nom": "Let them talk to each other",
+        "fait": "They shouted. It went very well.",
+        "rien": "They are both here. Whatever I say will be too much. I am a soloist of silence, after all.",
+        "avant": "They must both be on the Middle Stage."
+      },
+      "signature": {
+        "nom": "Get the receipt signed",
+        "fait": "“Contre-Ut”, in two different hands.",
+        "moitie": "“Complete signature required.” Hand them the receipt: between them, they make one.",
+        "recu": "A single line, two owners. Read the receipt again, especially the small print.",
+        "avant": "They will sign nothing until they are speaking."
+      }
+    }
+  },
+  "faute": {
+    "couvert": "The echo hesitated, then said it. Clotilde takes off one ear trumpet. Then the other. She lays the second place again.",
+    "elle": "(not shouting) Did she say that?",
+    "non": "No.",
+    "vous": "Did you?",
+    "coupee": "I said a true sentence. I cut it in the right place.",
+    "mauvais": "(a pause) In the wrong place.",
+    "range": "She puts the second place away. The jar trembles. The lid pops off.",
+    "file": "Something pale slips out of the window.",
+    "honte": "Even that thing is ashamed.",
+    "lunes": "Outside, the band starts up again, louder. A crack rings out above it. The two moons have just moved a yard apart. The jar is empty.",
+    "bonjour": "(to the jar, out of habit) Good morning?",
+    "rien": "Nothing."
+  },
+  "solo": {
+    "leve": "Odilon Passavant, soloist. Thirty bars. (he raises one finger)",
+    "place": "The weathercock is silent. The kettle is silent. Fracasse is seated, and so are his knees. For the first time in thirty years, the square can be heard: a hen, a shutter, somebody breathing.",
+    "plafond": "Then, from the ceiling, very far away, a hummed tune. It stops on a gap.",
+    "essai": "Thirty bars of silence. Here I go. (he raises one finger)",
+    "girouette": "The weathercock squeaks.",
+    "bouilloire": "The kettle whistles.",
+    "genoux": "Fracasse’s knees knock.",
+    "tout": "I cannot play silence over all that. The orchestra needs tuning.",
+    "ouvrir": "I give back the tune. It is now, or in thirty years.",
+    "air": "The echo gives back the hummed tune, one hole after another. At the last gap, everybody waits for a note.",
+    "note": "Clotilde, without thinking, sings the missing note. Then she claps a hand over her mouth.",
+    "neige": "(whispering, for the first time in his life) Is that what snow sounds like?",
+    "vent": "IT’S THE WIND.",
+    "troptot": "(very quietly) She always comes in too early on that note.",
+    "qui": "Who?",
+    "levent": "THE WIND.",
+    "rentre": "She hurries home. Her door slams. Thirty years of brass band fall back onto the square.",
+    "fini": "BRAVO! YOU PLAYED NOTHING BEAUTIFULLY!",
+    "ecouter": "The tune is coming from the other moon. It stops exactly where mine stops.",
+    "objet": "No noise. I am in the middle of a solo.",
+    "fracasse": "Fracasse is counting on his fingers. He is not used to numbers that make no noise.",
+    "compte": "(very quietly) Eighteen… nineteen… This is awful, I can hear myself think.",
+    "tintouin": "Tintouin has dropped his imaginary spoon. He is listening with his mouth.",
+    "trou": "(very quietly) There’s a bit missing from that song, up there. Haven’t you got another bit?",
+    "clotilde": "Mrs Clotilde is not looking at the ceiling. She is working very hard at it.",
+    "chut": "I do not talk during my solo. I am very strict with myself."
+  },
+  "chute": {
+    "discret": "Odilon goes through an awning, a bass drum and a bell stall. Nobody notices: by the standards of this square, it was rather discreet.",
+    "bonjour": "Good morning! I’m returning an echo!",
+    "gateau": "A GECKO?",
+    "echo": "An echo!",
+    "deux": "TWO GECKOS! WHAT A NICE GENTLEMAN!"
+  },
+  "plafond2": {
+    "regard": "The moon I was on this morning. You cannot hear it from here. Or from there.",
+    "loin": "It is drifting away. The pompoms are already out of sight."
+  },
+  "kiosque": {
+    "regard": "A bandstand, twenty music stands, and one man loud enough for twenty.",
+    "objet": "The bandstand is already full. Of noise.",
+    "silence": "The bandstand, without the band. One can hear the paint drying."
+  },
+  "girouette": {
+    "regard": "A weathercock that squeaks with every turn. It turns without wind, out of enthusiasm.",
+    "muette": "The spoon is holding. The cockerel is looking at the other moon, and seems to find it interesting.",
+    "monter": "Up the shutters, then the gutter. I slip the spoon under the cockerel.",
+    "bloquee": "One last squeak, then nothing. The cockerel looks offended, but words fail it.",
+    "etiquette": "The label would spin too. One could only read it at noon.",
+    "pain": "Bread for a cockerel? It might stop squeaking, but it would start crowing.",
+    "objet": "It needs something hard and thin, wedged underneath."
+  },
+  "bouilloire": {
+    "regard": "A kettle on the fire. It has been whistling for so long that somebody wrote it a part.",
+    "retirer": "I put it down beside the fire. It is time for its break.",
+    "soupir": "The kettle lets out a long sigh. Nobody knew it had wanted to.",
+    "calme": "It is cooling down. It seems to be thinking about its career.",
+    "pain": "Boiled bread? I knew a canteen like that.",
+    "objet": "It is not thirsty, it is hot."
+  },
+  "chaise": {
+    "regard": "The conductor’s chair. It still has its shop label: nobody sits down here.",
+    "prendre": "I am borrowing it. I shall bring it back in a sitting position.",
+    "objet": "An empty chair is a rare thing. Let us not fill it with just anything.",
+    "offrir": "Do sit down. It will do your knees good.",
+    "assis": "(he sits down) Oh. Oh! It’s like standing up, but without the noise of the bones.",
+    "debout": "Sit down? A drum major? What for? I’m not afraid of anything!",
+    "sac": "A chair, in a satchel. The Office makes very good satchels.",
+    "essayer": "Not while on duty. And it is meant for somebody who trembles."
+  },
+  "pupitres": {
+    "regard": "Twenty music stands, twenty names crossed out. The other musicians went deaf, then into baking.",
+    "objet": "A music stand only holds music, and sometimes an elbow."
+  },
+  "doree": {
+    "regard": "A door with no handle. In its place, a golden hand, open. It is waiting for the other hand.",
+    "frappe": "I slapped it. One hand does not make applause. It makes a slap.",
+    "dehors": "Mrs Clotilde is not at home: she is right here, listening to nothing but the band.",
+    "ardoise": "“Please open.” The hand cannot read. It is a hand.",
+    "objet": "The hand closes on nothing. It is waiting for an ovation.",
+    "fermee": "The door is closed, and so is the hand. A golden fist is quite clear."
+  },
+  "fracasse": {
+    "regard": "A drum major wearing the whole band. With every word, a crash of cymbals.",
+    "assis": "Fracasse, seated. His knees have stopped talking. The rest of him is thinking.",
+    "salut": "SO! (poof) Sorry. I’m used to shouting over myself.",
+    "salut2": "(poof) It’s so fluffy. I feel undressed.",
+    "salut3": "Go on, talk. Between two poofs I’ve got nothing to do.",
+    "ardoise": "I’m not much of a reader, but I’m very good at shouting what people read to me.",
+    "partition": "You keep it. I don’t want to see that up close.",
+    "cuillere": "One of Tintouin’s spoons! That lad has a lovely sound. Wide.",
+    "bocal": "A pickle instrument? We haven’t got one. Somebody would have to write it a part.",
+    "objet": "How do you play it? Do you hit it?",
+    "q_clotilde": "How does one get to talk to Mrs Clotilde?",
+    "r_clotilde": "She only listens to the band. You’d have to play in it. And all the instruments are taken. By me.",
+    "q_place": "Would there be a place in the band?",
+    "r_place": "What do you play?",
+    "q_silence": "Why has nobody played this line?",
+    "r_silence": "Silence? Standing up, in front of everybody? I’m not scared. My knees are just rehearsing.",
+    "genoux": "His knees sound like castanets. There are no castanets in the score.",
+    "q_trente": "You have been playing for thirty years without a break?",
+    "r_trente": "Ever since the two sisters fell out. Somebody said: “Play, so we don’t hear the rest!” Nobody said when to stop.",
+    "q_moustache": "Is that moustache an oboe?",
+    "r_moustache": "Only the left side. The right is decorative.",
+    "q_main": "How does the door with the golden hand open?",
+    "r_main": "To applause. Clotilde was an artist. But nobody claps here any more: nobody knows when it’s over. Someone would have to tell them, from above."
+  },
+  "sourd": {
+    "clotilde": "Do you know Mrs Clotilde?",
+    "clotilde2": "A CROCODILE? NO, WE’VE GOT TROMBONES!",
+    "signature": "I need a signature!",
+    "signature2": "MORE FURNITURE? PUT IT NEXT TO THE GECKO!",
+    "bruit": "It’s too loud!",
+    "bruit2": "A CLOUD? OH YES, LOVELY WEATHER!",
+    "ardoise": "WHAT DOES IT SAY? I CAN’T HEAR IT!",
+    "chaise": "A BEAR? NOT NEXT TO THE GECKO!",
+    "objet": "WHAT? LOUDER! SHOW IT LOUDER!",
+    "objet_t": "WHAT’S THAT? DOES IT MAKE A NOISE?",
+    "avion": "A TRAIN? WHERE?",
+    "echo": "I’m returning an echo!",
+    "echo2": "A STICKLEBACK? WHAT COLOUR?",
+    "moins": "Could you make less noise?",
+    "moins2": "MORE NOISE? ALL RIGHT!",
+    "soeur": "Do you have a sister?",
+    "soeur2": "A BLISTER? CERTAINLY NOT!",
+    "recu": "I need your name on this receipt!",
+    "recu2": "I HAVE NOT LOST A PARAKEET!"
+  },
+  "pouf": {
+    "glisser": "One slice on each cymbal. They have already proved themselves under my feet.",
+    "pouf": "Fracasse strikes. The cymbals go “poof”. A crumb falls. The whole square watches it fall.",
+    "entendre": "Hang on. Were you saying something just now?",
+    "enfin": "Yes. For a quarter of an hour."
+  },
+  "tintouin": {
+    "regard": "A little boy with a saucepan on his head. He does not talk, he announces.",
+    "salut": "DID YOU SEE, HE GOES POOF! IT’S RUBBISH! IT’S BRILLIANT!",
+    "salut2": "I’VE STILL GOT SOME EARS LEFT! GO ON!",
+    "cuillere": "KEEP IT! I’VE GOT MORE! I’VE GOT THE WHOLE DRAWER!",
+    "ardoise": "I CAN READ! I JUST CAN’T READ QUIETLY!",
+    "objet": "CAN YOU BANG IT? NO? THEN NO!",
+    "q_mirette": "I know who sends you those planes. A girl on the other moon. She collects noises.",
+    "r_mirette": "NOISES? SHE KEEPS THEM? ON PURPOSE?",
+    "elle": "In matchboxes, with a label on. Her name is Mirette.",
+    "elle2": "(very loud) I’M GOING TO SEND HER AN ENORMOUS ONE! (less loud) With a label on.",
+    "cuillere_don": "HERE! MY BEST SPOON! IT JAMS ANYTHING!",
+    "reglement": "AND THE RULES OF THE BAND: “DURING A SOLO, EVERYTHING THAT SHAKES SHUTS UP!”",
+    "q_avions": "Do you get paper planes falling here?",
+    "r_avions": "ON THE ROOF! EVERY DAY! I SEND SOME BACK BUT I DON’T KNOW WHO TO!",
+    "q_metier": "Do you play in the band?",
+    "r_metier": "I’M FIRST SAUCEPAN! SECOND SAUCEPAN IS THE LID!",
+    "q_neige": "Have you ever heard silence?",
+    "r_neige": "ONCE! I HAD MY FINGERS IN MY EARS! THEY SAY SNOW SOUNDS LIKE THAT!",
+    "q_clotilde": "Do you know Mrs Clotilde?",
+    "r_clotilde": "SHE SAYS SHE’S DEAF! BUT AT NINE O’CLOCK SHE TURNS EVERYTHING OFF AND DOESN’T MOVE!",
+    "q_main": "The golden hand on the door, do you know how it works?",
+    "r_main": "YOU HAVE TO CLAP! ONE PERSON’S NOT ENOUGH, I TRIED WITH MY FEET TOO!"
+  },
+  "clotilde": {
+    "regard": "A very upright lady, an ear trumpet on each ear. The trumpets are not pointing at the band.",
+    "musique": "I ONLY LISTEN TO MUSIC. YOU ARE NOT MUSIC.",
+    "jouez": "PLAY SOMETHING, OR GO AWAY.",
+    "vent": "EVERYTHING ELSE IS JUST THE WIND.",
+    "ardoise": "CHALK! WHERE I COME FROM, WE SAY THINGS TO PEOPLE’S FACES!",
+    "recu": "I SIGN NOTHING DURING A PIECE. THE PIECE HAS LASTED THIRTY YEARS.",
+    "bocal": "PICKLES? NO THANK YOU, I HAVE EATEN.",
+    "objet": "I AM NOT INTERESTED. DOES IT SING?"
+  },
+  "enface2": {
+    "regard": "From here, the woolly hats of the other moon look close enough to touch. So would the humming, if there were no band underneath."
+  },
+  "demi": {
+    "haut": "Half a ladder, hanging from the other moon. It stops in the middle of the sky.",
+    "bas": "Half a ladder, planted in the roof. Somebody sawed off the rest, long ago, and crookedly.",
+    "monter": "I climbed it. I reached the top of the bottom. I came down again.",
+    "objet": "There is a whole floor of ladder missing, and nothing in my satchel is that long.",
+    "court": "I climb to the last rung. The next one is on another moon.",
+    "attacher": "I can tie this end myself. It is the other end that needs sending."
+  },
+  "avions": {
+    "regard": "Paper planes, all landed in the same spot. They came from the ceiling.",
+    "prendre": "I pick one up. It has been folded with great care.",
+    "objet": "I am not leaving that on a roof. There are rules about roofs.",
+    "reprendre": "I pick up another. The last one did not take the end of the chapter very well."
+  },
+  "cheminee": {
+    "regard": "A chimney. Around here, even the smoke leaves with a flourish.",
+    "bocal": "It would become a smoked echo. They are harder to return.",
+    "objet": "Down the chimney, it would end up in somebody’s soup.",
+    "bocal_vide": "It is not in there. We would hear it cough."
+  },
+  "mur": {
+    "regard": "A whole wall of ear trumpets. They all point the same way: at the window, and the other moon.",
+    "objet": "I do not disturb a wall that is listening."
+  },
+  "fenetre2": {
+    "regard": "Directly opposite, another window, with padded shutters. There is a light on."
+  },
+  "table": {
+    "regard": "Two places laid. Two plates, two glasses. Only one napkin has been used.",
+    "objet": "I am not touching the second place. It is there for somebody."
+  },
+  "cornet2": {
+    "regard": "A big ear trumpet on a stand. Somebody has just turned it round: the stand is still warm. It is listening to the floor.",
+    "tourner": "I turn it the right way round, towards the window.",
+    "philomene": "From the depths of the trumpet, very close, a voice is humming. One can even hear the padded cat.",
+    "elle": "It is Philomène. Mrs Clotilde has spent thirty years of ear trumpets on somebody who does not speak.",
+    "ecouter": "She starts again from the beginning. She always leaves the same gap, in the same place.",
+    "bocal": "It has heard that tune before. It is still full of it.",
+    "objet": "Only an ear goes into that trumpet."
+  },
+  "pages": {
+    "regard": "Pages of music, right up to the ceiling. One per evening. Philomène’s tune, with both voices written in.",
+    "compte": "Ten thousand nine hundred and fifty-seven. I counted twice. The last one is still wet.",
+    "non": "LEAVE THOSE! THEY ARE BILLS!",
+    "etiquette": "“Bills.” I know a false label when I see one. I have not the heart to put a true one on.",
+    "objet": "Nothing must fall on that. Not even a remark."
+  },
+  "clotilde2": {
+    "regard": "Mrs Clotilde. She is standing in front of the window so that I will not notice it.",
+    "salut": "WHO APPLAUDED YOU IN?",
+    "salut2": "YOU ARE STILL HERE. I CANNOT GET USED TO PEOPLE.",
+    "salut3": "SPEAK UP. (a pause) SPEAK DOWN.",
+    "recu": "SIGN? FOR A JAR? ASK THE ONE OPPOSITE.",
+    "bocal": "I DO NOT TALK TO PRESERVES.",
+    "ardoise": "PUT THAT AWAY. I HAVE READ ENOUGH CHALK THROUGH THAT WINDOW.",
+    "etiquettes": "PUT “DEAF” AND LET US SAY NO MORE ABOUT IT.",
+    "q_commencer": "You could go first.",
+    "r_commencer": "WHAT? No, do not repeat that.",
+    "q_signer": "This echo belongs to both of you. Would you sign?",
+    "q_soeur": "You listen to your sister every evening.",
+    "r_soeur": "(very quietly) She said she did not want to see me again. She said nothing about hearing her.",
+    "q_couverts": "You have laid two places.",
+    "r_couverts": "I HAVE TWO HANDS.",
+    "q_cornets": "For somebody deaf, you own a lot of ear trumpets.",
+    "r_cornets": "THEY ARE DECORATIVE. THEY ALL TURNED THAT WAY BY THEMSELVES.",
+    "q_echo": "I am returning an echo. It holds the end of a quarrel.",
+    "r_echo": "I KNOW HOW IT ENDS. I WAS THERE."
+  },
+  "signer": {
+    "pardon": "LET HER SAY SORRY, AND I WILL SIGN.",
+    "quoi": "What now? We are rehearsing.",
+    "quoi2": "Do not interrupt us. That is her job.",
+    "moi": "I shall sign. It is my echo, I was the one shouting.",
+    "moiaussi": "I beg your pardon? There were two of us shouting. I shall sign.",
+    "moi2": "Give it here. I shall sign, it is my echo.",
+    "moiaussi2": "Your echo? It has my voice. I shall sign.",
+    "choisir": "Which of you is signing?",
+    "deux": "Both of you, sign.",
+    "uneligne": "There is only one line. They look at it. The line looks elsewhere. At the bottom of the receipt, there is something in small print.",
+    "une": "The receipt demands a complete signature. It does not say how many people it takes to be complete.",
+    "contre": "Philomène writes: “Contre-”. She leaves a gap, of exactly the right size.",
+    "ut": "Clotilde, upside down, writes: “Ut”. The right way up.",
+    "affreux": "Your “t” is leaning.",
+    "lisible": "You are the one who is upside down."
+  },
+  "avion": {
+    "regard": "Folded from a page of the register of noises. “4 April, one giggle, Wadding Street.” This is paper from the other moon, cut with scissors.",
+    "lancer": "It would fly three yards. Whoever folded it knows how to use it better than I do.",
+    "ficelle": "A paper plane, with all my label string behind it. It looks as though it has plans."
+  },
+  "cuillere": {
+    "regard": "A band spoon. Hard, thin, and very pleased with itself.",
+    "taper": "Ding. I am almost a musician."
+  },
+  "partition": {
+    "regard": "“Solo: silence, thirty bars.” At the bottom, in small handwriting: “During the solo, everything is silent.”",
+    "ailleurs": "This solo is to be played on Hullabaloo Square, and only once. It is not nerves. It is protocol."
+  },
+  "instrument": {
+    "faux": "I am a sol… a sol… a solidly built gentleman.",
+    "encore": "So was my piano. What do you play?",
+    "rien": "Nothing.",
+    "dehors": "Then get out. (a pause) We’re already out. So, what do you play?",
+    "modeste": "Nothing. But very well.",
+    "modeste2": "Ah! A modest one. We haven’t got any modest ones.",
+    "partition": "Here, the score. There’s one line that’s been misprinted. You can have that, nobody wants it.",
+    "erreur": "It is not a mistake. It says: “Solo: silence, thirty bars.”",
+    "trente": "(he turns pale, and so do his knees) Thirty bars? But they’ll hear me not knowing how."
+  },
+  "applaudir": {
+    "dire": "Loud? You want LOUD?",
+    "foule": "It said to applaud! Is it over, then? BRAVO! BRAVO!",
+    "porte": "The whole square applauds, thirty years late. The golden hand quivers, finds the other hand, and the door opens.",
+    "contraire": "I said they really must not. This is becoming a habit, and a very convenient one."
+  },
+  "pardon": {
+    "qui": "WHO? WHO BEGS MY PARDON?",
+    "qui2": "It left out the name. The lid needs opening further. (a pause) Above all, this needs thinking about.",
+    "faux": "Your sister begs your par… your par… your particular attention.",
+    "comment": "PARDON? No, do not repeat that.",
+    "faux2": "Your sister begs your par… (he stops. He has learned something.)"
+  },
+  "loin": {
+    "toit": "Odilon is sitting on Clotilde’s roof, the empty jar on his knees. Overhead, the woolly hats look smaller than yesterday.",
+    "metre": "One yard. I moved two moons one yard apart, with a true sentence.",
+    "vide": "YOUR JAR’S EMPTY! WHERE’S THE LITTLE MAN?",
+    "pareil": "(whispering, from the ceiling) I saw him go by. He went to hide in the middle, where nobody goes."
+  },
+  "vide": {
+    "regard": "Half a ladder below, half a ladder above, and nothing in between. The children’s planes always cross at the same spot.",
+    "etiquettes": "The string is long enough. It is my arm that is short.",
+    "objet": "It would fall. The question is which way."
+  },
+  "lancer": {
+    "vol": "Catch it, Mirette! And hold on to the string!",
+    "croise": "The plane climbs, crosses hers exactly where they always cross, and goes through the last rung of the upper half.",
+    "noue": "Tintouin pulls from below, Mirette pulls from above. The two halves meet, thirty years late. A double knot of label string, and the ladder is whole.",
+    "mirette": "(whispering) Hello. Are you the noise?",
+    "tintouin": "(trying to whisper) YES.",
+    "leger": "On its own, it always gets there. But it takes nothing along. It needs a string.",
+    "ici": "Not here. It must be thrown between the two halves of the ladder."
+  },
+  "monter": {
+    "regard": "A whole ladder, with two knots and two labels: “Up” and “Down”. I hesitated."
+  },
+  "mirette3": {
+    "regard": "Mirette, upside down. From where she stands, I am the one who is overdoing it.",
+    "salut": "(whispering) I came to the edge. You look better from underneath.",
+    "salut2": "(whispering) It’s still drifting. I put the cracking noise in a box.",
+    "bocal": "(whispering) There’s nobody in there. Even the emptiness sounds emptier.",
+    "objet": "(whispering) Throw it if you want me to catch it. But tie it to something.",
+    "q_echelle": "Is that bit of ladder yours?",
+    "r_echelle": "(whispering) It’s the top half. Placide says there never was another.",
+    "deux": "Each side keeps its half, and each side swears there is no other. It runs in the family, this ladder.",
+    "q_tintouin": "Have you met Tintouin?",
+    "r_tintouin": "(whispering) I haven’t got a big enough box.",
+    "q_echo": "Did you see where it went?",
+    "r_echo": "(whispering) To the Middle Stage, behind something red. It won’t answer any more. It’s really ashamed."
+  },
+  "tintouin3": {
+    "salut": "ARE YOU GOING TO FIND HIM? I’LL HELP! I’LL DO THE NOISE!",
+    "salut2": "IT’S CRACKING! CAN YOU HEAR? USUALLY I’M THE ONE WHO CRACKS THINGS!",
+    "avion": "IT’S TOO LIGHT! IT NEEDS A STRING ON ITS BOTTOM!",
+    "bocal": "IT DOESN’T REPEAT ANY MORE? IS IT BROKEN?",
+    "q_echelle": "Is this half-ladder yours?",
+    "r_echelle": "IT’S THE BOTTOM ONE! THERE ISN’T ANOTHER! FRACASSE SAID SO VERY LOUDLY, SO IT’S TRUE!",
+    "q_milieu": "What is there between the two moons?",
+    "r_milieu": "AN OLD STAGE! WITH A FLOOR AT THE TOP AND A FLOOR AT THE BOTTOM! THE SISTERS USED TO SING THERE!",
+    "q_mirette": "What about Mirette, up there?",
+    "r_mirette": "SHE TALKS LIKE SNOW! (less loud) I’m trying to stay inside the lines."
+  },
+  "fracasse3": {
+    "salut": "We started again. Louder. It was to cover the cracking.",
+    "salut2": "(poof) Your bread’s gone stale. It’s even softer.",
+    "donner": "Your score. Thirty bars of silence. The other moon needs them.",
+    "seul": "Me? All alone? But they’ll hear me!",
+    "genoux": "They will hear nothing. That is precisely where you will be very good.",
+    "leve": "(he stands up. His knees keep quiet.) A modest one. All right.",
+    "solo": "Fracasse shuts his mouth, raises one finger and plays. Thirty bars. He does not tremble.",
+    "fort": "(very quietly) HE’S DEAD GOOD.",
+    "enface": "On the ceiling, some shutters open. Philomène is making her way to the Middle Stage, in woollen footsteps.",
+    "garder": "Keep it, it’s your solo. I’ve got no reason to be quiet. Not yet.",
+    "bocal": "Your pickle player’s gone? The good ones always leave.",
+    "q_taire": "Philomène will only come if your moon goes quiet.",
+    "r_taire": "Us? Be quiet? It would have to be written down. I play what’s written.",
+    "q_milieu": "Did you ever play on the Middle Stage?",
+    "r_milieu": "On the last night. I was the triangle. After their quarrel, I took all the others.",
+    "q_genoux": "How are your knees?",
+    "r_genoux": "They’ve had a rest. They were asking after you."
+  },
+  "clotilde3": {
+    "regard": "Mrs Clotilde has put her ear trumpets back on. They are turned to the wall.",
+    "salut": "WELL. THE GENTLEMAN WITH THE SCISSORS.",
+    "salut2": "WHAT NOW? A WHOLE SENTENCE, THIS TIME.",
+    "recu": "NOT ONE WORD, NOT ONE SIGNATURE.",
+    "bocal": "(she looks into the jar) It did the right thing.",
+    "bocal2": "(very quietly) It came back? (louder) NONE OF MY BUSINESS.",
+    "q_venir": "Your sister never said that. I have the whole sentence. Come and hear it, on the Middle Stage.",
+    "r_venir": "THIRTY YEARS THAT MOON HAS SAID NOTHING. NOT ONE “GOOD EVENING”. NOT ONE SAUCEPAN.",
+    "r_venir2": "LET IT MAKE A NOISE, JUST ONE, ON PURPOSE, FOR ME. THEN I SHALL COME.",
+    "q_desole": "I have come to apologise. I made your sister speak without her.",
+    "r_desole": "APOLOGISE FIRST TO THE ONE WHO SAID IT. (a pause) It had such a small voice.",
+    "q_dispute": "What happened on the last night?",
+    "r_dispute": "SHE CAME IN TOO EARLY ON THE LAST NOTE. I TOLD HER SO. SHE SHOUTED. I ONLY HEARD THE END."
+  },
+  "salle": {
+    "regard": "Floating seats, and nobody in them. And yet something is listening.",
+    "regard2": "The house is empty, but less than it was.",
+    "appeler": "Odilon cups his hands around his mouth, facing the house.",
+    "objet": "One does not throw things into the house. Not even when it is empty. Especially not then."
+  },
+  "affiche": {
+    "regard": "“Contre-Ut Duo. Philomène and Clotilde. One voice on each floor.” In the picture they are looking at each other. They seem very fond of each other.",
+    "etiquette": "It already has two names on it. It is full.",
+    "objet": "One does not stick things on a last night."
+  },
+  "vers_place": {
+    "regard": "Climb further, and one arrives at the bottom of the other moon. My knees prefer not to think about it."
+  },
+  "vers_toit": {
+    "regard": "Below, Clotilde’s roof, and two children comparing voices."
+  },
+  "rideau": {
+    "regard": "A red curtain. It is moving slightly, like a curtain holding its breath.",
+    "vide": "There is nobody behind it now. Only a crease.",
+    "bocal": "I put the open jar by the curtain. Nothing. One does not catch somebody with a jar.",
+    "objet": "The curtain shrinks back. I shall not insist."
+  },
+  "echo3": {
+    "regard": "There it is, behind the curtain. Two ears sticking out. It is looking at me the way one looks at scissors.",
+    "cache": "The echo hides behind its ears. It is waiting for the end of the sentence.",
+    "bocal": "You can come back in, if you like.",
+    "cache2": "The echo takes a step back. That is not what it is waiting for."
+  },
+  "amorce": {
+    "regard": "An old prompter, in his box. For thirty years he has had the next line on the tip of his tongue.",
+    "toiles": "Amorce rolls his eyes meaningfully towards the cobwebs at the edge of his box.",
+    "salle": "Amorce looks at the empty house, then at Odilon, then at the empty house.",
+    "brochure": "Amorce puts his finger on his script, right on a big full stop.",
+    "un": "Ah! I was beginning to…",
+    "deux": "For thirty years I have been…",
+    "trois": "The echo? It cannot help itself. It can never resist…",
+    "non_inquieter": "Amorce shakes his head. He points at his cobwebs, insistently.",
+    "non_faim": "Amorce shakes his head. He does look at a spider with some regret, though.",
+    "ravi": "(delighted) Yes! Yes, that is exactly what…",
+    "non_applaudis": "Amorce shakes his head. He shows his hands, then the house, where there is nobody to do it for him.",
+    "non_dors": "Amorce shakes his head. He shows the bags under his eyes, one by one.",
+    "mouchoir": "Amorce takes out a handkerchief. He blows his nose. It is the first thing he has finished in a long time.",
+    "echo": "I am looking for an echo. It is hiding, and it no longer answers.",
+    "non_fromage": "Amorce hesitates. Then he shakes his head, reluctantly, and taps his full stop.",
+    "non_courant": "Amorce shakes his head. He presses so hard on the full stop that he goes through to the next page.",
+    "voila": "There! A sentence that ends well, with somebody…",
+    "tenter": "… at the end of it. I understand. I shall shout one, out into the house.",
+    "fini": "You are the first to…",
+    "fini2": "(he points at the house, then at Odilon, and smiles) That is all I…",
+    "bocal": "(to the echo) My dear, between the two of us, we…",
+    "vide": "Ah. So it is…",
+    "etiquettes": "“Prompter.” I am the one who…",
+    "recu": "It is missing the signature of…",
+    "objet": "I am not sure whether…"
+  },
+  "appel": {
+    "bonjour": "Good morning?",
+    "rien": "Nothing. The curtain on the right quivers a little too much.",
+    "sors": "You can come out. You are not the one who did something wrong.",
+    "rien2": "Silence. Somebody sniffs, then tries not to have sniffed.",
+    "la": "Nobody knows that I’m here!",
+    "la2": "… I’m here!",
+    "surpris": "Behind the right-hand curtain, a small pale thing claps both ears over its mouth.",
+    "vu": "I knew it. (a pause) I am glad you were the one to say it."
+  },
+  "excuse": {
+    "longue": "I should like you to know that I regret making you say something I knew to be false.",
+    "longue2": "… false.",
+    "raisons": "I am sorry, even though I had good reasons.",
+    "raisons2": "… good reasons.",
+    "beau": "Yes. Put like that, it is not very handsome.",
+    "faute": "It was not my f… my f… my finest hour.",
+    "faute2": "… finest hour.",
+    "pardon": "Sorry.",
+    "pardon2": "Sorry.",
+    "entier": "It is the first time it has ever said a whole word. It looks the more surprised of the two.",
+    "rentre": "The echo goes back into the jar, all by itself.",
+    "couvercle": "I am not putting the lid back on."
+  },
+  "recoller": {
+    "brochure": "On the last night… I gave them their lines, but they did not… I have all the beginnings, here, in my…",
+    "dispute": "… script. And this one has all the ends. Between you, you have the whole quarrel.",
+    "dit_voir": "I never said I didn’t want to see you again!",
+    "dit_voir2": "Amorce and the echo fall silent at the same moment.",
+    "croire_mieux": "Don’t go thinking I’m better off without you!",
+    "croire_mieux2": "On the poster, the two sisters seem to be pricking up their ears.",
+    "encore": "That one is true. There must be another: there were two of them shouting.",
+    "contraire": "They did not say that. They said the opposite. Both of them.",
+    "seulement": "(very quietly) If only somebody had…",
+    "demande": "… asked you. Yes.",
+    "dit_mieux": "She never said that either. But nobody would have been cross. Well, they would.",
+    "dit_tenor": "That must have been one very hungry tenor.",
+    "dit_soupe": "That is exactly what my canteen says, on soup day.",
+    "croire_voir": "It sounds like a postcard from Barnabé.",
+    "croire_tenor": "I think nothing. But I am keeping an eye on my sandwich.",
+    "croire_soupe": "That is sad, but it is no reason to quarrel for thirty years.",
+    "public_voir": "That would explain the takings on the last night.",
+    "public_mieux": "It is rare for a theatre to be so frank.",
+    "public_tenor": "That one is whole. It is a notice. But it is not a quarrel, except for the tenor.",
+    "public_soupe": "The audience is requested soup. I have eaten in that restaurant.",
+    "entracte_voir": "Falling out at the interval, then singing the second half? That is opera.",
+    "entracte_mieux": "And at the end of the show, somebody moves out.",
+    "entracte_tenor": "The interval is when he is at his most dangerous.",
+    "entracte_soupe": "A whole sentence, at last. It upset nobody, until the following day."
+  },
+  "placide4": {
+    "regard": "Placide is looking at the sky. He is searching his notebook for the “moon leaving” page.",
+    "salut": "The moon is cracking, sir. Ten pence a yard.",
+    "salut2": "Still no hiccup. I thought I heard one yesterday. It was a door.",
+    "apres": "(still listening) A noise lasts a long time. Mostly afterwards.",
+    "bocal": "I recognise that one. It said it was me.",
+    "q_bruit": "I need a noise. A big one, on purpose. Clotilde will not come without it.",
+    "r_bruit": "On purpose? (he sits down) But I have no rate for “on purpose”.",
+    "q_petit": "A very small noise would do.",
+    "r_petit": "There is no such thing as a small noise, sir. Only noises getting started.",
+    "q_prix": "How much do you charge for a noise that somebody has been awaiting for thirty years?",
+    "r_prix": "(he looks through his notebook for a long time) I have no rate. (a pause) Then it is free.",
+    "tricot": "Placide climbs the belfry. He undresses the bell, stitch by stitch, shuts his eyes, and pulls.",
+    "fait": "(very quietly) Did I do that?",
+    "enface": "On the other moon, a door with a golden hand opens all by itself. Clotilde is climbing the ladder.",
+    "q_amende": "What did you charge for Philomène’s scream?",
+    "r_amende": "I got to nine thousand pence. Then I stopped counting. (a pause) It was very beautiful.",
+    "r_boite": "My box. Mirette wrote “Hic” on it. I shake it a little, in the evening. (a pause) Do not write that down."
+  },
+  "philomene3": {
+    "regard": "Philomène, outside, in front of her curtainless house. She has taken up her slate again. She is holding it upside down.",
+    "salut": "I NEVER SHOUT.",
+    "salut2": "IT WAS THE WIND.",
+    "bocal": "I HAVE ALREADY OPENED IT ONCE.",
+    "q_venir": "Your sister only heard the end. I have found the beginning. Come and hear it, on the Middle Stage.",
+    "r_venir": "THIRTY YEARS OF BASS DRUM. NOT ONE MINUTE TO LET ANYBODY ANSWER.",
+    "r_venir2": "LET THE OTHER ONE BE QUIET FIRST. ONCE. THEN I SHALL COME.",
+    "q_cri": "You have a very beautiful voice. I was able to appreciate it from afar.",
+    "r_cri": "(she wipes the slate, but there was nothing written on it)",
+    "q_dispute": "What happened on the last night?",
+    "r_dispute": "SHE CAME IN TOO LATE ON THE LAST NOTE. SHE SHOUTED. I ONLY HEARD THE END."
+  },
+  "soeurs": {
+    "onpeut": "Ladies. On the last night, you…",
+    "phrases": "Amorce prompts, the echo replies. Both sentences go by, whole, thirty years late.",
+    "bouge": "Philomène is on the lower floor, Clotilde on the upper one, upside down. Their noses are level. They are both looking elsewhere. Nobody moves.",
+    "regard": "They are very alike, once one of them is upside down. I shall not tell them so.",
+    "chantent": "They cannot take their eyes off each other. They are still working out who comes in on time.",
+    "recu": "This is no time for paperwork. And that is not me speaking: it is the silence.",
+    "embrasser": "There. You may hug now.",
+    "recule": "They both take one step back. One up, one down.",
+    "commencer": "One of you two should go first.",
+    "elle": "HER.",
+    "elle2": "HER.",
+    "note": "It was about one single note, I believe.",
+    "lune": "Somewhere, a moon cracks. Odilon regrets his sentence before it ends.",
+    "raison": "You are both right.",
+    "raison2": "THAT IS IMPOSSIBLE.",
+    "presque": "They both turned their heads. Then they put them back where they were.",
+    "train": "The thing is, I have a train to catch.",
+    "train2": "Hush, now, do not…"
+  },
+  "taire": {
+    "un": "Odilon says nothing. He is a soloist, he knows how.",
+    "un2": "Philomène looks at Clotilde’s nose. Clotilde looks elsewhere, but not so far.",
+    "deux": "Odilon still says nothing. He counts the bars, as in the score.",
+    "deux2": "Clotilde opens her mouth. She shuts it. Philomène has picked up her chalk, and can find nothing to write.",
+    "trois": "Odilon says nothing. It is his finest silence. Even the echo has nothing to repeat."
+  },
+  "cri": {
+    "pose": "Philomène looks at her slate, and puts it down.",
+    "jamais": "I WILL NEVER SAY I’M SORRY!",
+    "jamais2": "… I’m sorry!",
+    "cornets": "Clotilde takes off her ear trumpets. She turns to Odilon, without taking her eyes off her sister.",
+    "elle": "Did she say that?",
+    "avant": "There were other words before it.",
+    "oui": "(a pause) But yes. That one was hers.",
+    "manque": "AND DON’T YOU DARE THINK I MISSED YOU!",
+    "manque2": "… I missed you!",
+    "expres": "You shouted on purpose.",
+    "aussi": "So did you.",
+    "tard": "You always took the last note too late.",
+    "tot": "And you too early.",
+    "sivous": "Perhaps if you…",
+    "attendent": "They wait for the rest. There is none. They sing it.",
+    "note": "The note is dreadful, then right. The two moons stop drifting, hesitate, and come back by a hair."
+  },
+  "bocal_vide": {
+    "regard": "A pickle jar, empty. It was less so when there was somebody in it.",
+    "appeler": "Good morning? (a pause) It will not come back for a good morning."
+  }
+}

@@ -20,6 +20,11 @@ export class Rig extends Container {
   walking = false;
   facing: 1 | -1 = 1;
   size = 1;
+  /** -1 : la tête en bas. */
+  flip: 1 | -1 = 1;
+  /** Sa sacoche parle : l’écho y remue. */
+  chatter = false;
+  private shaking = new Set<string>();
 
   constructor(readonly kind: string, data: RigData, sheet: Texture, shadow: number) {
     super();
@@ -57,10 +62,11 @@ export class Rig extends Container {
     }
   }
 
-  dress(piece: string, on: boolean, look: { hide?: boolean; tint?: number }) {
+  dress(piece: string, on: boolean, look: { hide?: boolean; tint?: number; shake?: boolean }) {
     const p = this.parts.get(piece);
     if (!p) return;
     if (look.hide) p.visible = !on;
+    if (look.shake) { if (on) this.shaking.add(piece); else if (this.shaking.delete(piece)) p.rotation = 0; }
     if (look.tint !== undefined) p.tint = on ? look.tint : 0xffffff;
   }
 
@@ -75,7 +81,7 @@ export class Rig extends Container {
     const turn = (name: string, r: number) => { const p = this.parts.get(name); if (p) p.rotation = r; };
     const wave = (speed: number, amount: number, shift = 0) => Math.sin(t * speed + shift) * amount;
 
-    this.scale.set(this.size * this.facing, this.size);
+    this.scale.set(this.size * this.facing, this.size * this.flip);
     this.body.scale.y = 1 + wave(2.2, 0.006);
     this.blink -= dt;
     if (this.blink < -0.13) this.blink = 1.8 + Math.random() * 3.5;
@@ -145,6 +151,8 @@ export class Rig extends Container {
       const steam = this.parts.get('vapeur');
       if (steam) { steam.skew.x = wave(1.6, 0.12); steam.alpha = 0.75 + wave(1.1, 0.25); }
     }
+    for (const piece of this.shaking) turn(piece, wave(34, 0.045));
+    this.parts.get('echo')?.scale.set(1, 1 + (this.chatter ? Math.abs(Math.sin(t * 11)) * 0.16 : wave(2.6, 0.02)));
     if (this.act && (this.act.t += dt) >= this.act.len) { const { done } = this.act; this.act = null; done(); }
   }
 }

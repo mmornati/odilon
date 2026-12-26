@@ -3,7 +3,7 @@
  * Le jeu affiché et le testeur automatique utilisent exactement ce code.
  */
 
-/** Conditions : « a & !b & has:montre », ou « a & b | c ». Vide = toujours vrai. */
+/** Conditions : « a & !b & has:montre », ou « a & b | c ». « in:lieu » : là où l’on est. Vide = toujours vrai. */
 export type Cond = string;
 
 /** Un pas de script. Une chaîne « qui:clé » est une réplique ; la clé renvoie au fichier de langue. */
@@ -54,10 +54,14 @@ export interface ActorSpec {
   dress?: Dress[];
   /** Demi-largeur de l'ombre au sol, si la valeur par défaut ne convient pas ; 0 pour aucune. */
   shadow?: number;
+  /** Tourné vers la gauche. */
+  mirror?: boolean;
+  /** La tête en bas, les pieds sur un plafond : `at` reste le point de ses pieds. */
+  upside?: boolean;
 }
-export interface Dress { piece: string; when?: Cond; hide?: boolean; tint?: number; }
+export interface Dress { piece: string; when?: Cond; hide?: boolean; tint?: number; /** La pièce tremble (un bruit). */ shake?: boolean; }
 /** « top » : par-dessus tout, même la nuit (une lumière). */
-export interface PropSpec { image: string; when?: Cond; top?: boolean; }
+export interface PropSpec { image: string; when?: Cond; top?: boolean; /** L’accessoire tremble tant que c’est vrai (un bruit). */ shake?: Cond; }
 export interface LabelSpec {
   key: string;
   at: [number, number];
@@ -99,13 +103,24 @@ export interface ItemSpec {
   use?: Step[];
   look: Step[];
 }
-export interface Choice { id: string; when?: Cond; lie?: string; steps: Step[]; }
-export interface Dialogue { with: string; choices: Choice[]; }
+export interface Choice {
+  id: string; when?: Cond; lie?: string; steps: Step[];
+  /** Une réponse en deux moitiés, à composer sur la planchette du dialogue (`grid`). */
+  pick?: [string, string];
+  /** Un geste ou un silence, plutôt qu’une phrase. */
+  quiet?: boolean;
+}
+/**
+ * `grid` range les choix à deux moitiés sur une planchette au lieu d’une liste.
+ * « echo » : une phrase et un réglage du couvercle ; « paires » : un début et une fin à recoller.
+ */
+export interface Dialogue { with: string; choices: Choice[]; grid?: 'echo' | 'paires'; /** On ne peut pas s’en aller sans répondre. */ stay?: boolean; }
 /** Un mensonge connu devient vrai dès que sa condition est remplie. */
 export interface LieSpec { truth: Cond; }
 /** Un point de départ : le début de l'épisode, ou un chapitre qu'on veut essayer directement. */
 export interface StartSpec { scene: string; items: string[]; script: Step[]; from?: string; flags?: string[]; lies?: string[]; notes?: string[]; said?: string[]; }
-export interface SpeakerSpec { actors: string[]; color: string; style?: 'pneumatique' | 'recit'; }
+/** L’acteur « sacoche » : une voix qui sort de la sacoche d’Odilon. */
+export interface SpeakerSpec { actors: string[]; color: string; style?: 'pneumatique' | 'recit' | 'ardoise'; }
 export interface Episode {
   id: string;
   /** Une lettre par personnage, celle des répliques « qui:clé ». */
@@ -123,11 +138,23 @@ export interface Episode {
   combos: Record<string, Step[]>;
   dialogues: Record<string, Dialogue>;
   lies: Record<string, LieSpec>;
+  /** L'image de titre est sombre : les petites lignes s'y écrivent en clair. */
+  nightTitle?: boolean;
   /** Ce qui reste à trouver, en tête du carnet. Textes : « but.<liste>.titre », puis « but.<liste>.<but>.{nom,fait,<piste>} ». */
   goals?: GoalList[];
 }
 /** Une liste de buts, affichée tant que `when` est vrai ; sans `act`, c'est celle du premier acte. La première piste dont la condition est remplie est la bonne ; la dernière n'en a pas. */
 export interface GoalList { id: string; act?: string; when?: Cond; goals: { id: string; done: Cond; hints: [name: string, when?: Cond][]; }[]; }
+
+/** Ce que rend l’écho selon l’ouverture du couvercle : rien, le dernier morceau, ou les deux derniers. */
+export type Lid = 'ferme' | 'quart' | 'demi';
+export const LIDS: Lid[] = ['ferme', 'quart', 'demi'];
+/** Une phrase à dire à l’écho marque ses coupes par des « | » : « Je ne suis pas |l’in|specteur ! ». */
+export function echoed(phrase: string, lid: Lid): string {
+  const parts = phrase.split('|');
+  const back = lid === 'ferme' ? '' : parts.slice(lid === 'quart' ? -1 : -2).join('');
+  return back && back !== parts.join('') ? `… ${back.trim()}` : back;
+}
 
 export interface State {
   v: 1;
@@ -182,6 +209,7 @@ export function check(state: State, cond: Cond | undefined): boolean {
     const no = term.startsWith('!');
     const name = no ? term.slice(1).trim() : term;
     const [kind, id] = name.includes(':') ? name.split(':') : ['flag', name];
+    if (kind === 'in') return (state.scene === id) !== no;
     const list = kind === 'has' ? state.items : kind === 'lie' ? state.lies : state.flags;
     return list.includes(id!) !== no;
   }));
@@ -206,7 +234,7 @@ export const choices = (ep: Episode, state: State) =>
 /** Tout ce que le joueur peut tenter maintenant. */
 export function actions(ep: Episode, state: State): Action[] {
   if (state.done) return [];
-  if (state.talk) return [...choices(ep, state).map((c): Action => ({ t: 'say', choice: c.id })), { t: 'leave' }];
+  if (state.talk) return [...choices(ep, state).map((c): Action => ({ t: 'say', choice: c.id })), ...(ep.dialogues[state.talk]!.stay ? [] : [{ t: 'leave' } as const])];
   const out: Action[] = [];
   for (const h of hotspots(ep, state)) {
     for (const verb of VERBS) if (h.verbs[verb]) out.push({ t: 'verb', on: h.id, verb });

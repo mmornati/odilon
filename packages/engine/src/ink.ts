@@ -8,7 +8,7 @@ export function dice(seed: number) {
 export const seedOf = (text: string) => [...text].reduce((n, c) => (n * 31 + c.codePointAt(0)!) >>> 0, 7);
 
 export type Shape = 'bulle' | 'papier' | 'etiquette' | 'cuir';
-export interface InkOptions { shape: Shape; seed: number; line?: number; tail?: { x: number; tip: [number, number] } | null; }
+export interface InkOptions { shape: Shape; seed: number; line?: number; tail?: { x: number; tip: [number, number] } | null; /** Queue vers le haut. */ up?: boolean; }
 
 const n = (v: number) => v.toFixed(1);
 
@@ -65,7 +65,7 @@ export function drawInk(host: HTMLElement, o: InkOptions) {
       ['od-ink-f', box(w, h, [t * 0.8, t * 2.3, t * 2.7, t * 0.8], r - t, rnd, lit)],
     );
   }
-  const svg = node('svg', { class: 'od-ink', width: String(w), height: String(h), viewBox: `0 0 ${w} ${h}`, 'aria-hidden': 'true' });
+  const svg = node('svg', { class: `od-ink${o.up ? ' od-up' : ''}`, width: String(w), height: String(h), viewBox: `0 0 ${w} ${h}`, 'aria-hidden': 'true' });
   for (const [cls, d] of p) svg.append(node('path', { class: cls, d }));
   if (o.shape === 'cuir') svg.append(node('path', { class: 'od-ink-stitch', d: box(w, h, [8, 10, 11, 8], 12, rnd) }));
   if (o.shape === 'etiquette') svg.append(node('path', { class: 'od-ink-string', d: `M11 ${n(h / 2)}q-9 -14 -2 -24` }), node('circle', { class: 'od-ink-hole', cx: '12', cy: n(h / 2), r: '4' }));

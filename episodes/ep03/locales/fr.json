@@ -1,0 +1,1746 @@
+{
+  "titre": {
+    "serie": "Le Bureau des Objets Perdus",
+    "episode": "Épisode 3",
+    "nom": "L’écho de personne",
+    "partie": "En trois actes"
+  },
+  "fin": {
+    "titre": "Fin de L’écho de personne",
+    "texte": "L’écho est rendu, à deux personnes. Dans la poche d’Odilon, un billet pour le train de nuit, au nom d’une valise.",
+    "bilan": "Mensonges rendus vrais : {n}",
+    "recu": "Le reçu : « Un écho. Rendu à personne. » Philomène raye « personne » et écrit : « à deux personnes ».",
+    "placide": "Placide rend toutes les amendes. Il en garde une, la dernière, encadrée : « Un cri. Prix : aucun. »",
+    "fracasse": "Fracasse apprend à lire la musique. Il commence par les silences, parce que c’est plus court.",
+    "enfants": "Mirette et Tintouin se rencontrent au milieu. Il chuchote, elle hurle. Ils sont très contents tous les deux.",
+    "amorce": "Amorce et l’Écho louent leurs services pour les discours. À deux, ils n’ont encore jamais terminé en retard.",
+    "billet": "« La mer est redescendue, avec votre baignoire. Ci-joint un billet pour le train de nuit. Il n’y en a qu’un, au nom d’une valise. »",
+    "pied": "« Note de bas de page : ne me demandez pas pourquoi. Demandez-le au wagon 6. »",
+    "quai": "Un quai, la nuit, entre deux lunes et rien. L’écho a tout rendu, le bocal devrait être vide. Odilon le retourne pour vérifier.",
+    "vide": "« Un bocal. Vide. »",
+    "pasmoi": "(une voix d’enfant, minuscule) … pas moi.",
+    "pardon": "Pardon ?",
+    "attend": "Il attend. Le bocal ne répond plus.",
+    "train": "Au loin, un train sonne. Odilon sort une étiquette, prend son crayon, et pour la première fois il ne sait pas quoi écrire dessus."
+  },
+  "acte": {
+    "acte1": {
+      "menu": "Acte 1"
+    },
+    "acte2": {
+      "menu": "Acte 2",
+      "titre": "Acte 2 : La lune qui n’écoute pas",
+      "texte": "Sur l’autre lune, la fanfare joue depuis trente ans sans reprendre son souffle. Odilon arrive par le toit, avec un air fredonné et deux tranches de pain."
+    },
+    "acte3": {
+      "menu": "Acte 3",
+      "titre": "Acte 3 : Entre les deux",
+      "texte": "Les deux lunes s’éloignent, l’écho a disparu, et Odilon a quelque chose à se faire pardonner. Entre les deux villages, une vieille scène flotte encore."
+    }
+  },
+  "qui": {
+    "o": "Odilon",
+    "e": "L’écho",
+    "l": "Placide",
+    "m": "Mirette",
+    "p": "Philomène, à la craie",
+    "v": "Philomène",
+    "f": "Fracasse",
+    "t": "Tintouin",
+    "c": "Clotilde",
+    "a": "Amorce",
+    "g": "La foule",
+    "j": "Le bocal",
+    "q": "Mme Quittance, par pneumatique",
+    "n": "Récit"
+  },
+  "lieu": {
+    "quai": "Le quai des Marées",
+    "place": "La place Feutrée",
+    "belvedere": "Le belvédère",
+    "conservatoire": "Le conservatoire",
+    "tintamarre": "La place du Tintamarre",
+    "toit": "Le toit de Clotilde",
+    "clotilde": "Chez Clotilde",
+    "milieu": "La scène du Milieu",
+    "quai_nuit": "Le quai du train de nuit"
+  },
+  "echo": {
+    "ferme": "J’ai parlé à un bocal de cornichons. Je tiens à le signaler moi-même.",
+    "ferme2": "Fermé, il écoute très bien. C’est tout ce qu’il fait.",
+    "bien": "Il ne garde que la fin. C’est la partie la plus optimiste.",
+    "tresbien": "Un demi-tour, et j’ai deux morceaux. Je n’ai pourtant pas dit deux fois plus."
+  },
+  "choix": {
+    "echo_ici": {
+      "bien": "Tout va |très |bien."
+    },
+    "echo_belvedere": {
+      "bien": "Tout va |très |bien.",
+      "pas": "Je ne suis pas |l’in|specteur !",
+      "suis": "Je suis l’inspecteur."
+    },
+    "echo_place": {
+      "bien": "Tout va |très |bien.",
+      "vous": "Personne ne dira que |c’est |vous."
+    },
+    "echo_tintamarre": {
+      "bien": "Tout va |très |bien.",
+      "applaudir": "Il ne faut surtout pas |applau|dir !"
+    },
+    "echo_clotilde": {
+      "bien": "Tout va |très |bien.",
+      "pardon": "Je ne peux pas dire que |votre sœur vous |demande pardon."
+    },
+    "echo_mirette": {
+      "jour": "Bon||jour."
+    },
+    "dedans": {
+      "cornichons": "Des cornichons.",
+      "echo": "Un écho.",
+      "vous": "Vous."
+    },
+    "mirette": {
+      "metier": "Que mets-tu dans ces boîtes ?",
+      "vide": "Une de tes boîtes est vide.",
+      "ardoise": "Je cherche une ardoise.",
+      "avions": "Et ces ciseaux, dans ta poche ?",
+      "contreut": "Qui habite le conservatoire ?",
+      "nuit": "Que se passe-t-il à neuf heures ?",
+      "hic": "Tu as fait un cadeau à Placide ?"
+    },
+    "placide3": {
+      "faire": "Que faites-vous ici ?",
+      "discours": "Vous avez préparé quelque chose ?",
+      "cordon": "Puis-je passer le cordon ?",
+      "comment": "Comment saurez-vous qu’il arrive ?"
+    },
+    "placide2": {
+      "inspection": "Et votre inspecteur ?",
+      "hoquet": "Ce hoquet, vous le cherchez toujours ?",
+      "contreut": "Parlez-moi de Mme Contre-Ut.",
+      "nuit": "Je voudrais aller au belvédère la nuit.",
+      "boite": "Qu’avez-vous dans la main ?"
+    },
+    "mot": {
+      "attendu": "Madame Contre-Ut m’attend.",
+      "perdu": "J’ai trouvé quelque chose à vous.",
+      "bureau": "Bureau des Objets Perdus.",
+      "instant": "Un instant, s’il vous plaît."
+    },
+    "philomene": {
+      "clotilde": "Qui est Clotilde ?",
+      "seule": "Vous vivez seule ?",
+      "volets": "Pourquoi neuf heures moins une ?",
+      "piano": "Vous jouez encore ?",
+      "pile": "Vos ardoises sont usées au milieu."
+    },
+    "faute": {
+      "non": "Non."
+    },
+    "fracasse": {
+      "clotilde": "Comment parler à Mme Clotilde ?",
+      "place": "Avez-vous une place pour moi ?",
+      "silence": "Pourquoi n’avez-vous jamais joué cette ligne ?",
+      "trente": "Trente ans sans une pause ?",
+      "moustache": "Votre moustache est un hautbois ?",
+      "main": "Cette porte avec une main dorée…"
+    },
+    "instrument": {
+      "soliste": "Je suis soliste.",
+      "rien": "De rien.",
+      "modeste": "De rien. Mais très bien."
+    },
+    "tintouin": {
+      "mirette": "Je sais qui t’envoie ces avions.",
+      "avions": "Il pleut des avions, chez vous ?",
+      "metier": "Tu joues dans la fanfare ?",
+      "neige": "As-tu déjà entendu le silence ?",
+      "clotilde": "Tu connais Mme Clotilde ?",
+      "main": "Et cette main dorée, sur la porte ?"
+    },
+    "clotilde": {
+      "pardon": "Votre sœur vous demande pardon.",
+      "commencer": "Vous pourriez commencer.",
+      "signer": "Signeriez-vous pour l’écho ?",
+      "soeur": "Vous écoutez votre sœur tous les soirs.",
+      "couverts": "Vous avez deux couverts.",
+      "cornets": "C’est une belle collection de cornets.",
+      "echo": "Je rapporte un écho."
+    },
+    "mirette3": {
+      "echelle": "Il est à vous, ce bout d’échelle ?",
+      "tintouin": "As-tu fait la connaissance de Tintouin ?",
+      "echo": "Où est l’écho ?"
+    },
+    "tintouin3": {
+      "echelle": "Cette moitié d’échelle est à vous ?",
+      "milieu": "Qu’y a-t-il, entre les deux lunes ?",
+      "mirette": "Et Mirette, là-haut ?"
+    },
+    "fracasse3": {
+      "taire": "Philomène demande un silence.",
+      "milieu": "Vous avez joué sur la scène du Milieu ?",
+      "genoux": "Comment vont vos genoux ?"
+    },
+    "clotilde3": {
+      "venir": "Votre sœur n’a jamais dit cela. Venez.",
+      "desole": "Je suis venu m’excuser.",
+      "dispute": "Que s’est-il passé, le dernier soir ?"
+    },
+    "amorce1": {
+      "inquieter": "À vous inquiéter ?",
+      "poussiere": "À prendre la poussière.",
+      "faim": "À avoir faim ?"
+    },
+    "amorce2": {
+      "applaudis": "… que vous applaudissez.",
+      "finisse": "… que vous attendez que quelqu’un finisse.",
+      "dors": "… que vous dormez."
+    },
+    "amorce3": {
+      "fromage": "… un bon fromage.",
+      "finie": "… une phrase bien finie.",
+      "courant": "… un courant d’air."
+    },
+    "appel": {
+      "bonjour": "Bonjour ?",
+      "sors": "Tu peux sortir.",
+      "la": "Personne ne sait que je suis là."
+    },
+    "excuse": {
+      "longue": "Je voudrais que tu saches que je regrette…",
+      "raisons": "Je suis désolé, même si…",
+      "faute": "Ce n’était pas ma faute.",
+      "pardon": "Pardon."
+    },
+    "recoller": {
+      "titre": "Recoller les phrases",
+      "debuts": "Les débuts d’Amorce",
+      "fins": "Les fins de l’écho",
+      "coller": "Recoller",
+      "partir": "Je vous laisse réfléchir.",
+      "dit": "Je n’ai jamais dit que…",
+      "croire": "Ne va pas croire que…",
+      "public": "Le public est prié de…",
+      "entracte": "Au prochain entracte…",
+      "voir": "… je ne voulais plus te voir !",
+      "mieux": "… je suis mieux sans toi !",
+      "tenor": "… ne pas nourrir le ténor.",
+      "soupe": "… on servira de la soupe."
+    },
+    "placide4": {
+      "bruit": "Il me faudrait un bruit.",
+      "petit": "Un tout petit bruit.",
+      "prix": "Combien, pour un bruit qu’on attend depuis trente ans ?",
+      "amende": "Combien pour le cri de Philomène ?",
+      "boite": "Qu’avez-vous dans la main ?"
+    },
+    "philomene3": {
+      "venir": "Votre sœur n’a entendu que la fin. Venez.",
+      "cri": "Vous avez une très belle voix.",
+      "dispute": "Que s’est-il passé, le dernier soir ?"
+    },
+    "soeurs": {
+      "embrasser": "Voilà. Vous pouvez vous embrasser.",
+      "commencer": "L’une de vous deux devrait commencer.",
+      "taire1": "Se taire.",
+      "taire2": "Se taire.",
+      "taire3": "Se taire.",
+      "note": "C’est à cause d’une note, je crois.",
+      "raison": "Vous avez raison toutes les deux.",
+      "pardon": "Votre sœur vous demande pardon.",
+      "train": "C’est que j’ai un train."
+    },
+    "signer": {
+      "choisir": "Laquelle de vous deux signe ?",
+      "deux": "Signez toutes les deux.",
+      "moitie": "Une signature entière. Chacune sa moitié."
+    }
+  },
+  "intro": {
+    "mer": "Port-Bernique, la nuit. La mer monte. Elle continue de monter. Une baignoire à pattes s’élève au-dessus des toits, puis des nuages. Odilon est assis dedans, le bocal sur les genoux.",
+    "plage": "Je crois que nous avons dépassé la plage.",
+    "plage2": "… la plage.",
+    "moment": "Oui. Il y a un moment.",
+    "quai": "La baignoire heurte un quai. Un petit homme en chaussons géants tend l’oreille.",
+    "choc": "Un choc. Quarante sous.",
+    "bonsoir": "Bonsoir, je suis du Bureau des…",
+    "mots": "Six mots. Je vous fais un prix. Hic. Et un hoquet, dix sous.",
+    "pasmoi": "Ce n’était pas moi.",
+    "toujours": "On dit toujours cela.",
+    "mission": "« Objet : un écho, dans un bocal. Trouvé il y a trente ans. À rendre à son propriétaire, sur la lune. Laquelle, le registre ne le dit pas. Faire signer le reçu. »"
+  },
+  "note": {
+    "mission": "Rendre un écho à son propriétaire. Le bocal ne répète que la fin des phrases.",
+    "semelles": "« Semelles molles obligatoires. » Il me faudrait quelque chose de très mou sous les pieds.",
+    "compteur": "Le hoquet inconnu, c’est Placide. Il ne le sait pas. On dit que la peur guérit cela.",
+    "cordon": "La moitié du village est derrière un cordon, « après l’inspecteur ». Il faudrait savoir quand il vient.",
+    "registre": "Registre, ligne « Écho » : « Propriétaire : en face. » En dessous, une trace de craie effacée.",
+    "proprio": "L’écho vient du conservatoire. Quelqu’un a effacé l’adresse.",
+    "volets": "Les volets du conservatoire ferment à neuf heures moins une. Que se passe-t-il donc à neuf heures ?",
+    "porte": "Mme Contre-Ut ne reçoit que les gens qu’elle attend. Elle n’attend personne.",
+    "boites": "Mirette collectionne les bruits. Il lui en manque un : « Quelqu’un qui répond ».",
+    "enface": "Du belvédère, on est à portée de voix de l’autre lune. Ce qui se dit ici semble venir d’en face.",
+    "air": "À neuf heures, quelqu’un fredonne. Le bocal pourrait garder cet air : il garde bien les voix.",
+    "trous": "J’ai l’air fredonné dans le bocal. Il est écrit pour deux voix : à chaque trou, quelqu’un manque.",
+    "pile": "Les vieilles ardoises de Philomène sont creusées au même endroit. Le même mot, effacé dix mille fois.",
+    "clotilde": "Sous la craie effacée, un prénom : Clotilde. Philomène se dit pourtant seule.",
+    "mou": "Mon sandwich est officiellement « Très mou ». Surtout le pain.",
+    "recu": "Le reçu n’a qu’une ligne, et il exige une « signature entière ».",
+    "creux": "Il y a des lettres dans le creux de l’ardoise. La buée les ferait remonter.",
+    "montee": "Du pain ficelé sous les souliers : Placide me laisse monter au village.",
+    "ardoise": "J’ai une ardoise. On peut parler à Placide par écrit, sans payer. Et l’écho rend ce que l’ouverture du couvercle laisse passer.",
+    "inspecteur": "J’ai dit : « Je ne suis pas l’inspecteur. » L’écho n’a gardé que la fin. Le cordon est levé, et je n’ai pas menti. Je crois.",
+    "hoquet": "Placide n’a plus le hoquet. Il m’a prêté la clé du belvédère, pour y aller la nuit.",
+    "echange": "Mirette échange son ardoise contre un bruit qu’elle n’a pas.",
+    "attente": "Placide attend un inspecteur depuis trente ans. S’il est annoncé, le cordon tombe.",
+    "annonce": "L’inspecteur sera annoncé en criant, depuis la lune d’en face. Placide n’entend que ce qui arrive jusqu’à lui.",
+    "promesse": "Placide craint qu’on dise tout haut qui a le hoquet. Je peux lui promettre le contraire. Devant le bocal ouvert.",
+    "salon": "Mme Contre-Ut dit que l’écho est « à celle d’en face ». La craie a cassé quand j’ai demandé qui.",
+    "preuve": "Philomène assure qu’elle ne fredonne pas. Je n’avais rien demandé.",
+    "unique": "Philomène est fille unique « depuis trente ans ». D’habitude, on commence plus tôt.",
+    "soliste": "Je joue le silence. On entend enfin l’air du plafond, avec ses trous. J’ai le même dans le bocal.",
+    "trois_bruits": "Pour jouer le silence, il faut d’abord faire taire ce qui tremble : la girouette, la bouilloire, les genoux de Fracasse.",
+    "clotilde_chante": "Clotilde connaît l’air. Elle a chanté la note qui manque, puis elle est rentrée chez elle.",
+    "blanc": "Le solo est plein de trous, et l’air aussi. L’un finirait bien l’autre.",
+    "fanfare": "Sur cette lune, la fanfare couvre tout. Entre deux coups de cymbales, on entendrait peut-être quelque chose.",
+    "main": "La porte de Clotilde a une main dorée au lieu d’une serrure. Il faut être deux pour taper dedans, ou beaucoup.",
+    "pouf": "Du pain entre les cymbales : on peut parler entre deux « pouf ».",
+    "mur": "Tous les cornets de Clotilde visent la même fenêtre. Sauf un, sur pied, qui regarde ailleurs.",
+    "couverts": "Clotilde met deux couverts tous les soirs. Il n’en sert qu’un.",
+    "cornet": "Dans le cornet, on entend Philomène fredonner. Clotilde l’écoute.",
+    "pages": "10 957 pages : tous les soirs, Clotilde écrit la voix qui manque à l’air de sa sœur.",
+    "condition": "Clotilde signera si sa sœur demande pardon. Je ne peux pas le dire à sa place. Je peux dire que je ne peux pas le dire.",
+    "avion": "Les avions sont pliés dans les pages du registre des bruits. Sur l’autre lune, une seule personne a des ciseaux dans sa poche : Mirette.",
+    "partition": "Mon solo : trente mesures de silence. Pendant ce temps, tout doit se taire sur la place.",
+    "jouer": "Clotilde n’écoute que la fanfare. Il me faut une place dedans.",
+    "applaudir": "La porte de Clotilde s’ouvre aux applaudissements. La foule applaudirait si une voix le lui disait. Moi, je ne donne pas d’ordres.",
+    "reglement": "Règlement de la fanfare : « Pendant un solo, tout ce qui tremble se tait. » Et Tintouin m’a donné sa meilleure cuillère.",
+    "porte_ouverte": "La foule a applaudi, la porte de Clotilde est ouverte. Une phrase vraie, bien coupée, ouvre à peu près tout. Cela m’inquiète un peu.",
+    "aveu": "Clotilde écoute sa sœur tous les soirs. « Elle n’a rien dit de l’entendre. »",
+    "loin": "Les deux lunes s’éloignent. L’écho se cache entre les deux, sur la vieille scène du Milieu. C’est ma faute.",
+    "croise": "Les avions de Mirette et de Tintouin se croisent juste entre les deux moitiés d’échelle.",
+    "echelle": "Les deux moitiés d’échelle sont nouées. Elle mène à la scène du Milieu.",
+    "moities": "Il y a une moitié d’échelle sur chaque lune. Un avion et une bonne ficelle pourraient les réunir.",
+    "silence": "Fracasse joue ses trente mesures. La lune bruyante se tait, et Philomène va à la scène.",
+    "partition2": "Fracasse se taira si c’est écrit. J’ai encore la partition du solo.",
+    "cond_c": "Clotilde ne viendra que si la lune silencieuse fait un vrai bruit, exprès. Placide a une cloche. En tricot.",
+    "dispute": "Le dernier soir, Philomène a crié quelque chose, et Clotilde n’en a entendu que la fin.",
+    "affiche": "L’affiche du dernier soir : les deux sœurs s’aimaient beaucoup. La dispute a dû être mal entendue.",
+    "resiste": "L’écho ne résiste pas à une phrase bien finie. Il faut en crier une vraie, depuis la scène.",
+    "trouve": "L’écho est derrière le rideau. Je lui dois des excuses.",
+    "pardonne": "Un seul mot, entier. L’écho est revenu dans le bocal, sans couvercle. Il garde encore les fins de la dispute.",
+    "recolle": "« Je n’ai jamais dit que je ne voulais plus te voir ! » et « Ne va pas croire que je suis mieux sans toi ! » Chacune n’a entendu que la fin. Il faut les faire venir toutes les deux.",
+    "sonne": "Placide a sonné la cloche, exprès. Clotilde va à la scène du Milieu.",
+    "cond_p": "Philomène ne viendra que si la lune bruyante se tait. Fracasse n’a jamais osé jouer le silence.",
+    "pardon": "Elles se sont parlé. Je n’ai rien dit. Il reste une signature à obtenir : une seule ligne, deux propriétaires."
+  },
+  "ut": {
+    "question": "QU’Y A-T-IL DEDANS ?",
+    "cornichons": "Des corn… des corn… des cordes vocales.",
+    "echo": "Un écho. Le vôtre, je crois.",
+    "dequi": "UN ÉCHO DE QUI ?",
+    "vous": "Vous.",
+    "ouvre": "Elle ouvre le bocal en grand. Une voix jeune, claire, furieuse remplit la pièce. C’est la sienne.",
+    "voix": "… je ne voulais plus te voir !",
+    "ardoise": "Philomène pose l’ardoise. Elle inspire. Les rideaux se tendent vers elle, puis le piano, puis Odilon.",
+    "cri": "AAAAAAAAAAAH !",
+    "vol": "Les volets matelassés s’ouvrent d’un coup. Trente ans de laine s’envolent. Odilon et le bocal quittent la lune par la fenêtre, à une vitesse qui n’est réglementaire nulle part. À mi-chemin, ils ralentissent, hésitent, et se mettent à tomber dans l’autre sens.",
+    "prix": "Je ne sais même pas combien ça fait."
+  },
+  "nuit": {
+    "attend": "Odilon s’assoit sur une marche en laine et attend neuf heures. À neuf heures moins une, des volets se ferment derrière lui.",
+    "enface": "L’autre lune dort sans éteindre. Une seule fenêtre a baissé la lampe.",
+    "ecouter": "Neuf heures. Quelqu’un fredonne, tout bas, de ce côté-ci. Une très jolie mélodie, pleine de trous.",
+    "prendre": "Je n’ai jamais ramassé une mélodie. Il me faudrait un récipient.",
+    "bocal": "J’ouvre le bocal, et je ne dis rien. Pour une fois, c’est lui qui prend.",
+    "garde": "L’air entre dans le bocal, un trou après l’autre. L’écho le garde, les joues gonflées.",
+    "trous": "C’est une mélodie à deux voix, et il n’y en a qu’une. Elle laisse la place à l’autre.",
+    "fini": "L’air est dans le bocal. Il n’en garde qu’un à la fois, et je ne vais pas l’abîmer.",
+    "objet": "On n’attrape pas une chanson avec cela. J’ai essayé avec une circulaire, un jour."
+  },
+  "cle": {
+    "heure": "Le belvédère, la nuit. Il me manque l’heure. Quelqu’un d’ici doit bien avoir ses habitudes.",
+    "regard": "La clé du belvédère, pour la nuit. Elle a un pompon, pour ne pas tinter."
+  },
+  "panneau": {
+    "semelles": "Semelles molles",
+    "semelles2": "obligatoires",
+    "tronc": "Amendes",
+    "quai": "Quai",
+    "belvedere": "Belvédère",
+    "amendes": "Amendes",
+    "registre": "Registre des bruits",
+    "personne": "Je n’attends personne.",
+    "place": "Au village",
+    "regard": "« Semelles molles obligatoires. » Mes souliers grincent. Ils grincent depuis 1911, c’est presque une signature.",
+    "objet": "Le panneau dit déjà tout. C’est même la seule chose bruyante, ici.",
+    "milieu": "Le Milieu",
+    "duo": "Duo Contre-Ut",
+    "duo2": "Ce soir, dernière",
+    "train": "Train de nuit"
+  },
+  "cible": {
+    "plafond": "L’autre lune",
+    "terre": "La Terre",
+    "mer": "La mer",
+    "baignoire": "La baignoire",
+    "panneau": "Le panneau",
+    "tronc": "Le tronc des amendes",
+    "echelle": "L’échelle du village",
+    "placide": "Placide",
+    "vers_quai": "Vers le quai",
+    "vers_belvedere": "Vers le belvédère",
+    "compteur": "Le compteur d’amendes",
+    "cloche": "La cloche",
+    "cordon": "Le cordon",
+    "registre": "Le registre des bruits",
+    "volets": "Les volets du conservatoire",
+    "attente": "L’ardoise devant la porte",
+    "porte": "La porte du conservatoire",
+    "boites": "Les boîtes d’allumettes",
+    "mirette": "Mirette",
+    "placide2": "Placide",
+    "enface": "Le village d’en face",
+    "cornet": "Le cornet géant",
+    "retour": "Retour au village",
+    "placide3": "Placide",
+    "enface_nuit": "Le village d’en face, la nuit",
+    "air": "Quelqu’un qui fredonne",
+    "retour_nuit": "Retour au village",
+    "fenetre": "La fenêtre",
+    "piano": "Le piano",
+    "chat": "Le chat",
+    "sortie_conservatoire": "La sortie",
+    "pile": "Les vieilles ardoises",
+    "theiere": "La théière",
+    "philomene": "Philomène",
+    "plafond2": "La lune silencieuse",
+    "kiosque": "Le kiosque",
+    "girouette": "La girouette",
+    "bouilloire": "La bouilloire",
+    "bouilloire_posee": "La bouilloire",
+    "chaise": "La chaise du chef",
+    "pupitres": "Les pupitres",
+    "echelle_toit": "L’échelle du toit",
+    "porte_doree": "La porte à la main dorée",
+    "fracasse": "Fracasse",
+    "tintouin": "Tintouin",
+    "clotilde": "Clotilde",
+    "plafond_solo": "L’air qui vient du plafond",
+    "fracasse_solo": "Fracasse",
+    "tintouin_solo": "Tintouin",
+    "clotilde_solo": "Clotilde",
+    "enface2": "La lune silencieuse",
+    "demi_haut": "La moitié d’échelle du haut",
+    "demi_bas": "La moitié d’échelle du bas",
+    "avions": "Des avions en papier",
+    "cheminee": "La cheminée",
+    "trappe": "La trappe",
+    "mur": "Le mur de cornets",
+    "fenetre2": "La fenêtre",
+    "sortie_clotilde": "La sortie",
+    "table": "La table",
+    "cornet2": "Le grand cornet sur pied",
+    "pages": "La pile de pages",
+    "clotilde2": "Clotilde",
+    "vide": "Le vide entre les deux moitiés",
+    "monter": "L’échelle, entière",
+    "mirette3": "Mirette",
+    "tintouin3": "Tintouin",
+    "porte_doree3": "La porte de Clotilde",
+    "fracasse3": "Fracasse",
+    "clotilde3": "Clotilde",
+    "salle": "La salle, vide",
+    "affiche": "L’affiche",
+    "vers_place": "Vers la place Feutrée",
+    "vers_toit": "Vers le toit de Clotilde",
+    "rideau": "Le rideau",
+    "echo": "L’écho",
+    "amorce": "Le souffleur",
+    "philomene4": "Philomène",
+    "clotilde4": "Clotilde",
+    "vers_milieu": "Vers la scène du Milieu",
+    "registre3": "Le registre des bruits",
+    "porte3": "La porte du conservatoire",
+    "placide4": "Placide",
+    "philomene3": "Philomène"
+  },
+  "verbe": {
+    "baignoire": {
+      "use": "Repartir"
+    },
+    "echelle": {
+      "use": "Monter"
+    },
+    "vers_quai": {
+      "use": "Y aller"
+    },
+    "vers_belvedere": {
+      "use": "Y aller"
+    },
+    "cloche": {
+      "use": "Sonner"
+    },
+    "cordon": {
+      "use": "Passer dessous"
+    },
+    "registre": {
+      "use": "Pencher la page"
+    },
+    "porte": {
+      "use": "Frapper"
+    },
+    "cornet": {
+      "use": "Écouter"
+    },
+    "retour": {
+      "use": "Y aller"
+    },
+    "air": {
+      "take": "Emporter l’air"
+    },
+    "retour_nuit": {
+      "use": "Y aller"
+    },
+    "fenetre": {
+      "use": "Ouvrir"
+    },
+    "piano": {
+      "use": "Jouer une note"
+    },
+    "chat": {
+      "use": "Caresser"
+    },
+    "sortie_conservatoire": {
+      "use": "Sortir"
+    },
+    "pile": {
+      "take": "En prendre une"
+    },
+    "theiere": {
+      "take": "Se servir du thé"
+    },
+    "bouilloire": {
+      "take": "Retirer du feu"
+    },
+    "chaise": {
+      "take": "Emprunter"
+    },
+    "echelle_toit": {
+      "use": "Monter"
+    },
+    "porte_doree": {
+      "use": "Entrer"
+    },
+    "demi_bas": {
+      "use": "Monter"
+    },
+    "avions": {
+      "take": "En ramasser un"
+    },
+    "trappe": {
+      "use": "Descendre"
+    },
+    "sortie_clotilde": {
+      "use": "Sortir"
+    },
+    "cornet2": {
+      "use": "Le remettre à l’endroit"
+    },
+    "pages": {
+      "take": "En prendre une"
+    },
+    "monter": {
+      "use": "Monter à la scène"
+    },
+    "porte_doree3": {
+      "use": "Entrer"
+    },
+    "vers_place": {
+      "use": "Monter"
+    },
+    "vers_toit": {
+      "use": "Descendre"
+    },
+    "salle": {
+      "talk": "Appeler l’écho"
+    },
+    "vers_milieu": {
+      "use": "Y aller"
+    },
+    "porte3": {
+      "use": "Frapper"
+    }
+  },
+  "objet": {
+    "bocal": "Le bocal, avec l’écho",
+    "bocal_air": "Le bocal, avec l’air fredonné",
+    "sandwich": "Un sandwich « Très mou »",
+    "pain": "Deux tranches de pain",
+    "etiquettes": "Des étiquettes, avec leur ficelle",
+    "recu": "Le reçu à faire signer",
+    "ardoise": "Une ardoise",
+    "ardoise_creuse": "Une vieille ardoise creusée",
+    "cle": "La clé du belvédère",
+    "avion": "Un avion en papier",
+    "cuillere": "Une cuillère de fanfare",
+    "chaise": "La chaise du chef",
+    "partition": "La partition du solo",
+    "bocal_vide": "Le bocal, vide",
+    "avion_ficelle": "Un avion et sa ficelle"
+  },
+  "usage": {
+    "bocal": "Le dire à l’écho",
+    "bocal_air": "Ouvrir",
+    "sandwich": "Défaire",
+    "pain": "Manger",
+    "etiquettes": "Étiqueter",
+    "recu": "Signer",
+    "ardoise": "Écrire",
+    "ardoise_creuse": "Frotter",
+    "cle": "Attendre la nuit au belvédère",
+    "avion": "Lancer",
+    "cuillere": "Taper",
+    "chaise": "S’asseoir",
+    "partition": "Jouer mes trente mesures",
+    "bocal_vide": "Appeler",
+    "avion_ficelle": "Lancer"
+  },
+  "plafond": {
+    "regard": "Un village, à l’envers, juste au-dessus. Ou alors c’est nous. Je n’ai pas posé la question.",
+    "regard2": "Il y a du monde là-haut, et personne ne tombe. C’est très bien organisé.",
+    "objet": "C’est trop haut, et ce serait impoli pour ceux d’en dessous. Ou d’au-dessus.",
+    "loin": "L’autre lune recule, avec ses toits. Elle a l’air d’attendre qu’on la retienne."
+  },
+  "terre": {
+    "regard": "La Terre. Vue d’ici, on ne voit pas mon bureau. C’est reposant.",
+    "regard2": "La Terre, toute ronde. J’ai une étiquette « Fragile » qui lui irait bien."
+  },
+  "mer": {
+    "regard": "La mer. Elle est montée jusqu’ici avec moi. Elle redescendra sans prévenir, comme toujours.",
+    "objet": "Pas dans l’eau. Ce qui tombe d’ici tombe longtemps."
+  },
+  "baignoire": {
+    "regard": "Notre bateau. Il a quatre pattes et une très bonne tenue à la vague.",
+    "non": "Je ne repars pas avec un écho non rendu. Et je n’ai pas de rame.",
+    "etiquette": "« Baignoire. Retour prévu. » Je préfère être optimiste par écrit."
+  },
+  "tronc": {
+    "regard": "Le tronc des amendes, matelassé. Les pièces y tombent sans un bruit, et sans un reçu.",
+    "recu": "Un reçu, cela se froisse. Vingt sous.",
+    "objet": "Il ne prend que les pièces. J’ai vérifié mes poches : il ne prendra rien."
+  },
+  "echelle": {
+    "regard": "Une échelle matelassée. Elle monte au village.",
+    "grince": "Odilon pose un pied sur l’échelle. Son soulier pousse un cri de porte.",
+    "amende": "Un grincement. Trente sous. Descendez.",
+    "amende2": "Le même grincement. Trente sous, et cinq de récidive.",
+    "amende3": "Il y a un panneau, monsieur. Il est écrit en gros pour ne pas avoir à le dire."
+  },
+  "sortie": {
+    "objet": "Je le garde. On ne sait jamais ce qu’il y a de l’autre côté.",
+    "quai": "Le quai des Marées, et ma baignoire.",
+    "belvedere": "Le belvédère. On y voit l’autre lune de près.",
+    "place": "La place Feutrée. On ne l’entend pas d’ici. On ne l’entend pas de près non plus.",
+    "toit": "Une échelle vers le toit. De là-haut, on doit voir l’autre lune de près.",
+    "trappe": "La trappe redescend sur la place, et dans le bruit.",
+    "tintamarre": "La place du Tintamarre. On la reconnaît les yeux fermés.",
+    "milieu": "Au bout de l’écriteau, une échelle descend vers le haut. La scène du Milieu."
+  },
+  "placide": {
+    "regard": "Un garde champêtre en chaussons. Il écoute avec un cornet, et il parle avec un doigt sur la bouche.",
+    "bonjour": "Je voudrais monter au village, s’il vous plaît.",
+    "sous": "Neuf mots. Quarante-cinq sous. Les virgules sont offertes.",
+    "combien": "Combien je vous dois ?",
+    "sous2": "Quatre mots de plus. Et ce hoquet, encore. Hic. Je finirai par trouver qui c’est.",
+    "semelles": "On ne monte qu’en semelles molles. C’est la lune qui a mal aux oreilles.",
+    "sandwich": "Très mou. C’est écrit dessus. Je vous félicite.",
+    "pain": "Du pain. Rien à dire. C’est ce que je dis de mieux.",
+    "bocal": "Il y a quelque chose là-dedans qui voudrait parler. Je préviens : c’est cinq sous le mot, même coupé.",
+    "etiquettes": "Le papier, cela va. La ficelle, cela va très bien.",
+    "recu": "Je ne signe rien. Ma plume gratte.",
+    "objet": "Montrez-le sans l’agiter."
+  },
+  "compteur": {
+    "regard": "Le compteur d’amendes. Une barre par bruit, trente ans de barres.",
+    "parle": "Presque toutes portent le même motif : « Hoquet, auteur inconnu ».",
+    "barre": "Derrière Odilon, Placide se racle la gorge. Une barre s’ajoute toute seule.",
+    "compris": "Une amende « hoquet » chaque fois qu’il parle. Il court après lui-même depuis trente ans, et il ne se rattrape pas.",
+    "objet": "Je ne veux pas d’une barre à mon nom."
+  },
+  "cloche": {
+    "regard": "Une cloche en tricot. À midi, elle doit faire « pelote ».",
+    "non": "Une vraie cloche, ici ? Je n’ai pas les moyens.",
+    "objet": "Elle a déjà tout ce qu’il lui faut : un pull.",
+    "nue": "Une vraie cloche, sans son pull. Elle a l’air très étonnée de sa voix."
+  },
+  "cordon": {
+    "regard": "Un cordon capitonné. « Zone sous inspection. Passage après l’inspecteur. »",
+    "non": "Je ne passe jamais sous un cordon. Je me connais, je m’y prendrais les pieds avec bruit.",
+    "objet": "Le cordon n’a besoin de rien. Il attend l’inspecteur, comme tout le monde."
+  },
+  "registre": {
+    "regard": "Le registre des bruits. « 12 mars, un éternuement. 13 mars, un regret d’éternuement. » Il manque des pages, coupées droit.",
+    "ligne": "À la lettre E : « Écho. Un. Très beau. Propriétaire : en face. » En dessous, quelque chose a été effacé.",
+    "dabord": "Avant de pencher une page, il est d’usage de la lire droite.",
+    "pencher": "En penchant la page vers la lumière…",
+    "trace": "La craie est partie, le creux est resté. On lit : « Conservatoire. »",
+    "conservatoire": "Quelqu’un a effacé le bon propriétaire pour écrire « en face ». Quelqu’un avec de la craie.",
+    "etiquette": "Un registre étiqueté « Registre ». J’en ai envie. Je me retiens.",
+    "ardoise": "Écrire à la craie dans un registre ? Quelqu’un l’a déjà fait, et voyez où nous en sommes.",
+    "objet": "Cela n’a rien à faire dans un registre. Même celui-ci.",
+    "apres": "Une nouvelle ligne : « Un contre-ut. Très beau. Fenêtre du conservatoire. Prix : à discuter. »"
+  },
+  "volets": {
+    "regard": "Les volets du conservatoire. Une pancarte minuscule : « Fermeture à neuf heures moins une. » Pas neuf heures. Moins une."
+  },
+  "attente": {
+    "regard": "Une ardoise, sur un chevalet : « Je n’attends personne. » Sur la porte, une plaque : « Mme Contre-Ut. Ne reçoit que les gens qu’elle attend. »",
+    "ardoise": "Une ardoise à côté d’une ardoise, c’est une dispute."
+  },
+  "porte": {
+    "regard": "Une porte capitonnée. Il y a un jour en dessous, juste assez grand pour un courant d’air, ou une ardoise.",
+    "frappe": "J’ai frappé. Elle n’a pas entendu, moi non plus.",
+    "attend": "Elle m’attend déjà. N’en rajoutons pas.",
+    "glisse": "Je glisse l’ardoise sous la porte. J’écris…",
+    "lire": "Avant de lui écrire, lisons ce qu’elle a déjà écrit, elle.",
+    "pourquoi": "Écrire à une inconnue sans savoir pourquoi, c’est de la correspondance. Je cherche d’abord un propriétaire.",
+    "bocal": "Il dirait la fin, elle demanderait le début. Il me faut quelque chose qui s’écrit.",
+    "objet": "Rien ne sert de l’agiter devant une maison fermée.",
+    "fermee": "La maison est ouverte aux quatre vents, et la porte est fermée. C’est elle tout entière."
+  },
+  "boites": {
+    "regard": "Des boîtes d’allumettes, sans allumettes. « Pluie sur laine. » « Soupir de facteur. » « Chat qui change d’avis. »",
+    "vide": "Une seule est vide. L’étiquette est déjà écrite : « Quelqu’un qui répond ».",
+    "non": "(tout bas) On ne touche pas. Ils s’échappent."
+  },
+  "mirette": {
+    "regard": "Une petite fille, une caisse d’allumettes et un air de contrebandière.",
+    "salut": "(tout bas) Vous avez des semelles en pain. C’est un très joli bruit. C’est presque rien.",
+    "salut2": "(tout bas) Encore vous. Je vous ai reconnu à la croûte.",
+    "encore": "(tout bas) Je l’ai déjà mis en boîte, votre « jour ». Il est très bien là-dedans.",
+    "bocal": "(tout bas) Qu’est-ce que c’est ? Il y a quelqu’un ?",
+    "ardoise": "(tout bas) Gardez-la. J’en ai une autre, pour les réclamations.",
+    "etiquettes": "(tout bas) J’ai les miennes. Elles sont plus petites, c’est pour les petits bruits.",
+    "cle": "(tout bas) La clé du belvédère ! Allez-y à neuf heures. Il y a un bruit que je n’ai pas le droit d’aller chercher.",
+    "objet": "(tout bas) Ça ne fait pas assez de bruit pour moi. Ou trop.",
+    "q_metier": "Que mets-tu dans ces boîtes d’allumettes ?",
+    "r_metier": "(tout bas) Des bruits. Les gens les laissent tomber, et Placide les fait payer. Moi, je les garde.",
+    "q_vide": "« Quelqu’un qui répond. » Elle est vide.",
+    "r_vide": "(tout bas) Je dis « ohé » tous les soirs à l’autre lune. Je n’ai jamais eu de quoi la remplir.",
+    "q_ardoise": "Me prêterais-tu ton ardoise ?",
+    "r_ardoise": "(tout bas) Je l’échange. Contre un bruit que je n’ai pas.",
+    "q_avions": "Et ces ciseaux, dans ta poche ?",
+    "r_avions": "(tout bas) Je fais des avions. Je les envoie en face, sur les toits. Le papier vient de… c’est du papier.",
+    "q_contreut": "Qui habite le conservatoire ?",
+    "r_contreut": "(tout bas) Mme Contre-Ut. Elle ne reçoit que si elle vous attend. Personne ne sait comment ça commence.",
+    "q_nuit": "Que se passe-t-il ici, à neuf heures ?",
+    "r_nuit": "(tout bas) Quelqu’un fredonne. Ça vient des volets et ça part vers l’autre lune. Du belvédère, on entendrait mieux, mais c’est fermé à clé.",
+    "q_hic": "On me dit que tu as fait un cadeau à Placide.",
+    "r_hic": "(tout bas) Une boîte. Dessus, j’ai écrit « Hic ». Il l’ouvre un tout petit peu, le soir."
+  },
+  "placide2": {
+    "gueri": "Il ne hoquette plus. Il se tourne vers chaque silence comme si quelqu’un allait en sortir.",
+    "salut": "Hic. Vous avez entendu ? Encore lui.",
+    "calme": "(il écoute) Rien. Toujours rien. On s’habitue mal.",
+    "bocal": "Ouvrez cela en face de quelqu’un d’autre. Je suis en service.",
+    "ardoise": "La craie, c’est toléré. Les fautes aussi.",
+    "cle": "Rapportez-la avant l’aube. Et sans faire cliqueter.",
+    "q_inspection": "Toujours pas d’inspecteur ?",
+    "r_inspection": "Il doit être très fort. On ne l’entend pas du tout.",
+    "q_hoquet": "Ce hoquet inconnu, vous le cherchez toujours ?",
+    "r_hoquet": "Hic. Si je savais qui c’est, je mourrais de honte pour lui. Mais on me le cache. Promettez-moi que personne ne dira rien trop fort.",
+    "q_contreut": "Mme Contre-Ut fait-elle parfois du bruit ?",
+    "r_contreut": "Jamais. Trente ans sans un mot. C’est notre plus belle citoyenne.",
+    "q_nuit": "Peut-on aller au belvédère la nuit ?",
+    "r_nuit": "C’est fermé à clé, et j’ai la clé. Hic. Trouvez-moi le hoqueteur, et nous en reparlerons.",
+    "q_boite": "Qu’avez-vous dans la main ?",
+    "r_boite": "Une boîte d’allumettes. Mirette a écrit « Hic » dessus. Je la secoue un peu, le soir. (un temps) Ne le notez pas."
+  },
+  "enface": {
+    "regard": "L’autre lune, à portée de voix. On y joue du tambour. Si j’entends leur tambour, ils entendraient bien mon bocal."
+  },
+  "cornet": {
+    "regard": "Un cornet géant, pour écouter la lune d’en face. L’usure est à la hauteur d’une oreille. Une seule.",
+    "jour": "Des tambours, des casseroles, et un monsieur qui compte jusqu’à quatre. Le jour, on n’entend qu’eux.",
+    "objet": "Je ne mets rien dans l’oreille des autres."
+  },
+  "placide3": {
+    "regard": "Placide guette l’autre lune, un papier à la main. Il articule sans un son. On dirait qu’il répète.",
+    "bonsoir": "Monsieur Placide, puis-je vous demander…",
+    "tarif": "Six mots. Trente sous. À l’écrit, c’est gratuit. Trouvez-vous une ardoise, comme tout le monde.",
+    "ecrit": "Une ardoise ! Enfin quelqu’un de bien élevé. Je vous écoute. Enfin, je vous lis.",
+    "ecrit2": "Vous avez une belle écriture. On ne l’entend presque pas.",
+    "q_faire": "Que faites-vous ici, monsieur Placide ?",
+    "r_faire": "J’attends l’inspecteur. Il doit venir voir si la lune est calme. Je l’attends depuis trente ans.",
+    "r_faire2": "Le jour où on l’annonce, j’enlève le cordon et j’ouvre tout.",
+    "q_discours": "Et ce papier, c’est pour lui ?",
+    "r_discours": "Mon discours. « Monsieur l’inspecteur… » (il s’arrête) Hic.",
+    "r_discours2": "C’est toujours là que quelqu’un hoquette. Je n’ai jamais pu lire la suite.",
+    "q_cordon": "Puis-je passer le cordon ? Une minute seulement.",
+    "r_cordon": "Après l’inspecteur. Le sol est propre. On l’a coiffé.",
+    "q_comment": "Comment saurez-vous qu’il arrive ?",
+    "r_comment": "On criera « l’inspecteur ! » depuis la lune d’en face. Eux, ils crient tout. Moi, j’écoute."
+  },
+  "fenetre": {
+    "regard": "L’autre lune remplit la fenêtre. Le fauteuil est tourné vers elle. Le tapis est usé sous le fauteuil.",
+    "non": "LAISSEZ. IL Y A DU BRUIT DERRIÈRE.",
+    "objet": "Une fenêtre se regarde, surtout quand on ne veut pas dire pourquoi."
+  },
+  "piano": {
+    "regard": "Un piano aux touches emmaillotées. Un tabouret pour deux.",
+    "jouer": "Un « pouf ». En si bémol, je crois.",
+    "objet": "Rien sur le piano. Il a l’air de se remettre de quelque chose."
+  },
+  "chat": {
+    "regard": "Un chat matelassé. Il ronronne peut-être. Personne ne le saura.",
+    "caresser": "Très doux. Il s’enfonce un peu.",
+    "objet": "Il a regardé l’objet, puis moi. Il a gardé son avis."
+  },
+  "pile": {
+    "regard": "Trente ans d’ardoises. Elle les use les unes après les autres.",
+    "creux": "Au milieu de chacune, un creux. Elle appuie toujours au même endroit, sur les mêmes lettres.",
+    "pourquoi": "Je n’emporte pas une ardoise sans savoir ce qu’elle a de particulier.",
+    "prendre": "Je vous en emprunte une, madame. Elle est déjà finie.",
+    "assez": "Une ardoise usée suffit. Je ne fais pas collection de chagrins.",
+    "ardoise": "La mienne est neuve. Elle n’a encore rien à cacher.",
+    "objet": "La pile tient par habitude. N’y ajoutons rien."
+  },
+  "theiere": {
+    "regard": "Une théière en tricot, qui fume en silence. Beaucoup de vapeur, très peu de thé.",
+    "non": "IL N’Y EN A QUE POUR UNE. IL N’Y EN A TOUJOURS QUE POUR UNE.",
+    "vapeur": "La vapeur révèle ce qu’on a effacé. Mme Quittance ouvre les lettres comme cela. Enfin, les autres dames.",
+    "lettres": "L’ardoise se couvre de buée, sauf dans les creux. Un nom apparaît, écrit dix mille fois : « CLOTILDE ».",
+    "clotilde": "Pour quelqu’un qui n’attend personne, cela fait beaucoup de fois le même prénom.",
+    "ardoise": "Mon ardoise à la vapeur : elle est propre. C’est tout ce qu’elle avoue.",
+    "bocal": "Un écho enfumé dirait « … tousse ».",
+    "objet": "Je ne passe pas n’importe quoi à la vapeur. J’ai une réputation, et une vapeur."
+  },
+  "philomene": {
+    "regard": "Mme Contre-Ut. Un diapason dans le chignon, une ardoise au poing. Elle a la voix de quelqu’un qui ne s’en sert pas.",
+    "salut": "FAITES COURT. LA CRAIE EST CHÈRE.",
+    "salut2": "ENCORE ? JE NE VOUS ATTENDAIS PLUS.",
+    "salut3": "(elle souligne ce qui était déjà écrit)",
+    "bocal": "REMPORTEZ ÇA. C’EST À CELLE D’EN FACE.",
+    "recu": "JE NE SIGNE PAS POUR CE QUI N’EST PAS À MOI.",
+    "ardoise": "VOUS TENEZ LA CRAIE COMME UN TOURISTE.",
+    "creuse": "REPOSEZ ÇA. ELLE EST USÉE, C’EST TOUT.",
+    "etiquettes": "JE SAIS COMMENT JE M’APPELLE.",
+    "objet": "NON.",
+    "q_clotilde": "Qui est Clotilde ?",
+    "casse": "Philomène écrit. La craie casse. Elle en prend une autre, qui casse aussi. Elle ne dit rien, et cela s’entend.",
+    "preuve": "UN PRÉNOM NE PROUVE RIEN. JE NE CHANTE PLUS. JE NE FREDONNE PAS.",
+    "q_seule": "Vous vivez seule ? Le piano a un tabouret pour deux.",
+    "r_seule": "JE SUIS FILLE UNIQUE. DEPUIS TRENTE ANS.",
+    "q_volets": "Pourquoi fermer à neuf heures moins une ?",
+    "r_volets": "À CAUSE DU VENT. IL CHANTE FAUX.",
+    "q_piano": "Vous jouez encore ?",
+    "r_piano": "TOUS LES JOURS. PERSONNE NE S’EN EST PLAINT.",
+    "q_pile": "Vos ardoises sont toutes usées au même endroit.",
+    "r_pile": "C’EST LA CRAIE. ELLE A SES HABITUDES."
+  },
+  "bocal": {
+    "regard": "Un vieux bocal de cornichons. Il reste une étiquette, un peu de vinaigre, et quelqu’un.",
+    "fermer": "… quelqu’un."
+  },
+  "bocal_air": {
+    "regard": "L’écho garde l’air fredonné, les joues pleines. Il a l’air très fier, et pressé de le rendre.",
+    "garder": "Il n’en garde qu’un à la fois. Si j’ouvre maintenant, je gaspille une mélodie."
+  },
+  "sandwich": {
+    "regard": "Mon sandwich. Une étiquette du Bureau dessus : « Très mou ». C’est un constat, pas une recette.",
+    "defaire": "Le jambon d’un côté, le pain de l’autre. Le jambon, je m’en charge.",
+    "pain": "Deux tranches de pain. On dirait deux petites semelles."
+  },
+  "pain": {
+    "regard": "Deux tranches de pain de mie, à peu près ma pointure.",
+    "manger": "Pas maintenant. Il me servira mieux dehors que dedans."
+  },
+  "etiquettes": {
+    "regard": "Mes étiquettes, et leur ficelle. On sous-estime toujours la ficelle.",
+    "usage": "J’étiquette l’air. Il était à moi, et personne ne dit merci."
+  },
+  "recu": {
+    "regard": "Le reçu : « Un écho. Rendu à : » et une seule ligne. En petit : « Signature entière exigée. »",
+    "signer": "Je ne signe pas à la place des gens. C’est même tout le problème de mon métier."
+  },
+  "ardoise": {
+    "regard": "L’ardoise de Mirette. Parler coûte cinq sous le mot, écrire ne coûte rien.",
+    "usage": "J’écris « Bonjour ». Personne n’en veut. J’efface."
+  },
+  "creuse": {
+    "regard": "Une ardoise usée, avec un creux au milieu. On devine des lettres. Il faudrait les faire remonter.",
+    "frotter": "En frottant, j’efface. C’est justement ce qu’elle a fait dix mille fois."
+  },
+  "combo": {
+    "semelles": "Une tranche sous chaque soulier, une ficelle autour, une étiquette pour le nœud.",
+    "ficelle": "Odilon fait trois pas. On n’entend rien, sauf une mouette qui se rapproche.",
+    "placide": "(il pose l’oreille au sol) Du pain de mie. Vous êtes quelqu’un de très silencieux, monsieur.",
+    "monte": "Montez. Moi, je retourne au belvédère. J’attends du monde.",
+    "pain_deja": "Ici, mes souliers peuvent bien grincer. Ils sont les seuls à le savoir.",
+    "sandwich": "Pas avec le jambon. Il faut d’abord défaire le sandwich.",
+    "bocal_etiquette": "« Écho. » Il répète « … cho ». Nous n’avançons pas.",
+    "ardoise_bocal": "L’un écrit, l’autre répète. À eux deux, ils pourraient me remplacer.",
+    "ardoises": "Une neuve, une usée. C’est la même, trente ans après.",
+    "bocal": "Je ne mets rien d’autre là-dedans. Il est chez lui.",
+    "pain": "Cela donnerait un sandwich, et pas un bon.",
+    "etiquettes": "Je l’étiquetterai au retour, avec la bonne plume.",
+    "papier": "Un papier du Bureau ne se mélange pas. Il se classe.",
+    "ardoise": "Je risquerais de la rayer. Ici, une rayure, c’est vingt sous.",
+    "cle": "Une clé ouvre une chose à la fois. Celle-ci ouvre la nuit.",
+    "lester": "Une étiquette sur la queue, et toute la ficelle derrière. Il volera droit, avec une adresse.",
+    "avion_etiquette": "Lester un avion avec ma ficelle ? Pourquoi pas. Le jour où il aura quelque chose à attacher.",
+    "cuillere": "Ding. Non, rien. J’essayais.",
+    "chaise": "Je ne pose rien sur cette chaise. Elle est réservée aux genoux.",
+    "vide_etiquette": "« Vide. » Je l’écris, je le regarde, je l’efface.",
+    "vide": "Ce bocal n’est pas un rangement. Il est à quelqu’un."
+  },
+  "jour": {
+    "repond": "(tout bas) Il a répondu.",
+    "repete": "Il a répété la fin. Ce n’est pas tout à fait pareil.",
+    "jamais": "(tout bas) Ici, personne ne répond jamais. La fin, c’est déjà énorme.",
+    "ardoise": "(tout bas) Tenez, mon ardoise. Avec ça, Placide vous parlera. C’est gratuit, quand ça ne fait pas de bruit."
+  },
+  "inspecteur": {
+    "spectre": "Un spectre ? Il a une autorisation ?",
+    "spectre2": "C’est un mot trop court. Il faudrait ouvrir davantage.",
+    "enface": "L’inspecteur ! Il arrive d’en face !",
+    "entrez": "Hic. J’enlève le cordon ! Entrez, entrez, faites comme si c’était calme !",
+    "contraire": "J’ai pourtant dit exactement le contraire.",
+    "fin": "Je n’ai entendu que la fin.",
+    "probleme": "Oui. Je commence à voir le problème.",
+    "faux": "Je suis l’insp… l’insp… l’inspiré par le paysage."
+  },
+  "hoquet": {
+    "moi": "Moi ? Quoi, moi ?",
+    "general": "Il parle en général.",
+    "place": "Toute la place se retourne. Placide ouvre la bouche. Rien n’en sort. Pas même un hoquet.",
+    "parti": "Il est parti.",
+    "effet": "Cela fait quel effet ?",
+    "calme": "C’est très calme. (un temps) C’est horrible.",
+    "cle": "Je vous dois trente ans d’amendes. Prenez plutôt la clé du belvédère. La nuit, il n’y a personne pour l’entendre."
+  },
+  "mot": {
+    "faux": "« Madame Contre-Ut m’att… m’att… m’attriste. » Même la craie n’y arrive pas.",
+    "rien": "L’ardoise revient aussitôt. Elle a corrigé l’orthographe.",
+    "perdu": "« J’ai trouvé quelque chose à vous. »",
+    "perdu2": "L’ardoise revient : « JE N’AI RIEN PERDU. »",
+    "bureau": "« Bureau des Objets Perdus. »",
+    "bureau2": "L’ardoise revient : « COMPLET. »",
+    "instant": "« Un instant, s’il vous plaît. »",
+    "silence": "L’ardoise ne revient pas. Derrière la porte, une chaise recule. Quelqu’un s’assoit. Quelqu’un attend."
+  },
+  "salon": {
+    "entree": "Un salon où tout est matelassé, y compris le chat. Philomène fait face à la porte, l’ardoise au poing. Elle attend.",
+    "attendre": "VOUS M’AVEZ FAIT ATTENDRE.",
+    "merci": "Oui. Je vous en remercie.",
+    "perdu": "JE N’AI RIEN PERDU.",
+    "echo": "C’est un écho. Il est à votre lune.",
+    "enface": "À CELLE D’EN FACE.",
+    "quelquun": "Il y a donc quelqu’un, en face.",
+    "casse": "La craie casse."
+  },
+  "mensonge": {
+    "attendu": {
+      "dit": "« Madame Contre-Ut m’attend. »",
+      "faux": "Elle n’attend personne. Il suffirait qu’on lui demande de patienter.",
+      "vrai": "Devenu vrai. Elle a même trouvé le temps long."
+    },
+    "soliste": {
+      "dit": "« Je suis soliste. »",
+      "faux": "Il me faudrait un solo. Et savoir jouer de quelque chose.",
+      "vrai": "Devenu vrai. Trente mesures de silence, sans une fausse note."
+    },
+    "pardon": {
+      "dit": "« Votre sœur vous demande pardon. »",
+      "faux": "Il n’y a qu’elle qui puisse le dire. Je l’ai appris trop tard.",
+      "vrai": "Devenu vrai. Je n’y suis pour rien. Je me suis tu."
+    },
+    "inspecteur": {
+      "dit": "« Je suis l’inspecteur. »",
+      "faux": "Je n’inspecte que des étiquettes.",
+      "vrai": "J’ai été promu."
+    },
+    "cornichons": {
+      "dit": "« Des cornichons. »",
+      "faux": "Il n’en reste que l’odeur.",
+      "vrai": "Ce sont des cornichons."
+    },
+    "faute": {
+      "dit": "« Ce n’était pas ma faute. »",
+      "faux": "C’était ma faute.",
+      "vrai": "Ce n’était pas ma faute."
+    }
+  },
+  "but": {
+    "proprio": {
+      "titre": "Trouver à qui est l’écho",
+      "monter": {
+        "nom": "Monter au village sans grincer",
+        "fait": "Je marche sur du pain. Personne ne m’entend.",
+        "ficeler": "J’ai du pain très mou, et de la ficelle à étiquettes. Les utiliser ensemble.",
+        "mou": "Il faut des semelles molles. Dans ma sacoche, quelque chose est officiellement « Très mou » : le défaire."
+      },
+      "ardoise": {
+        "nom": "Trouver de quoi écrire",
+        "fait": "Mirette m’a donné son ardoise.",
+        "bonjour": "Il manque à Mirette « quelqu’un qui répond ». Dire bonjour au bocal, devant elle, le couvercle entrouvert.",
+        "boites": "Sur la place, une petite fille a une ardoise et des boîtes d’allumettes. Regarder les boîtes.",
+        "monter": "Ici, on n’obtient rien en parlant. Au village, quelqu’un aura peut-être une ardoise."
+      },
+      "inspection": {
+        "nom": "Faire enlever le cordon",
+        "fait": "L’inspecteur est annoncé. Le cordon est levé.",
+        "crier": "Placide attend qu’on crie « l’inspecteur ! » depuis l’autre lune. Au belvédère, dire à l’écho une phrase vraie qui finit comme cela. Un demi-tour.",
+        "ecrire": "Placide est au belvédère. Avec l’ardoise, on peut lui demander ce qu’il attend.",
+        "cordon": "Le cordon attend un inspecteur. Placide doit savoir lequel, mais il fait payer chaque mot."
+      },
+      "registre": {
+        "nom": "Trouver le propriétaire de l’écho",
+        "fait": "L’écho vient du conservatoire.",
+        "pencher": "Quelque chose est effacé dans le registre. Pencher la page.",
+        "lire": "Le registre des bruits est ouvert sur la place. Le regarder.",
+        "ferme": "Il y a un registre des bruits sur la place, de l’autre côté du cordon."
+      }
+    },
+    "philomene": {
+      "titre": "Rendre l’écho à Mme Contre-Ut",
+      "attendue": {
+        "nom": "Être attendu",
+        "fait": "Elle m’attendait.",
+        "mot": "Glisser un mot sous la porte, avec l’ardoise. Que dit-on à quelqu’un pour qu’il attende ?",
+        "plaque": "Lire ce qui est écrit devant la porte du conservatoire.",
+        "registre": "Savoir d’abord où habite le propriétaire. Le registre des bruits le sait."
+      },
+      "hoquet": {
+        "nom": "Trouver le hoquet inconnu",
+        "fait": "Le hoquet est parti, Placide le regrette.",
+        "promettre": "C’est Placide lui-même. La peur guérit le hoquet : lui faire une promesse rassurante, devant le bocal ouvert d’un demi-tour.",
+        "compteur": "Regarder le compteur d’amendes pendant que Placide est sur la place."
+      },
+      "nuit": {
+        "nom": "Écouter la nuit",
+        "fait": "L’air fredonné est dans le bocal.",
+        "bocal": "Attendre neuf heures au belvédère, avec la clé. Puis ouvrir le bocal près de celle qui fredonne.",
+        "volets": "J’ai la clé du belvédère, il me manque l’heure. Les volets du conservatoire en donnent une.",
+        "cle": "Le belvédère est fermé la nuit, et Placide garde la clé. Il la donnerait à qui le débarrasserait du hoquet."
+      },
+      "soeur": {
+        "nom": "Savoir ce que cache Philomène",
+        "fait": "Un prénom, dix mille fois : Clotilde.",
+        "vapeur": "L’ardoise usée garde des lettres en creux. La passer à la vapeur de la théière.",
+        "prendre": "Les vieilles ardoises sont toutes creusées au même endroit. En prendre une.",
+        "pile": "Elle dit être seule. Regarder de près ses vieilles ardoises.",
+        "entrer": "Il faudrait d’abord entrer au conservatoire."
+      },
+      "rendre": {
+        "nom": "Lui rendre le bocal",
+        "fait": "Elle a ouvert le bocal.",
+        "montrer": "J’ai le prénom, et l’air dans le bocal. Lui demander qui est Clotilde.",
+        "avant": "Elle dit que l’écho n’est pas à elle. Il me faut le prénom qu’elle efface, et ce qu’elle fredonne le soir."
+      }
+    },
+    "bruyante": {
+      "titre": "Parler à Clotilde",
+      "entendre": {
+        "nom": "Se faire entendre",
+        "fait": "Les cymbales font « pouf ».",
+        "pain": "Le pain a étouffé mes souliers pendant toute une lune. Il irait très bien entre deux cymbales."
+      },
+      "tintouin": {
+        "nom": "Gagner la confiance de Tintouin",
+        "fait": "Tintouin m’a donné une cuillère et le règlement.",
+        "dire": "Tintouin voudrait savoir qui lui envoie des avions. Je le sais, maintenant.",
+        "lire": "J’ai un avion en papier. Regarder de près dans quoi il est plié.",
+        "toit": "Il tombe des avions en papier sur le toit. En ramasser un."
+      },
+      "place": {
+        "nom": "Trouver une place dans la fanfare",
+        "fait": "J’ai un solo : trente mesures de silence.",
+        "fracasse": "Demander une place à Fracasse. Il voudra savoir de quoi je joue : rester modeste, mais pas trop.",
+        "avant": "Fracasse ne m’entend pas encore. Commencer par ses cymbales."
+      },
+      "solo": {
+        "nom": "Jouer mon solo",
+        "fait": "Trente mesures de silence, très applaudies par personne.",
+        "jouer": "Plus rien ne tremble. Utiliser la partition, sur la place.",
+        "taire": "Trois choses tremblent : la girouette, à coincer avec quelque chose de mince ; la bouilloire, à retirer du feu ; les genoux de Fracasse, à asseoir.",
+        "avant": "Il me faut d’abord une place dans la fanfare."
+      },
+      "air": {
+        "nom": "Rendre l’air fredonné",
+        "fait": "Clotilde a chanté la note qui manquait.",
+        "ouvrir": "C’est mon solo. L’air du plafond s’arrête sur un blanc : ouvrir le bocal maintenant.",
+        "avant": "L’air du bocal est très doux. Il lui faudra un vrai silence."
+      }
+    },
+    "signature": {
+      "titre": "Faire signer Clotilde",
+      "entrer": {
+        "nom": "Entrer chez elle",
+        "fait": "La porte s’est ouverte aux applaudissements.",
+        "applaudir": "Il faut faire applaudir la place sans donner d’ordre. Dire à l’écho une phrase vraie qui finit bien, un demi-tour.",
+        "porte": "Regarder la serrure de Clotilde, sur la place."
+      },
+      "ecouter": {
+        "nom": "Savoir ce qu’elle écoute",
+        "fait": "Elle écoute sa sœur, tous les soirs.",
+        "demander": "J’ai entendu le cornet et compté les pages. Lui parler de sa sœur.",
+        "pages": "À côté du cornet, il y a une pile de pages. La regarder.",
+        "cornet": "Tous les cornets visent la fenêtre, sauf un. Le remettre à l’endroit.",
+        "avant": "La réponse est chez elle, derrière la porte."
+      },
+      "signer": {
+        "nom": "Obtenir sa signature",
+        "fait": "Elle allait signer.",
+        "echo": "Je ne peux pas dire que sa sœur demande pardon. À l’écho, je peux dire exactement cela. Un demi-tour.",
+        "demander": "Lui demander de signer pour l’écho.",
+        "avant": "Elle ne signera pas pour un inconnu. Comprendre d’abord ce qu’elle écoute."
+      }
+    },
+    "echo": {
+      "titre": "Retrouver l’écho",
+      "echelle": {
+        "nom": "Atteindre la scène du Milieu",
+        "fait": "L’échelle est entière.",
+        "lancer": "L’avion a sa ficelle. Le lancer entre les deux moitiés d’échelle.",
+        "lester": "Il faut faire passer une ficelle d’une lune à l’autre. J’ai des étiquettes, et il traîne des avions sur le toit.",
+        "moities": "Une demi-échelle en haut, une en bas. Demander aux deux enfants à qui elles sont."
+      },
+      "souffleur": {
+        "nom": "Comprendre le souffleur",
+        "fait": "Amorce m’a dit ce que l’écho ne peut pas s’empêcher de répéter.",
+        "yeux": "Amorce ne dit que des débuts. La fin est toujours ce qu’il regarde.",
+        "monter": "Il paraît que quelqu’un attend, sur la vieille scène."
+      },
+      "trouver": {
+        "nom": "Faire sortir l’écho de sa cachette",
+        "fait": "Il est derrière le rideau.",
+        "phrase": "L’écho ne résiste pas à une phrase bien finie. Appeler, face à la salle, une phrase vraie dont la fin le trahira.",
+        "souffleur": "Il ne répond pas. Quelqu’un, sur la scène, le connaît mieux que moi."
+      },
+      "pardon": {
+        "nom": "Lui demander pardon",
+        "fait": "Un mot, entier.",
+        "court": "L’écho ne rend que la fin. Une excuse trop longue revient ridicule. Chercher la plus courte.",
+        "avant": "Il faut d’abord le retrouver."
+      },
+      "recoller": {
+        "nom": "Recoller la dispute",
+        "fait": "Les deux phrases entières disaient le contraire.",
+        "reste": "Une phrase est recollée. L’autre sœur en a crié une aussi.",
+        "coller": "Amorce a les débuts, l’écho a les fins. Retourner voir Amorce avec le bocal, et penser à l’affiche : elles s’aimaient bien.",
+        "avant": "L’écho garde les fins de la dispute. Encore faut-il qu’il me parle."
+      }
+    },
+    "soeurs": {
+      "titre": "Réunir les deux sœurs",
+      "clotilde": {
+        "nom": "Faire venir Clotilde",
+        "fait": "La cloche a sonné, Clotilde est venue.",
+        "tarif": "Placide n’a pas de tarif pour un bruit fait exprès. C’est peut-être la question à lui poser.",
+        "cloche": "Clotilde veut un vrai bruit de l’autre lune. Placide, sur la place Feutrée, a une cloche en tricot.",
+        "demander": "Clotilde est sur la place du Tintamarre. Lui dire que la phrase est retrouvée."
+      },
+      "philomene": {
+        "nom": "Faire venir Philomène",
+        "fait": "Fracasse s’est tu, Philomène est venue.",
+        "partition": "Philomène veut que l’autre lune se taise. Fracasse joue ce qui est écrit, et j’ai encore la partition du silence.",
+        "demander": "Philomène est sur la place Feutrée. Lui dire que le début est retrouvé."
+      },
+      "taire": {
+        "nom": "Les laisser se parler",
+        "fait": "Elles ont crié. C’était très bien.",
+        "rien": "Elles sont là. Tout ce que je dirai sera de trop. Je suis soliste de silence, après tout.",
+        "avant": "Il faut qu’elles soient toutes les deux sur la scène du Milieu."
+      },
+      "signature": {
+        "nom": "Faire signer le reçu",
+        "fait": "« Contre-Ut », en deux écritures.",
+        "moitie": "« Signature entière exigée. » Leur tendre le reçu : à deux, elles en font une.",
+        "recu": "Une seule ligne, deux propriétaires. Relire le reçu, surtout ce qui est écrit en petit.",
+        "avant": "Elles ne signeront rien tant qu’elles ne se parlent pas."
+      }
+    }
+  },
+  "faute": {
+    "couvert": "L’écho a hésité, puis il l’a dit. Clotilde enlève un cornet. Puis l’autre. Elle remet le deuxième couvert.",
+    "elle": "(sans crier) C’est elle qui l’a dit ?",
+    "non": "Non.",
+    "vous": "C’est vous ?",
+    "coupee": "J’ai dit une phrase vraie. Je l’ai coupée au bon endroit.",
+    "mauvais": "(un temps) Au mauvais endroit.",
+    "range": "Elle range le deuxième couvert. Le bocal tremble. Le couvercle saute.",
+    "file": "Quelque chose de pâle file par la fenêtre.",
+    "honte": "Même lui a honte.",
+    "lunes": "Dehors, la fanfare reprend, plus fort. Un craquement passe dessus. Les deux lunes viennent de s’écarter d’un mètre. Le bocal est vide.",
+    "bonjour": "(au bocal, par habitude) Bonjour ?",
+    "rien": "Rien."
+  },
+  "solo": {
+    "leve": "Odilon Passavant, soliste. Trente mesures. (il lève un doigt)",
+    "place": "La girouette se tait. La bouilloire se tait. Fracasse est assis, ses genoux aussi. Pour la première fois en trente ans, on entend la place : une poule, un volet, quelqu’un qui respire.",
+    "plafond": "Puis, du plafond, très loin, un air fredonné. Il s’arrête sur un blanc.",
+    "essai": "Trente mesures de silence. Je commence. (il lève un doigt)",
+    "girouette": "La girouette grince.",
+    "bouilloire": "La bouilloire siffle.",
+    "genoux": "Les genoux de Fracasse claquent.",
+    "tout": "Je ne peux pas jouer le silence par-dessus tout cela. Il faut régler l’orchestre.",
+    "ouvrir": "Je rends l’air. C’est maintenant, ou dans trente ans.",
+    "air": "L’écho rend l’air fredonné, un trou après l’autre. Au dernier blanc, tout le monde attend une note.",
+    "note": "Clotilde, sans réfléchir, chante la note qui manque. Puis elle se met la main sur la bouche.",
+    "neige": "(il chuchote, pour la première fois de sa vie) C’est ça, le bruit de la neige ?",
+    "vent": "C’EST LE VENT.",
+    "troptot": "(tout bas) Elle prend toujours cette note trop tôt.",
+    "qui": "Qui ?",
+    "levent": "LE VENT.",
+    "rentre": "Elle rentre chez elle, très vite. Sa porte claque. Trente ans de fanfare retombent sur la place.",
+    "fini": "BRAVO ! VOUS AVEZ TRÈS BIEN RIEN JOUÉ !",
+    "ecouter": "L’air vient de l’autre lune. Il s’arrête exactement là où le mien s’arrête.",
+    "objet": "Pas de bruit. Je suis en plein solo.",
+    "fracasse": "Fracasse compte sur ses doigts. Il n’a pas l’habitude des nombres qui ne font pas de bruit.",
+    "compte": "(tout bas) Dix-huit… dix-neuf… C’est horrible, on s’entend penser.",
+    "tintouin": "Tintouin a lâché sa cuillère imaginaire. Il écoute avec la bouche.",
+    "trou": "(tout bas) Il manque un bout à la chanson, là-haut. T’en as pas un autre ?",
+    "clotilde": "Mme Clotilde ne regarde pas le plafond. Elle le fait avec beaucoup d’application.",
+    "chut": "Je ne parle pas pendant mon solo. Je suis très strict avec moi."
+  },
+  "chute": {
+    "discret": "Odilon traverse un auvent, une grosse caisse et un étal de cloches. Personne ne remarque rien : c’était plutôt discret, pour la place.",
+    "bonjour": "Bonjour ! Je rapporte un écho !",
+    "gateau": "UN GÂTEAU ?",
+    "echo": "Un écho !",
+    "deux": "DEUX GÂTEAUX ! IL EST TRÈS BIEN, CE MONSIEUR !"
+  },
+  "plafond2": {
+    "regard": "La lune où je logeais ce matin. D’ici, on ne l’entend pas. De là-bas non plus.",
+    "loin": "Elle s’éloigne. On ne voit déjà plus les pompons."
+  },
+  "kiosque": {
+    "regard": "Un kiosque, vingt pupitres, et un seul homme assez fort pour vingt.",
+    "objet": "Le kiosque est déjà plein. De bruit.",
+    "silence": "Le kiosque, sans la fanfare. On entend la peinture qui sèche."
+  },
+  "girouette": {
+    "regard": "Une girouette qui grince à chaque tour. Elle tourne sans vent, par enthousiasme.",
+    "muette": "La cuillère tient bon. Le coq regarde vers l’autre lune, et il a l’air de trouver cela intéressant.",
+    "monter": "Par les volets, puis la gouttière. Je glisse la cuillère sous le coq.",
+    "bloquee": "Un dernier « couic », et plus rien. Le coq a l’air vexé, mais il ne trouve pas les mots.",
+    "etiquette": "L’étiquette tournerait aussi. On ne pourrait la lire qu’à midi.",
+    "pain": "Du pain à un coq ? Il cesserait peut-être de grincer, mais il se mettrait à chanter.",
+    "objet": "Il faudrait quelque chose de dur et de mince, à coincer dessous."
+  },
+  "bouilloire": {
+    "regard": "Une bouilloire sur le feu. Elle siffle depuis si longtemps que quelqu’un lui a écrit une partition.",
+    "retirer": "Je la pose à côté du feu. C’est l’heure de sa pause.",
+    "soupir": "La bouilloire pousse un long soupir. Personne ne savait qu’elle en avait envie.",
+    "calme": "Elle refroidit. Elle a l’air de réfléchir à sa carrière.",
+    "pain": "Du pain bouilli ? J’ai connu une cantine comme cela.",
+    "objet": "Elle n’a pas soif, elle a chaud."
+  },
+  "chaise": {
+    "regard": "La chaise du chef. Elle a encore son étiquette de magasin : ici, personne ne s’assoit.",
+    "prendre": "Je l’emprunte. Je la rapporterai assise.",
+    "objet": "Une chaise vide, c’est rare. Ne la remplissons pas de n’importe quoi.",
+    "offrir": "Asseyez-vous donc. Vous jouerez mieux de vos genoux.",
+    "assis": "(il s’assoit) Oh. Oh ! C’est comme être debout, mais sans le bruit des os.",
+    "debout": "S’asseoir ? Un tambour-major ? Et pourquoi ? Je n’ai peur de rien, moi !",
+    "sac": "Une chaise, dans une sacoche. Le Bureau fait de très bonnes sacoches.",
+    "essayer": "Pas en service. Et elle est promise à quelqu’un qui tremble."
+  },
+  "pupitres": {
+    "regard": "Vingt pupitres, vingt noms rayés. Les autres musiciens sont devenus sourds, puis pâtissiers.",
+    "objet": "Un pupitre ne porte que des partitions, et parfois un coude."
+  },
+  "doree": {
+    "regard": "Une porte sans poignée. À la place, une main dorée, ouverte. Elle attend l’autre main.",
+    "frappe": "J’ai tapé dedans. Une seule main, cela ne fait pas des applaudissements. Cela fait une gifle.",
+    "dehors": "Mme Clotilde n’est pas chez elle : elle est là, et elle n’écoute que la fanfare.",
+    "ardoise": "« Ouvrez, s’il vous plaît. » La main ne lit pas. C’est une main.",
+    "objet": "La main se referme sur rien. Elle attend une ovation.",
+    "fermee": "La porte est fermée, et la main aussi. Un poing doré, c’est assez clair."
+  },
+  "fracasse": {
+    "regard": "Un tambour-major avec toute la fanfare sur lui. À chaque mot, un coup de cymbales.",
+    "assis": "Fracasse, assis. Ses genoux ne disent plus rien. C’est le reste qui réfléchit.",
+    "salut": "ALORS ! (pouf) Pardon. J’ai l’habitude de crier par-dessus moi.",
+    "salut2": "(pouf) C’est moelleux. Je me sens déshabillé.",
+    "salut3": "Parlez, parlez. Entre deux « pouf », je n’ai rien à faire.",
+    "ardoise": "Je lis mal, mais je crie très bien ce qu’on me lit.",
+    "partition": "Gardez-la. Je ne veux pas voir ça de près.",
+    "cuillere": "Une cuillère de Tintouin ! Il a un joli son, ce petit. Large.",
+    "bocal": "Un instrument à cornichons ? On n’en a pas. Il faudrait l’écrire.",
+    "objet": "Ça se joue comment ? Ça se tape ?",
+    "q_clotilde": "Comment fait-on pour parler à Mme Clotilde ?",
+    "r_clotilde": "Elle n’écoute que la fanfare. Il faut jouer dedans. Et tous les instruments sont pris. Par moi.",
+    "q_place": "Auriez-vous une place dans la fanfare ?",
+    "r_place": "Vous jouez de quoi ?",
+    "q_silence": "Pourquoi personne n’a-t-il joué cette ligne ?",
+    "r_silence": "Le silence ? Debout, devant tout le monde ? Mais je n’ai pas peur. J’ai les genoux qui répètent.",
+    "genoux": "Ses genoux font castagnettes. Il n’y a pas de castagnettes sur la partition.",
+    "q_trente": "Vous jouez depuis trente ans sans une pause ?",
+    "r_trente": "Depuis la dispute des deux sœurs. Quelqu’un a dit : « Jouez, qu’on n’entende pas la suite ! » Personne n’a dit quand arrêter.",
+    "q_moustache": "Votre moustache, c’est un hautbois ?",
+    "r_moustache": "Seulement le côté gauche. Le droit, c’est décoratif.",
+    "q_main": "Comment s’ouvre la porte à la main dorée ?",
+    "r_main": "Aux applaudissements. Clotilde était une artiste. Mais ici, plus personne n’applaudit : personne ne sait quand c’est fini. Il faudrait que ça vienne d’en haut."
+  },
+  "sourd": {
+    "clotilde": "Connaissez-vous Mme Clotilde ?",
+    "clotilde2": "DES TROMPETTES ? NON, ELLES SONT TOUTES PRISES !",
+    "signature": "Je cherche une signature !",
+    "signature2": "DE LA CONFITURE ? AVEC LE GÂTEAU, ALORS !",
+    "bruit": "Il y a trop de bruit !",
+    "bruit2": "HUIT HEURES ET DEMIE ! MERCI, À VOUS AUSSI !",
+    "ardoise": "IL Y A ÉCRIT QUOI ? JE N’ENTENDS PAS !",
+    "chaise": "UNE FRAISE ? POSEZ-LA SUR LE GÂTEAU !",
+    "objet": "QUOI ? PLUS FORT ! MONTREZ PLUS FORT !",
+    "objet_t": "C’EST QUOI ? ÇA FAIT DU BRUIT ?",
+    "avion": "UN CAMION ? OÙ ÇA ?",
+    "echo": "Je rapporte un écho !",
+    "echo2": "UN VÉLO ? DE QUELLE COULEUR ?",
+    "moins": "Peux-tu faire moins de bruit ?",
+    "moins2": "PLUS DE BRUIT ? D’ACCORD !",
+    "soeur": "Avez-vous une sœur ?",
+    "soeur2": "UNE ERREUR ? CHEZ MOI ? JAMAIS !",
+    "recu": "Il me faut votre nom, sur ce reçu !",
+    "recu2": "JE N’AI PAS PERDU DE TORTUE !"
+  },
+  "pouf": {
+    "glisser": "Une tranche sur chaque cymbale. Elles ont déjà fait leurs preuves sous mes pieds.",
+    "pouf": "Fracasse frappe. Les cymbales font « pouf ». Une miette tombe. Toute la place la regarde tomber.",
+    "entendre": "Tiens. Vous disiez quelque chose, tout à l’heure ?",
+    "enfin": "Oui. Pendant un quart d’heure."
+  },
+  "tintouin": {
+    "regard": "Un petit garçon coiffé d’une casserole. Il ne parle pas, il annonce.",
+    "salut": "T’AS VU, IL FAIT POUF ! C’EST NUL ! C’EST GÉNIAL !",
+    "salut2": "J’AI ENCORE DES OREILLES QUI RESTENT ! VAS-Y !",
+    "cuillere": "GARDE-LA ! J’EN AI D’AUTRES ! J’AI TOUT LE TIROIR !",
+    "ardoise": "JE SAIS LIRE ! MAIS JE SAIS PAS LIRE TOUT BAS !",
+    "objet": "TU PEUX TAPER DESSUS ? NON ? ALORS NON !",
+    "q_mirette": "Je sais qui t’envoie ces avions. Une fille de l’autre lune. Elle collectionne les bruits.",
+    "r_mirette": "LES BRUITS ? ELLE LES GARDE ? EXPRÈS ?",
+    "elle": "Dans des boîtes d’allumettes, avec une étiquette. Elle s’appelle Mirette.",
+    "elle2": "(très fort) JE VAIS LUI EN ENVOYER UN ÉNORME ! (moins fort) Avec une étiquette.",
+    "cuillere_don": "TIENS ! MA MEILLEURE CUILLÈRE ! ELLE COINCE TOUT !",
+    "reglement": "ET LE RÈGLEMENT DE LA FANFARE : « PENDANT UN SOLO, TOUT CE QUI TREMBLE SE TAIT ! »",
+    "q_avions": "Il tombe des avions en papier, chez vous ?",
+    "r_avions": "SUR LE TOIT ! TOUS LES JOURS ! JE LEUR RÉPONDS MAIS JE SAIS PAS À QUI !",
+    "q_metier": "Tu joues dans la fanfare ?",
+    "r_metier": "JE SUIS PREMIÈRE CASSEROLE ! LA DEUXIÈME, C’EST LE COUVERCLE !",
+    "q_neige": "As-tu déjà entendu le silence ?",
+    "r_neige": "UNE FOIS ! J’AVAIS LES DOIGTS DANS LES OREILLES ! IL PARAÎT QUE LA NEIGE FAIT PAREIL !",
+    "q_clotilde": "Tu connais Mme Clotilde ?",
+    "r_clotilde": "ELLE DIT QU’ELLE EST SOURDE ! MAIS À NEUF HEURES ELLE ÉTEINT TOUT ET ELLE BOUGE PLUS !",
+    "q_main": "La main dorée, sur la porte, tu sais comment ça marche ?",
+    "r_main": "FAUT APPLAUDIR ! TOUT SEUL ÇA SUFFIT PAS, J’AI ESSAYÉ AVEC LES PIEDS !"
+  },
+  "clotilde": {
+    "regard": "Une dame très droite, un cornet à chaque oreille. Les cornets ne sont pas tournés vers la fanfare.",
+    "musique": "JE N’ÉCOUTE QUE LA MUSIQUE. VOUS N’EN ÊTES PAS.",
+    "jouez": "JOUEZ QUELQUE CHOSE, OU ALLEZ-VOUS-EN.",
+    "vent": "TOUT LE RESTE, C’EST LE VENT.",
+    "ardoise": "DE LA CRAIE ! CHEZ MOI, ON DIT LES CHOSES EN FACE !",
+    "recu": "JE NE SIGNE RIEN PENDANT UN MORCEAU. LE MORCEAU DURE DEPUIS TRENTE ANS.",
+    "bocal": "DES CORNICHONS ? NON MERCI, J’AI DÎNÉ.",
+    "objet": "CELA NE M’INTÉRESSE PAS. EST-CE QUE CELA CHANTE ?"
+  },
+  "enface2": {
+    "regard": "D’ici, les bonnets de l’autre lune ont l’air à portée de main. L’air fredonné aussi, si l’on n’avait pas la fanfare en dessous."
+  },
+  "demi": {
+    "haut": "Une moitié d’échelle, accrochée à l’autre lune. Elle s’arrête au milieu du ciel.",
+    "bas": "Une moitié d’échelle, plantée dans le toit. Quelqu’un a scié le reste, il y a longtemps, et de travers.",
+    "monter": "Je suis monté. Je suis arrivé en haut du bas. Je suis redescendu.",
+    "objet": "Il manque un étage d’échelle, et rien dans ma sacoche n’est de cette longueur.",
+    "court": "Je monte jusqu’au dernier barreau. Le suivant est sur une autre lune.",
+    "attacher": "Ce côté-ci, je sais l’attacher. C’est l’autre bout qu’il faut envoyer."
+  },
+  "avions": {
+    "regard": "Des avions en papier, tous tombés au même endroit. Ils viennent du plafond.",
+    "prendre": "J’en ramasse un. Il est plié avec beaucoup de soin.",
+    "objet": "Je ne m’en débarrasse pas sur un toit. Il y a des règles pour les toits.",
+    "reprendre": "J’en reprends un. Le dernier a mal supporté la fin du chapitre."
+  },
+  "cheminee": {
+    "regard": "Une cheminée. Ici, même la fumée sort en fanfare.",
+    "bocal": "Il deviendrait un écho fumé. On les rend moins facilement.",
+    "objet": "Dans la cheminée, cela finirait dans la soupe de quelqu’un.",
+    "bocal_vide": "Il n’est pas là. On l’entendrait tousser."
+  },
+  "mur": {
+    "regard": "Un mur entier de cornets acoustiques. Ils visent tous le même endroit : la fenêtre, et l’autre lune.",
+    "objet": "Je ne dérange pas un mur qui écoute."
+  },
+  "fenetre2": {
+    "regard": "Juste en face, une autre fenêtre, avec des volets matelassés. Elle est éclairée."
+  },
+  "table": {
+    "regard": "Deux couverts. Deux assiettes, deux verres. Une seule serviette a servi.",
+    "objet": "Je ne touche pas au deuxième couvert. Il est là pour quelqu’un."
+  },
+  "cornet2": {
+    "regard": "Un grand cornet sur pied. On vient de le retourner : le pied est encore tiède. Il écoute le parquet.",
+    "tourner": "Je le remets à l’endroit, vers la fenêtre.",
+    "philomene": "Du fond du cornet, tout près, une voix fredonne. On entend même le chat matelassé.",
+    "elle": "C’est Philomène. Mme Clotilde a mis trente ans de cornets pour entendre quelqu’un qui ne parle pas.",
+    "ecouter": "Elle reprend au début. Elle laisse toujours le même blanc, à la même place.",
+    "bocal": "Il a déjà entendu cet air. Il en a encore plein les joues.",
+    "objet": "Dans ce cornet, on ne met que l’oreille."
+  },
+  "pages": {
+    "regard": "Des pages de musique, jusqu’au plafond. Une par soir. L’air de Philomène, avec les deux voix écrites.",
+    "compte": "Dix mille neuf cent cinquante-sept. J’ai compté deux fois. La dernière n’est pas sèche.",
+    "non": "LAISSEZ ! CE SONT DES FACTURES !",
+    "etiquette": "« Factures. » Je sais ce que c’est qu’une fausse étiquette. J’ai le cœur trop serré pour en mettre une vraie.",
+    "objet": "Rien ne doit tomber là-dessus. Pas même une remarque."
+  },
+  "clotilde2": {
+    "regard": "Mme Clotilde. Elle s’est mise devant la fenêtre, pour que je ne la voie pas.",
+    "salut": "QUI VOUS A APPLAUDI ?",
+    "salut2": "VOUS ÊTES ENCORE LÀ. JE NE M’HABITUE PAS AUX GENS.",
+    "salut3": "PARLEZ PLUS FORT. (un temps) MOINS FORT.",
+    "recu": "SIGNER ? POUR UN BOCAL ? DEMANDEZ À CELLE D’EN FACE.",
+    "bocal": "JE NE PARLE PAS AUX CONSERVES.",
+    "ardoise": "RANGEZ CELA. J’AI ASSEZ LU DE CRAIE PAR LA FENÊTRE.",
+    "etiquettes": "METTEZ « SOURDE » ET N’EN PARLONS PLUS.",
+    "q_commencer": "Vous pourriez commencer.",
+    "r_commencer": "COMMENT ? Non, ne répétez pas.",
+    "q_signer": "Cet écho est à vous deux. Signeriez-vous ?",
+    "q_soeur": "Vous écoutez votre sœur tous les soirs.",
+    "r_soeur": "(tout bas) Elle m’a dit qu’elle ne voulait plus me voir. Elle n’a rien dit de l’entendre.",
+    "q_couverts": "Vous avez deux couverts.",
+    "r_couverts": "J’AI DEUX MAINS.",
+    "q_cornets": "Pour quelqu’un de sourd, vous avez beaucoup de cornets.",
+    "r_cornets": "C’EST POUR LA DÉCORATION. ILS ONT TOUS TOURNÉ PAR LÀ TOUT SEULS.",
+    "q_echo": "Je rapporte un écho. Il garde la fin d’une dispute.",
+    "r_echo": "JE CONNAIS LA FIN. J’Y ÉTAIS."
+  },
+  "signer": {
+    "pardon": "QU’ELLE DEMANDE PARDON, ET JE SIGNE.",
+    "quoi": "Quoi encore ? Nous répétons.",
+    "quoi2": "Ne nous interrompez pas. C’est elle qui m’interrompt.",
+    "moi": "Je signe. C’est mon écho, c’est moi qui criais.",
+    "moiaussi": "Pardon ? Nous étions deux à crier. Je signe.",
+    "moi2": "Donnez. Je signe, c’est mon écho.",
+    "moiaussi2": "Ton écho ? Il a ma voix. Je signe.",
+    "choisir": "Laquelle de vous deux signe ?",
+    "deux": "Signez toutes les deux.",
+    "uneligne": "Il n’y a qu’une ligne. Elles la regardent. La ligne regarde ailleurs. Au bas du reçu, quelque chose est écrit en petit.",
+    "une": "Le reçu exige une signature entière. Il ne dit pas combien de personnes il faut pour l’entier.",
+    "contre": "Philomène écrit : « Contre- ». Elle laisse un blanc, exactement de la bonne taille.",
+    "ut": "Clotilde, la tête en bas, écrit : « Ut ». À l’endroit.",
+    "affreux": "Ton « t » penche.",
+    "lisible": "C’est toi qui es à l’envers."
+  },
+  "avion": {
+    "regard": "Plié dans une page du registre des bruits. « 4 avril, un pouffement de rire, rue de l’Ouate. » C’est du papier de l’autre lune, coupé aux ciseaux.",
+    "lancer": "Il ferait trois mètres. Celui qui l’a plié sait mieux s’en servir que moi.",
+    "ficelle": "Un avion en papier, avec toute ma ficelle à étiquettes derrière lui. Il a l’air d’avoir des projets."
+  },
+  "cuillere": {
+    "regard": "Une cuillère de fanfare. Dure, mince, et très contente d’elle.",
+    "taper": "Ding. Je suis presque musicien."
+  },
+  "partition": {
+    "regard": "« Solo : silence, trente mesures. » En bas, d’une petite écriture : « Pendant le solo, tout se tait. »",
+    "ailleurs": "Ce solo se joue sur la place du Tintamarre, et une seule fois. Je n’ai pas le trac. J’ai le lieu."
+  },
+  "instrument": {
+    "faux": "Je suis sol… sol… solidement assis.",
+    "encore": "Vous êtes debout. Vous jouez de quoi ?",
+    "rien": "De rien.",
+    "dehors": "Alors dehors. (un temps) On est déjà dehors. Alors, de quoi ?",
+    "modeste": "De rien. Mais très bien.",
+    "modeste2": "Ah ! Un modeste. On n’en a pas, des modestes.",
+    "partition": "Tenez, la partition. Il y a une ligne mal imprimée. Prenez celle-là, personne n’en veut.",
+    "erreur": "Ce n’est pas une erreur. C’est écrit : « Solo : silence, trente mesures. »",
+    "trente": "(il pâlit, et ses genoux avec) Trente mesures ? Mais on va m’entendre ne pas savoir."
+  },
+  "applaudir": {
+    "dire": "Dire quoi ? DIRE QUOI ?",
+    "foule": "Il a dit d’applaudir ! C’est donc fini ? BRAVO ! BRAVO !",
+    "porte": "Toute la place applaudit, avec trente ans de retard. La main dorée frémit, trouve l’autre main, et la porte s’ouvre.",
+    "contraire": "J’avais dit qu’il ne fallait surtout pas. Cela devient une habitude, et elle est très commode."
+  },
+  "pardon": {
+    "qui": "QUI ? QUI DEMANDE PARDON ?",
+    "qui2": "Il n’a pas gardé le nom. Il faudrait ouvrir davantage. (un temps) Il faudrait surtout réfléchir.",
+    "faux": "Votre sœur vous demande par… par… par où l’on sort.",
+    "comment": "COMMENT ? Non, ne répétez pas.",
+    "faux2": "Votre sœur vous demande par… (il se tait. Il a appris quelque chose.)"
+  },
+  "loin": {
+    "toit": "Odilon est assis sur le toit de Clotilde, le bocal vide sur les genoux. Au-dessus, les bonnets de laine ont l’air plus petits qu’hier.",
+    "metre": "Un mètre. J’ai écarté deux lunes d’un mètre, avec une phrase vraie.",
+    "vide": "IL EST VIDE, TON BOCAL ! IL EST OÙ, LE MONSIEUR ?",
+    "pareil": "(tout bas, du plafond) Je l’ai vu passer. Il est parti se cacher au milieu, là où personne ne va."
+  },
+  "vide": {
+    "regard": "Une demi-échelle en bas, une demi-échelle en haut, et rien au milieu. Les avions des deux enfants s’y croisent toujours au même endroit.",
+    "etiquettes": "La ficelle est assez longue. C’est mon bras qui est court.",
+    "objet": "Cela tomberait. Reste à savoir de quel côté."
+  },
+  "lancer": {
+    "vol": "Attrape, Mirette ! Et ne lâche pas la ficelle !",
+    "croise": "L’avion monte, croise le sien exactement où ils se croisent toujours, et passe dans le dernier barreau du haut.",
+    "noue": "Tintouin tire en bas, Mirette tire en haut. Les deux moitiés se touchent, avec trente ans de retard. Un double nœud de ficelle à étiquettes, et l’échelle est entière.",
+    "mirette": "(tout bas) Bonjour. C’est toi, le bruit ?",
+    "tintouin": "(il essaie de chuchoter) OUI.",
+    "leger": "Tout seul, il arrive toujours là-haut. Mais il n’emmène rien. Il lui faudrait une ficelle.",
+    "ici": "Pas ici. Il faut le lancer entre les deux moitiés d’échelle."
+  },
+  "monter": {
+    "regard": "Une échelle entière, avec deux nœuds et deux étiquettes : « Haut » et « Bas ». J’ai hésité."
+  },
+  "mirette3": {
+    "regard": "Mirette, la tête en bas. De son point de vue, c’est moi qui exagère.",
+    "salut": "(tout bas) Je me suis mise au bord. On vous voit mieux par en dessous.",
+    "salut2": "(tout bas) Ça s’éloigne encore. J’ai mis le craquement en boîte.",
+    "bocal": "(tout bas) Il n’y a plus personne. Même le vide sonne plus vide.",
+    "objet": "(tout bas) Lancez-le, si vous voulez que je l’attrape. Mais bien attaché.",
+    "q_echelle": "Il est à vous, ce bout d’échelle ?",
+    "r_echelle": "(tout bas) C’est la moitié du haut. Placide dit qu’il n’y en a jamais eu d’autre.",
+    "deux": "Chacun garde sa moitié, et chacun jure que l’autre n’existe pas. C’est une échelle de famille.",
+    "q_tintouin": "As-tu fait la connaissance de Tintouin ?",
+    "r_tintouin": "(tout bas) Je n’ai pas de boîte assez grande.",
+    "q_echo": "Tu as vu où il est parti ?",
+    "r_echo": "(tout bas) Sur la scène du Milieu, derrière quelque chose de rouge. Il ne répond plus. Il a vraiment honte."
+  },
+  "tintouin3": {
+    "salut": "TU VAS LE CHERCHER ? JE T’AIDE ! JE FAIS LE BRUIT !",
+    "salut2": "ÇA CRAQUE ! T’ENTENDS ? NORMALEMENT C’EST MOI QUI CRAQUE !",
+    "avion": "IL EST TROP LÉGER ! IL FAUT LUI METTRE UNE FICELLE AUX FESSES !",
+    "bocal": "IL RÉPÈTE PLUS ? IL EST CASSÉ ?",
+    "q_echelle": "Cette moitié d’échelle est à vous ?",
+    "r_echelle": "C’EST CELLE DU BAS ! YEN A PAS D’AUTRE ! FRACASSE L’A DIT TRÈS FORT, ALORS C’EST VRAI !",
+    "q_milieu": "Qu’y a-t-il, entre les deux lunes ?",
+    "r_milieu": "UNE VIEILLE SCÈNE ! AVEC UN PLANCHER EN HAUT ET UN PLANCHER EN BAS ! LES SŒURS Y CHANTAIENT, AVANT !",
+    "q_mirette": "Et Mirette, là-haut ?",
+    "r_mirette": "ELLE PARLE COMME LA NEIGE ! (moins fort) J’essaie de moins dépasser."
+  },
+  "fracasse3": {
+    "salut": "On a repris. Plus fort. C’était pour couvrir le craquement.",
+    "salut2": "(pouf) Votre pain est rassis. C’est encore plus doux.",
+    "donner": "Votre partition. Trente mesures de silence. L’autre lune en a besoin.",
+    "seul": "Moi ? Tout seul ? Mais on va m’entendre !",
+    "genoux": "On n’entendra rien. C’est justement là que vous serez très bon.",
+    "leve": "(il se lève. Ses genoux se taisent.) Un modeste. D’accord.",
+    "solo": "Fracasse ferme la bouche, lève un doigt et joue. Trente mesures. Il ne tremble pas.",
+    "fort": "(tout bas) IL JOUE VACHEMENT BIEN.",
+    "enface": "Au plafond, des volets s’ouvrent. Philomène descend vers la scène du Milieu, à pas de laine.",
+    "garder": "Gardez-la, c’est votre solo. Moi, je n’ai pas de raison de me taire. Pas encore.",
+    "bocal": "Il est parti, votre joueur de cornichons ? Les bons partent toujours.",
+    "q_taire": "Philomène ne viendra que si votre lune se tait.",
+    "r_taire": "Nous ? Nous taire ? Il faudrait que ce soit écrit. Moi, je joue ce qui est écrit.",
+    "q_milieu": "Vous avez joué, sur la scène du Milieu ?",
+    "r_milieu": "Le dernier soir. J’étais le triangle. Après leur dispute, j’ai pris tous les autres.",
+    "q_genoux": "Comment vont vos genoux ?",
+    "r_genoux": "Ils se sont reposés. Ils ont demandé de vos nouvelles."
+  },
+  "clotilde3": {
+    "regard": "Mme Clotilde a remis ses cornets. Ils sont tournés vers le mur.",
+    "salut": "TIENS. LE MONSIEUR QUI COUPE.",
+    "salut2": "QUOI ENCORE ? UNE PHRASE ENTIÈRE, CETTE FOIS.",
+    "recu": "PAS UN MOT, PAS UNE SIGNATURE.",
+    "bocal": "(elle regarde dans le bocal) Il a bien fait.",
+    "bocal2": "(tout bas) Il est revenu ? (plus fort) CELA NE ME REGARDE PAS.",
+    "q_venir": "Votre sœur n’a jamais dit cela. J’ai la phrase entière. Venez l’entendre, à la scène du Milieu.",
+    "r_venir": "TRENTE ANS QUE CETTE LUNE NE DIT RIEN. PAS UN « BONSOIR ». PAS UNE CASSEROLE.",
+    "r_venir2": "QU’ELLE FASSE UN BRUIT, UN SEUL, EXPRÈS POUR MOI. ET JE VIENS.",
+    "q_desole": "Je suis venu m’excuser. J’ai fait parler votre sœur sans elle.",
+    "r_desole": "EXCUSEZ-VOUS D’ABORD À CELUI QUI L’A DIT. (un temps) Il avait une si petite voix.",
+    "q_dispute": "Que s’est-il passé, le dernier soir ?",
+    "r_dispute": "ELLE EST PARTIE TROP TÔT SUR LA DERNIÈRE NOTE. JE LE LUI AI DIT. ELLE A CRIÉ. JE N’AI ENTENDU QUE LA FIN."
+  },
+  "salle": {
+    "regard": "Des fauteuils qui flottent, et personne dedans. Pourtant, quelque chose écoute.",
+    "regard2": "La salle est vide, mais moins qu’avant.",
+    "appeler": "Odilon met ses mains en porte-voix, face à la salle.",
+    "objet": "On ne lance rien dans une salle. Même vide. Surtout vide."
+  },
+  "affiche": {
+    "regard": "« Duo Contre-Ut. Philomène et Clotilde. Une voix à chaque plancher. » Elles se regardent, sur le dessin. Elles ont l’air de s’aimer beaucoup.",
+    "etiquette": "Elle a déjà deux noms dessus. C’est complet.",
+    "objet": "On ne colle rien sur un dernier soir."
+  },
+  "vers_place": {
+    "regard": "En montant encore, on arrive en bas de l’autre lune. Mes genoux préfèrent ne pas y penser."
+  },
+  "vers_toit": {
+    "regard": "En bas, le toit de Clotilde, et deux enfants qui comparent leurs voix."
+  },
+  "rideau": {
+    "regard": "Un rideau rouge. Il bouge un peu, comme un rideau qui retient son souffle.",
+    "vide": "Il n’y a plus personne derrière. Il en reste un pli.",
+    "bocal": "Je pose le bocal ouvert à côté du rideau. Rien. On ne rattrape pas quelqu’un avec un bocal.",
+    "objet": "Le rideau recule. Je n’insiste pas."
+  },
+  "echo3": {
+    "regard": "Il est là, derrière le rideau. Deux oreilles qui dépassent. Il me regarde comme on regarde des ciseaux.",
+    "cache": "L’écho se cache derrière ses oreilles. Il attend la fin de la phrase.",
+    "bocal": "Tu peux rentrer, si tu veux.",
+    "cache2": "L’écho recule d’un pas. Ce n’est pas cela qu’il attend."
+  },
+  "amorce": {
+    "regard": "Un vieux souffleur, dans son trou. Trente ans qu’il a la suite sur le bout de la langue.",
+    "toiles": "Amorce fait les gros yeux vers les toiles d’araignée, au bord de son trou.",
+    "salle": "Amorce regarde la salle vide, puis Odilon, puis la salle vide.",
+    "brochure": "Amorce pose le doigt sur sa brochure, juste sur un gros point final.",
+    "un": "Ah ! Je commençais à…",
+    "deux": "Voilà trente ans que je…",
+    "trois": "L’écho ? C’est plus fort que lui. Il ne résiste pas à…",
+    "non_inquieter": "Amorce fait non. Il montre ses toiles d’araignée, avec insistance.",
+    "non_faim": "Amorce fait non. Il regarde pourtant une araignée avec un certain regret.",
+    "ravi": "(ravi) Oui ! Oui, c’est exactement ce que…",
+    "non_applaudis": "Amorce fait non. Il montre ses mains, puis la salle, où il n’y a personne pour le faire à sa place.",
+    "non_dors": "Amorce fait non. Il montre ses cernes, un par un.",
+    "mouchoir": "Amorce sort un mouchoir. Il se mouche. C’est la première chose qu’il termine depuis longtemps.",
+    "echo": "Je cherche un écho. Il se cache, et il ne répond plus.",
+    "non_fromage": "Amorce hésite. Puis il fait non, à contrecœur, et tapote son point final.",
+    "non_courant": "Amorce fait non. Il appuie si fort sur le point final qu’il passe à la page suivante.",
+    "voila": "Voilà ! Une phrase qui finit bien, avec quelqu’un…",
+    "tenter": "… au bout. J’ai compris. Je vais lui en crier une, vers la salle.",
+    "fini": "Vous êtes le premier à…",
+    "fini2": "(il montre la salle, puis Odilon, et sourit) C’est tout ce que…",
+    "bocal": "(à l’écho) Mon petit, à nous deux, on…",
+    "vide": "Ah. Il est donc…",
+    "etiquettes": "« Souffleur. » C’est moi qui…",
+    "recu": "Il manque la signature de…",
+    "objet": "Je ne sais pas si…"
+  },
+  "appel": {
+    "bonjour": "Bonjour ?",
+    "rien": "Rien. Le rideau, à droite, frémit un peu trop.",
+    "sors": "Tu peux sortir. Ce n’est pas toi qui as fait quelque chose de mal.",
+    "rien2": "Silence. Quelqu’un renifle, puis se retient de renifler.",
+    "la": "Personne ne sait que je suis là !",
+    "la2": "… je suis là !",
+    "surpris": "Derrière le rideau de droite, une petite chose pâle se met les deux oreilles sur la bouche.",
+    "vu": "Je le savais. (un temps) Je suis content que ce soit toi qui l’aies dit."
+  },
+  "excuse": {
+    "longue": "Je voudrais que tu saches que je regrette de t’avoir fait dire une chose que je savais fausse.",
+    "longue2": "… fausse.",
+    "raisons": "Je suis désolé, même si j’avais de bonnes raisons.",
+    "raisons2": "… de bonnes raisons.",
+    "beau": "Oui. Dit comme cela, ce n’est pas très beau.",
+    "faute": "Ce n’était pas ma f… ma f… ma fierté, ce jour-là.",
+    "faute2": "… ce jour-là.",
+    "pardon": "Pardon.",
+    "pardon2": "Pardon.",
+    "entier": "C’est la première fois qu’il dit un mot en entier. Il a l’air le plus surpris des deux.",
+    "rentre": "L’écho rentre dans le bocal, de lui-même.",
+    "couvercle": "Je ne remets pas le couvercle."
+  },
+  "recoller": {
+    "brochure": "Le dernier soir… je leur ai soufflé, mais elles n’ont pas… J’ai tous les débuts, là, dans ma…",
+    "dispute": "… brochure. Et lui, il a toutes les fins. À vous deux, vous avez la dispute entière.",
+    "dit_voir": "Je n’ai jamais dit que je ne voulais plus te voir !",
+    "dit_voir2": "Amorce et l’écho se taisent en même temps.",
+    "croire_mieux": "Ne va pas croire que je suis mieux sans toi !",
+    "croire_mieux2": "Sur l’affiche, les deux sœurs ont l’air de tendre l’oreille.",
+    "encore": "Celle-là est vraie. Il doit y en avoir une autre : elles étaient deux à crier.",
+    "contraire": "Elles n’ont pas dit cela. Elles ont dit le contraire. Toutes les deux.",
+    "seulement": "(tout bas) Si seulement on m’avait…",
+    "demande": "… demandé. Oui.",
+    "dit_mieux": "Elle n’a jamais dit cela non plus. Mais personne ne se serait fâché. Enfin, si.",
+    "dit_tenor": "Voilà un ténor qui a dû avoir très faim.",
+    "dit_soupe": "C’est exactement ce que dit ma cantine, le jour de la soupe.",
+    "croire_voir": "On dirait une carte postale de Barnabé.",
+    "croire_tenor": "Je ne crois rien. Mais je surveille mon sandwich.",
+    "croire_soupe": "C’est triste, mais ce n’est pas une raison pour se fâcher trente ans.",
+    "public_voir": "Cela expliquerait la recette du dernier soir.",
+    "public_mieux": "Il est rare qu’un théâtre soit aussi franc.",
+    "public_tenor": "Celle-là est entière. C’est une pancarte. Mais ce n’est pas une dispute, sauf pour le ténor.",
+    "public_soupe": "Le public est prié de la soupe. J’ai déjà mangé dans ce restaurant.",
+    "entracte_voir": "Se fâcher à l’entracte, et chanter la deuxième partie ? C’est de l’opéra.",
+    "entracte_mieux": "Et à la fin du spectacle, on déménage.",
+    "entracte_tenor": "C’est surtout à l’entracte qu’il est dangereux.",
+    "entracte_soupe": "Une phrase entière, enfin. Elle n’a fâché personne, sauf le lendemain."
+  },
+  "placide4": {
+    "regard": "Placide regarde le ciel. Il cherche dans son carnet la page « lune qui s’en va ».",
+    "salut": "La lune craque, monsieur. Dix sous le mètre.",
+    "salut2": "Toujours pas de hoquet. J’ai cru en entendre un, hier. C’était une porte.",
+    "apres": "(il écoute encore) Ça dure longtemps, un bruit. C’est surtout après que c’est long.",
+    "bocal": "Je le reconnais. C’est lui qui avait dit que c’était moi.",
+    "q_bruit": "Il me faudrait un bruit. Un grand, et exprès. Clotilde ne viendra pas sans cela.",
+    "r_bruit": "Exprès ? (il s’assoit) Mais je n’ai pas de tarif pour « exprès ».",
+    "q_petit": "Un tout petit bruit suffirait.",
+    "r_petit": "Il n’y a pas de petit bruit, monsieur. Il n’y a que des bruits qui commencent.",
+    "q_prix": "Combien demandez-vous, pour un bruit que quelqu’un attend depuis trente ans ?",
+    "r_prix": "(il cherche longtemps dans son carnet) Je n’ai pas de tarif. (un temps) Alors c’est gratuit.",
+    "tricot": "Placide monte au beffroi. Il déshabille la cloche, maille après maille, il ferme les yeux, et il tire.",
+    "fait": "(tout bas) C’est moi qui ai fait ça ?",
+    "enface": "Sur l’autre lune, une porte à la main dorée s’ouvre toute seule. Clotilde monte à l’échelle.",
+    "q_amende": "Combien avez-vous compté, pour le cri de Philomène ?",
+    "r_amende": "Je suis arrivé à neuf mille sous. Puis j’ai arrêté de compter. (un temps) C’était très beau.",
+    "r_boite": "Ma boîte. Mirette a écrit « Hic » dessus. Je la secoue un peu, le soir. (un temps) Ne le notez pas."
+  },
+  "philomene3": {
+    "regard": "Philomène, dehors, devant sa maison sans rideaux. Elle a repris son ardoise. Elle la tient à l’envers.",
+    "salut": "JE NE CRIE JAMAIS.",
+    "salut2": "C’ÉTAIT LE VENT.",
+    "bocal": "JE L’AI DÉJÀ OUVERT UNE FOIS.",
+    "q_venir": "Votre sœur n’a entendu que la fin. J’ai retrouvé le début. Venez l’entendre, à la scène du Milieu.",
+    "r_venir": "TRENTE ANS DE GROSSE CAISSE. PAS UNE MINUTE POUR LAISSER RÉPONDRE.",
+    "r_venir2": "QUE L’AUTRE SE TAISE D’ABORD. UNE FOIS. ET JE VIENS.",
+    "q_cri": "Vous avez une très belle voix. J’ai pu l’apprécier de loin.",
+    "r_cri": "(elle efface l’ardoise, mais il n’y avait rien d’écrit)",
+    "q_dispute": "Que s’est-il passé, le dernier soir ?",
+    "r_dispute": "ELLE EST PARTIE TROP TARD SUR LA DERNIÈRE NOTE. ELLE A CRIÉ. JE N’AI ENTENDU QUE LA FIN."
+  },
+  "soeurs": {
+    "onpeut": "Mesdames. Le dernier soir, vous avez…",
+    "phrases": "Amorce souffle, l’écho répond. Les deux phrases passent, entières, avec trente ans de retard.",
+    "bouge": "Philomène est sur le plancher du bas, Clotilde sur celui du haut, la tête en bas. Leurs nez sont à la même hauteur. Elles regardent ailleurs. Personne ne bouge.",
+    "regard": "Elles se ressemblent beaucoup, une fois à l’envers. Je ne le leur dirai pas.",
+    "chantent": "Elles ne se quittent plus des yeux. Elles cherchent encore qui prend la note au bon moment.",
+    "recu": "Ce n’est pas le moment des papiers. Et ce n’est pas moi qui parle : c’est le silence.",
+    "embrasser": "Voilà. Vous pouvez vous embrasser.",
+    "recule": "Elles reculent toutes les deux d’un pas. L’une vers le haut, l’autre vers le bas.",
+    "commencer": "L’une de vous deux devrait commencer.",
+    "elle": "ELLE.",
+    "elle2": "ELLE.",
+    "note": "C’est à cause d’une seule note, je crois.",
+    "lune": "Quelque part, une lune craque. Odilon regrette sa phrase avant la fin.",
+    "raison": "Vous avez raison toutes les deux.",
+    "raison2": "C’EST IMPOSSIBLE.",
+    "presque": "Elles ont tourné la tête. Puis elles l’ont remise où elle était.",
+    "train": "C’est que j’ai un train.",
+    "train2": "Chut, voyons, ne…"
+  },
+  "taire": {
+    "un": "Odilon se tait. Il est soliste, il sait faire.",
+    "un2": "Philomène regarde le nez de Clotilde. Clotilde regarde ailleurs, mais moins loin.",
+    "deux": "Odilon se tait encore. Il compte les mesures, comme sur la partition.",
+    "deux2": "Clotilde ouvre la bouche. Elle la referme. Philomène a pris sa craie, et ne trouve rien à écrire.",
+    "trois": "Odilon se tait. C’est son meilleur silence. Même l’écho n’a rien à répéter."
+  },
+  "cri": {
+    "pose": "Philomène regarde son ardoise, et la pose.",
+    "jamais": "JAMAIS JE NE TE DEMANDERAI PARDON !",
+    "jamais2": "… pardon !",
+    "cornets": "Clotilde retire ses cornets. Elle se tourne vers Odilon, sans quitter sa sœur des yeux.",
+    "elle": "C’est elle qui l’a dit ?",
+    "avant": "Il y avait d’autres mots avant.",
+    "oui": "(un temps) Mais oui. Celui-là, c’est elle.",
+    "manque": "ET NE VA PAS T’IMAGINER QUE TU M’AS MANQUÉ !",
+    "manque2": "… tu m’as manqué !",
+    "expres": "Tu as crié exprès.",
+    "aussi": "Toi aussi.",
+    "tard": "Tu prenais la dernière note trop tard.",
+    "tot": "Et toi trop tôt.",
+    "sivous": "Et si vous…",
+    "attendent": "Elles attendent la suite. Il n’y en a pas. Elles la chantent.",
+    "note": "La note est affreuse, puis juste. Les deux lunes s’arrêtent de reculer, hésitent, et reviennent d’un cheveu."
+  },
+  "bocal_vide": {
+    "regard": "Un bocal de cornichons, vide. Il l’était moins quand il y avait quelqu’un.",
+    "appeler": "Bonjour ? (un temps) Il ne reviendra pas pour un bonjour."
+  }
+}
