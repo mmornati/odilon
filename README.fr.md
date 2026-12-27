@@ -4,18 +4,18 @@
 
 [![Site](https://github.com/mmornati/odilon/actions/workflows/site.yml/badge.svg)](https://github.com/mmornati/odilon/actions/workflows/site.yml)
 
-[![Écran titre : Odilon devant la porte de Sursis-le-Haut](docs/titre-fr.jpg)](https://odilon.mornati.net/)
+[![Écran titre : Odilon devant la porte de Sursis-le-Haut](docs/titre-fr.jpg)](https://odilon.insertnocoin.eu/)
 
-**[▶ Jouer](https://odilon.mornati.net/)** : gratuit, dans le navigateur, sans rien installer. En français et en anglais.
+**[▶ Jouer](https://odilon.insertnocoin.eu/)** : gratuit, dans le navigateur, sans rien installer. En français et en anglais.
 
-- **[Épisode 1, « Le Mardi sans fin »](https://odilon.mornati.net/?episode=ep01)** : un village où il est mardi depuis quarante ans.
-- **[Épisode 2, « La mer est fermée »](https://odilon.mornati.net/?episode=ep02)** : une station balnéaire dont la mer a disparu. On peut y jouer sans connaître le premier.
-- **[Épisode 3, « L’écho de personne »](https://odilon.mornati.net/?episode=ep03)** : deux lunes qui ne se parlent plus, et un écho dans un bocal de cornichons.
-- **[Épisode 4, « La valise du wagon 6 »](https://odilon.mornati.net/?episode=ep04)** : un train de nuit, une valise que personne ne reconnaît, et des gens qui donnent toujours un détail de trop.
-- **[Épisode 5, « La planète oubliée »](https://odilon.mornati.net/?episode=ep05)** : une boîte à chapeau porte plainte, et il faut entrer dedans pour prendre sa déposition. Ses habitants cherchent leur créateur.
-- **[Épisode 6, « Le Grand Prix du bobard »](https://odilon.mornati.net/?episode=ep06)** : une ville où tout le monde ment, une coupe à rendre à la meilleure menteuse du monde, et un concours où l'on inscrit de force le seul homme incapable de mentir.
-- **[Épisode 7, « Odilon en trois exemplaires »](https://odilon.mornati.net/?episode=ep07)** : un tarif de groupe pour un seul voyageur, trois Odilon sur trois planètes, et un scrupule à remettre dans la chaussure de son propriétaire.
-- **[Épisode 8, « La boîte n° 0 »](https://odilon.mornati.net/?episode=ep08)** : un guichet où l'on rend les gens heureux sans leur faire signer de reçu, une boîte à son nom, et une phrase que l'on avait dite une seule fois. Le dernier.
+- **[Épisode 1, « Le Mardi sans fin »](https://odilon.insertnocoin.eu/?episode=ep01)** : un village où il est mardi depuis quarante ans.
+- **[Épisode 2, « La mer est fermée »](https://odilon.insertnocoin.eu/?episode=ep02)** : une station balnéaire dont la mer a disparu. On peut y jouer sans connaître le premier.
+- **[Épisode 3, « L’écho de personne »](https://odilon.insertnocoin.eu/?episode=ep03)** : deux lunes qui ne se parlent plus, et un écho dans un bocal de cornichons.
+- **[Épisode 4, « La valise du wagon 6 »](https://odilon.insertnocoin.eu/?episode=ep04)** : un train de nuit, une valise que personne ne reconnaît, et des gens qui donnent toujours un détail de trop.
+- **[Épisode 5, « La planète oubliée »](https://odilon.insertnocoin.eu/?episode=ep05)** : une boîte à chapeau porte plainte, et il faut entrer dedans pour prendre sa déposition. Ses habitants cherchent leur créateur.
+- **[Épisode 6, « Le Grand Prix du bobard »](https://odilon.insertnocoin.eu/?episode=ep06)** : une ville où tout le monde ment, une coupe à rendre à la meilleure menteuse du monde, et un concours où l'on inscrit de force le seul homme incapable de mentir.
+- **[Épisode 7, « Odilon en trois exemplaires »](https://odilon.insertnocoin.eu/?episode=ep07)** : un tarif de groupe pour un seul voyageur, trois Odilon sur trois planètes, et un scrupule à remettre dans la chaussure de son propriétaire.
+- **[Épisode 8, « La boîte n° 0 »](https://odilon.insertnocoin.eu/?episode=ep08)** : un guichet où l'on rend les gens heureux sans leur faire signer de reçu, une boîte à son nom, et une phrase que l'on avait dite une seule fois. Le dernier.
 
 Odilon Passavant travaille au Bureau des Objets Perdus. Il voyage pour rendre ce que les gens ont perdu : un battant de cloche à un village où l'on est mardi, une bonde de baignoire à une plage sans mer, un écho à personne, une valise à quelqu'un qui jure ne pas en avoir, une planète à celui qui l'a oubliée dans un bus, une coupe à une championne qui assure ne l'avoir jamais gagnée, un scrupule à un homme trop pressé pour en avoir, et une boîte à un propriétaire introuvable. Personne n'a l'air pressé de récupérer ses affaires, et Odilon a un défaut gênant pour enquêter : il est incapable de mentir. Quand un mensonge l'arrangerait, il doit d'abord le rendre vrai.
 

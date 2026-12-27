@@ -4,18 +4,18 @@
 
 [![Site](https://github.com/mmornati/odilon/actions/workflows/site.yml/badge.svg)](https://github.com/mmornati/odilon/actions/workflows/site.yml)
 
-[![Title screen: Odilon at the gate of Sursis-le-Haut](docs/title-en.jpg)](https://odilon.mornati.net/)
+[![Title screen: Odilon at the gate of Sursis-le-Haut](docs/title-en.jpg)](https://odilon.insertnocoin.eu/)
 
-**[▶ Play](https://odilon.mornati.net/)**: free, in the browser, nothing to install. In English and French.
+**[▶ Play](https://odilon.insertnocoin.eu/)**: free, in the browser, nothing to install. In English and French.
 
-- **[Episode 1, "The Endless Tuesday"](https://odilon.mornati.net/?episode=ep01)**: a village where it has been Tuesday for forty years.
-- **[Episode 2, "The Sea Is Closed"](https://odilon.mornati.net/?episode=ep02)**: a seaside resort whose sea has gone. It can be played without knowing the first one.
-- **[Episode 3, "Nobody's Echo"](https://odilon.mornati.net/?episode=ep03)**: two moons that are no longer on speaking terms, and an echo in a pickle jar.
-- **[Episode 4, "The Suitcase from Carriage 6"](https://odilon.mornati.net/?episode=ep04)**: a night train, a suitcase nobody recognises, and people who always give one detail too many.
-- **[Episode 5, "The Forgotten Planet"](https://odilon.mornati.net/?episode=ep05)**: a hatbox files a complaint, and someone has to go inside to take its statement. Its inhabitants are looking for their creator.
-- **[Episode 6, "The Grand Prix of Fibs"](https://odilon.mornati.net/?episode=ep06)**: a town where everybody lies, a cup to give back to the best liar in the world, and a contest that signs up the only man who cannot lie.
-- **[Episode 7, "Odilon in Triplicate"](https://odilon.mornati.net/?episode=ep07)**: a group rate for a single traveller, three Odilons on three planets, and a scruple to put back in its owner's shoe.
-- **[Episode 8, "Box No. 0"](https://odilon.mornati.net/?episode=ep08)**: a counter that makes people happy without asking them to sign a receipt, a box with his name on it, and a sentence he said only once. The last one.
+- **[Episode 1, "The Endless Tuesday"](https://odilon.insertnocoin.eu/?episode=ep01)**: a village where it has been Tuesday for forty years.
+- **[Episode 2, "The Sea Is Closed"](https://odilon.insertnocoin.eu/?episode=ep02)**: a seaside resort whose sea has gone. It can be played without knowing the first one.
+- **[Episode 3, "Nobody's Echo"](https://odilon.insertnocoin.eu/?episode=ep03)**: two moons that are no longer on speaking terms, and an echo in a pickle jar.
+- **[Episode 4, "The Suitcase from Carriage 6"](https://odilon.insertnocoin.eu/?episode=ep04)**: a night train, a suitcase nobody recognises, and people who always give one detail too many.
+- **[Episode 5, "The Forgotten Planet"](https://odilon.insertnocoin.eu/?episode=ep05)**: a hatbox files a complaint, and someone has to go inside to take its statement. Its inhabitants are looking for their creator.
+- **[Episode 6, "The Grand Prix of Fibs"](https://odilon.insertnocoin.eu/?episode=ep06)**: a town where everybody lies, a cup to give back to the best liar in the world, and a contest that signs up the only man who cannot lie.
+- **[Episode 7, "Odilon in Triplicate"](https://odilon.insertnocoin.eu/?episode=ep07)**: a group rate for a single traveller, three Odilons on three planets, and a scruple to put back in its owner's shoe.
+- **[Episode 8, "Box No. 0"](https://odilon.insertnocoin.eu/?episode=ep08)**: a counter that makes people happy without asking them to sign a receipt, a box with his name on it, and a sentence he said only once. The last one.
 
 Odilon Passavant works for the Lost Property Office. He travels to return what people have lost: a bell clapper to a village where it is Tuesday, a bath plug to a beach with no sea, an echo to nobody, a suitcase to someone who swears he doesn't own one, a planet to the man who left it on a bus, a cup to a champion who swears she never won it, a scruple to a man in too much of a hurry to have any, and a box to an owner who cannot be found. Nobody seems keen to get their things back, and Odilon has an awkward flaw for an investigator: he cannot lie. When a lie would help, he first has to make it true.
 
