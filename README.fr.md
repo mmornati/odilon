@@ -76,11 +76,7 @@ Chaque envoi sur `main` passe par [`site.yml`](.github/workflows/site.yml) : typ
 
 ## Mesure des visites
 
-Pour savoir si l'on joue et où l'on se bloque, le site collecte quelques données d'usage anonymes.
-
-- **Ce qui est envoyé** : la page ouverte, les erreurs (le type et l'endroit dans le code, pas le message), et quelques étapes : jeu prêt ou en panne, partie commencée, reprise ou finie, acte, lieu, but ou mensonge atteint, piste lue, langue changée. Elles ne portent que des noms et des nombres (épisode, langue, temps, nombre d'essais).
-- **Ce qui ne l'est pas** : les clics, l'écran, la sauvegarde. Aucun cookie, aucun identifiant durable.
-- **Au choix du joueur** : une case des réglages la coupe. Elle ne démarre jamais pour un robot, ni avec Do Not Track ou Global Privacy Control, ni dans une copie locale ou un fork.
+Le site publié collecte quelques données d'usage anonymes, que l'on peut couper dans les réglages. Une copie locale ou un fork ne collecte rien.
 
 ## Ajouter une langue
 

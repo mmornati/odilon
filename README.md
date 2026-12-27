@@ -76,11 +76,7 @@ Every push to `main` runs [`site.yml`](.github/workflows/site.yml): types, tests
 
 ## Measuring visits
 
-To know whether people play and where they get stuck, the site collects a small amount of anonymous usage data.
-
-- **What is sent**: the page opened, errors (type and position in the code, not the message), and a few steps: game ready or failed, started, resumed or finished, act, place, goal or lie reached, hint read, language changed. They carry names and numbers only (episode, language, time, number of tries).
-- **What is not**: clicks, the screen, the saved game. No cookie, no lasting identifier.
-- **The player decides**: a box in the settings switches it off. It never starts for robots, with Do Not Track or Global Privacy Control, or in a local copy or fork.
+The published site collects a small amount of anonymous usage data, which players can switch off in the settings. A local copy or a fork collects nothing.
 
 ## Adding a language
 
