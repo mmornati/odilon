@@ -1,107 +1,101 @@
-# Le Bureau des Objets Perdus
+# The Lost Property Office
 
-*[English version](README.en.md)*
+**English** | [Français](README.fr.md)
 
 [![Site](https://github.com/mmornati/odilon/actions/workflows/site.yml/badge.svg)](https://github.com/mmornati/odilon/actions/workflows/site.yml)
 
-[![Écran titre : Odilon devant la porte de Sursis-le-Haut](docs/titre-fr.jpg)](https://odilon.mornati.net/)
+[![Title screen: Odilon at the gate of Sursis-le-Haut](docs/title-en.jpg)](https://odilon.mornati.net/)
 
-**[▶ Jouer](https://odilon.mornati.net/)** : gratuit, dans le navigateur, sans rien installer. En français et en anglais.
+**[▶ Play](https://odilon.mornati.net/)**: free, in the browser, nothing to install. In English and French.
 
-- **[Épisode 1, « Le Mardi sans fin »](https://odilon.mornati.net/?episode=ep01)** : un village où il est mardi depuis quarante ans.
-- **[Épisode 2, « La mer est fermée »](https://odilon.mornati.net/?episode=ep02)** : une station balnéaire dont la mer a disparu. On peut y jouer sans connaître le premier.
-- **[Épisode 3, « L’écho de personne »](https://odilon.mornati.net/?episode=ep03)** : deux lunes qui ne se parlent plus, et un écho dans un bocal de cornichons.
-- **[Épisode 4, « La valise du wagon 6 »](https://odilon.mornati.net/?episode=ep04)** : un train de nuit, une valise que personne ne reconnaît, et des gens qui donnent toujours un détail de trop.
-- **[Épisode 5, « La planète oubliée »](https://odilon.mornati.net/?episode=ep05)** : une boîte à chapeau porte plainte, et il faut entrer dedans pour prendre sa déposition. Ses habitants cherchent leur créateur.
-- **[Épisode 6, « Le Grand Prix du bobard »](https://odilon.mornati.net/?episode=ep06)** : une ville où tout le monde ment, une coupe à rendre à la meilleure menteuse du monde, et un concours où l'on inscrit de force le seul homme incapable de mentir.
-- **[Épisode 7, « Odilon en trois exemplaires »](https://odilon.mornati.net/?episode=ep07)** : un tarif de groupe pour un seul voyageur, trois Odilon sur trois planètes, et un scrupule à remettre dans la chaussure de son propriétaire.
-- **[Épisode 8, « La boîte n° 0 »](https://odilon.mornati.net/?episode=ep08)** : un guichet où l'on rend les gens heureux sans leur faire signer de reçu, une boîte à son nom, et une phrase que l'on avait dite une seule fois. Le dernier.
+- **[Episode 1, "The Endless Tuesday"](https://odilon.mornati.net/?episode=ep01)**: a village where it has been Tuesday for forty years.
+- **[Episode 2, "The Sea Is Closed"](https://odilon.mornati.net/?episode=ep02)**: a seaside resort whose sea has gone. It can be played without knowing the first one.
+- **[Episode 3, "Nobody's Echo"](https://odilon.mornati.net/?episode=ep03)**: two moons that are no longer on speaking terms, and an echo in a pickle jar.
+- **[Episode 4, "The Suitcase from Carriage 6"](https://odilon.mornati.net/?episode=ep04)**: a night train, a suitcase nobody recognises, and people who always give one detail too many.
+- **[Episode 5, "The Forgotten Planet"](https://odilon.mornati.net/?episode=ep05)**: a hatbox files a complaint, and someone has to go inside to take its statement. Its inhabitants are looking for their creator.
+- **[Episode 6, "The Grand Prix of Fibs"](https://odilon.mornati.net/?episode=ep06)**: a town where everybody lies, a cup to give back to the best liar in the world, and a contest that signs up the only man who cannot lie.
+- **[Episode 7, "Odilon in Triplicate"](https://odilon.mornati.net/?episode=ep07)**: a group rate for a single traveller, three Odilons on three planets, and a scruple to put back in its owner's shoe.
+- **[Episode 8, "Box No. 0"](https://odilon.mornati.net/?episode=ep08)**: a counter that makes people happy without asking them to sign a receipt, a box with his name on it, and a sentence he said only once. The last one.
 
-Odilon Passavant travaille au Bureau des Objets Perdus. Il voyage pour rendre ce que les gens ont perdu : un battant de cloche à un village où l'on est mardi, une bonde de baignoire à une plage sans mer, un écho à personne, une valise à quelqu'un qui jure ne pas en avoir, une planète à celui qui l'a oubliée dans un bus, une coupe à une championne qui assure ne l'avoir jamais gagnée, un scrupule à un homme trop pressé pour en avoir, et une boîte à un propriétaire introuvable. Personne n'a l'air pressé de récupérer ses affaires, et Odilon a un défaut gênant pour enquêter : il est incapable de mentir. Quand un mensonge l'arrangerait, il doit d'abord le rendre vrai.
+Odilon Passavant works for the Lost Property Office. He travels to return what people have lost: a bell clapper to a village where it is Tuesday, a bath plug to a beach with no sea, an echo to nobody, a suitcase to someone who swears he doesn't own one, a planet to the man who left it on a bus, a cup to a champion who swears she never won it, a scruple to a man in too much of a hurry to have any, and a box to an owner who cannot be found. Nobody seems keen to get their things back, and Odilon has an awkward flaw for an investigator: he cannot lie. When a lie would help, he first has to make it true.
 
-C'est une aventure point and click dans l'esprit des classiques des années 90 : des dessins à l'encre, des personnages exagérés, des énigmes absurdes mais logiques. On ne peut ni mourir ni se bloquer, et chaque mauvaise idée a droit à sa réponse.
+It is a point and click adventure in the spirit of the 90s classics: ink drawings, exaggerated characters, puzzles that are absurd but logical. You cannot die or get stuck, and every bad idea gets its own reply.
 
 | | |
 | --- | --- |
-| ![La place du village](docs/place-fr.jpg) | ![Le garde à la porte](docs/porte-fr.jpg) |
-| ![Le fournil d'Honorine](docs/fournil-fr.jpg) | ![Le carnet d'Odilon](docs/carnet-fr.jpg) |
+| ![The village square](docs/square-en.jpg) | ![The guard at the gate](docs/gate-en.jpg) |
+| ![Honorine's bakehouse](docs/bakehouse-en.jpg) | ![Odilon's notebook](docs/notebook-en.jpg) |
 
-## Comment jouer
+## How to play
 
-- Un clic sur une chose ou une personne ouvre un petit menu : regarder, prendre, parler, utiliser un objet.
-- La sacoche garde les objets, et le carnet garde les indices. Il donne une piste quand on la demande.
-- Le bouton « ? » montre tout ce qui se clique.
-- La partie s'enregistre toute seule dans le navigateur, une par épisode. Les réglages permettent d'en garder une copie dans un fichier, pour changer d'appareil.
-- Sur téléphone, on joue à l'horizontale.
+- Click a thing or a person to open a small menu: look, take, talk, use an item.
+- The satchel holds your items and the notebook holds your clues. It gives a hint when you ask for one.
+- The "?" button shows everything that can be clicked.
+- The game saves itself in the browser, once per episode. The settings let you keep a copy in a file, to move to another device.
+- On a phone, play sideways.
 
-## Lancer le jeu chez soi
+## Run it locally
 
-Il faut [Node.js](https://nodejs.org) 22.18 ou plus récent.
+Requires [Node.js](https://nodejs.org) 22.18 or later.
 
 ```sh
 npm install
 npm start
 ```
 
-`npm run build` fabrique le site dans `apps/web/dist` : ce sont de simples fichiers, à poser sur n'importe quel hébergement.
+`npm run build` puts the site in `apps/web/dist`: plain files that any web host can serve.
 
-## Ce qu'il y a dans le dépôt
+## What is in the repository
 
-| Dossier | Rôle |
+| Folder | Role |
 | --- | --- |
-| `packages/engine` | L'engine, commun à tous les épisodes : règles (`core.ts`), écran PixiJS, sons, interface, testeur automatique |
-| `episodes/ep01`, `episodes/ep02`, `episodes/ep03`, `episodes/ep04`, `episodes/ep05`, `episodes/ep06`, `episodes/ep07`, `episodes/ep08` | Les épisodes : histoire (`src/episode.ts`), textes (`locales/`), images fabriquées (`assets/`) |
-| `apps/web` | La page web qui réunit l'engine et les épisodes ; elle ne charge que celui que l'on joue |
-| `art` | Les dessins vectoriels et le script qui en tire les images |
+| `packages/engine` | The engine shared by all episodes: rules (`core.ts`), PixiJS stage, sound, interface, automatic tester |
+| `episodes/ep01`, `episodes/ep02`, `episodes/ep03`, `episodes/ep04`, `episodes/ep05`, `episodes/ep06`, `episodes/ep07`, `episodes/ep08` | The episodes: story (`src/episode.ts`), texts (`locales/`), generated images (`assets/`) |
+| `apps/web` | The web page that brings the engine and the episodes together; it only loads the one being played |
+| `art` | The vector drawings and the script that turns them into images |
 
-L'engine ne connaît rien de l'histoire, et un épisode ne contient aucune phrase dans son code. Pour en ajouter un, créer son dossier dans `episodes`, puis une ligne dans le catalogue de `apps/web/src/main.ts`.
+The engine knows nothing about the story, and an episode has no sentences in its code. To add an episode, create its folder in `episodes`, then add a line to the catalogue in `apps/web/src/main.ts`.
 
-## Vérifier
+## Checks
 
 ```sh
-npm test            # essaie toutes les actions depuis tous les états : la partie se termine, sans impasse
+npm test            # tries every action from every state: the game can always be finished, with no dead end
 npm run typecheck
-npx playwright install chromium   # une seule fois, pour les deux commandes suivantes
-npm run build && npm run play     # joue la partie entière dans un vrai navigateur (--episode=ep02 à ep08, --acte=acte2 ou acte3, --mobile, --canvas, --browser=firefox)
-npm run art         # refait les images de l'épisode 1 après un changement de dessin (npm run art -- ep02 pour le 2, et ainsi de suite)
+npx playwright install chromium   # once, for the next two commands
+npm run build && npm run play     # plays the whole game in a real browser (--episode=ep02 to ep08, --acte=acte2 or acte3, --mobile, --canvas, --browser=firefox)
+npm run art         # rebuilds the images of episode 1 after a drawing changes (npm run art -- ep02 for episode 2, and so on)
 ```
 
-`CHROME_PATH=/chemin/vers/chrome` permet d'utiliser un Chrome déjà installé.
+Set `CHROME_PATH=/path/to/chrome` to use a Chrome that is already installed.
 
-Pour essayer une partie sans rejouer le début, ajouter `?episode=ep01&chapitre=village` à l'adresse du jeu (les chapitres sont dans `chapters`, côté épisode).
+To try a part of the game without replaying the beginning, add `?episode=ep01&chapitre=village` to the game's address (the chapters are listed in `chapters`, in each episode).
 
-## Publication
+## Publishing
 
-Chaque envoi sur `main` passe par [`site.yml`](.github/workflows/site.yml) : types, tests, construction, puis les trois actes de chaque épisode joués en entier dans Chromium, Firefox et WebKit. Si tout passe, le site est publié sur GitHub Pages. Une pull request fait les mêmes vérifications sans publier.
+Every push to `main` runs [`site.yml`](.github/workflows/site.yml): types, tests, build, then the three acts of each episode played from start to finish in Chromium, Firefox and WebKit. If everything passes, the site is published to GitHub Pages. A pull request runs the same checks without publishing.
 
-## Mesure des visites
+## Measuring visits
 
-Pour savoir si l'on joue et où l'on se bloque, le site utilise la mesure RUM d'[OpenObserve](https://openobserve.ai), sur le serveur de l'auteur, `rum.mornati.net` ([`measure.ts`](apps/web/src/measure.ts)).
+The published site collects a small amount of anonymous usage data, which players can switch off in the settings. A local copy or a fork collects nothing.
 
-- **Ce qui est envoyé** : la page ouverte, les erreurs (le type et l'endroit dans le code, pas le message), et quelques étapes : jeu prêt ou en panne, partie commencée, reprise ou finie, acte, lieu, but ou mensonge atteint, piste lue, langue changée. Elles ne portent que des noms et des nombres (épisode, langue, temps, nombre d'essais).
-- **Ce qui ne l'est pas** : les clics, l'écran, la sauvegarde. Aucun cookie, aucun identifiant durable.
-- **Au choix du joueur** : une case des réglages la coupe. Elle ne démarre jamais pour un robot, ni avec Do Not Track ou Global Privacy Control, ni sans jeton : une copie locale ou un fork ne mesure rien.
+## Adding a language
 
-Le jeton public vient de la variable de dépôt `RUM_TOKEN`, et le serveur doit autoriser l'origine du site. Un nouvel épisode n'a rien à faire : les étapes viennent de ses actes, de ses lieux, de ses mensonges et de ses buts (`packages/engine/src/progress.ts`).
+The game comes in French and English. It follows the browser's language, and uses English for any other. To add one, copy `locales/fr.json` in each episode and `packages/engine/locales/fr.json` to the language's code (`de.json`), then translate the values. The language then shows up in the settings by itself, and the signs in the scenery are translated too. The tests report missing sentences.
 
-## Ajouter une langue
+## Lettering and signs
 
-Le jeu existe en français et en anglais ; il suit la langue du navigateur, et passe à l'anglais pour les autres langues. Pour en ajouter une, copier `locales/fr.json` de chaque épisode et `packages/engine/locales/fr.json` sous le code de la langue (`de.json`), puis traduire les valeurs. La langue apparaît toute seule dans les réglages, panneaux du décor compris. Les tests signalent les phrases oubliées.
+- **Galindo** for signs and titles, **Shantell Sans** for dialogue, **Caveat** for the notebook. All three are free to use (OFL licence). Shantell Sans and Caveat also cover Cyrillic, and Shantell Sans takes over when Galindo lacks a letter.
+- The game paints the signs itself (`packages/engine/src/paint.ts`): `width` is the width of the board, and text that is too long shrinks to fit; `arc` follows its curve, `wear` ages the paint.
+- Speech bubbles and buttons are drawn by `packages/engine/src/ink.ts`, to the size of the text.
 
-## Écriture et panneaux
+## Writing a scene
 
-- **Galindo** pour les panneaux et les titres, **Shantell Sans** pour les dialogues, **Caveat** pour le carnet. Les trois sont libres (licence OFL). Shantell Sans et Caveat couvrent aussi le cyrillique, et Shantell Sans prend le relais quand Galindo n'a pas une lettre.
-- Les panneaux sont peints par le jeu (`packages/engine/src/paint.ts`) : `width` est la largeur de la planche, et un texte trop long se réduit pour y tenir ; `arc` suit sa courbe, `wear` use la peinture.
-- Les bulles et les boutons sont tracés par `packages/engine/src/ink.ts`, à la taille du texte.
+Everything happens in the episode's `src` folder. In the first episode: `episode.ts` (the bus stop and the gate) and `village.ts` (the square, the inn, the belfry), then `acte2.ts` and `acte3.ts`. In the second, one file per act, with the notebook's hints in `carnet.ts`. A target has an area, a spot where Odilon stops, verbs, and replies to items. A line is written `'o:mures.regard'`: the letter says who is speaking, the rest is the text's key. Every target must reply to every item (`_`), and a lie becomes true once its `truth` condition is met. A line about something still to be discovered carries a `when`, which the discovery unlocks; the test named « ne propose une réplique qu'une fois son sujet découvert » (a line is only offered once its subject has been discovered) keeps examples.
 
-## Écrire une scène
+## Made with
 
-Tout se passe dans le dossier `src` de l'épisode. Dans le premier : `episode.ts` (l'arrêt et la porte) et `village.ts` (la place, l'auberge, le beffroi), puis `acte2.ts` et `acte3.ts`. Dans le second, un fichier par acte, et les pistes du carnet dans `carnet.ts`. Une cible a une zone, une place où Odilon s'arrête, des verbes et des réponses aux objets. Une réplique s'écrit `'o:mures.regard'` : la lettre dit qui parle, la suite est la clé du texte. Chaque cible doit répondre à tous les objets (`_`), et un mensonge devient vrai quand sa condition `truth` est remplie. Une réplique qui parle d'une chose à découvrir porte un `when`, levé par la découverte ; le test « ne propose une réplique qu'une fois son sujet découvert » en garde des exemples.
-
-## Fait avec
-
-[PixiJS](https://pixijs.com), [TypeScript](https://www.typescriptlang.org), [Vite](https://vite.dev), [Vitest](https://vitest.dev) et [Playwright](https://playwright.dev). La musique et les sons sont fabriqués par le navigateur, sans fichier audio.
+[PixiJS](https://pixijs.com), [TypeScript](https://www.typescriptlang.org), [Vite](https://vite.dev), [Vitest](https://vitest.dev) and [Playwright](https://playwright.dev). The music and sounds are made by the browser, with no audio files.
 
 ## Licence
 
-Le code est sous [licence MIT](LICENSE). L'histoire, les personnages, les textes et les dessins restent la propriété de leur auteur : [tous droits réservés](LICENSE-CONTENT.md). Les polices Galindo, Shantell Sans, Caveat et Atkinson Hyperlegible restent sous leur propre licence, la SIL Open Font License.
+The code is under the [MIT licence](LICENSE). The story, characters, texts and drawings remain the property of their author: [all rights reserved](LICENSE-CONTENT.md). The Galindo, Shantell Sans, Caveat and Atkinson Hyperlegible fonts keep their own licence, the SIL Open Font License.
