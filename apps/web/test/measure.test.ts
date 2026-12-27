@@ -8,9 +8,9 @@ const fake = () => {
 };
 
 describe('la mesure des visites', () => {
-  it('ne charge rien sans jeton', () => {
+  it.each([['jeton', { token: '', site: 'mesure.example' }], ['adresse', { token: 'x', site: '' }]])('ne charge rien sans %s', (_, given) => {
     const { load } = fake();
-    const m = createMeasure({ token: '', signals: human, load });
+    const m = createMeasure({ ...given, signals: human, load });
     m.track('step');
     m.on = true;
     expect(load).not.toHaveBeenCalled();
@@ -20,18 +20,18 @@ describe('la mesure des visites', () => {
     ['Do Not Track', { ...human, doNotTrack: '1' }], ['Global Privacy Control', { ...human, globalPrivacyControl: true }],
   ])('ne démarre pas pour %s, même si on coche la case', (_, signals) => {
     const { load } = fake();
-    const m = createMeasure({ token: 'x', signals, load });
+    const m = createMeasure({ token: 'x', site: 'mesure.example', signals, load });
     m.on = true;
     expect([forbidden(signals), m.blocked, m.on]).toEqual([true, true, false]);
     expect(load).not.toHaveBeenCalled();
   });
   it('garde les actions en attendant le SDK, sans déborder', async () => {
     const { api, load } = fake();
-    const m = createMeasure({ token: 'x', version: 'v', signals: human, load });
+    const m = createMeasure({ token: 'x', site: 'mesure.example', version: 'v', signals: human, load });
     m.about({ episode: 'ep01' });
     for (let i = 0; i < MAX + 5; i++) m.track('step', { i });
     await m.started;
-    expect(api.init.mock.calls[0]![0]).toMatchObject({ service: 'odilon', version: 'v', trackingConsent: 'granted' });
+    expect(api.init.mock.calls[0]![0]).toMatchObject({ service: 'odilon', site: 'mesure.example', version: 'v', trackingConsent: 'granted' });
     expect(api.setGlobalContext).toHaveBeenCalledWith({ episode: 'ep01' });
     expect(api.addAction).toHaveBeenCalledTimes(MAX);
     expect(api.addAction.mock.calls[0]).toEqual(['step', { i: 0 }]);
@@ -39,7 +39,7 @@ describe('la mesure des visites', () => {
   it('se coupe et se remet, et s’en souvient', async () => {
     const { api, load } = fake();
     const keep = vi.fn();
-    const m = createMeasure({ token: 'x', signals: human, load, keep });
+    const m = createMeasure({ token: 'x', site: 'mesure.example', signals: human, load, keep });
     await m.started;
     m.on = false;
     m.track('step');
@@ -52,7 +52,7 @@ describe('la mesure des visites', () => {
   });
   it('coupée avant l’arrivée du SDK, n’envoie rien', async () => {
     const { api, load } = fake();
-    const m = createMeasure({ token: 'x', signals: human, load });
+    const m = createMeasure({ token: 'x', site: 'mesure.example', signals: human, load });
     m.track('step');
     m.on = false;
     await m.started;
@@ -60,7 +60,7 @@ describe('la mesure des visites', () => {
     expect(api.addAction).not.toHaveBeenCalled();
   });
   it('ne gêne pas la partie si le SDK manque', async () => {
-    const m = createMeasure({ token: 'x', signals: human, load: async () => { throw new Error('hors ligne'); } });
+    const m = createMeasure({ token: 'x', site: 'mesure.example', signals: human, load: async () => { throw new Error('hors ligne'); } });
     await m.started;
     expect(() => m.track('step')).not.toThrow();
   });
@@ -71,6 +71,6 @@ describe('la mesure des visites', () => {
     expect(JSON.stringify(e)).not.toContain('secret');
     expect(scrub({ type: 'error', error: { message: 'x', causes: [{}] } })).toBe(false);
     expect(scrub({ type: 'action', action: { type: 'click' } })).toBe(false);
-    expect(config('x')).toMatchObject({ sessionReplaySampleRate: 0, trackUserInteractions: false, trackAnonymousUser: false, sessionPersistence: 'local-storage' });
+    expect(config('x', 'mesure.example')).toMatchObject({ sessionReplaySampleRate: 0, trackUserInteractions: false, trackAnonymousUser: false, sessionPersistence: 'local-storage' });
   });
 });

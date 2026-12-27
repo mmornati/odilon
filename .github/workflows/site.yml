@@ -24,9 +24,18 @@ jobs:
       - run: npm test
       - run: npm run build
         env:
-          # Jeton public, en écriture seule, de la mesure des visites (variable du dépôt, pas un secret). Sans lui, rien n'est mesuré.
-          VITE_RUM_TOKEN: ${{ vars.RUM_TOKEN }}
+          # Mesure des visites : l'adresse du serveur (nom seul, sans https://) est un secret du dépôt, pour rester masquée dans ce journal. Le jeton est public, en écriture seule.
+          # S'il manque l'un ou l'autre, le site sort sans mesure.
+          VITE_RUM_HOST: ${{ secrets.RUM_HOST }}
+          VITE_RUM_TOKEN: ${{ secrets.RUM_TOKEN || vars.RUM_TOKEN }}
           VITE_APP_VERSION: ${{ github.sha }}
+      - name: Vérifier les réglages de la mesure
+        env:
+          HOST: ${{ secrets.RUM_HOST }}
+          TOKEN: ${{ secrets.RUM_TOKEN || vars.RUM_TOKEN }}
+        run: |
+          if [ -z "$HOST" ] || [ -z "$TOKEN" ]; then echo "::warning::RUM_HOST ou RUM_TOKEN manque : le site sort sans mesure des visites."
+          elif ! [[ "$HOST" =~ ^[a-z0-9-]+(\.[a-z0-9-]+)+$ ]]; then echo "::error::RUM_HOST : un nom de serveur seul, sans https:// ni chemin."; exit 1; fi
       - uses: actions/upload-pages-artifact@v5
         with:
           path: apps/web/dist
