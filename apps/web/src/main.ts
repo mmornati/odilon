@@ -1,5 +1,3 @@
-// Avant tout le reste : une partie commencée à l'ancienne adresse doit être rangée avant que le jeu la cherche.
-import './passage.ts';
 import '@fontsource-variable/shantell-sans/full.css';
 import '@fontsource/galindo/400.css';
 import '@fontsource/caveat/600.css';
