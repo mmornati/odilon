@@ -72,7 +72,9 @@ To try a part of the game without replaying the beginning, add `?episode=ep01&ch
 
 ## Publishing
 
-Every push to `main` runs [`site.yml`](.github/workflows/site.yml): types, tests, build, then the three acts of each episode played from start to finish in Chromium, Firefox and WebKit. If everything passes, the site is published to GitHub Pages. A pull request runs the same checks without publishing.
+Every push to `main` runs [`site.yml`](.github/workflows/site.yml): types, tests, build, then the three acts of the episodes concerned played from start to finish in Chromium, Firefox and WebKit. If everything passes, the site is published to GitHub Pages. A pull request runs the same checks without publishing.
+
+Which episodes are played depends on the files changed since the last successful run on `main` (the rule is in [`apps/web/parties.ts`](apps/web/parties.ts)): none for the documentation, only the episode concerned for a change inside `episodes/epNN`, all of them for anything else. After a merge, [Ichnos](https://github.com/mmornati/ichnos) avoids playing again what the pull request already passed on the same files. Every episode is played each Monday, and on demand with “Run workflow”.
 
 ## Measuring visits
 
