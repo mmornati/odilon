@@ -1,6 +1,6 @@
 /**
- * Mesure des visites et de la progression, avec OpenObserve RUM hébergé par l'auteur (rum.mornati.net). Même principe que BREACH.
- * Rien ne part sans jeton (en local, sur un fork), pour un robot, avec Do Not Track ou Global Privacy Control, ou si le joueur
+ * Mesure des visites et de la progression, avec OpenObserve RUM. Même principe que BREACH.
+ * Rien ne part sans adresse ni jeton, donnés au build du site publié (en local, sur un fork), pour un robot, avec Do Not Track ou Global Privacy Control, ou si le joueur
  * l'a coupée dans les réglages. Pas de cookie, pas d'enregistrement d'écran ni de clic, et une panne ne gêne jamais la partie.
  */
 import type { Measure } from '@odilon/engine';
@@ -41,26 +41,26 @@ export function scrub(event: object): boolean {
   return e.type !== 'action' || e.action?.type === 'custom';
 }
 
-export const config = (token: string, version?: string): RumInitConfiguration => ({
-  clientToken: token, applicationId: 'odilon', site: 'rum.mornati.net', organizationIdentifier: 'default', service: 'odilon', env: 'production', ...(version ? { version } : {}),
+export const config = (token: string, site: string, version?: string): RumInitConfiguration => ({
+  clientToken: token, applicationId: 'odilon', site, organizationIdentifier: 'default', service: 'odilon', env: 'production', ...(version ? { version } : {}),
   sessionSampleRate: 100, sessionReplaySampleRate: 0, telemetrySampleRate: 0, sessionPersistence: 'local-storage', trackAnonymousUser: false, defaultPrivacyLevel: 'mask',
   // Les images et le dessin en continu noieraient le reste : game_ready donne le temps de chargement.
   trackUserInteractions: false, trackResources: false, trackLongTasks: false, compressIntakeRequests: false, beforeSend: scrub,
 });
 
-export interface Options { token?: string; version?: string; signals: Signals; off?: boolean; load(): Promise<Rum>; keep?(on: boolean): void; }
+export interface Options { token?: string; site?: string; version?: string; signals: Signals; off?: boolean; load(): Promise<Rum>; keep?(on: boolean): void; }
 
 /** Les actions envoyées avant l'arrivée du SDK attendent leur tour. */
-export function createMeasure({ token, version, signals, off = false, load, keep }: Options): Measure & { started: Promise<void> | undefined } {
+export function createMeasure({ token, site, version, signals, off = false, load, keep }: Options): Measure & { started: Promise<void> | undefined } {
   const blocked = forbidden(signals);
   let rum: Rum | null = null;
   let loading: Promise<void> | undefined;
   let queue: [string, Data][] = [];
   let on = !off && !blocked;
   const common: Data = {};
-  const sending = () => on && !!token;
+  const sending = () => on && !!token && !!site;
   const boot = () => loading ??= load().then((api) => {
-    api.init({ ...config(token!, version), trackingConsent: on ? 'granted' : 'not-granted' });
+    api.init({ ...config(token!, site!, version), trackingConsent: on ? 'granted' : 'not-granted' });
     api.setGlobalContext({ ...common });
     rum = api;
     for (const [name, data] of queue) api.addAction(name, data);
@@ -89,7 +89,7 @@ export function createMeasure({ token, version, signals, off = false, load, keep
 
 const KEY = 'odilon.mesure';
 export const startMeasure = () => createMeasure({
-  token: import.meta.env.VITE_RUM_TOKEN, version: import.meta.env.VITE_APP_VERSION, signals: navigator,
+  token: import.meta.env.VITE_RUM_TOKEN, site: import.meta.env.VITE_RUM_HOST, version: import.meta.env.VITE_APP_VERSION, signals: navigator,
   off: (() => { try { return localStorage.getItem(KEY) === 'off'; } catch { return false; } })(),
   load: async () => (await import('@openobserve/browser-rum-slim')).openobserveRum as unknown as Rum,
   keep: (on) => { try { if (on) localStorage.removeItem(KEY); else localStorage.setItem(KEY, 'off'); } catch { /* Le choix vaut alors pour cette page. */ } },
