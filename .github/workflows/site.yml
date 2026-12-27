@@ -4,12 +4,55 @@ on:
   push:
     branches: [main]
   pull_request:
+  # Le bouton « Run workflow » et le passage du lundi rejouent tous les épisodes.
   workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * 1'
 
 permissions:
   contents: read
 
+# Un nouvel envoi sur une pull request arrête le passage précédent. Sur main, chaque passage va au bout.
+concurrency:
+  group: site-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
+  # Choisit les épisodes à rejouer (règle : apps/web/parties.ts).
+  plan:
+    name: Choisir les parties
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+      pull-requests: read
+    outputs:
+      episodes: ${{ steps.deja.outputs.seen == 'true' && '[]' || steps.choix.outputs.episodes }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      # Après une fusion : la pull request a-t-elle déjà réussi son bilan sur exactement les mêmes fichiers ? Si oui, on ne rejoue rien.
+      - id: deja
+        if: github.event_name == 'push'
+        uses: mmornati/ichnos@v0
+        with:
+          passed-in-pull-request: Bilan
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      # On compare au dernier passage réussi sur main, et non au commit précédent : ce qu'un passage raté ou annulé n'a pas validé est rejoué.
+      - id: choix
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COMPLET: ${{ github.event_name == 'workflow_dispatch' || github.event_name == 'schedule' }}
+        run: |
+          base=
+          if [ "$COMPLET" != true ]; then
+            base=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/site.yml/runs?branch=main&status=success&per_page=20" --jq '[.workflow_runs[] | select(.event != "pull_request")][0].head_sha // ""') || base=
+          fi
+          node apps/web/parties.ts "$base"
+
   verifier:
     name: Vérifier et construire
     runs-on: ubuntu-latest
@@ -40,15 +83,17 @@ jobs:
         with:
           path: apps/web/dist
 
-  # Joue chaque acte de chaque épisode en entier, avec les clics d'un joueur, dans les trois familles de navigateurs.
+  # Joue chaque acte des épisodes choisis en entier, avec les clics d'un joueur, dans les trois familles de navigateurs.
   jouer:
+    needs: plan
+    if: needs.plan.outputs.episodes != '[]'
     name: ${{ matrix.episode }} ${{ matrix.acte }} dans ${{ matrix.navigateur }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     strategy:
       fail-fast: false
       matrix:
-        episode: [ep01, ep02, ep03, ep04, ep05, ep06, ep07, ep08]
+        episode: ${{ fromJSON(needs.plan.outputs.episodes) }}
         acte: [acte1, acte2, acte3]
         navigateur: [chromium, firefox, webkit]
     steps:
@@ -69,10 +114,28 @@ jobs:
           name: captures-${{ matrix.episode }}-${{ matrix.acte }}-${{ matrix.navigateur }}
           path: captures
 
+  # Réussit si tout a réussi, ou si les parties ont été sautées parce que le plan n'en demandait aucune. C'est ce nom qu'ichnos cherche après une fusion.
+  bilan:
+    name: Bilan
+    needs: [plan, verifier, jouer]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          PLAN: ${{ needs.plan.result }}
+          VERIFIER: ${{ needs.verifier.result }}
+          JOUER: ${{ needs.jouer.result }}
+          EPISODES: ${{ needs.plan.outputs.episodes }}
+        run: |
+          echo "Plan : $PLAN. Vérifications : $VERIFIER. Parties : $JOUER, épisodes demandés : $EPISODES."
+          [ "$PLAN" = success ] && [ "$VERIFIER" = success ] || exit 1
+          [ "$JOUER" = success ] || { [ "$JOUER" = skipped ] && [ "$EPISODES" = '[]' ]; }
+
   publier:
     name: Publier sur GitHub Pages
-    needs: [verifier, jouer]
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: bilan
+    # !cancelled() : sans lui, des parties sautées empêcheraient la publication.
+    if: ${{ !cancelled() && needs.bilan.result == 'success' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
     permissions:
       pages: write
