@@ -72,7 +72,9 @@ Pour essayer une partie sans rejouer le début, ajouter `?episode=ep01&chapitre=
 
 ## Publication
 
-Chaque envoi sur `main` passe par [`site.yml`](.github/workflows/site.yml) : types, tests, construction, puis les trois actes de chaque épisode joués en entier dans Chromium, Firefox et WebKit. Si tout passe, le site est publié sur GitHub Pages. Une pull request fait les mêmes vérifications sans publier.
+Chaque envoi sur `main` passe par [`site.yml`](.github/workflows/site.yml) : types, tests, construction, puis les trois actes des épisodes concernés joués en entier dans Chromium, Firefox et WebKit. Si tout passe, le site est publié sur GitHub Pages. Une pull request fait les mêmes vérifications sans publier.
+
+Les épisodes joués dépendent des fichiers modifiés depuis le dernier passage réussi sur `main` (la règle est dans [`apps/web/parties.ts`](apps/web/parties.ts)) : aucun pour la documentation, le seul épisode concerné pour un changement dans `episodes/epNN`, tous pour le reste. Après une fusion, [Ichnos](https://github.com/mmornati/ichnos) évite de rejouer ce que la pull request a déjà réussi sur les mêmes fichiers. Tous les épisodes sont joués chaque lundi, et à la demande avec « Run workflow ».
 
 ## Mesure des visites
 
